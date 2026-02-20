@@ -1,0 +1,57 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePhase
+
+   Command, Introduced in version 2.45
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntries/UpdatePhase
+
+   Updates a case entry phase.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the updated phase belongs to.
+
+   The entity id of the response is the business key identifier of the
+   updated case entry phase.
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryPhaseId Int64 The business key identifier of the case entry
+   phase to update.
+     * Mandatory
+     * References CaseEntryPhases
+
+   CaseManagementPhaseId NotNullLongInput The business key identifier of
+   the case management phase to set for the case entry phase.
+     * References CaseManagementPhases
+
+   Description StringInput The description to set for the case entry
+   phase.
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   application user that is responsible for the phase.
+     * References ApplicationUsers
+
+Example
+
+{
+  "CaseEntryPhaseId": 0,
+  "CaseManagementPhaseId": null,
+  "Description": null,
+  "ResponsibleUserId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

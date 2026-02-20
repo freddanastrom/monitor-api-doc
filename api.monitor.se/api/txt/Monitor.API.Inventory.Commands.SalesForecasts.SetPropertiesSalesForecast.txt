@@ -1,0 +1,78 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/SalesForecasts/SetProperti
+es
+
+   Updates a sales forecast.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated sales forecast. References SalesForecasts
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   SalesForecastId Int64 The business key identifier of the sales forecast
+   to update.
+     * Mandatory
+     * References SalesForecasts
+
+   ForecastCode StringInput The human readable identifier of the sales
+   forecast.
+     * Not nullable
+     * Min length is 1
+     * Max length is 8
+     * Unique
+
+   Description StringInput The translated description of the sales
+   forecast.
+   IntervalInWorkDays NotNullIntegerInput The interval of the sales
+   forecast in work days.
+   IsActive NotNullBooleanInput The flag that indicates if the sales
+   forecast is active.
+   CustomerId LongInput The business key identifier for the customer of
+   the sales forecast.
+     * References Customers
+
+   CustomerAccountGroupId LongInput The business key identifier for the
+   customer account group of the sales forecast.
+     * Mandatory
+     * References CustomerAccountGroups
+
+   CustomerDistrictId LongInput The business key identifier for the
+   customer district of the sales forecast.
+     * Mandatory
+     * References CustomerDistricts
+
+Example
+
+{
+  "SalesForecastId": 0,
+  "ForecastCode": null,
+  "Description": null,
+  "IntervalInWorkDays": null,
+  "IsActive": null,
+  "CustomerId": null,
+  "CustomerAccountGroupId": null,
+  "CustomerDistrictId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

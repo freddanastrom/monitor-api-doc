@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Query options | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Query options | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../../images/favicon.ico">
+    <link rel="stylesheet" href="../../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../../styles/docfx.css">
+    <link rel="stylesheet" href="../../../styles/main.css">
+    <meta property="docfx:navrel" content="../../../toc.html">
+    <meta property="docfx:tocrel" content="../../toc.html">
+    
+    <meta property="docfx:rel" content="../../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="query-options.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Queries.QueryOptions">
+<h1 id="query-options">Query options</h1>
+
+<p>This articles goes over the various query options implemented by the queryable API.</p>
+<h2 id="filter">$filter</h2>
+<p>The <code>$filter</code> query option allows API consumers to filter the result set of a query.</p>
+<p>It implements the syntax and basic functionality of the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionfilter">OData specification</a>.</p>
+<h3 id="example">Example</h3>
+<pre><code class="lang-text">/api/v1/Inventory/Parts?$filter=PartNumber eq 'TEST' AND StandardPrice gt 200
+</code></pre>
+<p>Filters parts where the part number is exactly <code>TEST</code> and the standard price of the part is
+greater than <code>200</code>.</p>
+<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<h3 id="supported-query-operations">Supported query operations</h3>
+<p>The supported query operations from the <strong>OData</strong> standard are as follows.</p>
+<ul>
+<li>Eq</li>
+<li>Neq</li>
+<li>Lt</li>
+<li>Gt</li>
+<li>Le</li>
+<li>Ge</li>
+<li>And</li>
+<li>Or</li>
+</ul>
+<h3 id="supported-query-functions">Supported query functions</h3>
+<p>The supported query functions from the <strong>OData</strong> standard are as follows.</p>
+<ul>
+<li>add</li>
+<li>mul</li>
+<li>div</li>
+<li>mod</li>
+<li>isnull</li>
+<li>isnotnull</li>
+<li>contains*</li>
+</ul>
+<p>* Implemented as IN and not as Contains, see below for more information.</p>
+<h4 id="like-function">Like function</h4>
+<p>In addition to the standard <strong>OData</strong> functions, we have also implemented a <code>like</code> function that translates into an SQL LIKE query.</p>
+<h5 id="example-no-encoding">Example (no encoding)</h5>
+<pre><code>$filter=like(CategoryString, '%test%')
+</code></pre>
+<h4 id="contains">Contains()</h4>
+<p>The way contains works is a bit different from how <strong>OData</strong> specifies. It will instead translate
+into the equivalent of an <code>IN</code> query.</p>
+<pre><code class="lang-text">The following contains statement:
+
+contains(PartNumber, 'Test1', 'Test2', 'Test3')
+
+Will translate into:
+
+PartNumber IN ('Test1', 'Test2', 'Test3')
+</code></pre>
+<h2 id="select">$select</h2>
+<p>The <code>$select</code> query option allows API consumers to request only a subset of fields for a
+queryable entity.</p>
+<p>It implements the comma-separated syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionselect">OData specification</a>.</p>
+<h3 id="example-1">Example</h3>
+<pre><code class="lang-text">/api/v1/Inventory/Parts?$select=Id,PartNumber,Description
+</code></pre>
+<p>Selects only the business key identifier, part number and description of all parts.</p>
+<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<h2 id="expand">$expand</h2>
+<p>The <code>$expand</code> query option allows API consumers to request inner entities of a queryable entity. A
+property may be expanded if it has the <code>Expandable</code> attribute in the API Reference.</p>
+<p>The implementation is partially based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionexpand">OData specification</a>.</p>
+<h3 id="example-2">Example</h3>
+<pre><code class="lang-text">/api/v1/Sales/CustomerOrders?$expand=Rows,MailingAddress
+</code></pre>
+<p>Queries all customer orders along with its customer order rows and mailing address.</p>
+<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a> for more information about the customer order queryable.</p>
+<h2 id="orderby">$orderby</h2>
+<p>The <code>$orderby</code> query option allows API consumers to order the result of a query.</p>
+<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionorderby">OData specification</a>.</p>
+<h3 id="example-3">Example</h3>
+<pre><code>/api/v1/Inventory/Parts?$orderby=PartNumber desc
+</code></pre>
+<p>Queries all parts ordered by part number in descending order.</p>
+<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<h2 id="top">$top</h2>
+<p>The <code>$top</code> query option allows API consumers to limit the result of a query.</p>
+<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptiontop">OData specification</a>.</p>
+<h3 id="example-4">Example</h3>
+<pre><code class="lang-text">/api/v1/Inventory/Parts?$top=5
+</code></pre>
+<p>Queries the first five parts.</p>
+<h2 id="skip">$skip</h2>
+<p>The <code>$skip</code> query option allows API consumers to skip a specified amount of results in a query.</p>
+<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionskip">OData specification</a>.</p>
+<pre><code class="lang-text">/api/v1/Inventory/Parts?$skip=5
+</code></pre>
+<p>Queries all but the first five parts.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="query-options.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../../styles/main.js"></script>
+  </body>
+</html>

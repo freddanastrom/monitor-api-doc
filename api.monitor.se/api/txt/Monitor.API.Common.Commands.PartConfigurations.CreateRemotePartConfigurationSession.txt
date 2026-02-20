@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateRemotePartConfigurationSession
+
+   Command, Introduced in version 23.2, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Common/PartConfigurations/CreateRemo
+tePartConfigurationSession
+
+   Creates a part configuration session on the MONITOR server for an
+   existing remote part configuration.
+
+   Returns a Guid as plain text, which is the resulting part configuration
+   session id.
+
+Properties
+
+   Name Type Summary Introduced in
+   PartConfigurationId Int64 The business key identifier of the part
+   configuration to create a session for.
+     * References PartConfigurations
+     * Mandatory
+
+   CurrencyId Int64 The business key identifier of the currency to use on
+   the session.
+     * References Currencies
+     * Mandatory
+
+   CustomerId Int64 The business key identifier of the customer to use on
+   the session.
+     * References Customers
+     * Mandatory
+
+   CustomerOrderTypeId Int64 The business key identifier of the customer
+   order type to use on the session.
+     * References CustomerOrderTypes
+     * Mandatory
+
+Example
+
+{
+  "PartConfigurationId": 0,
+  "CurrencyId": 0,
+  "CustomerId": 0,
+  "CustomerOrderTypeId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

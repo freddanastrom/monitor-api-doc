@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveRow
+
+   Command, Introduced in version 22.2
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrderAdvices/Remove
+Row
+
+   Remove a purchase order advice row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the purchase order advice. References PurchaseOrderAdvices
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Report arrival of purchase order
+
+Properties
+
+            Name           Type               Summary              Introduced in
+  PurchaseOrderAdviceRowId Int64 The business key identifier of the
+   purchase order advice row to remove.
+     * Mandatory
+     * References PurchaseOrderAdviceRows
+
+Example
+
+{
+  "PurchaseOrderAdviceRowId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

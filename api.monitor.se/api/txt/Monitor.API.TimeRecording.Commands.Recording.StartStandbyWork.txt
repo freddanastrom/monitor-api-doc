@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+StartStandbyWork
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/StartSta
+ndbyWork
+
+   Starts all work that is currently on standby for the specified employee
+
+   Returns Boolean, true if any work was started.
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 The business key identifier of the employee to start
+   work on standby for.
+   References Persons
+     * Mandatory
+
+   TimeStamp DateTimeOffset? Timestamp for the recording. If undefined the
+   current time will be used. The timestamp is not allowed to be in the
+   future.
+
+Example
+
+{
+  "EmployeeId": 0,
+  "TimeStamp": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

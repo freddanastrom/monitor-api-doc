@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Remove
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/Remove
+
+   Removes a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id and the entity id of the response is zero.
+
+Required permission
+
+Delete project
+
+Properties
+
+     Name    Type                    Summary                  Introduced in
+   ProjectId Int64 The business key identifier of the project.
+   References Projects
+     * Mandatory
+
+Example
+
+{
+  "ProjectId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

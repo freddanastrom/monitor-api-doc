@@ -1,0 +1,66 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PurchaseOrderAdviceRowProductRecordReporting
+
+   Type, Introduced in version 22.2
+
+   Used to create purchase order advice row product record.
+
+Properties
+
+   Name Type Summary Introduced in
+   TraceabilityMode Int32 The traceability mode for the product record(s).
+     * None: 0
+     * Batch: 1
+     * Individual: 2
+     * IndividualOnlyWithdrawal: 4
+
+     * Mandatory
+
+   BatchNumber String The batch number for the product record.
+     * Max length is 35
+     * Mandatory (If traceability mode is batch)
+
+   BatchQuantity Decimal The batch quantity in the parts standard unit for
+   the product record.
+     * Mandatory (If traceability mode is batch)
+
+   BatchBestBeforeDate DateTimeOffset? The batch best before date for the
+   product record.
+   SerialNumberPrefix String The serial number prefix for the product
+   record(s).
+     * Max length is 5
+
+   SerialNumberStart String The serial number start for the product
+   record(s).
+     * Max length is 60
+
+   SerialNumberCount Int32 The number of product records with serial
+   number to create.
+     * Mandatory (If traceability mode is serial number)
+
+   ChargeNumber String The charge number for the product record(s).
+     * Max length is 30
+
+Example
+
+{
+  "TraceabilityMode": 0,
+  "BatchNumber": null,
+  "BatchQuantity": 0.0,
+  "BatchBestBeforeDate": null,
+  "SerialNumberPrefix": null,
+  "SerialNumberStart": null,
+  "SerialNumberCount": 0,
+  "ChargeNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

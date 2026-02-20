@@ -1,0 +1,133 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/UpdateRow
+
+   Updates a quote row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the quote that the updated row belongs to. References Quotes
+
+   The entity id of the response is the business key identifier of the
+   updated quote row. References QuoteRows
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the quote row.
+   References QuoteRows
+     * Mandatory
+
+   PartId LongInput The business key identifier of the part to set on the
+   row. Only applies to part and
+   additional rows.
+   References Parts
+   AdditionalPartCode StringInput The additional part code to set for the
+   row.
+   PartDescription StringInput The part description to set for the row.
+   Only applies for part and additional rows.
+   TextRowData StringInput The text row data to set for the row. Only
+   applies to text rows.
+   OrderedQuantity NotNullDecimalInput The quantity to set for the row in
+   the part's customer order unit.
+   Price DecimalInput The price to set for the row in the quote currency.
+   SetupPrice DecimalInput The price to set for the row in the quote
+   currency.
+   WarehouseId LongInput The business key identifier of the warehouse to
+   set for the quote row.
+   References Warehouses
+   OrderRowType NotNullIntegerInput The row type to set for the quote row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+   DeliveryDate DateTimeInput The delivery date to set for the row.
+   Discount DecimalInput Sets the discount of the row.
+   SubRowContent StringInput Creates a new free text sub row of this row
+   with the specified content as text row
+   data.
+   RowsGoodsLabel StringInput The goods label of the row
+   AlternatePreparationCode StringInput The alternate preparation code of
+   the row
+   UnitId NotNullLongInput The business key identifier of the unit to set
+   for the row.
+   ShowFreeTextIn NotNullIntegerInput Specifies which documents the free
+   text data of the row should be projected on.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+   Introduced in version 2.55
+   StandardPrice NotNullDecimalInput The standard price to set for the row
+   in the company's currency.
+   Introduced in version 22.4
+   PriceLockedFromAutomaticChanges NotNullBooleanInput If the rows price
+   is locked from automatic changes.
+   Introduced in version 24.2
+   CreateCustomerOrder NotNullBooleanInput The create customer order
+   option to set for the row
+   Introduced in version 24.5
+   RevisionId NotNullLongInput The business key identifier of the revision
+   to set for the row.
+   Introduced in version 24.6
+   StatisticalGoodsCodeId LongInput The business key identifier of the
+   row's statistical goods code.
+   References
+   Introduced in version 25.1
+   UpdateShippingInformation NotNullBooleanInput Specifies if the quote's
+   shipping information should be updated.
+   This is only relevant in the case when the system setting to update
+   shipping information is set to ask
+     * Calculated by MONITOR by default
+
+   Introduced in version 25.6
+
+Example
+
+{
+  "RowId": 0,
+  "PartId": null,
+  "AdditionalPartCode": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": null,
+  "Price": null,
+  "SetupPrice": null,
+  "WarehouseId": null,
+  "OrderRowType": null,
+  "DeliveryDate": null,
+  "Discount": null,
+  "SubRowContent": null,
+  "RowsGoodsLabel": null,
+  "AlternatePreparationCode": null,
+  "UnitId": null,
+  "ShowFreeTextIn": null,
+  "StandardPrice": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "CreateCustomerOrder": null,
+  "RevisionId": null,
+  "StatisticalGoodsCodeId": null,
+  "UpdateShippingInformation": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

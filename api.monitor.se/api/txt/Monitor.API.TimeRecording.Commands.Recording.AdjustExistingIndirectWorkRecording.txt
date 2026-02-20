@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AdjustExistingIndirectWorkRecording
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AdjustEx
+istingIndirectWorkRecording
+
+   Adjusts times and other properties on an existing indirect work
+   recording.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the recording day that the the work belonged to. References
+   RecordingDays
+
+   The entity id of the response is the business key identifier of the
+   updated work interval. References WorkIntervals
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   WorkIntervalId Int64 The business key identifier of the work interval
+   to adjust.
+   References WorkIntervals
+     * Mandatory
+
+   NewStartTime NotNullDateTimeInput New start time of the interval. If
+   not defined the start will not be modified.
+   NewEndTime NotNullDateTimeInput New end time of the interval. If not
+   defined the end will not be modified.
+   NewIndirectWorkCodeId NotNullLongInput Used to change the indirect work
+   code on the recording.
+   References WorkIntervals
+   Comment SetComment Comment to set on the work recording interval.
+   SigningEmployeeId NotNullLongInput The business key identifier of the
+   signing employee.
+   Usually used for machine recording to indicate the operator.
+   References Persons.
+
+Example
+
+{
+  "WorkIntervalId": 0,
+  "NewStartTime": null,
+  "NewEndTime": null,
+  "NewIndirectWorkCodeId": null,
+  "Comment": null,
+  "SigningEmployeeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

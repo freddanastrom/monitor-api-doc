@@ -1,0 +1,36 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesPickingListRow
+
+   Type, Introduced in version 22.2
+
+   Used to release preliminary sales picking list row in Release.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderDeliveryRowId Int64 The business key identifier of the
+   customer order delivery row for the picking list row to release.
+     * Mandatory
+     * References CustomerOrderDeliveryRows
+
+   Locations DeliveryReportingLocation[] The stock locations to release
+   pick list row from.
+     * Mandatory (If part is traceable)
+
+Example
+
+{
+  "CustomerOrderDeliveryRowId": 0,
+  "Locations": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

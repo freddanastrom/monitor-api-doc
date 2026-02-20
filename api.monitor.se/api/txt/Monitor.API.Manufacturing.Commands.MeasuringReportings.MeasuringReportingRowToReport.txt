@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MeasuringReportingRowToReport
+
+   Type, Introduced in version 22.9
+
+   Represents information about a measuring reporting row.
+
+   Used by the MeasuringReportingSelectionRowToReport type.
+
+Properties
+
+   Name Type Summary Introduced in
+   RowIndex Int32 The row index of the measuring reporting row returned
+   from GetInfo command.
+   CommentText StringInput The comment to set for the measuring reporting
+   row.
+   Checkbox BooleanInput The boolean value to set for the measuring
+   reporting row. Use when the row stores boolean value.
+   Number DecimalInput The numeric value to set for the measuring
+   reporting row. Use when the row stores numeric value.
+   TextValue StringInput The text value to set for the measuring reporting
+   row. Use when the row stores text value.
+     * Max length is 80
+
+Example
+
+{
+  "RowIndex": 0,
+  "CommentText": null,
+  "Checkbox": null,
+  "Number": null,
+  "TextValue": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

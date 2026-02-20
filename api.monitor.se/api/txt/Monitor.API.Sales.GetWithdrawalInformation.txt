@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetWithdrawalInformation
+
+   Command, Introduced in version 2.53
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/GetWithdrawa
+lInformation
+
+   Calculates and returns the suggested withdrawal information for a
+   picking list.
+
+   Returns an array of WithdrawalInformationRow
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PickingListId Int64 The business key identifier of the picking list.
+     * Mandatory
+     * References SalesPickingLists
+
+Example
+
+{
+  "PickingListId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

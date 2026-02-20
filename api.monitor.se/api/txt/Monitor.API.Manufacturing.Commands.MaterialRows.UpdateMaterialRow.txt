@@ -1,0 +1,68 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Update
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/MaterialRows/Update
+
+   Updates a material row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the updated material row belongs to. References
+   Preparations
+
+   The entity id of the response is the business key identifier of the
+   updated material row. References MaterialRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   MaterialRowId Int64 The business key identifier of the material row to
+   update.
+   References MaterialRows
+     * Mandatory
+
+   ToOperation NotNullIntegerInput Sets the operation number that the
+   material belongs to.
+   Position StringInput Sets the position of the material.
+   Quantity NotNullDecimalInput Sets the quantity of the material.
+   SetupQuantity NotNullDecimalInput Sets the setup quantity of the
+   material.
+   ExtraPercent NotNullDecimalInput Sets the extra quantity percentage of
+   the material.
+   IsForCalculationOnly NotNullBooleanInput Specifies if the material
+   should only appear on the calculation.
+   UnitId Int64? Use this unit for the provided quantities. If left empty
+   the default unit will be used.
+     * References Units
+
+   Introduced in version 23.4
+
+Example
+
+{
+  "MaterialRowId": 0,
+  "ToOperation": null,
+  "Position": null,
+  "Quantity": null,
+  "SetupQuantity": null,
+  "ExtraPercent": null,
+  "IsForCalculationOnly": null,
+  "UnitId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

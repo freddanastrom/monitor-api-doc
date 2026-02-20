@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetSchedule
+
+   Command, Introduced in version 23.6
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/SetSched
+ule
+
+   Changes the workshop schedule assigned to RecordingDays.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated entity.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Adjust attendance
+
+Properties
+
+   Name Type Summary Introduced in
+   RecordingDayId Int64 The business key identifier of the recording day
+   to append message to.
+     * Mandatory
+     * References RecordingDays
+
+   ScheduleId Int64? The business key identifier of the schedule.
+     * References Schedules
+
+   OvertimeScheduleId Int64? The business key identifier of the Overtime
+   schedule.
+     * References Schedules
+
+Example
+
+{
+  "RecordingDayId": 0,
+  "ScheduleId": null,
+  "OvertimeScheduleId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,38 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Reactivate
+
+   Command, Introduced in version 22.4
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/Reactivate
+
+   Activates specified part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the reactivated part. References Parts
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+ Name  Type                         Summary                        Introduced in
+PartId Int64 The business key identifier of the part to reactivate.
+     * Mandatory
+     * References Parts
+
+Example
+
+{
+  "PartId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

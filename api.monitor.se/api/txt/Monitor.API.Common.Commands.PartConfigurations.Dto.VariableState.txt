@@ -1,0 +1,126 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+VariableState
+
+   Type, Introduced in version 2.33
+
+   Represents the state of a variable.
+
+   Used by SectionState.
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the variable.
+   References IConfigurationVariable
+   Name String The human readable identifier of the variable.
+   Description String The description of the variable.
+   Comment Comments The comment of the variable.
+   Mandatory Boolean Specifies if the variable is mandatory.
+   HasDefaultValue Boolean Specifies if the variable has a default value.
+   Min Decimal? The minimum allowed numeric value of the variable.
+   Max Decimal? The maximum allowed numeric value of the variable.
+   RoundingBase Decimal? The rounding base (multiple) of the variable.
+   NumberOfDecimals Int32 The number of decimals used by the variable.
+   UnitId Int64? The business key identifier of the variable unit.
+   References Units
+   UnitCode String The unit code of the variable.
+   VariableType Int32 The value type of the variable.
+     * String: 0
+     * Numeric: 1
+     * Boolean: 2
+     * Date: 3
+
+   DefaultValue VariableValue The default value of the variable.
+   ExtraFieldTemplateId Int64? The business key identifier of the extra
+   field template used by the variable.
+   References ExtraFieldTemplates
+   Formula String The variable formula.
+   BindPropertyType Int32? The property binding type of the variable.
+     * PartNumber: 0
+     * PartStandardPrice: 1
+     * PartWeight: 2
+     * SelectedQuantity: 3
+     * SelectedSetupQuantity: 4
+     * PartExtraField: 1000
+
+   RowIndex Int32? The row index of the variable.
+   SelectionComment Comments The selection comment of the variable.
+   SelectionType Int32 The selection type of the variable.
+     * None: 0
+     * Initialization: 5
+     * RuleUnselect: 10
+     * Manual: 20
+     * GroupRule: 30
+     * SelectionRuleSelect: 40
+     * Locked: 50
+     * TemporaryLockedByManualSelection: 60
+
+   ValueSelectionType Int32? The value selection type of the variable.
+     * Initialization: 0
+     * Manual: 1
+     * Formula: 2
+     * LinkedSelection: 3
+     * Fallback: 4
+
+   Value VariableValue The current value of the variable.
+   IsAvailable Boolean Specifies if the variable is available.
+   ValidationResults ApiValidationResult[] The validation results of the
+   variable.
+   SelectionCommentDocumentOverrides Int32 The document type overrides of
+   the selection comment.
+     * CustomerOrder: 1
+     * ManufacturingOrder: 2
+     * PurchaseOrder: 4
+
+     * Bitmask
+
+   Introduced in version 23.8
+   DocumentDisplaySettings Int32? The document display settings of the
+   variable.
+     * CustomerOrder: 1
+     * ManufacturingOrder: 2
+     * PurchaseOrder: 4
+
+   Introduced in version 23.9
+
+Example
+
+{
+  "Id": 0,
+  "Name": null,
+  "Description": null,
+  "Comment": null,
+  "Mandatory": false,
+  "HasDefaultValue": false,
+  "Min": null,
+  "Max": null,
+  "RoundingBase": null,
+  "NumberOfDecimals": 0,
+  "UnitId": null,
+  "UnitCode": null,
+  "VariableType": 0,
+  "DefaultValue": null,
+  "ExtraFieldTemplateId": null,
+  "Formula": null,
+  "BindPropertyType": null,
+  "RowIndex": null,
+  "SelectionComment": null,
+  "SelectionType": 0,
+  "ValueSelectionType": null,
+  "Value": null,
+  "IsAvailable": false,
+  "ValidationResults": null,
+  "SelectionCommentDocumentOverrides": 0,
+  "DocumentDisplaySettings": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

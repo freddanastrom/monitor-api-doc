@@ -1,0 +1,95 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 23.6
+POST https://localhost:8001/sv/001.1/api/v1/Sales/BlanketOrderSales/UpdateRow
+
+   Updates a blanket order sales row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the blanket order sales that the updated row belongs to. References
+   BlanketOrderSales
+
+   The entity id of the response is the business key identifier of the
+   updated blanket order sales row. References BlanketOrderSalesRows
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the blanket order sales row.
+     * Mandatory
+     * References BlanketOrderSalesRows
+
+   TextRowData StringInput The text row data for order row type
+   FreeText(4) to set for the row.
+     * Max length is 100000
+
+   PartId NotNullLongInput The business key identifier of the row's part.
+     * References Parts
+
+   Quantity NotNullDecimalInput The quantity to set for the row either in
+   the unit specified by UnitId or the part's customer order unit.
+   UnitId NotNullLongInput The business key identifier of the row's unit.
+     * References Units
+
+   Price NotNullDecimalInput The price of the row.
+   SetupPrice NotNullDecimalInput The setup price of the row.
+   ValidThrough NotNullDateTimeInput The requirement date of the row.
+   Discount NotNullDecimalInput The discount of the row.
+   ShowFreeTextIn NotNullIntegerInput Specifies where the row's free text
+   should be visible.
+   VatRateId NotNullLongInput The business key identifier of the row's VAT
+   rate.
+     * References VatRates
+
+   SubRows AddRow[] Specifies the sub rows of type free text to add to
+   this row replacing existing free text rows.
+   AdditionalRowDescription StringInput The additional row description of
+   the row.
+   Introduced in version 26.2
+   AlternatePreparationCode StringInput The alternate preparation code of
+   the row.
+     * Max length is 200
+
+   Introduced in version 26.2
+   RowsGoodsLabel StringInput The goods label of the row.
+     * Max length is 80
+
+   Introduced in version 26.2
+
+Example
+
+{
+  "RowId": 0,
+  "TextRowData": null,
+  "PartId": null,
+  "Quantity": null,
+  "UnitId": null,
+  "Price": null,
+  "SetupPrice": null,
+  "ValidThrough": null,
+  "Discount": null,
+  "ShowFreeTextIn": null,
+  "VatRateId": null,
+  "SubRows": null,
+  "AdditionalRowDescription": null,
+  "AlternatePreparationCode": null,
+  "RowsGoodsLabel": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

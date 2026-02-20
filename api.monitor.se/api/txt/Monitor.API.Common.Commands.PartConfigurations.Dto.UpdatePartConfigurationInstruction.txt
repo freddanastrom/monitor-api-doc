@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePartConfigurationInstruction
+
+   Type, Introduced in version 2.33
+
+   Represents a part configuration update instruction.
+
+   Used by the Update command type.
+
+Properties
+
+   Name Type Summary Introduced in
+   Type Int32 The type of update that the instruction applies.
+     * Variable: 0
+     * SelectionGroupRow: 1
+     * MainPart: 2
+
+     * Mandatory
+
+   Variable VariableUpdate The variable update to apply.
+     * Mandatory (if the instruction is of variable type)
+
+   SelectionGroupRow SelectionGroupRowUpdate The selection group row
+   update to apply.
+     * Mandatory (if the instruction is of selection group row type)
+
+   MainPart MainPartUpdate The main part update to apply.
+     * Mandatory (if the instruction is of main part type)
+
+Example
+
+{
+  "Type": 0,
+  "Variable": null,
+  "SelectionGroupRow": null,
+  "MainPart": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

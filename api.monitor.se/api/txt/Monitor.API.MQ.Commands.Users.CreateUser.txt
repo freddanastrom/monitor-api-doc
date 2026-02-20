@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.25
+POST https://localhost:8001/sv/001.1/api/v1/MQ/Users/Create
+
+   Creates a message queue user.
+
+   Returns Boolean, true if the user was created or if it already exists.
+
+Properties
+
+  Name    Type                        Summary                      Introduced in
+UserName String The user name of the new message queue user.
+Password String The password to set for the new message queue user.
+
+Example
+
+{
+  "UserName": null,
+  "Password": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

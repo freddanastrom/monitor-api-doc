@@ -1,0 +1,68 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+EmailInformation
+
+   Type, Introduced in version 24.6
+
+   Add email information to a command.
+
+   Used by the CreateEmailOnEntity command.
+
+Properties
+
+   Name Type Summary Introduced in
+   TimeStamp DateTimeOffset? The time stamp of the mail.
+     * Current date and time by default
+
+   Status Int32 The status of the mail.
+     * Incoming: 0
+     * Outgoing: 1
+
+     * Mandatory
+
+   Sender String The sender address of the mail.
+     * Mandatory
+     * Max length is 255
+
+   SenderName String The sender name of the mail.
+     * Max length is 255
+
+   To String The destination addresses of the mail.
+     * Mandatory (If CC or BCC does not have an adress)
+
+   ToName String The destination names of the mail.
+   CC String The carbon copy addresses of the mail.
+   CCName String The carbon copy names of the mail.
+   BCC String The blind carbon copy addresses of the mail.
+   Subject String The subject of the mail.
+     * Max length is 255
+
+   Body String The body of the mail.
+   Attachments EmailAttachmentInformation[] The attachments of the mail.
+
+Example
+
+{
+  "TimeStamp": null,
+  "Status": 0,
+  "Sender": null,
+  "SenderName": null,
+  "To": null,
+  "ToName": null,
+  "CC": null,
+  "CCName": null,
+  "BCC": null,
+  "Subject": null,
+  "Body": null,
+  "Attachments": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

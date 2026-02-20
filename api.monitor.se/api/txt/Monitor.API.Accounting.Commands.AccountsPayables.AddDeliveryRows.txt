@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddDeliveryRows
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayables/AddDeliv
+eryRows
+
+   Adds an existing delivery row to an accounts payable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated accounts payable. References AccountsPayables
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify supplier invoice
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountsPayableId Int64 The business key identifier of the accounts
+   payable.
+   References AccountsPayables
+     * Mandatory
+
+   PurchaseOrderDeliveryRowIds Int64[] The business key identifiers of the
+   delivery rows to be added.
+   References PurchaseOrderDeliveryRows
+     * Mandatory
+
+Example
+
+{
+  "AccountsPayableId": 0,
+  "PurchaseOrderDeliveryRowIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

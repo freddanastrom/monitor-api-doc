@@ -1,0 +1,34 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetPermissionHierarchy
+
+   Command, Introduced in version 23.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/GetPermissionHierarc
+hy
+
+   Fetch the permission hierarchy containing the descriptors of all
+   permissions available.
+
+   Returns PermissionHierarchy
+
+Required permission
+
+Modify user
+
+Properties
+
+   This type has no properties.
+
+Example
+
+{}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

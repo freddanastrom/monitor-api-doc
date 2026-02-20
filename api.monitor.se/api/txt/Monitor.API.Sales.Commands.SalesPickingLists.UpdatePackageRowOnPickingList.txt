@@ -1,0 +1,81 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePackageRow
+
+   Command, Introduced in version 25.6
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/UpdatePackag
+eRow
+
+   Update a package row on a picking list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the picking list. References SalesPickingLists.
+
+   The entity id of the response is the business key identifier of the
+   package row. References PackageRows.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PackageRowId Int64 The business key identifier of the package row to
+   update.
+     * References PackageRows
+     * Mandatory
+
+   BalanceChange NotNullDecimalInput The balance change of the row.
+   ContainerNumber StringInput The container number of the row.
+   Note Can only be specified on a row with PackagingPartId.
+     * Max length is 80
+
+   SealNumber StringInput The seal number of the row.
+   Note Can only be specified on a row with PackagingPartId.
+     * Max length is 80
+
+   PackageNumber StringInput The package number of the row.
+   Note Can only be specified on a row with PackagingPartId.
+     * Max length is 80
+
+   ExternalPackageId StringInput The external package id of the row.
+   Note Can only be specified on a row with PackagingPartId.
+     * Max length is 80
+
+   TemplateCode StringInput The template code of the row.
+   Note Can only be specified on a row with PackagingPartId.
+   Length DecimalInput The length of the row's content.
+   Width DecimalInput The width of the row's content.
+   Height DecimalInput The height of the row's content.
+   Volume DecimalInput The volume of the row's content.
+   GrossWeight DecimalInput The gross weight of the row's content.
+
+Example
+
+{
+  "PackageRowId": 0,
+  "BalanceChange": null,
+  "ContainerNumber": null,
+  "SealNumber": null,
+  "PackageNumber": null,
+  "ExternalPackageId": null,
+  "TemplateCode": null,
+  "Length": null,
+  "Width": null,
+  "Height": null,
+  "Volume": null,
+  "GrossWeight": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

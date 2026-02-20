@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetPutawayLocationSuggestionResultRow
+
+   Type
+
+   Represents a location suggestion for stock putaway
+
+Properties
+
+   Name Type Summary Introduced in
+   LocationName String The name of the location suggested for putaway.
+   SuggestedQuantity Decimal The suggested quantity.
+   UnitId Int64 The business key identifier of the unit of the
+   SuggestedQuantity.
+     * References Units
+
+   SuggestedNumberOfPackages Int32? The suggested number of packages.
+   LocationMaxVolume Decimal The maximum storage volume of the suggested
+   location.
+   LocationOccupiedVolume Decimal The location's occupied volume (m³)
+   before putaway.
+   VolumeOccupancyInPercent Decimal The location's resulting occupied
+   volume in percent (%) after putaway.
+   LocationLoadCapacity Decimal The maximum storage weight (kg) of the
+   suggested location.
+   LocationOccupiedWeight Decimal The location's occupied weight (kg)
+   before putaway.
+   WeightOccupancyInPercent Decimal The location's resulting occupied
+   weight in percent (%) after putaway.
+
+Example
+
+{
+  "LocationName": null,
+  "SuggestedQuantity": 0.0,
+  "UnitId": 0,
+  "SuggestedNumberOfPackages": null,
+  "LocationMaxVolume": 0.0,
+  "LocationOccupiedVolume": 0.0,
+  "VolumeOccupancyInPercent": 0.0,
+  "LocationLoadCapacity": 0.0,
+  "LocationOccupiedWeight": 0.0,
+  "WeightOccupancyInPercent": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

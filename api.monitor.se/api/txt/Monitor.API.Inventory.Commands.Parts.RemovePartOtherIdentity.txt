@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemovePartOtherIdentity
+
+   Command, Introduced in version 2.47
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/RemovePartOtherIdent
+ity
+
+   Removes the alternate identity of a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the removed alternate identity belonged to. References
+   Parts
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartOtherIdentityId Int64 The business key identifier of the alternate
+   identity to remove.
+     * Mandatory
+     * References PartOtherIdentities
+
+Example
+
+{
+  "PartOtherIdentityId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

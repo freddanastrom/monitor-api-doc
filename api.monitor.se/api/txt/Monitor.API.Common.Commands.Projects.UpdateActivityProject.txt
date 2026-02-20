@@ -1,0 +1,91 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateActivity
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/UpdateActivity
+
+   Updates a project activity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project that the updated activity belongs to. References Projects
+
+   The entity id of the response is the business key identifier of the
+   updated activity. References ProjectActivities
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectActivityId Int64 The business key identifier of the activity to
+   update.
+     * Mandatory
+     * References ProjectActivities
+
+   Description StringInput The description to set for the activity.
+     * Not nullable
+
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   user to set as responsible for the activity.
+     * References ApplicationUsers
+
+   PlannedTimeInHours NotNullDecimalInput The planned time in hours to set
+   for the activity.
+   PlannedStartDate NotNullDateTimeInput The planned start date to set for
+   the activity.
+   PlannedCompletionDate NotNullDateTimeInput The planned completion date
+   to set for the activity.
+   Status NotNullIntegerInput The status to set for the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   RestTimeInHours NotNullDecimalInput The rest time in hours to set for
+   the activity.
+   CompletionDate NotNullDateTimeInput The completion date to set for the
+   activity. Can only be set if the activity status is "History".
+   CompletedByUserId NotNullLongInput The business key identifier of the
+   user that completed the activity. Can only be set if the activity
+   status is "History".
+     * References ApplicationUsers
+
+   LockedDelegateWork NotNullBooleanInput Whether or not the activity's
+   delegated work can be started by people other than those it was
+   delegated to.
+   ShowInProjectReport NotNullBooleanInput Whether or not the activity is
+   shown in project reports.
+   Reminder NotNullBooleanInput Whether or not the activity has a reminder
+   associated with it.
+
+Example
+
+{
+  "ProjectActivityId": 0,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "PlannedTimeInHours": null,
+  "PlannedStartDate": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "RestTimeInHours": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "LockedDelegateWork": null,
+  "ShowInProjectReport": null,
+  "Reminder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

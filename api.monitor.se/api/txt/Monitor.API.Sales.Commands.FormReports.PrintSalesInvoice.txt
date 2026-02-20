@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PrintSalesInvoice
+
+   Command, Introduced in version 23.8
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/PrintSalesInvoice
+
+   Prints a sales invoice to the current user's pre-configured server
+   printer.
+
+   Returns a Boolean. True if one or more documents were printed,
+   otherwise false.
+
+Required permission
+
+Show customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   Command CreateSalesInvoice The create command that will generate the
+   sales invoice document.
+     * Mandatory
+
+Example
+
+{
+  "Command": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

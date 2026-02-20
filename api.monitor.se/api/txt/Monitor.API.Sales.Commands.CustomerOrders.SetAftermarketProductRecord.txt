@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetAftermarketProductRecord
+
+   Command, Introduced in version 2.37
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetAftermarketP
+roductRecord
+
+   Updates the aftermarket product record on a customer order.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated customer order. References CustomerOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderId Int64 The business key identifier of the customer order
+   to set aftermarket product record on.
+   References CustomerOrders
+     * Mandatory
+
+   ProductRecordId Int64? The business key identifier of the product
+   record to set.
+   References ProductRecords
+   ChangeOwner Boolean Specifies if the existing owner of the product
+   record should be replaced with the customer of the customer order.
+   If there is no owner on the product record the customer from the
+   customer order is always set as the owner of the product record.
+   ChangeDeliveryAddress Boolean Specifies if the existing delivery
+   address of the product record should be replaced with the delivery
+   address of the customer order.
+   If there is no delivery address on the product record the delivery
+   address from the customer order is always set on the product record.
+
+Example
+
+{
+  "CustomerOrderId": 0,
+  "ProductRecordId": null,
+  "ChangeOwner": false,
+  "ChangeDeliveryAddress": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

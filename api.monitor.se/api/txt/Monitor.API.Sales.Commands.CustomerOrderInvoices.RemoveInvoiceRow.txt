@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveRow
+
+   Command, Introduced in version 23.4
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/RemoveRo
+w
+
+   Removes a customer order invoice row. Only rows that does not manage
+   stock balance are allowed to be removed.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the customer order invoice the row was removed from.
+
+   The entity id of the response is the business key identifier of the
+   removed customer order invoice row.
+
+Required permission
+
+Modify customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderInvoiceRowId Int64 The business key identifier of the
+   customer order invoice row to remove.
+     * Mandatory
+     * References CustomerOrderInvoiceRows
+
+   UpdateShippingInformation Boolean Specifies if shipping information on
+   the invoice should be recalculated.
+     * Mandatory
+
+Example
+
+{
+  "CustomerOrderInvoiceRowId": 0,
+  "UpdateShippingInformation": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

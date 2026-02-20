@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateExtraFieldOptionTemplate
+
+   Command, Introduced in version 25.1
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateExtraFieldOpti
+onTemplate
+
+   Updates an extra field option template.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the extra field template that updated option template belongs to.
+   References ExtraFieldTemplates
+
+   The entity id of the response is the business key identifier of the
+   updated extra field option template. References
+   ExtraFieldOptionTemplates
+
+Required permission
+
+Modify extra fields
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the extra field option
+   template.
+     * Mandatory
+     * References ExtraFieldOptionTemplates
+
+   Code StringInput The human readable code of the extra field option
+   template.
+     * Max length is 12
+
+   Description StringInput The translated description of the extra field
+   option template.
+   IsActive NotNullBooleanInput Specifies whether or not the extra field
+   option template is active in the system.
+
+Example
+
+{
+  "Id": 0,
+  "Code": null,
+  "Description": null,
+  "IsActive": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

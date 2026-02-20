@@ -1,0 +1,104 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/SetProperties
+
+   Sets properties of a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated project. References Projects
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectId Int64 The business key identifier of the project to update.
+   References Projects
+     * Mandatory
+
+   Name StringInput The name to set for the project.
+     * Max length is 400
+     * Not nullable
+
+   ProjectGroupId LongInput The business key identifier of the project
+   group to set for the project.
+   ActivityTemplateId LongInput The business key identifier of the
+   activity template to set for the project.
+   ProjectStatus NotNullIntegerInput The project status to set for the
+   project.
+     * Registered: 1
+     * InProgress: 3
+     * Finished: 4
+     * Standby: 6
+     * History: 9
+
+   CustomerId LongInput The business key identifier of the customer to set
+   for the project.
+   References Customers
+     * Same as customer order by default
+
+   SellerId LongInput The business key identifier of the seller to set for
+   the project.
+   References Persons
+     * Same as customer order by default
+
+   OurReferenceId LongInput The business key identifier of our reference
+   to set for the project.
+   References Persons
+     * Same as customer order by default
+
+   CustomerReferenceId LongInput The business key identifier of the
+   customer reference to set for the project.
+   References BusinessContactReferences
+     * Same as customer order by default
+
+   CustomerOrderId LongInput The business key identifier of the customer
+   order to set on the project.
+   References CustomerOrders
+   Introduced in version 2.45
+   ParentProjectId LongInput The business key identifier of the parent
+   project to set for the project.
+     * References Projects
+
+   Introduced in version 22.3
+   ProjectManagerId LongInput The business key identifier of the manager
+   for the project.
+     * References Persons
+
+   Introduced in version 23.4
+
+Example
+
+{
+  "ProjectId": 0,
+  "Name": null,
+  "ProjectGroupId": null,
+  "ActivityTemplateId": null,
+  "ProjectStatus": null,
+  "CustomerId": null,
+  "SellerId": null,
+  "OurReferenceId": null,
+  "CustomerReferenceId": null,
+  "CustomerOrderId": null,
+  "ParentProjectId": null,
+  "ProjectManagerId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

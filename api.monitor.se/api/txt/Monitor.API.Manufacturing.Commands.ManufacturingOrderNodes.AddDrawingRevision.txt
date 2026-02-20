@@ -1,0 +1,49 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddDrawingRevision
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderNode
+s/AddDrawingRevision
+
+   Adds a drawing revision to the specified drawing.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the drawing that the revision was added to. References Drawings
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   DrawingId Int64 The business key identifier of the drawing to add a
+   revision to.
+     * Mandatory
+     * References Drawings
+
+   Number String The human readable number of the revision.
+     * Mandatory
+     * Not nullable
+     * Max length is 25
+     * Unique (per Drawing)
+
+Example
+
+{
+  "DrawingId": 0,
+  "Number": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

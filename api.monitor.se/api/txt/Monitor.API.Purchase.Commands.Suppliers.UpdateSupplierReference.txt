@@ -1,0 +1,84 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateReference
+
+   Command, Introduced in version 23.9
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/UpdateReference
+
+   Updates a supplier reference.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier that the updated reference belongs to. References
+   Suppliers
+
+   The entity id of the response is the business key identifier of the
+   updated supplier reference. References BusinessContactReferences
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to update
+   reference for.
+     * References Suppliers
+     * Mandatory
+
+   ReferenceId Int64 The business key identifier of the supplier reference
+   to update.
+     * References BusinessContactReferences
+     * Mandatory
+
+   Name StringInput The name of the business contact reference.
+     * Max length is 40
+
+   Category StringInput The category of the business contact reference.
+     * Max length is 20
+
+   Note StringInput Any extra notes regarding the business contact
+   reference.
+     * Max length is 80
+
+   CellPhoneNumber StringInput The value of the communication address.
+     * Max length is 80
+
+   PhoneNumber StringInput The value of the communication address.
+     * Max length is 80
+
+   EmailAddress StringInput The value of the communication address.
+     * Max length is 80
+
+   FaxNumber StringInput The value of the communication address.
+     * Max length is 80
+
+   Comment SetComment The comment that is linked to the the business
+   contact reference.
+
+Example
+
+{
+  "SupplierId": 0,
+  "ReferenceId": 0,
+  "Name": null,
+  "Category": null,
+  "Note": null,
+  "CellPhoneNumber": null,
+  "PhoneNumber": null,
+  "EmailAddress": null,
+  "FaxNumber": null,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

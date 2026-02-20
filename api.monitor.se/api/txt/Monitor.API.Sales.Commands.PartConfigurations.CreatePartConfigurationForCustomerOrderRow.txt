@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateForCustomerOrderRow
+
+   Command, Introduced in version 2.33, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/PartConfigurations/CreateForCu
+stomerOrderRow
+
+   Creates a part configuration session for an existing part configuration
+   on a customer order row.
+
+   Note that this session cannot be cloned in the future.
+
+   Returns a Guid as plain text, which is the resulting part configuration
+   session id.
+
+Required permission
+
+Create new customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderRowId Int64 The business key identifier of the customer
+   order row to create a part configuration
+   session for.
+   References CustomerOrderRows
+     * Mandatory
+
+Example
+
+{
+  "CustomerOrderRowId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

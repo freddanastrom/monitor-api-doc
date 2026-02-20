@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateMaterialQuantity
+
+   Command, Introduced in version 2.38
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderMate
+rials/UpdateMaterialQuantity
+
+   Updates the planned quantity of a manufacturing order material.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key of the
+   manufacturing order that the updated material belongs to. References
+   ManufacturingOrders
+
+   The entity id of the response is the business key of the updated
+   manufacturing order material. References ManufacturingOrderMaterials
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderMaterialId Int64 The business key identifier of the
+   manufacturing order material to update.
+   References ManufacturingOrderMaterials
+     * Mandatory
+
+   PlannedQuantity Decimal The planned quantity to set on the
+   manufacturing order material.
+     * Mandatory
+
+   UpdateQuantityPerUnit Boolean? Updates the materials QuantityPerUnit in
+   relation to the operations quantity.
+     * false by default
+
+   Introduced in version 24.2
+   UpdatePurchaseOrderRowQuantity Boolean? Updates the ordered quantity in
+   linked PurchaseOrderRow if enabled.
+     * true by default
+
+   Introduced in version 25.3
+
+Example
+
+{
+  "ManufacturingOrderMaterialId": 0,
+  "PlannedQuantity": 0.0,
+  "UpdateQuantityPerUnit": null,
+  "UpdatePurchaseOrderRowQuantity": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

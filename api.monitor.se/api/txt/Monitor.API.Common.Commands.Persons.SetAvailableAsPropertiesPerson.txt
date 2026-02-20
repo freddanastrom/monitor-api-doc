@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetAvailableAsProperties
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/Persons/SetAvailableAsPropert
+ies
+
+   Updates the "Available as" status of a personnel record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated personnel record.
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The business key identifier of the personnel record to
+   update.
+     * Mandatory
+     * References Persons
+
+   IsReference NotNullBooleanInput Sets whether or not the personnel
+   record represents a reference.
+   IsSeller NotNullBooleanInput Sets whether or not the personnel record
+   represents a seller.
+   IsPurchaseManager NotNullBooleanInput Sets whether or not the personnel
+   record represents a purchase manager.
+   IsPlanner NotNullBooleanInput Sets whether or not the personnel record
+   represents a planner.
+   IsAccountManager NotNullBooleanInput Sets whether or not the personnel
+   record represents an account manager.
+   IsProjectManager NotNullBooleanInput Sets whether or not the personnel
+   record represents a project manager.
+
+Example
+
+{
+  "PersonId": 0,
+  "IsReference": null,
+  "IsSeller": null,
+  "IsPurchaseManager": null,
+  "IsPlanner": null,
+  "IsAccountManager": null,
+  "IsProjectManager": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

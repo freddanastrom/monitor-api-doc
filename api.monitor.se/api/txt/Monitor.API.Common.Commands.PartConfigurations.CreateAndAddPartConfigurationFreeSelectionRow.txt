@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateAndAddFreeSelectionRow
+
+   Command, Introduced in version 2.53, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Common/PartConfigurations/CreateAndA
+ddFreeSelectionRow
+
+   Adds a part row to an existing selection group and configuration.
+
+   Returns long (The clone identifier of the added selection group row)
+
+Properties
+
+   Name Type Summary Introduced in
+   SessionId Guid The session id of the part configuration to update.
+     * Mandatory
+
+   SelectionGroupRowId Int64 The business key identifier of the selection
+   group row to add the row to.
+   References ISelectionGroupRowSnapshot
+     * Mandatory
+
+Example
+
+{
+  "SessionId": "00000000-0000-0000-0000-000000000000",
+  "SelectionGroupRowId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

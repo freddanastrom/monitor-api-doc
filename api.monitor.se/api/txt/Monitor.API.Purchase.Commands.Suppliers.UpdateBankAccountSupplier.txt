@@ -1,0 +1,94 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateBankAccount
+
+   Command, Introduced in version 23.7
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/UpdateBankAccount
+
+   Updates a bank account connected to a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier that the updated bank account belongs to. References
+   Suppliers
+
+   The entity id of the response is the business key identifier of the
+   updated bank account. References BusinessContactBankAccounts
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   BankAccountId Int64 The business key identifier of the bank account to
+   update properties on.
+   References BusinessContactBankAccounts
+     * References BusinessContactBankAccounts
+     * Mandatory
+
+   Number StringInput The account number/IBAN of the bank account.
+     * Max length is 50
+     * Mandatory
+
+   BankIdentifierCode StringInput The SWIFT/BIC of the bank account.
+     * Max length is 30
+
+   Type NotNullIntegerInput The type of the bank account.
+     * Iban: 1
+     * Bban: 2
+     * Upic: 3
+     * Miscellaneous: 4
+
+   ClearingNumber StringInput The clearing number of the bank account.
+     * Max length is 20
+
+   ClearingSystem StringInput The clearing system of the bank account.
+     * Max length is 20
+
+   CurrencyId NotNullLongInput The business key identifier of the bank
+   account's currency.
+     * References Currencies
+     * Supplier currency by default
+
+   CentralBankCodeId LongInput The business key identifier of the bank
+   account's central bank code.
+     * References CentralBankCodes
+
+   CountryId NotNullLongInput The business key identifier of the bank
+   account's country.
+     * References Countries
+     * Supplier mailingaddress country by default
+
+   IsDefault Boolean Specifies if the bank account is the supplier's
+   default bank account.
+   When this value is true, the bank account will be set as the
+   supplier's default bank account.
+     * false by default
+
+Example
+
+{
+  "BankAccountId": 0,
+  "Number": null,
+  "BankIdentifierCode": null,
+  "Type": null,
+  "ClearingNumber": null,
+  "ClearingSystem": null,
+  "CurrencyId": null,
+  "CentralBankCodeId": null,
+  "CountryId": null,
+  "IsDefault": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

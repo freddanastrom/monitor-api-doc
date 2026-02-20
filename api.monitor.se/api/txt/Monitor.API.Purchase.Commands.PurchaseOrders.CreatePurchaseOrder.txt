@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrders/Create
+
+   Creates a new purchase order.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created customer order. References PurchaseOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to create
+   a purchase
+   order for.
+   References Suppliers
+   OrderNumber String The order number to set on the new customer order.
+     * Generated from number series and order type by default
+
+   OrderTypeId Int64? The business key identifier of the order type to set
+   for the new
+   purchase order.
+   References PurchaseOrderTypes
+     * Last used order type by default
+
+   IsStockOrder Boolean Specifies if the purchase order is a stock order.
+   WarehouseId Int64? The business key identifier of the warehouse to
+   create the purchase
+   order for.
+   References Warehouses
+     * Current warehouse by default
+
+   Rows AddRow[] Specifies the purchase order rows to add to the new
+   purchase order.
+     * None by default
+
+Example
+
+{
+  "SupplierId": 0,
+  "OrderNumber": null,
+  "OrderTypeId": null,
+  "IsStockOrder": false,
+  "WarehouseId": null,
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

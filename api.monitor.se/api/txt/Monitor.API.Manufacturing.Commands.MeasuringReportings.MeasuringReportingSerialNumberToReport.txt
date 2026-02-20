@@ -1,0 +1,36 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MeasuringReportingSerialNumberToReport
+
+   Type, Introduced in version 24.1
+
+   Represents information about a serial number.
+
+   Used by the MeasuringReportingToReport type.
+
+Properties
+
+   Name Type Summary Introduced in
+   SerialNumber String The serial number to report.
+     * Mandatory
+     * Max length is 60
+
+   QuantityNumber Int32 The quantity number of the measuring reporting
+   forms returned from GetInfo command.
+
+Example
+
+{
+  "SerialNumber": null,
+  "QuantityNumber": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

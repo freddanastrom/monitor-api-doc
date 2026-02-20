@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveStaggeredSalesPrice
+
+   Command, Introduced in version 2.34
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPrices/RemoveStaggeredSal
+esPrice
+
+   Remove staggered sales prices on a sales price.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales price updated by this command. References SalesPrice.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   SalesPriceId Int64 The business key identifier of the sales price to
+   remove staggered price from.
+   References SalesPrice.
+     * Mandatory
+
+   StaggeredPriceIds Int64[] The business key identifiers of the staggered
+   prices to remove on the sales price.
+   References StaggeredPrice.
+     * Mandatory
+
+Example
+
+{
+  "SalesPriceId": 0,
+  "StaggeredPriceIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

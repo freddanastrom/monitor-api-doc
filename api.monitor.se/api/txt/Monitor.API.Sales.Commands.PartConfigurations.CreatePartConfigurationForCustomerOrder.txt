@@ -1,0 +1,85 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateForCustomerOrder
+
+   Command, Introduced in version 2.33, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/PartConfigurations/CreateForCu
+stomerOrder
+
+   Creates a part configuration session on the MONITOR server for a future
+   customer order.
+
+   Returns a Guid as plain text, which is the resulting part configuration
+   session id.
+
+Required permission
+
+Create new customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to create a part
+   configuration session for.
+   References Parts
+     * Mandatory
+
+   Quantity Decimal The quantity to configure.
+     * Mandatory
+
+   CurrencyId Int64 The business key identifier of the currency to use
+   when calculating prices
+   for the part configuration session.
+   References Currencies
+     * Mandatory
+
+   CustomerId Int64 The business key identifier of the customer to use for
+   the part configuration session.
+   References Customers
+     * Mandatory
+
+   CustomerOrderTypeId Int64 The business key identifier of the customer
+   order type to use for the part configuration session.
+   References CustomerOrderTypes
+     * Mandatory
+
+   SourcePartConfigurationId Int64? The business key identifier of the
+   part configuration that will act as a preset for the new part
+   configuration.
+   References PartConfiguration
+   Introduced in version 2.46
+   UseSourcePartConfigurationSnapshot Boolean A boolean indicating if the
+   new configuration should keep the source configuration snapshot
+   or if the configuration should be based on the latest part
+   configuration template snapshot.
+   The configuration may not be valid after applying a revised snapshot.
+   Introduced in version 2.46
+   PresetId Int64? The business key identifier of the part configuration
+   preset to use for the part configuration session.
+   References PartConfigurationPresets
+     * References PartConfigurationPresets
+
+   Introduced in version 23.7
+
+Example
+
+{
+  "PartId": 0,
+  "Quantity": 0.0,
+  "CurrencyId": 0,
+  "CustomerId": 0,
+  "CustomerOrderTypeId": 0,
+  "SourcePartConfigurationId": null,
+  "UseSourcePartConfigurationSnapshot": false,
+  "PresetId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

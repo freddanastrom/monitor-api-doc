@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveCasePartLink
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntryPartLinks/RemoveC
+asePartLink
+
+   Removes a case part link from a case.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the case part was removed from. CaseEntry
+
+   The entity id of the response is the business key identifier of the
+   case part link that was removed. CaseEntryPartLinks
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the case part link to remove.
+     * Mandatory
+     * References CaseEntryPartLinks
+
+Example
+
+{
+  "Id": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

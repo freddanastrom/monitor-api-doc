@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CloneForCustomerOrder
+
+   Command, Introduced in version 2.33, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/PartConfigurations/CloneForCus
+tomerOrder
+
+   Clones an existing part configuration session for a future customer
+   order.
+
+   Returns a Guid as plain text, which is the resulting part configuration
+   session id.
+
+Required permission
+
+Create new customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   SessionId Guid The session id of the part configuration to clone.
+     * Mandatory
+
+   CurrencyId Int64? The business key identifier of the currency to apply
+   for the cloned
+   part configuration.
+   References Currencies
+     * Same as the cloned part configuration by default
+
+   CustomerId Int64? The business key identifier of the customer to apply
+   for the cloned
+   part configuration.
+   References Customers
+     * Same as the cloned part configuration by default
+
+   CustomerOrderTypeId Int64? The business key identifier of the customer
+   order type to apply for the
+   cloned part configuration.
+   References CustomerOrderTypes
+     * Same as the cloned part configuration by default
+
+Example
+
+{
+  "SessionId": "00000000-0000-0000-0000-000000000000",
+  "CurrencyId": null,
+  "CustomerId": null,
+  "CustomerOrderTypeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

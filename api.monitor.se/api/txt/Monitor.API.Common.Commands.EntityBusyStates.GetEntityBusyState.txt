@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Get
+
+   Command, Introduced in version 22.5
+POST https://localhost:8001/sv/001.1/api/v1/Common/EntityBusyStates/Get
+
+   Gets the current busy state of a specific entity.
+
+   Returns EntityBusyState[] null if no busy state exists for the
+   requested entity.
+
+Properties
+
+   Name Type Summary Introduced in
+   EntityTypeId Guid The GUID type identifier of the entity to get the
+   busy state for.
+     * Mandatory
+
+   EntityId Int64 The business key identifier of the entity to get the
+   busy state for.
+     * Mandatory
+
+Example
+
+{
+  "EntityTypeId": "00000000-0000-0000-0000-000000000000",
+  "EntityId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

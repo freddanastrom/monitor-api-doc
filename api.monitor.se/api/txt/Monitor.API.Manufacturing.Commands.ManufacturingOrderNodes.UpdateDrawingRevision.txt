@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDrawingRevision
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderNode
+s/UpdateDrawingRevision
+
+   Sets the active drawing revision for a drawing.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the drawing that the active drawing revision belongs to. References
+   Drawings
+
+   The entity id of the response is the business key identifier of the
+   drawing revision that was marked as active. References DrawingRevisions
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   DrawingRevisionId Int64 The business key identifier of the drawing
+   revision to update.
+     * Mandatory
+     * References DrawingRevisions
+
+   Number StringInput The human readable number of the revision.
+     * Not nullable
+     * Max length is 25
+     * Unique (per Drawing)
+
+Example
+
+{
+  "DrawingRevisionId": 0,
+  "Number": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

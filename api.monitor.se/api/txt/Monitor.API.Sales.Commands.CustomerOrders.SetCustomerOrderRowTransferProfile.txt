@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetRowTransferProfile
+
+   Command, Introduced in version 25.4
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetRowTransferP
+rofile
+
+   Sets the transfer profile on a customer order row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order that the updated row belongs to. References
+   CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   updated customer order row. References CustomerOrderRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the customer order row to
+   update.
+     * Mandatory
+     * References CustomerOrderRows
+
+   TransferProfileId Int64 The business key identifier of the transfer
+   profile to set.
+     * Mandatory
+     * References TransferProfiles
+
+Example
+
+{
+  "RowId": 0,
+  "TransferProfileId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

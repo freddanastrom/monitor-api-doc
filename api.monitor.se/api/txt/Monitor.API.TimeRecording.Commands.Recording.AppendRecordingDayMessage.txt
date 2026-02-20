@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AppendRecordingDayMessage
+
+   Command, Introduced in version 22.7
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AppendRe
+cordingDayMessage
+
+   Appends a message to the recording comment on a specific recording day.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated entity.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Adjust work
+
+Properties
+
+   Name Type Summary Introduced in
+   RecordingDayId Int64 The business key identifier of the recording day
+   to append message to.
+     * Mandatory
+     * References RecordingDays
+
+   Message String Recording message to be appended to the recording
+   comment on the recording day
+     * Mandatory
+     * Max length is 1000000
+
+Example
+
+{
+  "RecordingDayId": 0,
+  "Message": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

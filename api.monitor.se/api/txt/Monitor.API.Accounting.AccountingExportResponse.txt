@@ -1,0 +1,32 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AccountingExportResponse
+
+   Type, Introduced in version 23.9
+
+   The response object used by accounting exports.
+
+Properties
+
+   Name Type Summary Introduced in
+   CommandName String The name of the command that was invoked.
+   Name String The name of the accounting exporter.
+   Data String The accounting export data represented as a Base64 string.
+
+Example
+
+{
+  "CommandName": null,
+  "Name": null,
+  "Data": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,138 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 23.5
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/FixedAssets/Create
+
+   Creates a new fixed assets object.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created fixed assets object. References FixedAssets
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new fixed assets object
+
+Properties
+
+   Name Type Summary Introduced in
+   Code String The human readable identifier of the fixed assets object.
+     * Unique
+     * Generated from number series by default
+     * Max length is 16
+
+   Description String The translated description of the fixed assets
+   object.
+     * Mandatory
+     * Max length is 400
+
+   GroupId Int64 The business key identifier of fixed assets group that
+   the fixed assets object belongs to.
+     * Mandatory
+     * References FixedAssetGroups
+
+   AcquisitionDate DateTimeOffset? The acquisition date of the fixed
+   assets object.
+     * Today by default
+
+   AcquisitionValue Decimal? The acquisition value of the fixed assets
+   object.
+     * 0.00 by default
+
+   Quantity Decimal? The quantity of the fixed assets object.
+     * 1.00 by default
+
+   AccountsPayableId Int64? The business key identifier of the accounts
+   payable connected to the fixed assets object.
+     * References AccountsPayables
+
+   VoucherId Int64? The business key identifier of the voucher connected
+   to the fixed assets object.
+     * References Vouchers
+
+   SupplierId Int64? The business key identifier of the supplier connected
+   to the fixed assets object.
+     * References Suppliers
+     * The accounts payable's supplier by default
+
+   CategoryString String The category string of the fixed assets object.
+     * Max length is 20
+
+   WorkCenterId Int64? The business key identifier of the work center of
+   the fixed assets object.
+     * References WorkCenters
+
+   DepartmentId Int64? The business key identifier of the department of
+   the fixed assets object.
+     * References Departments
+     * The work center's department by default
+
+   SerialNumber String The serial number of the fixed assets object.
+     * Max length is 26
+
+   Location String The location of the fixed assets object.
+     * Max length is 255
+
+   PlannedDepreciationStartDate DateTimeOffset? The start date for the
+   scheduled depreciation of the fixed assets object.
+     * According to fixed assets group by default
+
+   PlannedDepreciationTimeInYears Decimal? The time (in years) for the
+   scheduled depreciation of the fixed assets object.
+     * Generated from fixed assets group by default
+
+   PlannedDepreciationPercentage Decimal? The percentage for the scheduled
+   depreciation of the fixed assets object.
+     * Generated from fixed assets group by default
+
+   CalculatedDepreciationStartDate DateTimeOffset? The start date for the
+   calculated depreciation of the fixed assets object.
+     * According to fixed assets group by default
+
+   CalculatedDepreciationPercentage Decimal? The depreciation percentage
+   for the calculated depreciation of the fixed assets object.
+     * According to fixed assets group by default
+
+   MinimumValue Decimal? The minimal value to depreciate the fixed assets
+   object to.
+     * 0.00 by default
+
+Example
+
+{
+  "Code": null,
+  "Description": null,
+  "GroupId": 0,
+  "AcquisitionDate": null,
+  "AcquisitionValue": null,
+  "Quantity": null,
+  "AccountsPayableId": null,
+  "VoucherId": null,
+  "SupplierId": null,
+  "CategoryString": null,
+  "WorkCenterId": null,
+  "DepartmentId": null,
+  "SerialNumber": null,
+  "Location": null,
+  "PlannedDepreciationStartDate": null,
+  "PlannedDepreciationTimeInYears": null,
+  "PlannedDepreciationPercentage": null,
+  "CalculatedDepreciationStartDate": null,
+  "CalculatedDepreciationPercentage": null,
+  "MinimumValue": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

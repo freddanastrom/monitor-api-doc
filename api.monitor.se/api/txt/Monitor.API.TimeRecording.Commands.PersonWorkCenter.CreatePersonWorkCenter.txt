@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.6
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/PersonWorkCenters/Crea
+te
+
+   Creates a table that determines which work centers (and thereby which
+   report numbers) the person should be allowed to select among in the
+   priority plan and when starting work via report numbers.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the person.
+
+   The entity id of the response is the business key identifier of the
+   person work center.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The business key identifier of the person to create a
+   link to work center.
+     * Mandatory
+     * References Persons
+
+   WorkCenterId Int64 The business key identifier of the work center to
+   create a link to the person.
+     * Mandatory
+     * References WorkCenters
+
+   IsDefault Boolean Determines if the work center should be selected by
+   default when starting direct work.
+   ShowOnPriorityPlan Boolean Determine if the work center should be
+   available to select in the work center field in order for
+   priority plan to be shown in the recording terminal during start of
+   direct work.
+
+Example
+
+{
+  "PersonId": 0,
+  "WorkCenterId": 0,
+  "IsDefault": false,
+  "ShowOnPriorityPlan": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

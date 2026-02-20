@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveCommunicationAddress
+
+   Command, Introduced in version 2.45.2
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/RemoveCommunicationA
+ddress
+
+   Removes a communication address from a customer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the communication address was removed from.
+   References Customers
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify customer
+
+Properties
+
+            Name          Type               Summary              Introduced in
+   CommunicationAddressId Int64 The business key identifier of the
+   communication address to remove.
+     * Mandatory
+     * References CommunicationAddresses
+
+Example
+
+{
+  "CommunicationAddressId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

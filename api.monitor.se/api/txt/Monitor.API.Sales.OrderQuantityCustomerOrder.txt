@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+OrderQuantityCustomerOrders
+
+   Queryable, Introduced in version 22.6
+GET https://localhost:8001/sv/001.1/api/v1/Sales/OrderQuantityCustomerOrders
+
+   Represents a order quantity template on part that holds many partial
+   quantities.
+
+GUID
+
+90AE5E92-2966-41AA-9FB7-DA086D66EA0E
+
+Required permission
+
+Show purchase orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the entity.
+   PartialQuantities PartialQuantities[] The partial quantities for the
+   order quantity.
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "PartialQuantities": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

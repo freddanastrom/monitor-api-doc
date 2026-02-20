@@ -1,0 +1,63 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetDeliveryRowCoding
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayables/SetDeliv
+eryRowCoding
+
+   Sets the coding on a delivery row which is linked to an accounts
+   payable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the accounts payable. References AccountsPayables
+
+   The entity id of the response is the business key identifier of the
+   updated purchase order delivery row. References
+   PurchaseOrderDeliveryRows
+
+Required permission
+
+Modify supplier invoice
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderDeliveryRowId Int64 The business key identifier of the
+   delivery row.
+   References PurchaseOrderDeliveryRows
+     * Mandatory
+
+   CodingEntryId Int64 The business key identifier of the coding entry
+   belonging to the delivery row.
+   References CodingEntries
+     * Mandatory
+
+   AccountId Int64? The business key identifier of the account to set for
+   the coding entry.
+   References Accounts
+     * Mandatory
+
+   CodingEntryElements UpdateCodingEntryElement[] The coding entry
+   elements to set on the coding entry.
+
+Example
+
+{
+  "PurchaseOrderDeliveryRowId": 0,
+  "CodingEntryId": 0,
+  "AccountId": null,
+  "CodingEntryElements": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

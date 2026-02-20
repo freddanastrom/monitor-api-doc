@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveRow
+
+   Command, Introduced in version 23.8
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/RemoveRow
+
+   Removes an inquiry row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the inquiry. References Inquiries
+
+   The entity id of the response is the business key identifier of the
+   removed inquiry row. References InquiryRows
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryRowId Int64 The business key identifier of the inquiry row to
+   remove.
+     * Mandatory
+     * References InquiryRows
+
+Example
+
+{
+  "InquiryRowId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

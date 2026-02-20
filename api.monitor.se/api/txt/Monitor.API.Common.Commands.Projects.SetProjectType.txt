@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetType
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/SetType
+
+   Sets the project type on a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated project. References Projects
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectId Int64 The business key identifier of the project to update.
+   References Projects
+     * Mandatory
+
+   ProjectTypeId Int64 The business key identifier of the project type to
+   set for the project.
+   References ProjectTypes
+     * Mandatory
+
+   UpdateProjectGroup Boolean Specifies if the project group should be
+   updated for the project to the default group for current project type.
+     * Mandatory
+
+   UpdateActivityTemplate Boolean Specifies if the activity template
+   should be updated for the project to the default activity template for
+   current project type.
+     * Mandatory
+
+Example
+
+{
+  "ProjectId": 0,
+  "ProjectTypeId": 0,
+  "UpdateProjectGroup": false,
+  "UpdateActivityTemplate": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

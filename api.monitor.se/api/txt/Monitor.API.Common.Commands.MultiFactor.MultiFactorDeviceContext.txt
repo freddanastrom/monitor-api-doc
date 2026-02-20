@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MultiFactorDeviceContext
+
+   Type, Introduced in version 23.3
+
+   Return value for GetMultiFactorDeviceSecret
+
+Properties
+
+   Name Type Summary Introduced in
+   MfaToken String A session-id that identifies the current multi-factor
+   device registration.
+   Secret String TOTP secret that will be used to seed the authenticators.
+   ExpiryDate DateTimeOffset Describes when the Token expires and is no
+   longer valid.
+   QrCode String The base64 encoded PNG representation of a Qr-Code that
+   represents the secret and can be scanned by authenticator apps.
+
+Example
+
+{
+  "MfaToken": null,
+  "Secret": null,
+  "ExpiryDate": "0001-01-01T00:00:00+00:00",
+  "QrCode": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

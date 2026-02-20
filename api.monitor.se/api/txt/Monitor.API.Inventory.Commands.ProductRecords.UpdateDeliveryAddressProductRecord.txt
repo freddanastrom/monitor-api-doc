@@ -1,0 +1,76 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDeliveryAddress
+
+   Command, Introduced in version 2.40
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/UpdateDeliv
+eryAddress
+
+   Update the delivery address for a product record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated product record. References ProductRecords The entity id of
+   the response is the business key identifier of the updated delivery
+   address. References Addresses
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product
+   record.
+   References ProductRecords
+     * Mandatory
+
+   Addressee StringInput The addressee of the address.
+   Field1 StringInput The first field of the address.
+   Field2 StringInput The second field of the address.
+   Field3 StringInput The third field of the address.
+   Field4 StringInput The fourth field of the address.
+   Field5 StringInput The fifth field of the address.
+   FormReportTranslationGroupId LongInput The business key identifier of
+   the form report translation group.
+   References FormReportTranslationGroup.
+   LanguageId NotNullLongInput The business key identifier of the language
+   code.
+   References LanguageCodes.
+   Locality StringInput The locality of the address.
+   PostalCode StringInput The postal code of the address.
+   PostalCodeId LongInput The business key identifier of the postal code.
+   References PostalCode.
+   Region StringInput The region of the address.
+   SetAddressCountry SetAddressCountry Sets the country of the address.
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "Addressee": null,
+  "Field1": null,
+  "Field2": null,
+  "Field3": null,
+  "Field4": null,
+  "Field5": null,
+  "FormReportTranslationGroupId": null,
+  "LanguageId": null,
+  "Locality": null,
+  "PostalCode": null,
+  "PostalCodeId": null,
+  "Region": null,
+  "SetAddressCountry": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

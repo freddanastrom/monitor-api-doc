@@ -1,0 +1,72 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetRecipientOfType
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/GetRecipientOfT
+ype
+
+   Retrieves communication addresses with "recipient of" of the specified
+   type for a given customer order.
+
+   Returns CommunicationAddresses[]
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderId Int64 The business key identifier of the customer order
+   to get recipients of.
+   References CustomerOrders
+     * Mandatory
+
+   RecipientOf Int32 Specifies which types of recipients to get
+   communication addresses for.
+     * None: 0
+     * Invoice: 1
+     * Reminder: 2
+     * OrderConfirmation: 4
+     * DispatchAdvice: 8
+     * ShippingAgentAdvice: 16
+     * Quote: 512
+     * ShippingAgentSmsAdvice: 1024
+     * CaseConfirmation: 16384
+     * CaseResponse: 32768
+     * Proforma: 131072
+     * ProjectReportExternal: 262144
+     * CustomerDeliveryNote: 1048576
+     * TraceabilityProtocol: 2097152
+     * BlanketOrderSales: 8388608
+     * SalesAgreement: 33554432
+
+     * Mandatory
+     * Bitmask
+
+   Type Int32 Specifies which types of communication addresses to get.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+     * Mandatory
+
+Example
+
+{
+  "CustomerOrderId": 0,
+  "RecipientOf": 0,
+  "Type": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

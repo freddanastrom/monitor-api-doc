@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateEmailOnEntity
+
+   Command, Introduced in version 24.6
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/CreateEmailOnEntity
+
+   Create an email on an entities log of activities.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the entity that the email was added to.
+
+   The entity id of the response is the business key identifier of the
+   newly created email. References EmailItem
+
+Properties
+
+   Name Type Summary Introduced in
+   EntityId Int64 The business key identifier of the entity to create
+   email on.
+     * Mandatory
+
+   EntityType Int32 The type of entity to create email on.
+     * Part: 0
+     * Customer: 1
+     * CustomerOrder: 2
+     * Quote: 3
+     * BlanketOrderSales: 4
+     * SalesAgreement: 5
+     * Supplier: 6
+     * PurchaseOrder: 7
+     * Inquiry: 8
+     * BlanketOrderPurchase: 9
+     * Person: 10
+     * Project: 11
+     * CaseEntry: 12
+     * BusinessOpportunity: 13 (Introduced in version 26.1)
+
+     * Mandatory
+
+   Email EmailInformation The email to create on the entity.
+     * Mandatory
+
+Example
+
+{
+  "EntityId": 0,
+  "EntityType": 0,
+  "Email": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

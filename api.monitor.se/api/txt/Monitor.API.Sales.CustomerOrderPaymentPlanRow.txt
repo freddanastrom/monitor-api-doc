@@ -1,0 +1,106 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CustomerOrderPaymentPlanRows
+
+   Queryable, Introduced in version 22.7
+GET https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderPaymentPlanRows
+
+   Represents a customer order payment plan row.
+
+GUID
+
+E30E5D6E-3753-4F16-A5BC-605083F4816C
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the customer order payment plan
+   row.
+   CustomerOrderId Int64 The business key identifier of the customer order
+   this row belongs to.
+     * References CustomerOrders
+
+   InvoicingPeriod DateTimeOffset? The invoicing period of the row.
+   VatRateId Int64? The business key identifier of the VAT rate of the
+   row.
+     * References VatRates
+
+   Amount Decimal The amount of the row.
+   AmountCurrencyId Int64? The business key identifier of the currency for
+   the rows amount.
+     * References Currencies
+
+   AmountInCompanyCurrency Decimal The amount in company currency of the
+   row.
+   AmountInCompanyCurrencyCurrencyId Int64? The business key identifier of
+   the currency for the rows amount in company currency.
+     * References Currencies
+
+   ReducedAmountInCompanyCurrency Decimal? The reduced amount in company
+   currency of the row.
+   ReducedAmountInCompanyCurrencyCurrencyId Int64? The business key
+   identifier of the currency for the rows reduced amount in company
+   currency.
+     * References Currencies
+
+   IsReset Boolean Specifies if the row is reset.
+   CodingEntryId Int64? The business key identifier of the coding entry
+   for the row.
+     * References CodingEntries
+
+   PartialInvoiceType Int32 The partial invoice type of the row.
+     * NotInitialized: 0
+     * InAdvance: 1
+     * Delivery: 2
+     * InArrears: 3
+     * Text: 4
+
+   PartId Int64? The business key identifier of the rows part.
+     * References Parts
+
+   OverrideDescription String The override description of the row.
+     * Max length is 400
+
+   FractionOfTotal Decimal The fraction of the total amount for the row.
+   PaymentTermId Int64? The business key identifier of the payment term
+   for the row.
+     * References PaymentTerms
+
+   RowIndex Int32? The row index of the row.
+
+Example
+
+{
+  "Id": 0,
+  "CustomerOrderId": 0,
+  "InvoicingPeriod": null,
+  "VatRateId": null,
+  "Amount": 0.0,
+  "AmountCurrencyId": null,
+  "AmountInCompanyCurrency": 0.0,
+  "AmountInCompanyCurrencyCurrencyId": null,
+  "ReducedAmountInCompanyCurrency": null,
+  "ReducedAmountInCompanyCurrencyCurrencyId": null,
+  "IsReset": false,
+  "CodingEntryId": null,
+  "PartialInvoiceType": 0,
+  "PartId": null,
+  "OverrideDescription": null,
+  "FractionOfTotal": 0.0,
+  "PaymentTermId": null,
+  "RowIndex": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

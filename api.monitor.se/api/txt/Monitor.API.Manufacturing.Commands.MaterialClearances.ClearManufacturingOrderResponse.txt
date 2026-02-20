@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ClearManufacturingOrderResponse
+
+   Type, Introduced in version 23.2
+
+   Response from the ClearManufacturingOrder commands. See
+   ClearManufacturingOrderMaterial
+
+Properties
+
+   Name Type Summary Introduced in
+   Status Int32 The overall status of the material clearance for the set
+   of manufacturing order materials.
+     * AllCleared: 1
+     * PartiallyCleared: 2
+     * NoneCleared: 3
+
+   Materials ClearManufacturingOrderMaterialResponse[] Individual
+   manufacturing order material clearance result.
+
+Example
+
+{
+  "Status": 0,
+  "Materials": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

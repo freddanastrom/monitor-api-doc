@@ -1,0 +1,138 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateSupplierPartLink
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateSupplierPartLi
+nk
+
+   Updates a supplier part link.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the updated supplier part link belongs to. References
+   Parts
+
+   The entity id of the response is the business key identifier of the
+   supplier part link that was updated. SupplierPartLinks
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierPartLinkId Int64? The business key identifier of the supplier
+   part link to update.
+     * References SupplierPartLinks
+     * Mandatory (if PartId and SupplierId are null and multiple entries
+       found for same supplier)
+
+   Introduced in version 2.47
+   PartId Int64? The business key identifier of the part to update the
+   supplier part link for.
+   References Parts
+     * Obsolete since version 24.7 (Use SupplierPartLinkId since duplicate
+       supplier is allowed in AddSupplierPartLink command)
+     * Mandatory (if SupplierPartLinkId is null)
+
+   SupplierId Int64? The business key identifier of the supplier to update
+   the supplier part link for.
+   References Suppliers
+     * Obsolete since version 24.7 (Use SupplierPartLinkId since duplicate
+       supplier is allowed in AddSupplierPartLink command)
+     * Mandatory (if SupplierPartLinkId is null)
+
+   Price DecimalInput The price to set for the supplier part link.
+   UnitId NotNullLongInput The unit to set for the supplier part link.
+   Setting this will result in a
+   recalculation of all prices for the supplier part link.
+   References Units
+   SetupPrice DecimalInput The setup price to set for the supplier part
+   link.
+   PriceCurrencyId NotNullLongInput The business key identifier of the
+   price currency to set for the supplier
+   part link. Setting this will result in a conversion of all prices for
+   the supplier part link.
+   References Currencies
+   Discount DecimalInput The discount to set for the supplier part link.
+   SupplierPartNumber StringInput The supplier part number to set for the
+   supplier part link.
+     * Not nullable
+     * Max length is 50
+
+   PurchaseCommentShowInForms NotNullIntegerInput The purchase comment
+   visibility flags to set for the supplier part link.
+     * Internal: 0
+     * Inquiry: 1
+     * Order: 2
+     * DeliverySchedule: 4
+
+   LeadTime LongInput The lead time in work days to set for the supplier
+   part link.
+   PriceValidThrough DateTimeInput The price valid through date to set for
+   the supplier part link.
+   FuturePrice DecimalInput The future price to set for the supplier part
+   link.
+   FuturePriceValidThrough DateTimeInput The future price valid through
+   date to set for the supplier part link.
+   FutureSetupPrice DecimalInput The future setup price to set for the
+   supplier part link.
+   IncludeAlloyCostOnPurchaseOrder NotNullBooleanInput Sets whether or not
+   alloy costs should be included on purchase orders
+   for the supplier part link.
+   QuantityPerPackage DecimalInput The quantity per package to set for the
+   supplier part link.
+   Brand StringInput The brand to set for the supplier part link.
+     * Max length is 80
+
+   Introduced in version 2.47
+   Storage StringInput The storage to set for the supplier part link.
+     * Max length is 35
+
+   Introduced in version 2.47
+   Dock StringInput The dock to set for the supplier part link.
+     * Max length is 35
+
+   Introduced in version 2.47
+   PriceComment SetComment The price comment to set for the supplier part
+   link.
+   Introduced in version 24.6
+
+Example
+
+{
+  "SupplierPartLinkId": null,
+  "PartId": null,
+  "SupplierId": null,
+  "Price": null,
+  "UnitId": null,
+  "SetupPrice": null,
+  "PriceCurrencyId": null,
+  "Discount": null,
+  "SupplierPartNumber": null,
+  "PurchaseCommentShowInForms": null,
+  "LeadTime": null,
+  "PriceValidThrough": null,
+  "FuturePrice": null,
+  "FuturePriceValidThrough": null,
+  "FutureSetupPrice": null,
+  "IncludeAlloyCostOnPurchaseOrder": null,
+  "QuantityPerPackage": null,
+  "Brand": null,
+  "Storage": null,
+  "Dock": null,
+  "PriceComment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

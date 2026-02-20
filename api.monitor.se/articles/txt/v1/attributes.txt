@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Attributes
+
+   This article details all the various attributes that you may encounter
+   when reading the reference documentation.
+
+Max length is ...
+
+   Specifies the max length of a String property.
+
+Introduced in version ...
+
+   Specifies the version when the command, queryable or type was
+   introduced.
+
+Unique (...)
+
+   Specifies that the property value must be unique in relation to other
+   entities. May optionally contain a stipulation within parenthesis.
+
+Mandatory (...)
+
+   Specifies that the property value must be set for the command to be
+   considered valid. May optionally contain a stipulation within
+   parenthesis.
+
+Expandable
+
+   Specifies that the property can be expanded via the query API. See
+   Query options for more information about how expands work.
+
+Not nullable
+
+   Specifies that the property may not contain a null value.
+
+... by default
+
+   Specifies the value that the property will receive unless explicitly
+   set by the consumer.
+
+Bitmask
+
+   Specifies that the value is a bitmask, see Wikipedia for more
+   information on how bitmasks work.
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PackageRowPartLocations
+
+   Queryable, Introduced in version 25.5
+GET https://localhost:8001/sv/001.1/api/v1/Sales/PackageRowPartLocations
+
+   Represents a package row's location.
+
+GUID
+
+EC6FA6BE-EC57-4381-8890-9863F7DE423C
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the package row location.
+   ParentPackageRowId Int64 The business key identifier of the location's
+   parent package row.
+     * References PackageRows
+
+   PartLocationId Int64 The business key identifier of the package row
+   location's part location.
+     * References PartLocations
+
+   ProductRecordId Int64? The business key identifier of the package row
+   location's product record.
+     * References ProductRecords
+
+   BalanceChange Decimal The balance change of the package row location.
+
+Example
+
+{
+  "Id": 0,
+  "ParentPackageRowId": 0,
+  "PartLocationId": 0,
+  "ProductRecordId": null,
+  "BalanceChange": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

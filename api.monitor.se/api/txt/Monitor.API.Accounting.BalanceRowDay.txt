@@ -1,0 +1,56 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+BalanceRowDays
+
+   Queryable, Introduced in version 22.5
+GET https://localhost:8001/sv/001.1/api/v1/Accounting/BalanceRowDays
+
+   Represents a balance row day.
+
+GUID
+
+A2C89FE1-34EC-4DA0-B61B-48B8AFD9151D
+
+Required permission
+
+Show balance information
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the balance row day.
+   BalanceId Int64 The business key identifier of the balance the balance
+   row day belongs to.
+     * References Balances
+
+   Credit Decimal The credit amount in the account's currency.
+   CreditInCompanyCurrency Decimal The credit amount in company currency.
+   Date DateTimeOffset The date of the balance row day.
+   Debit Decimal The debit amount in the account's currency.
+   DebitInCompanyCurrency Decimal The debit amount in company currency.
+   PeriodNumber Int32 The period number for the balance row day's date.
+   Quantity Decimal The recorded quantity of the balance row day.
+
+Example
+
+{
+  "Id": 0,
+  "BalanceId": 0,
+  "Credit": 0.0,
+  "CreditInCompanyCurrency": 0.0,
+  "Date": "0001-01-01T00:00:00+00:00",
+  "Debit": 0.0,
+  "DebitInCompanyCurrency": 0.0,
+  "PeriodNumber": 0,
+  "Quantity": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,191 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PackageRows
+
+   Queryable, Introduced in version 25.5
+GET https://localhost:8001/sv/001.1/api/v1/Sales/PackageRows
+
+   Represents a package row.
+
+GUID
+
+4CDC166D-5C02-4BF4-A440-D49E727AAFE9
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the package row.
+   ParentId Int64? The business key identifier of the row's picking list.
+     * References SalesPickingLists
+
+   ParentRowId Int64? The business key identifier of the row's parent row.
+     * References PackageRows
+
+   CustomerOrderDeliveryRowId Int64? The business key identifier of the
+   row's delivery row.
+     * References CustomerOrderDeliveryRows
+
+   PackagingPartId Int64? The business key identifier of the packing part.
+     * References Parts
+
+   Cleared Boolean Specifies if the row is cleared.
+   ContainerNumber String The container number of the row.
+     * Max length is 80
+
+   SealNumber String The seal number of the row.
+     * Max length is 80
+
+   PackageNumber String The package number of the row.
+     * Max length is 80
+
+   OtherPackageNumber String The other package number of the row.
+     * Max length is 80
+
+   OtherPackageNumberNumberSeriesType Int32? The other package number
+   series type of the row.
+     * NotInitalized: 0
+     * CustomerOrderNumber: 2
+     * PurchaseOrderNumber: 3
+     * AccountsReceivableNumber: 4
+     * SupplierCode: 5
+     * CustomerCode: 6
+     * AccountsPayableNumber: 7
+     * InventoryLogPriceId: 13
+     * PickingListNumber: 14
+     * AccountsReceivableLedgerNumber: 15
+     * RejectionLogId: 16
+     * ReportNumberForMaterial: 17
+     * ReportNumberForOperation: 18
+     * ManufacturingOrderNumber: 19
+     * AccountsReceivableNumberCashReceipt: 20
+     * AccountsReceivableNumberInterest: 21
+     * AccountsReceivableNumberInternal: 22
+     * AccountsReceivableNumberCredit: 23
+     * ProformaInvoiceNumber: 24
+     * DeliveryNoteNumber: 25
+     * PhysicalInventoryList: 27
+     * VoucherNumber: 28
+     * AutoCoding: 29
+     * AutoAllocation: 30
+     * ManufacturingPickingListNumber: 31
+     * AccountsReceivableNumberOnAccount: 32
+     * IncomingPaymentsBundleNumber: 33
+     * AccrualAccountingNumber: 34
+     * ShipmentNumber: 35
+     * AccountsPayableNumberOnAccount: 36
+     * OutgoingPaymentsBundleNumber: 37
+     * CaseNumber: 38
+     * TransactionList: 39
+     * Quote: 40
+     * Inquiry: 41
+     * Project: 43
+     * ProjectCostReportingEntry: 44
+     * FixedAsset: 45
+     * EdiFileTransaction: 46
+     * ServerPrinterNumber: 47
+     * AgentTaskNumber: 48
+     * MonitoringTaskNumber: 49
+     * DeliverySchedule: 50
+     * AccountsReceivableNumberDebitNote: 51
+     * AccountsReceivableNumberServiceTax: 52
+     * CodingMethod: 53
+     * TransferTask: 54
+     * BlanketOrderPurchase: 55
+     * ArrivalNote: 56
+     * GS1Code: 57
+     * AccountsReceivableNumberCorrectionInvoice: 58
+     * PackageNumber: 59
+     * MaintenanceReportingServiceNumber: 60
+     * BlanketOrderSales: 61
+     * AccountingReport: 62
+     * VatReport: 63
+     * PaymentBundleNumber: 64
+     * PackagingTemplateNumber: 65
+     * AllocationKeyNumber: 66
+     * PurchaseDeliverySchedule: 67
+     * SalesAgreement: 68
+     * AccountsReceivableNumberAdvance: 69
+     * SsccPackage: 70
+     * SalesForecast: 71
+     * BankAccountReconciliationReport: 72
+     * AccountsReceivableNumberCollectiveCorrectionInvoice: 73
+     * OscarPackage: 74
+     * DunsPackage: 75
+     * JipdecPackage: 76
+     * AccountsPayableNumberCorrectionInvoice: 77
+     * BusinessOpportunity: 78
+     * DeliveryNoteSubcontract: 79
+
+   ExternalPackageId String The external package id of the row.
+     * Max length is 80
+
+   Length Decimal? The length of the row's content.
+   Width Decimal? The width of the row's content.
+   Height Decimal? The height of the row's content.
+   Volume Decimal? The volume of the row's content.
+   VolumeCalculated Decimal The calculated volume of the row's content.
+   GrossWeight Decimal? The gross weight of the row's content.
+   GrossWeightCalculated Decimal The calculated gross weight of the row's
+   content.
+   ExternalCommentId Int64? The business key identifier of the row's
+   external comment.
+     * References Comments
+
+   ExternalComment Comments The external comment of the row.
+     * Expandable
+
+   InternalCommentId Int64? The business key identifier of the row's
+   internal comment.
+     * References Comments
+
+   InternalComment Comments The internal comment of the row.
+     * Expandable
+
+   PackageComplete Boolean Specifies if the package row is complete.
+   BalanceChange Decimal The balance change of the row.
+   TemplateCode String The template code of the row.
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": null,
+  "ParentRowId": null,
+  "CustomerOrderDeliveryRowId": null,
+  "PackagingPartId": null,
+  "Cleared": false,
+  "ContainerNumber": null,
+  "SealNumber": null,
+  "PackageNumber": null,
+  "OtherPackageNumber": null,
+  "OtherPackageNumberNumberSeriesType": null,
+  "ExternalPackageId": null,
+  "Length": null,
+  "Width": null,
+  "Height": null,
+  "Volume": null,
+  "VolumeCalculated": 0.0,
+  "GrossWeight": null,
+  "GrossWeightCalculated": 0.0,
+  "ExternalCommentId": null,
+  "ExternalComment": null,
+  "InternalCommentId": null,
+  "InternalComment": null,
+  "PackageComplete": false,
+  "BalanceChange": 0.0,
+  "TemplateCode": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

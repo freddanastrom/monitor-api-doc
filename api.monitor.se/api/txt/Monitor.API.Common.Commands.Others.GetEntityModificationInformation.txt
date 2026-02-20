@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetEntityModificationInformation
+
+   Command, Introduced in version 22.2
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/GetEntityModificatio
+nInformation
+
+   Retrieves entity modification information for a specific entity.
+
+   Returns EntityModificationInformation
+
+Properties
+
+    Name     Type                      Summary                     Introduced in
+EntityTypeId Guid The GUID identifier of the type of entity to get
+   information for.
+     * Mandatory
+
+EntityId     Int64 The business key identifier of the entity to get
+   information for.
+     * Mandatory
+
+Example
+
+{
+  "EntityTypeId": "00000000-0000-0000-0000-000000000000",
+  "EntityId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

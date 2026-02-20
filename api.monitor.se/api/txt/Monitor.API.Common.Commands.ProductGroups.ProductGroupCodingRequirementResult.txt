@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ProductGroupCodingRequirementResult
+
+   Type, Introduced in version 22.8
+
+   Represents the coding requirements for a certain product group.
+
+   Returned by the following commands:
+     * GetCustomerAccountGroupCodingRequirements
+     * GetSupplierAccountGroupCodingRequirements
+
+Properties
+
+   Name Type Summary Introduced in
+   Rows ProductGroupCodingRequirementResultRow[] The coding requirement
+   rows.
+
+Example
+
+{
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+StepToStatus
+
+   Command, Introduced in version 2.42
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderNode
+s/StepToStatus
+
+   Steps a manufacturing order node to a specific status.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing order that the updated manufacturing order node
+   belongs to. References ManufacturingOrders
+
+   The entity id of the response is the business key identifier of the
+   manufacturing order node that was updated. References
+   ManufacturingOrderNodes
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderNodeId Int64 The business key identifier of the
+   manufacturing order node to step status for.
+     * Mandatory
+     * References ManufacturingOrderNodes
+
+   Status Int32 The status to step the manufacturing order node to.
+     * NotInitialized: 0
+     * Registrered: 1
+     * Printed: 2
+     * Started: 3
+     * Finished: 4
+     * PostCalculated: 5
+     * Delivered: 6
+     * Historical: 9
+
+     * Mandatory
+
+Example
+
+{
+  "ManufacturingOrderNodeId": 0,
+  "Status": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

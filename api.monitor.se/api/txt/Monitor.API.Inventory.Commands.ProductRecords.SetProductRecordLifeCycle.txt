@@ -1,0 +1,75 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetLifeCycle
+
+   Command, Introduced in version 2.45
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/SetLifeCycl
+e
+
+   Sets the product record life cycle of a specific product record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the product record. The entity id of the response is the same as the
+   root entity id.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product record
+   to update the product record life cycle for.
+   References ProductRecords
+     * Mandatory
+
+   BlockMessage SetComment The block message to set the product record to.
+     * Mandatory (if the product record life cycle is ServicePastDue or
+       UnderServiceOrCalibration)
+
+   LifeCycleState Int32 The product record life cycle to set the product
+   record to.
+     * ApprovalForUse: 0
+     * NonApproval: 1
+     * ServicePastDue: 2
+     * UnderServiceOrCalibration: 3
+     * Rejected: 4
+     * ServiceOrCalibrationBeforeUse: 5
+     * Missing: 6
+     * Scrapped: 7
+
+     * Mandatory
+
+   BlockContext Int32 The product record block context to set the product
+   record to.
+     * None: 0
+     * ManufacturingOrderWithdrawal: 1
+     * ManufacturingOrderClearance: 2
+     * CustomerOrderDelivery: 4
+     * CustomerOrderClearance: 8
+     * RequirementCalculation: 16
+
+     * Mandatory
+     * Bitmask
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "BlockMessage": null,
+  "LifeCycleState": 0,
+  "BlockContext": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

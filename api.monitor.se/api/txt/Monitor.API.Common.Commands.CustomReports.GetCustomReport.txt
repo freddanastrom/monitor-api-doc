@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetCustomReport
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/GetCustomReport
+
+   Generates a custom report.
+
+   Obsolete since version 2.40. Use GetCustomReportByDisplayId instead.
+
+   Returns FormReportData
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomReportDisplayDefinitionId Int64 The business key identifier of
+   the display definition to use when creating the PDF.
+     * Mandatory
+
+   Landscape Boolean? Specifies if the custom report should be generated
+   in landscape mode.
+   Restrictions AddCustomReportRestriction[] A collection of restrictions
+   to apply to the custom report.
+   Parameters AddCustomReportParameter[] A collection of parameters to
+   apply to the custom report.
+   Introduced in version 2.49
+
+Example
+
+{
+  "CustomReportDisplayDefinitionId": 0,
+  "Landscape": null,
+  "Restrictions": null,
+  "Parameters": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

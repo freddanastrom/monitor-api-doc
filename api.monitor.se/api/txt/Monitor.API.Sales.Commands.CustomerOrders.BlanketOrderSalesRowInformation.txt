@@ -1,0 +1,92 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+BlanketOrderSalesRowInformation
+
+   Type
+
+   Represents a blanket order sales row information.
+
+   Used by the BlanketOrderSalesInformation type.
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderSalesId Int64 The business key identifier of the blanket
+   order.
+     * References BlanketOrderSales
+
+   BlanketOrderNumber String The human readable identifier of the blanket
+   order.
+     * Max length is 15
+
+   BlanketOrderSalesRowId Int64 The business key identifier of the blanket
+   order row.
+     * References BlanketOrderSalesRows
+
+   BlanketOrderStatus Int32 The blanket order status.
+     * Registered: 1
+     * Printed: 2
+     * PartiallyCalledOf: 7
+     * FullyCalledOf: 8
+     * History: 9
+
+   OrderQuantity Decimal The quantity on the blanket order row.
+   ReservedQuantity Decimal The not available quantity on the blanket
+   order row reserved by customer order rows.
+   RemainingQuantity Decimal The remaining quantity on the blanket order
+   row after reservations.
+   Position Int64? The position of the blanket order row.
+   RowValidThrough DateTimeOffset? The valid through date of the blanket
+   order row.
+   Price Decimal? The price of the blanket order row.
+   PriceCurrency Int64? The business key identifier of the row's price
+   currency.
+     * References Currencies
+
+   SetupPrice Decimal? The setup price of the blanket order row.
+   SetupPriceCurrency Int64? The business key identifier of the row's
+   setup price currency.
+     * References Currencies
+
+   OrderPriority Int32 The priority of the blanket order.
+   OrderValidFrom DateTimeOffset The valid from date of the blanket order.
+   OrderValidThrough DateTimeOffset The valid through date of the blanket
+   order.
+   OrderDate DateTimeOffset The order date of the blanket order.
+   OrderValidationPeriod Int32 Specifies the validation period of the
+   blanket order.
+     * OrderDate: 0
+     * DeliveryDate: 1
+
+Example
+
+{
+  "BlanketOrderSalesId": 0,
+  "BlanketOrderNumber": null,
+  "BlanketOrderSalesRowId": 0,
+  "BlanketOrderStatus": 0,
+  "OrderQuantity": 0.0,
+  "ReservedQuantity": 0.0,
+  "RemainingQuantity": 0.0,
+  "Position": null,
+  "RowValidThrough": null,
+  "Price": null,
+  "PriceCurrency": null,
+  "SetupPrice": null,
+  "SetupPriceCurrency": null,
+  "OrderPriority": 0,
+  "OrderValidFrom": "0001-01-01T00:00:00+00:00",
+  "OrderValidThrough": "0001-01-01T00:00:00+00:00",
+  "OrderDate": "0001-01-01T00:00:00+00:00",
+  "OrderValidationPeriod": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

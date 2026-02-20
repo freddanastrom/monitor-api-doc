@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateSalesTransportLabel
+
+   Command, Introduced in version 2.42
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/CreateSalesTranspo
+rtLabel
+
+   Generates a sales transport label for a customer order delivery row.
+
+   Returns FormReportData
+
+Required permission
+
+Report delivery
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderDeliveryRowId Int64 The business key identifier of the
+   customer order deliver row to generate a transport label for.
+     * Mandatory
+     * References CustomerOrderDeliveryRows
+
+   PartLabelType Int32? Specifies override transport label type.
+     * None: 0
+     * Transport: 1
+     * Label: 2
+     * SmallLabel: 3
+     * MultiLabel: 4
+     * SelectAtPrintout: 5
+
+     * Calculated by MONITOR by default
+
+   QuantityPerPackage Decimal? Specifies override quantity per package.
+     * Calculated by MONITOR by default
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   form report configuration to apply for the transport label.
+     * Calculated by MONITOR by default
+     * References FormReportConfigurations
+
+Example
+
+{
+  "CustomerOrderDeliveryRowId": 0,
+  "PartLabelType": null,
+  "QuantityPerPackage": null,
+  "FormReportConfigurationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

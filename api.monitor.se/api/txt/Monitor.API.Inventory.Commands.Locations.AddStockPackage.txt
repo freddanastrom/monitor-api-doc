@@ -1,0 +1,95 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddStockPackage
+
+   Command, Introduced in version 24.7, Requires OP258
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Locations/AddStockPackage
+
+   Creates a new Location entity, with a Parent. All Location entities
+   that have a Parent is considered to be a stock package. They will form
+   the package structure in the system. Location that do not have a Parent
+   are considered ordinary so called generated Locations.
+
+   Returns EntityCommandResponse
+
+   The entity id of the response is the business key identifier of the new
+   package location was created. References Locations
+
+   The root entity id of the response is the business key identifier of
+   the parent location or package location. References Locations
+
+Properties
+
+   Name Type Summary Introduced in
+   PackageParentLocationId Int64 The business key identifier of the
+   location to add a package to.
+   Adding a package will create a new Location, with this Id set as its
+   Parent
+   LocationId can be the business key identifier of an ordinary Location,
+   or the key of a
+   Location representing a package. In the latter case, this command will
+   add a
+   sub-package to that "package"-location.
+     * Mandatory
+     * References Locations
+
+   PackagingPartId Int64 The business key identifier of the packaging part
+   for the new package entity.
+     * Mandatory
+     * References Parts
+
+   WarehouseId Int64 The business key identifier of the warehouse to add
+   the package location to.
+     * Mandatory
+     * References Warehouses
+
+   PackageNumber String Package identifier number.
+   Optional, if not set, the number will be set automatically.
+   ManufacturingOrderId Int64? The business key identifier of the
+   manufacturing order that the package were created for.
+     * References ManufacturingOrders
+
+   Introduced in version 25.3
+   ManufacturingOrderMaterialId Int64? The business key identifier of the
+   reported material that is linked to the package.
+     * References ManufacturingOrderMaterials
+
+   Introduced in version 25.3
+   PurchaseOrderId Int64? The business key identifier of the purchase
+   order that the package were created for.
+     * References PurchaseOrders
+
+   Introduced in version 25.3
+   CustomerOrderId Int64? The business key identifier of the customer
+   order that the package were created for.
+     * References CustomerOrders
+
+   Introduced in version 25.3
+   Rfid String The RFID of the package.
+     * Max length is 64
+
+   Introduced in version 25.3
+
+Example
+
+{
+  "PackageParentLocationId": 0,
+  "PackagingPartId": 0,
+  "WarehouseId": 0,
+  "PackageNumber": null,
+  "ManufacturingOrderId": null,
+  "ManufacturingOrderMaterialId": null,
+  "PurchaseOrderId": null,
+  "CustomerOrderId": null,
+  "Rfid": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

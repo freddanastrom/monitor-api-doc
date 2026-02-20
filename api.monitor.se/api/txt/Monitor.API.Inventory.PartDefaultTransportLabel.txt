@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PartDefaultTransportLabels
+
+   Queryable, Introduced in version 23.9
+GET https://localhost:8001/sv/001.1/api/v1/Inventory/PartDefaultTransportLabels
+
+   Represents a part's default transport label.
+
+GUID
+
+A41B7338-3805-4EBB-9FE9-80298B95542B
+
+Required permission
+
+Show part
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the default transport label.
+   PartId Int64 The business key identifier of the part to which the
+   transport label is set as default for.
+     * References Parts
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   transport label's form report configuration.
+     * References FormReportConfigurations
+
+   Type Int32 The transport label's type.
+     * NodeToStock: 0
+     * Rejection: 1
+     * OperationInProgress: 2
+     * OperationBeforeReporting: 3
+     * Subcontract: 4
+     * SalesTransportLabel: 5
+     * PurchaseTransportLabel: 6
+     * PurchaseRejectionTransportLabel: 7
+     * PurchaseReturnOrderTransportLabel: 8
+
+   FormReportTypeId Guid The form report type id of the transport label.
+
+Example
+
+{
+  "Id": 0,
+  "PartId": 0,
+  "FormReportConfigurationId": null,
+  "Type": 0,
+  "FormReportTypeId": "00000000-0000-0000-0000-000000000000"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

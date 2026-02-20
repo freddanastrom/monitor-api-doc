@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>WorkIntervals | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="WorkIntervals | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.TimeRecording.WorkInterval.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.TimeRecording.WorkInterval">
+<h1 id="workintervals">WorkIntervals</h1>
+
+<p><em>Queryable, Introduced in version 2.25</em></p>
+<pre><code class="lang-text">GET https://localhost:8001/sv/001.1/api/v1/TimeRecording/WorkIntervals
+</code></pre>
+<p>Represents a work interval.</p>
+<h2 id="guid">GUID</h2>
+<pre><code class="lang-text">1063170E-A961-4F6C-A3D9-DE062CC98371
+</code></pre>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Show recording items
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Id</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of a work interval.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IntervalStart</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The start of the interval.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IntervalEnd</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The end of the interval.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsClosedInterval</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Indicatates if the interval was ended. <br>If false the interval is considered an active interval on the day which a future work recording is supposed to end.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>BundleId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.guid">Guid</a></td>
+<td>Identifier to detect what work was recorded in the same bundle.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WorkRecordingType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>What type of work this recording represents. Indicates which id is relevant on the interval.<br><br><ul><li>Indirect: 0</li><li>OperationSetup: 1</li><li>OperationUnit: 2</li><li>ProjectActivity: 3</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>IndirectWorkCodeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier to an indirect work code. Defined if is indirect work.<br><br><ul><li>References <a class="xref" href="Monitor.API.TimeRecording.IndirectWorkCode.html">IndirectWorkCodes</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OperationId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier to a manufacturing order operation. Defined if it is an operation unit or a setup recording.<br><br><ul><li>References <a class="xref" href="Monitor.API.Manufacturing.ManufacturingOrderOperation.html">ManufacturingOrderOperations</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>TimeCalculationType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The time calculation type for this interval.<br><br><ul><li>RecordedTime: 0</li><li>PreCalculatedTime: 1</li><li>BundleDistributedRecordedTime: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportingEmployeeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier to the employee making the recording. <br>When machine recording this key will represent the operator if defined. <br>Otherwise this will be the same as the person owning the recording day.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>WorkCenterId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier to the workcenter associated with the recording.<br><br><ul><li>References <a class="xref" href="Monitor.API.Manufacturing.WorkCenter.html">WorkCenters</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>WorkedTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></td>
+<td>The calculated work time for this interval.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OfWichOvertime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></td>
+<td>How much of the worked time that was considered overtime.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The reported quantity for this recording.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>RejectedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The rejected quantity for this recording.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ActivityId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier to a project activity. Defined if it is a project activity.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.ProjectActivity.html">ProjectActivities</a></li></ul></td>
+<td>Introduced in version 22.6</td>
+</tr>
+<tr>
+<td>CommentId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the work interval comment.<br>            <br>References <a class="xref" href="Monitor.API.Common.Comment.html">Comments</a><br></td>
+<td>Introduced in version 23.8</td>
+</tr>
+<tr>
+<td>Comment</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The comment of the work interval.<br><br><ul><li>Expandable</li></ul></td>
+<td>Introduced in version 23.8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;Id&quot;: 0,
+  &quot;IntervalStart&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;IntervalEnd&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;IsClosedInterval&quot;: false,
+  &quot;BundleId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+  &quot;WorkRecordingType&quot;: 0,
+  &quot;IndirectWorkCodeId&quot;: null,
+  &quot;OperationId&quot;: null,
+  &quot;TimeCalculationType&quot;: 0,
+  &quot;ReportingEmployeeId&quot;: 0,
+  &quot;WorkCenterId&quot;: null,
+  &quot;WorkedTime&quot;: &quot;00:00:00&quot;,
+  &quot;OfWichOvertime&quot;: &quot;00:00:00&quot;,
+  &quot;ReportedQuantity&quot;: 0.0,
+  &quot;RejectedQuantity&quot;: 0.0,
+  &quot;ActivityId&quot;: null,
+  &quot;CommentId&quot;: null,
+  &quot;Comment&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.TimeRecording.WorkInterval.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

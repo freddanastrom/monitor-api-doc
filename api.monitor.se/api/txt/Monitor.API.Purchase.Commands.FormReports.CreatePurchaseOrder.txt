@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreatePurchaseOrder
+
+   Command, Introduced in version 23.2
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/FormReports/CreatePurchaseO
+rder
+
+   Creates a Purchase order document.
+
+   Returns FormReportData
+
+Required permission
+
+Modify purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderId Int64 The business key identifier of the purchase order
+   document.
+     * Mandatory
+     * References PurchaseOrders
+
+   PrintoutDate DateTimeOffset? The printout date on the purchase order
+   document.
+     * Current date by default
+
+   ShowPrice Boolean Specifies if the price should be visible on the
+   purchase order document.
+     * false by default
+
+   ShowTotalPrice Boolean Specifies if the total price should be visible
+   on the purchase order document.
+     * false by default
+
+   IncludeExternalDocuments Boolean Specifies if external documents should
+   be included with the purchase order document.
+     * false by default
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   form report configuration to apply for the purchase order document.
+     * Calculated by MONITOR by default
+     * References FormReportConfigurations
+
+Example
+
+{
+  "PurchaseOrderId": 0,
+  "PrintoutDate": null,
+  "ShowPrice": false,
+  "ShowTotalPrice": false,
+  "IncludeExternalDocuments": false,
+  "FormReportConfigurationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

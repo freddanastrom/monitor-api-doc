@@ -1,0 +1,76 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateStructure
+
+   Command, Introduced in version 23.1
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/UpdateStruc
+ture
+
+   Replaces or removes a node in the structure of a specified product
+   record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the root product record. References ProductRecords The entity id of the
+   response is the business key identifier of the replaced, removed or
+   added product record.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ParentProductRecordId Int64 The business key identifier of the parent
+   product record id.
+     * Mandatory
+     * References ProductRecords
+
+   ReplaceFromProductRecordId Int64? The business key identifier of the
+   product record to replace in the parent structure.
+   Should be null for addition of new node.
+     * References ProductRecords
+
+   ReplaceToProductRecordId Int64? The business key identifier of the
+   product record to replace with in the parent structure.
+   Should be null for removal.
+     * References ProductRecords
+
+   FromDate DateTimeOffset? The date from when the modification should
+   take effect.
+     * Today by default
+
+   ToDate DateTimeOffset? The date to when the modification should take
+   effect.
+     * Eternal by default
+
+   ValidateWithNewTraceabilityStructure Boolean? Set this flag to true to
+   make command validation against new implementation of traceability
+   structure.
+   Can only be set to true for removal commands.
+     * false by default
+
+   Introduced in version 23.5
+
+Example
+
+{
+  "ParentProductRecordId": 0,
+  "ReplaceFromProductRecordId": null,
+  "ReplaceToProductRecordId": null,
+  "FromDate": null,
+  "ToDate": null,
+  "ValidateWithNewTraceabilityStructure": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

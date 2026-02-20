@@ -1,0 +1,77 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDeliveryAddressWarehouseInformation
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateDeliveryAddres
+sWarehouseInformation
+
+   Updates the warehouse information of a delivery address.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the entity that owns the delivery address that the updated warehouse
+   information belongs to.
+
+   The entity id of the response is the business key identifier of the
+   updated delivery address warehouse information entry.
+
+Properties
+
+   Name Type Summary Introduced in
+   DeliveryAddressId Int64 The business key identifier of the delivery
+   address to update the warehouse information of.
+     * Mandatory
+     * References DeliveryAddresses
+
+   WarehouseId Int64 The business key identifier of the warehouse to
+   update the warehouse information of.
+     * Mandatory
+     * References Warehouses
+
+   DeliveryMethodId NotNullLongInput The business key identifier of the
+   delivery method to set.
+     * References DeliveryMethods
+
+   DeliveryTermId NotNullLongInput The business key identifier of the
+   delivery term to set.
+     * References DeliveryTerms
+
+   DestinationForDeliveryTerm StringInput The delivery term destination to
+   set.
+   TransportTime LongInput The transport time to set in ticks, see the
+   type documentation in the developer guide for more information.
+   DeliveryWeekdays IntegerInput The delivery weekdays to set.
+     * None: 0
+     * Monday: 1
+     * Tuesday: 2
+     * Wednesday: 4
+     * Thursday: 8
+     * Friday: 16
+     * Saturday: 32
+     * Sunday: 64
+
+     * 0 by default
+
+Example
+
+{
+  "DeliveryAddressId": 0,
+  "WarehouseId": 0,
+  "DeliveryMethodId": null,
+  "DeliveryTermId": null,
+  "DestinationForDeliveryTerm": null,
+  "TransportTime": null,
+  "DeliveryWeekdays": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

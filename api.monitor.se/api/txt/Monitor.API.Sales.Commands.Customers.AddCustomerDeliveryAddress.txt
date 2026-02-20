@@ -1,0 +1,159 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddDeliveryAddress
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/AddDeliveryAddress
+
+   Adds a delivery address to a customer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the delivery address was added to. References
+   Customers
+
+   The entity id of the response is the business key identifier of the
+   added delivery address. References DeliveryAddresses
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of customer to add a
+   delivery address
+   to.
+   References Customers
+     * Mandatory
+
+   SetAsDefault Boolean Specifies if the delivery address should be marked
+   as the default
+   for the customer.
+     * Mandatory
+
+   Addressee StringInput The addressee of the address.
+   Field1 StringInput The first field of the address.
+   Field2 StringInput The second field of the address.
+   Field3 StringInput The third field of the address.
+   Field4 StringInput The fourth field of the address.
+   Field5 StringInput The fifth field of the address.
+   Locality StringInput The locality of the address.
+   Region StringInput The region of the address.
+   PostalCode StringInput The postal code of the address.
+   LanguageId NotNullLongInput The business key identifier of the language
+   code.
+   References LanguageCodes.
+   FormReportTranslationGroupId LongInput The business key identifier of
+   the form report translation group.
+   References FormReportTranslationGroup.
+   PostalCodeId LongInput The business key identifier of the postal code.
+   References PostalCode.
+   SetAddressCountry SetAddressCountry Sets the country of the delivery
+   address.
+   ConsigneeReferenceId LongInput References BusinessContactReferences.
+   Introduced in version 2.27
+   ConsigneeReferenceName StringInput The consignee reference name of the
+   delivery address.
+   Introduced in version 2.27
+   Destination StringInput
+   Introduced in version 2.27
+   DeliveryInstruction StringInput The instruction of delivery for the
+   delivery address.
+   Introduced in version 2.27
+   VatRateId LongInput The business key identifier of the VatRate of the
+   delivery address.
+   References VatRates.
+   Introduced in version 2.27
+   CustomerAccountGroupId LongInput The business key identifier of the
+   customer account group of the delivery address.
+   References CustomerAccountGroups.
+   Introduced in version 2.27
+   SupplierAccountGroupId LongInput The business key identifier of the
+   supplier account group of the delivery address.
+   References SupplierAccountGroup.
+   Introduced in version 2.27
+   VatGroupId LongInput The business key identifier of the VAT group that
+   the delivery address belongs to.
+   References VatGroups.
+   Introduced in version 2.27
+   WarehouseId Int64? The delivery address does have some properties that
+   can be different depending on the current warehouse.
+   Setting this property ensures that the setting is applied to only that
+   warehouse. If the value is null the values are applied to the setting
+   for all warehouses.
+   Affected properties are:
+   * DeliveryTerm
+   * DeliveryMethod
+   * DestinationForDeliveryTerm
+   * TransportTime
+   * DeliveryWeekdays
+   References Warehouses
+   Introduced in version 2.27
+   DeliveryMethodId LongInput The business key identifier of the customer
+   order's delivery method.
+   References DeliveryMethods
+   Introduced in version 2.27
+   DeliveryTermId LongInput The business key identifier of the customer
+   order's delivery term.
+   References DeliveryTerms
+   Introduced in version 2.27
+   DestinationForDeliveryTerm StringInput The destination for the delivery
+   term.
+   Introduced in version 2.27
+   TransportTime IntegerInput The transport time of the customer order in
+   workdays.
+   Introduced in version 2.27
+   DeliveryWeekdays IntegerInput Specifies which days delivery can be made
+   to the delivery address.
+   Introduced in version 2.27
+   VatNumber StringInput Vat registration number to be set on delivery
+   address
+   Introduced in version 24.9
+
+Example
+
+{
+  "CustomerId": 0,
+  "SetAsDefault": false,
+  "Addressee": null,
+  "Field1": null,
+  "Field2": null,
+  "Field3": null,
+  "Field4": null,
+  "Field5": null,
+  "Locality": null,
+  "Region": null,
+  "PostalCode": null,
+  "LanguageId": null,
+  "FormReportTranslationGroupId": null,
+  "PostalCodeId": null,
+  "SetAddressCountry": null,
+  "ConsigneeReferenceId": null,
+  "ConsigneeReferenceName": null,
+  "Destination": null,
+  "DeliveryInstruction": null,
+  "VatRateId": null,
+  "CustomerAccountGroupId": null,
+  "SupplierAccountGroupId": null,
+  "VatGroupId": null,
+  "WarehouseId": null,
+  "DeliveryMethodId": null,
+  "DeliveryTermId": null,
+  "DestinationForDeliveryTerm": null,
+  "TransportTime": null,
+  "DeliveryWeekdays": null,
+  "VatNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

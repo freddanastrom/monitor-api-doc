@@ -1,0 +1,70 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.34
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPrices/Create
+
+   Create sales price on a part / price list.
+
+   The currency of the price list determines the currency on the sales
+   price.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales price item updated by this command. References SalesPrice
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to create the
+   sales price for.
+   References Parts
+     * Mandatory
+
+   PriceListId Int64 The business key identifier of the price list to
+   create the sales price for.
+   References PriceLists
+     * Mandatory
+
+   Price Decimal? The price to set for the sales price.
+   SetupPrice Decimal? The setup price to set for the sales price.
+   Comment SetComment The comment to set for the sales price.
+   ValidThrough DateTimeOffset? The valid through date to set for the
+   sales price.
+   FuturePrice Decimal? The future price to set for the sales price.
+   FuturePriceValidThrough DateTimeOffset? The future price valid through
+   date to set for the sales price.
+   FutureSetupPrice Decimal? The future setup price to set for the sales
+   price.
+
+Example
+
+{
+  "PartId": 0,
+  "PriceListId": 0,
+  "Price": null,
+  "SetupPrice": null,
+  "Comment": null,
+  "ValidThrough": null,
+  "FuturePrice": null,
+  "FuturePriceValidThrough": null,
+  "FutureSetupPrice": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

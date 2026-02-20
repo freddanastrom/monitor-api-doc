@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ShopPacketPrintSettings
+
+   Type
+
+   Print settings for shop packet printout.
+
+   Used by PrintShopPacket type.
+
+Properties
+
+   Name Type Summary Introduced in
+   Copies Int32 Number of copies to print of the document.
+   PrintExternalDocuments Boolean Specifies if external documents related
+   to the specific form report should be printed.
+   FormReportId Int64 The business key identifier of the document to
+   print.
+   References ManufacturingOrderFormReport
+
+Example
+
+{
+  "Copies": 0,
+  "PrintExternalDocuments": false,
+  "FormReportId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

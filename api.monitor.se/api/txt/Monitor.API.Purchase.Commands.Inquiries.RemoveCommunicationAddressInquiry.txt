@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveCommunicationAddress
+
+   Command, Introduced in version 2.31
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/RemoveCommunicati
+onAddress
+
+   Removes a communication address from an inquiry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the inquiry that the communication address was removed from. References
+   Inquiries
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to remove a
+   communication address from.
+   References Inquiries
+     * Mandatory
+
+   CommunicationAddressId Int64 The business key identifier of the
+   communication address to remove.
+   References CommunicationAddresses
+     * Mandatory
+
+Example
+
+{
+  "InquiryId": 0,
+  "CommunicationAddressId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

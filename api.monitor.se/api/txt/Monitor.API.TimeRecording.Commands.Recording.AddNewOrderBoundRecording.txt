@@ -1,0 +1,126 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddNewOrderBoundRecording
+
+   Command, Introduced in version 2.27
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AddNewOr
+derBoundRecording
+
+   Adds a new work recording interval as an adjustment on an existing
+   recording day.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the recording day that was updated. References RecordingDays
+
+   The entity id of the response is the business key identifier of the
+   created work interval. References WorkIntervals
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 The business key identifier of the employee to create
+   the recording for.
+   References Persons.
+     * Mandatory
+
+   SigningEmployeeId Int64? The business key identifier of the signing
+   employee if different from the reporting employee.
+   Usually used for machine recording to indicate the operator.
+   References Persons.
+   RecordingDate DateTime The date of the day to add the recording to.
+     * Mandatory
+
+   StartTime DateTimeOffset The start of the recording.
+     * Mandatory
+
+   EndTime DateTimeOffset The end of the recording.
+     * Mandatory
+
+   BundleId Guid? An identifier used to bundle work together.
+   If unspecified a new guid will be generated.
+   IsSetupTime Boolean Specifies if this was a setup-time recording.
+     * Mandatory
+
+   OperationId Int64 The business key identifier of the operation to
+   report.
+   References ManufacturingOrderOperations.
+     * Mandatory
+
+   ReportedQuantity Decimal The quantity to report. Leave as zero to only
+   report time.
+   WipLocation String Work in progress location (goods location)
+   ReportingWorkcenterId Int64? Used to specify reporting workcenter. If
+   not specified, the operations workcenter will be used for the
+   reporting.
+   References WorkCenters
+   Rejections AddRejectionRow[] The rejections to report.
+   See also ReportManufacturingOrderOperation.
+   Locations AddLocationRow[] The new locations to create when reporting.
+   Ignored if part does not manage stock balance.
+   See also ReportManufacturingOrderOperation.
+     * Mandatory (if operation is last, part manages stock balance, has
+       non-zero reported quantity and existing locations have not been
+       added)
+
+   Comment SetComment Comment to link to the recording.
+   ExistingLocations ExistingLocationRow[] The existing locations to
+   report to.
+   Ignored if part does not manage stock balance.
+   See also ReportManufacturingOrderOperation.
+     * References ExistingLocationRow
+     * Mandatory (if operation is last, part manages stock balance, has
+       non-zero reported quantity and new locations have not been added)
+
+   Introduced in version 2.43
+   ManufacturingOrderMaterialReportings ReportManufacturingOrderMaterial[]
+   The manual material reportings for the order bound recording.
+   Introduced in version 22.2
+   TraceableManufacturingOrderMaterialReportings
+   ReportTraceableManufacturingOrderMaterial[] The manual traceable
+   material reportings for the order bound recording.
+   Introduced in version 22.2
+   TraceabilityData
+   SetManufacturingOrderOperationReportingTraceabilityData The
+   traceability data to apply when reporting the operation.
+     * Mandatory (if operation requires traceability data to be reported)
+
+   Introduced in version 22.2
+
+Example
+
+{
+  "EmployeeId": 0,
+  "SigningEmployeeId": null,
+  "RecordingDate": "0001-01-01T00:00:00",
+  "StartTime": "0001-01-01T00:00:00+00:00",
+  "EndTime": "0001-01-01T00:00:00+00:00",
+  "BundleId": null,
+  "IsSetupTime": false,
+  "OperationId": 0,
+  "ReportedQuantity": 0.0,
+  "WipLocation": null,
+  "ReportingWorkcenterId": null,
+  "Rejections": null,
+  "Locations": null,
+  "Comment": null,
+  "ExistingLocations": null,
+  "ManufacturingOrderMaterialReportings": null,
+  "TraceableManufacturingOrderMaterialReportings": null,
+  "TraceabilityData": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

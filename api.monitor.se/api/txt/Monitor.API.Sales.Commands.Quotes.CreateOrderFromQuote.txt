@@ -1,0 +1,91 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateOrderFromQuote
+
+   Command, Introduced in version 22.7
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/CreateOrderFromQuote
+
+   Creates a customer order from a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the quote that the customer order is created from. References Quotes
+
+   The entity id of the response is the business key identifier of the
+   customer order that was Created. References CustomerOrders
+
+Required permission
+
+Create new customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote to to create
+   order from.
+     * Mandatory
+     * References Quotes
+
+   CustomerOrderTypeId Int64 The business key identifier of the new
+   customer orders customer order type.
+     * Mandatory
+     * References CustomerOrderTypes
+
+   OrderNumber String The order number to set on the new customer order.
+     * Generated from number series and order type by default
+     * Max length is 15
+
+   Priority Int32? The priority on the new customer order.
+     * From customer order type or the customer depending on which entity
+       has the lowest priority by default
+
+   CopyPosting Boolean? Specifies if the postings should be copied from
+   the quote or if posting should be generated according to the posting
+   matrix.
+     * True by default
+
+   FinishQuote Boolean? Specifies if the status of the quote should be
+   updated to order(9).
+     * True by default
+
+   FinishRelatedQuote Boolean? Specifies if the status of the quotes
+   related to this quote should be updated to order(9).
+     * True by default
+
+   CopyInternalComment Boolean? Specifies if the internal comment of the
+   quote should be copied to the order.
+     * False by default
+
+   CopyExternalComment Boolean? Specifies if the external comment of the
+   quote should be copied to the order.
+     * False by default
+
+   IncludeDocumentStructure Boolean? Specifies if the document structure
+   should be included on the order.
+     * True by default
+
+Example
+
+{
+  "QuoteId": 0,
+  "CustomerOrderTypeId": 0,
+  "OrderNumber": null,
+  "Priority": null,
+  "CopyPosting": null,
+  "FinishQuote": null,
+  "FinishRelatedQuote": null,
+  "CopyInternalComment": null,
+  "CopyExternalComment": null,
+  "IncludeDocumentStructure": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,57 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/Create
+
+   Creates a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created quote. References Quotes
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new quote
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of the customer to create
+   a quote for.
+   References Customers
+     * Mandatory
+
+   QuoteNumber String The quote number to set for the new quote.
+     * Generated from number series and quote type by default
+
+   QuoteTypeId Int64? The business key identifier of the quote type to
+   apply to the new quote.
+   References QuoteTypes
+     * Last used quote type by default
+
+   Rows AddRow[] The rows to add to the new quote.
+     * None by default
+
+Example
+
+{
+  "CustomerId": 0,
+  "QuoteNumber": null,
+  "QuoteTypeId": null,
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

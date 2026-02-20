@@ -1,0 +1,115 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetPartBalanceInfo
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/GetPartBalanceInfo
+
+   Gets part balance information for the specified part and warehouse.
+
+   Returns PartBalanceInfo
+
+Required permission
+
+Show part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to get balance
+   information for.
+   References Parts
+     * Mandatory
+
+   WarehouseId Int64 The business key identifier of the warehouse to get
+   balance information from.
+   References Warehouses
+     * Mandatory
+
+   BalanceDate DateTimeOffset? Specifies the date/time to get the
+   projected balance for.
+     * Now by default
+
+   ActualOrdersTransactionType Int32? Specifies which actual orders should
+   be included in available balance.
+     * None: 0
+     * All: 1
+     * PurchaseOrder: 2
+     * PurchaseOrderFromDeliveryTimeControl: 4
+     * PurchaseOrderAdvice: 8
+     * PurchaseBlanketOrder: 16
+     * CustomerOrder: 32
+     * ServiceOrder: 64
+     * SalesBlanketOrder: 128
+     * MaterialRequirementFromManufactureOrderNode: 256
+     * ManufactureOrderNode: 512
+     * ManufactureOrderNodeFromDeliveryTimeControl: 1024
+     * ArrivingStockOrder: 2048
+     * DeliveringStockOrder: 4096
+     * ReceivedPurchaseOrder: 8192
+
+     * None by default
+
+   Introduced in version 2.54
+   PreliminaryTransactionType Int32? Specifies which preliminary customer
+   orders should be included in available balance.
+     * None: 0
+     * All: 1
+     * CustomerOrderPreliminary: 2
+     * CustomerOrderRowMissingDeliveryDate: 4
+     * DeliveringStockOrderPreliminary: 8
+     * QuotePreliminary: 16
+     * QuoteMissingDeliveryDate: 32
+
+     * None by default
+
+   Introduced in version 2.54
+   ForecastsTransactionType Int32? Specifies which forecast orders should
+   be included in available balance.
+     * None: 0
+     * All: 1
+     * CustomerOrderForecast: 2
+     * SalesForecast: 4
+     * Quote: 8
+
+     * None by default
+
+   Introduced in version 2.54
+   SuggestionsTransactionType Int32? Specifies which suggestion orders
+   should be included in available balance.
+     * None: 0
+     * All: 1
+     * PurchaseOrderSuggestion: 2
+     * MaterialRequirementFromManufactureOrderSuggestion: 4
+     * ManufactureOrderNodeSuggestion: 8
+     * ManufactureOrderNodeFromDeliveryTimeControl: 16
+     * StockOrderArrivalSuggestion: 32
+     * StockOrderDeliverySuggestion: 64
+     * CustomerOrderFromDeliveryTimeControl: 128
+     * MaterialRequirementSuggestionFromDeliveryTimeControl: 256
+
+     * None by default
+
+   Introduced in version 2.54
+
+Example
+
+{
+  "PartId": 0,
+  "WarehouseId": 0,
+  "BalanceDate": null,
+  "ActualOrdersTransactionType": null,
+  "PreliminaryTransactionType": null,
+  "ForecastsTransactionType": null,
+  "SuggestionsTransactionType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

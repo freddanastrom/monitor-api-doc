@@ -1,0 +1,335 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.29
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/SetProperties
+
+   Updates a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated part. References Parts
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to update.
+   References Parts
+     * Mandatory
+
+   PartNumber StringInput The human readable identifier of the part.
+     * Not nullable
+     * Max length is 20
+     * Unique
+
+   Description StringInput The translated description of the part.
+   ExtraDescription StringInput The translated extra description of the
+   part.
+   Length DecimalInput The physical length of the part in metres.
+   Width DecimalInput The physical width of the part in metres.
+   Height DecimalInput The physical height of the part in metres.
+   PackagingType IntegerInput The packaging type that the part specifies.
+     * Unspecified: 0
+     * OuterPackaging: 1
+     * EurPallets: 2
+     * InnerPackaging: 3
+     * CoverPackaging: 4
+
+   PackageVolumeConsistsOf IntegerInput Specifies how package volume of
+   the part has been specified.
+     * SurroundingPackagingVolume: 0
+     * PackagingVolumeAndPartVolume: 1
+
+   PackageTypeId LongInput The business key identifier of the package type
+   specified by the part.
+   References PackageTypes
+   UseRandomLocationStorage BooleanInput Specifies if the part employs
+   random location storage.
+   ShowFictiousStructureOnOrderRegistration BooleanInput Specifies if the
+   part should show its fictitious structure when registering
+   orders.
+   ManageStockBalance BooleanInput Specifies if stock balance management
+   is enabled for the part.
+   StandardPrice DecimalInput The standard price of the part.
+   StandardPriceCurrencyId LongInput The business key identifier of the
+   currency that the standard price
+   is specified in. Only the current company currency is allowed.
+     * References Currencies
+
+   FutureStandardPrice DecimalInput The future standard price of the part.
+   FutureStandardPriceCurrencyId LongInput The business key identifier of
+   the currency that the future standard price
+   is specified in. Only the current company currency is allowed.
+     * References Currencies
+
+   PartType IntegerInput The part type.
+     * Purchased: 0
+     * Manufactured: 1
+     * Fictitious: 2
+     * Service: 5
+     * Subcontract: 6
+
+   ProductGroupId LongInput The business key identifier of the product
+   group that the part belongs to.
+   WeightPerUnit DecimalInput The weight of the part per unit in
+   kilograms.
+   StatisticalGoodsCodeId LongInput The business key identifier of the
+   statistical goods code that the part is
+   organized under.
+   References a StatisticalGoodsCodes
+   StatisticalGoodsValue DecimalInput The statistical goods value of the
+   part.
+   CountryOfOriginId LongInput The business key identifier of the part's
+   country of origin.
+   References Countries
+   PartCodeId LongInput The business key identifier of the part's part
+   code.
+   References PartCodes
+   CategoryString StringInput The category of the part.
+   StorageOverheadMarkupId NotNullLongInput The business key identifier of
+   the storage overhead markup of the part.
+   References StorageOverheadMarkups
+   SalesOverheadMarkupId NotNullLongInput The business key identifier of
+   the sales overhead markup of the part.
+   References SalesOverheadMarkups
+   ProfitMarkupId NotNullLongInput The business key identifier of the
+   part's profit markup.
+   References ProfitMarkups
+   VolumePerUnit DecimalInput The volume per unit of the part in cubic
+   metres.
+   PurchaseLabelType IntegerInput The type of transport label that is used
+   for the part when purchasing.
+     * None: 0
+     * Transport: 1
+     * Label: 2
+     * SmallLabel: 3
+     * MultiLabel: 4
+     * SelectAtPrintout: 5
+
+   CurrentAlloyId LongInput The business key identifier of the current
+   part alloy.
+   References Alloys
+   PurchaseQuantityPerPackage DecimalInput The quantity per package of the
+   part when purchasing.
+   IsPackaging BooleanInput Specifies if the part is used for packaging.
+   PurchaseAndManufactureOnProject BooleanInput Specifies if the part is
+   purchased and manufactured on a project.
+   ServiceType IntegerInput The service type of the part.
+     * Unspecified: 0
+     * Freight: 1
+     * AlloyCost: 2
+
+   QuantityPerPackage DecimalInput The quantity per package of the part.
+   PackagingWeightPerPackage DecimalInput The packaging weight per
+   package.
+   PackagingPartId LongInput The business key identifier of the packaging
+   part used for this part.
+   References Parts
+   LoadingMetersPerUnit DecimalInput The loading metres per unit.
+   PackingReference StringInput The packing reference of the part.
+   Gs1Code StringInput The GS1 code of the part.
+   VatRateId LongInput The business key identifier of the part's VAT rate.
+   References VatRates
+   TransportCost DecimalInput The transport cost of the part.
+   SerialNumberGeneration IntegerInput The serial number generation method
+   of the part.
+     * Never: 0
+     * CustomerOrderRegistration: 1
+     * ManufacturingOrderRegistration: 2
+     * DeliveryReporting: 3
+
+   SerialNumberGenerationSource IntegerInput The serial number generation
+   source of the part.
+     * NumberSeries: 0
+     * Manual: 1
+
+   GoodsType StringInput The goods type of the part.
+   LeadTimeToCustomer IntegerInput The lead time to the customer for the
+   part.
+   QuantityForLeadtimeToCustomer DecimalInput The quantity for the lead
+   time to the customer for the part.
+   SalesLabelType IntegerInput The type of transport label to use for the
+   part when selling.
+     * None: 0
+     * Transport: 1
+     * Label: 2
+     * SmallLabel: 3
+     * MultiLabel: 4
+     * SelectAtPrintout: 5
+
+   DefaultCustomerOrderWarehouseId LongInput The business key identifier
+   of the default customer order warehouse to use
+   for the part.
+   References Warehouses
+   ManufacturingLabelType IntegerInput The type of transport label to use
+   for the part when manufacturing.
+     * None: 0
+     * Transport: 1
+     * Label: 2
+     * SmallLabel: 3
+     * MultiLabel: 4
+     * SelectAtPrintout: 5
+
+   PreparerId LongInput The business key identifier of the person that
+   prepares the part.
+   References Persons
+   GoodsTypeId LongInput The business key identifier of the goods type of
+   the part.
+   References GoodsTypes
+   CalculatedQuantity DecimalInput The calculated quantity of the part.
+   ReceivingInspectionType IntegerInput Specifies when reception
+   inspection of the type occurs.
+     * None: 0
+     * Always: 1
+     * VariableInspection: 2
+
+   ActiveRevisionId LongInput The business key identifier of the part's
+   active revision.
+   References Revisions
+   Status IntegerInput The status of the part.
+     * Quote: 1
+     * Prototype: 2
+     * New: 3
+     * Normal: 4
+     * NewRevision: 5
+     * PhasingOut: 6
+     * Expired: 9
+     * Inactive: 99
+
+   Introduced in version 2.35
+   TraceabilityMode NotNullIntegerInput The traceability mode to set for
+   the part.
+     * None: 0
+     * Batch: 1
+     * Individual: 2
+     * IndividualOnlyWithdrawal: 4
+
+   Introduced in version 2.40
+   UseBestBeforeDate NotNullBooleanInput Sets whether or not best before
+   date applies to the part.
+   Introduced in version 2.40
+   DaysToAddToBestBeforeDate IntegerInput Days to use when best before
+   date is active.
+   Introduced in version 2.40
+   SuggestBestBeforeDate NotNullIntegerInput Sets whether or not a best
+   before date should be suggested for the part.
+     * No: 0
+     * AddDays: 1
+     * ShortestFromReportedMaterial: 2
+
+   Introduced in version 2.40
+   ConfigurationTemplateId LongInput The business key identifier of the
+   part configuration template that the
+   part uses for part configuration.
+   References PartConfigurationTemplate
+   Introduced in version 22.3
+   ProjectId LongInput The business key identifier of the project that the
+   part belongs to.
+   Introduced in version 22.7
+   IsFixedWeight BooleanInput Information whether the part has a fixed
+   weight.
+   Introduced in version 23.2
+   PartialQuantities
+   <xref:Monitor.API.Common.Commands.Shared.PartialQuantityValue>[] The
+   partial quantities for the part.
+   Introduced in version 23.4
+   MaterialValidationSetting NotNullIntegerInput Sets the settings for
+   serial number linked to which operation.
+   Introduced in version 24.5
+   EmissionFactorId LongInput The business key identifier of the material
+   type of the part.
+   Introduced in version 24.7
+   EmissionFactor DecimalInput The emission factor for the material type
+   of the part.
+   Introduced in version 24.7
+
+Example
+
+{
+  "PartId": 0,
+  "PartNumber": null,
+  "Description": null,
+  "ExtraDescription": null,
+  "Length": null,
+  "Width": null,
+  "Height": null,
+  "PackagingType": null,
+  "PackageVolumeConsistsOf": null,
+  "PackageTypeId": null,
+  "UseRandomLocationStorage": null,
+  "ShowFictiousStructureOnOrderRegistration": null,
+  "ManageStockBalance": null,
+  "StandardPrice": null,
+  "StandardPriceCurrencyId": null,
+  "FutureStandardPrice": null,
+  "FutureStandardPriceCurrencyId": null,
+  "PartType": null,
+  "ProductGroupId": null,
+  "WeightPerUnit": null,
+  "StatisticalGoodsCodeId": null,
+  "StatisticalGoodsValue": null,
+  "CountryOfOriginId": null,
+  "PartCodeId": null,
+  "CategoryString": null,
+  "StorageOverheadMarkupId": null,
+  "SalesOverheadMarkupId": null,
+  "ProfitMarkupId": null,
+  "VolumePerUnit": null,
+  "PurchaseLabelType": null,
+  "CurrentAlloyId": null,
+  "PurchaseQuantityPerPackage": null,
+  "IsPackaging": null,
+  "PurchaseAndManufactureOnProject": null,
+  "ServiceType": null,
+  "QuantityPerPackage": null,
+  "PackagingWeightPerPackage": null,
+  "PackagingPartId": null,
+  "LoadingMetersPerUnit": null,
+  "PackingReference": null,
+  "Gs1Code": null,
+  "VatRateId": null,
+  "TransportCost": null,
+  "SerialNumberGeneration": null,
+  "SerialNumberGenerationSource": null,
+  "GoodsType": null,
+  "LeadTimeToCustomer": null,
+  "QuantityForLeadtimeToCustomer": null,
+  "SalesLabelType": null,
+  "DefaultCustomerOrderWarehouseId": null,
+  "ManufacturingLabelType": null,
+  "PreparerId": null,
+  "GoodsTypeId": null,
+  "CalculatedQuantity": null,
+  "ReceivingInspectionType": null,
+  "ActiveRevisionId": null,
+  "Status": null,
+  "TraceabilityMode": null,
+  "UseBestBeforeDate": null,
+  "DaysToAddToBestBeforeDate": null,
+  "SuggestBestBeforeDate": null,
+  "ConfigurationTemplateId": null,
+  "ProjectId": null,
+  "IsFixedWeight": null,
+  "PartialQuantities": null,
+  "MaterialValidationSetting": null,
+  "EmissionFactorId": null,
+  "EmissionFactor": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

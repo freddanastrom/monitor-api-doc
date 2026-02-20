@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ProductRecordStructure
+
+   Type, Introduced in version 2.39.5
+
+   Represents a tree of product records, a structure, used by the
+   GetStructure command.
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product
+   record.
+   ProductRecordType Int32 The type of the product record.
+     * ProductRecord: 0
+     * Batch: 1
+
+   SerialNumber String The batch or serial number of the product record.
+   PartId Int64 The business key identifier of the part that the product
+   record belongs to.
+   References Parts
+   OrderType Int32 Type of order.
+     * CustomerOrder: 0
+     * ManufacturingOrder: 1
+     * PurchaseOrder: 2
+     * UnplannedInventoryMovement: 3
+     * Replacement: 4
+     * Add: 5
+     * PhysicalInventory: 6
+     * DirectArrival: 7
+     * StockImport: 8
+
+   ManufacturingOrderId Int64? The business key identifier of the
+   manufacturing order that the product record is linked to.
+   References ManufacturingOrders
+   ConsistOf ProductRecordStructure[] The product records making up this
+   one.
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "ProductRecordType": 0,
+  "SerialNumber": null,
+  "PartId": 0,
+  "OrderType": 0,
+  "ManufacturingOrderId": null,
+  "ConsistOf": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

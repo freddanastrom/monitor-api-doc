@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddSalesAgreementActivityRow
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/MonitoringTasks/AddSalesAgree
+mentActivityRow
+
+   Adds a monitoring task row with monitoring type of
+   SalesAgreementActivity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the monitoring task that the row created.
+
+   The entity id of the response is the business key identifier of the
+   created row. References MonitoringTaskRows
+
+Required permission
+
+Create and handle all monitoring tasks
+
+Properties
+
+   Name Type Summary Introduced in
+   TaskId Int64 The business key identifier of the monitoring task that
+   the row belongs to.
+     * Mandatory
+     * References MonitoringTasks
+
+   SalesAgreementActivityId Int64 The business key identifier of the sales
+   agreement activity that the row belongs to.
+   References SalesAgreementActivity
+     * Mandatory
+
+   ConditionType Int32 The condition type for monitoring task type of
+   SalesAgreementActivity.
+     * Started: 0
+     * Ended: 1
+
+   Message String The message of row to be sent to recipient.
+
+Example
+
+{
+  "TaskId": 0,
+  "SalesAgreementActivityId": 0,
+  "ConditionType": 0,
+  "Message": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

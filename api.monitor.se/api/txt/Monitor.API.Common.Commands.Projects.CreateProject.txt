@@ -1,0 +1,66 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/Create
+
+   Creates a new project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created project. References Projects
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new project
+
+Properties
+
+   Name Type Summary Introduced in
+   Code String The human readable identifier of the project.
+     * Not nullable
+     * Max length is 15
+     * Unique
+     * Mandatory
+
+   Name String The translated name of the project.
+     * Not nullable
+     * Max length is 400
+     * Mandatory
+
+   ProjectTypeId Int64 The business key identifier of the project type.
+   References ProjectTypes
+     * Mandatory
+
+   ProjectGroupId Int64? The business key identifier of the project group
+   to set for the project.
+   If not overriden the project group is set to default for given project
+   type.
+   ActivityTemplateId Int64? The business key identifier of the activity
+   template to use for the project.
+   If not overriden the activity template is set to default for given
+   project type.
+
+Example
+
+{
+  "Code": null,
+  "Name": null,
+  "ProjectTypeId": 0,
+  "ProjectGroupId": null,
+  "ActivityTemplateId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

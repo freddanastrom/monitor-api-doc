@@ -1,0 +1,77 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddActivity
+
+   Command, Introduced in version 24.3
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/AddActivity
+
+   Add an activity to a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier. References Suppliers The entity id of the response is the
+   business key identifier of the Supplier activity. References
+   SupplierRelationshipManagementActivity
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to add the
+   activity to.
+     * Mandatory
+     * References Suppliers
+
+   ActivityTypeId Int64 The business key identifier of the supplier
+   activity type that the activity is based on.
+     * Mandatory
+     * References SupplierActivityType
+
+   Description String The description of the activity.
+     * From the activity type by default
+
+   PurchaseOrderId Int64? The business key identifier of the purchase
+   order assign to the activity.
+     * References PurchaseOrders
+
+   ResponsibleUserId Int64 The business key identifier of the application
+   user that is linked to the activity.
+     * Mandatory
+     * References ApplicationUsers
+
+   PlannedCompletionDate DateTimeOffset? The planned completion date of
+   the activity.
+     * Mandatory
+
+   Reminder Boolean Sets whether or not a reminder should be created for
+   the activity.
+   SupplierReferenceId Int64? The business key identifier of the supplier
+   reference that assign for the activity.
+     * References BusinessContactReferences
+
+Example
+
+{
+  "SupplierId": 0,
+  "ActivityTypeId": 0,
+  "Description": null,
+  "PurchaseOrderId": null,
+  "ResponsibleUserId": 0,
+  "PlannedCompletionDate": null,
+  "Reminder": false,
+  "SupplierReferenceId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

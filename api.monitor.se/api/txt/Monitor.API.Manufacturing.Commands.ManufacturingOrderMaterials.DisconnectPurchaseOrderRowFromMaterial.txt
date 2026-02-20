@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DisconnectPurchaseOrderRow
+
+   Command, Introduced in version 24.8
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderMate
+rials/DisconnectPurchaseOrderRow
+
+   Disconnects a purchase order row from a manufacturing order material.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing order that the manufacturing order material
+   disconnected from purchase order row. References ManufacturingOrders
+
+   The entity id of the response is the business key identifier of the
+   manufacturing order material that disconnected from purchase order row.
+   References ManufacturingOrderMaterials
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   MaterialId Int64 The business key identifier of the manufacturing order
+   material to disconnect it from purchase order row.
+     * Mandatory
+     * References ManufacturingOrderMaterials
+
+Example
+
+{
+  "MaterialId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.53
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/Create
+
+   Creates picking lists.
+
+   Returns Int64[] (the collection of picking list ids created).
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   DeliveryRows DeliveryRow[] Collection of the customer order rows that
+   should be added to the picking list.
+   CreatedByPersonId Int64? The business key identifier of the person that
+   created the picking list.
+     * References Persons
+
+   OutgoingDeliveryLocationName String The name of the outgoing delivery
+   location for the picking list.
+     * Max length is 35
+
+Example
+
+{
+  "DeliveryRows": null,
+  "CreatedByPersonId": null,
+  "OutgoingDeliveryLocationName": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

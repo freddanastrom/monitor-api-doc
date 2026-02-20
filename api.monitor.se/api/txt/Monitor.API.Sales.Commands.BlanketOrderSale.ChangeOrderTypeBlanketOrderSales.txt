@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeOrderType
+
+   Command, Introduced in version 24.1
+POST https://localhost:8001/sv/001.1/api/v1/Sales/BlanketOrderSales/ChangeOrderT
+ype
+
+   Changes the order type on blanket order sales.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the blanket order sales. References BlanketOrderSales
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderSalesId Int64 The business key identifier of the blanket
+   order sales to update.
+     * Mandatory
+     * References BlanketOrderSales
+
+   BlanketOrderSalesTypeId Int64 The business key identifier of the
+   blanket order sales type to set.
+     * Mandatory
+     * References BlanketOrderSalesTypes
+
+   UpdatePriority Boolean Updates the priority on the blanket order from
+   the order type / customer.
+     * Mandatory
+
+   UpdateValidThrough Boolean Updates the valid through date on the
+   blanket order.
+     * Mandatory
+
+   UpdatePrices Boolean Updates price on the blanket order rows.
+     * Mandatory
+
+   CloneDocumentComponents Boolean Clones document components from the
+   blanket order type to the blanket order.
+     * Mandatory
+
+Example
+
+{
+  "BlanketOrderSalesId": 0,
+  "BlanketOrderSalesTypeId": 0,
+  "UpdatePriority": false,
+  "UpdateValidThrough": false,
+  "UpdatePrices": false,
+  "CloneDocumentComponents": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

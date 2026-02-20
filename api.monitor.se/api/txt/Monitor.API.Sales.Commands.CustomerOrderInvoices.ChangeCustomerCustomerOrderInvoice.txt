@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeCustomer
+
+   Command, Introduced in version 25.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/ChangeCu
+stomer
+
+   Changes the customer for a customer order invoice, then sets addresses
+   from the new customer on the customer order invoice.
+
+   This command cannot be used for customer orders that have already been
+   invoiced.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated customer order invoice. References CustomerOrderInvoices
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderInvoiceId Int64 The business key identifier of the
+   customer order invoice to change customer for.
+     * Mandatory
+     * References CustomerOrderInvoices
+
+   CustomerId Int64 The business key identifier of the customer to change
+   to.
+     * Mandatory
+     * References Customers
+
+   UpdatePrices Boolean Specifies if prices should be updated according to
+   the new customer.
+     * Mandatory
+
+   UpdateDeliveryDates Boolean Specifies if delivery dates should be
+   updated according to the new customer.
+     * Mandatory
+
+   ChangeCustomerOnOrder Boolean Specifies if the customer also should be
+   changed on the customer order.
+     * Mandatory
+
+Example
+
+{
+  "CustomerOrderInvoiceId": 0,
+  "CustomerId": 0,
+  "UpdatePrices": false,
+  "UpdateDeliveryDates": false,
+  "ChangeCustomerOnOrder": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

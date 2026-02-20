@@ -1,0 +1,106 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetContactInformationProperties
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/Persons/SetContactInformation
+Properties
+
+   Updates the contact information of a personnel record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated personnel record.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The business key identifier of the personnel record to
+   update.
+     * Mandatory
+     * References Persons
+
+   EmailAddress StringInput The email address to set for the personnel
+   record.
+     * Max length is 80
+
+   PrivateEmailAddress StringInput The private email address to set for
+   the personnel record.
+     * Max length is 80
+
+   Introduced in version 23.7
+   PhoneNumber StringInput The phone number to set for the personnel
+   record.
+     * Max length is 80
+
+   CellPhoneNumber StringInput The cell phone number to set for the
+   personnel record.
+     * Max length is 80
+
+   InternalPhoneNumber StringInput The internal phone number to set for
+   the personnel record.
+     * Max length is 80
+
+   FaxNumber StringInput The fax number to set for the personnel record.
+     * Max length is 80
+
+   PrivatePhoneNumber StringInput The private phone number to set for the
+   personnel record.
+     * Max length is 80
+
+   Introduced in version 23.7
+   PrivateCellPhoneNumber StringInput The private cell phone number to set
+   for the personnel record.
+     * Max length is 80
+
+   Introduced in version 23.7
+   Contact StringInput The next of kin contact name to set for the
+   personnel record.
+     * Max length is 80
+
+   ContactPhoneNumber StringInput The next of kin contact phone number to
+   set for the personnel record.
+     * Max length is 80
+
+   ContactCellPhoneNumber StringInput The next of kin contact cell phone
+   number to set for the personnel record.
+     * Max length is 80
+
+   ContactEmailAddress StringInput The next of kin contact email address
+   to set for the personnel record.
+     * Max length is 80
+
+Example
+
+{
+  "PersonId": 0,
+  "EmailAddress": null,
+  "PrivateEmailAddress": null,
+  "PhoneNumber": null,
+  "CellPhoneNumber": null,
+  "InternalPhoneNumber": null,
+  "FaxNumber": null,
+  "PrivatePhoneNumber": null,
+  "PrivateCellPhoneNumber": null,
+  "Contact": null,
+  "ContactPhoneNumber": null,
+  "ContactCellPhoneNumber": null,
+  "ContactEmailAddress": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

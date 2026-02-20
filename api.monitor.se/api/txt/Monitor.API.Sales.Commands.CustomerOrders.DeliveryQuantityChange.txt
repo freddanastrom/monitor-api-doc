@@ -1,0 +1,101 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DeliveryQuantityChange
+
+   Type, Introduced in version 2.31
+
+   Represents a delivery quantity change.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderDeliveryRowId Int64 The business key identifier of the
+   delivery row that the quantity change belongs to.
+   Id Int64 The business key identifier of the quantity change.
+   ActualDeliveryDate DateTimeOffset The date that the delivery was
+   performed.
+   DeliveryLoggingTimeStamp DateTimeOffset The date when the delivery was
+   logged.
+   PartId Int64? The part that the quantity change was made for.
+   References Parts
+   BalanceChange Decimal The total balance change.
+   AvailableBalance Decimal The total available balance when the quantity
+   change was performed.
+   PickingByUserId Int64? The user that performed the picking.
+   References ApplicationUsers
+   PickingByPersonId Int64? The person that performed the picking.
+   References Persons
+   DeliveredByUserId Int64? The user that performed the delivery.
+   References ApplicationUsers
+   DeliveredByPersonId Int64? The person that performed the delivery.
+   References Persons
+   WarehouseId Int64 The warehouse where the quantity change was
+   performed.
+   References Warehouses
+   StockBalanceChanges StockBalanceChanges[] The stock balance changes
+   that belong to the quantity change.
+   Status Int32 This determines which way the quantity change is going.
+     * Cleared: 1
+     * Picking: 2
+     * OutgoingDelivery: 3
+     * Adviced: 4
+     * ReceivingInspection: 5
+     * IncomingDelivery: 6
+     * CanceledOutgoingDelivery: 7
+     * CanceledIncomingDelivery: 8
+     * WithdrawInspection: 9
+     * InspectionCompleted: 10
+     * InspectionRejection: 11
+
+   ClearingTimeStamp DateTimeOffset? The date when clearing was performed.
+   PickingTimeStamp DateTimeOffset? The date when picking was performed.
+   CancelRest Boolean If the rest of the order row cancelled.
+   IsOriginalReceivingInspectionQuantity Boolean Tells if quantity change
+   is original receiving inspection quantity.
+   Price Decimal? Price of the row when the transaction was made.
+   CanceledQuantity Decimal The quantity that was cancelled.
+   IsExportedToManagementAccounting Boolean Is exported to management
+   accounting
+   CanceledTimestamp DateTimeOffset? The date when cancel was performed.
+   UndoneTimestamp DateTimeOffset? The date when undo was performed.
+   ReservationId Int64? The reservation that is linked to the quantity
+   change.
+
+Example
+
+{
+  "CustomerOrderDeliveryRowId": 0,
+  "Id": 0,
+  "ActualDeliveryDate": "0001-01-01T00:00:00+00:00",
+  "DeliveryLoggingTimeStamp": "0001-01-01T00:00:00+00:00",
+  "PartId": null,
+  "BalanceChange": 0.0,
+  "AvailableBalance": 0.0,
+  "PickingByUserId": null,
+  "PickingByPersonId": null,
+  "DeliveredByUserId": null,
+  "DeliveredByPersonId": null,
+  "WarehouseId": 0,
+  "StockBalanceChanges": null,
+  "Status": 0,
+  "ClearingTimeStamp": null,
+  "PickingTimeStamp": null,
+  "CancelRest": false,
+  "IsOriginalReceivingInspectionQuantity": false,
+  "Price": null,
+  "CanceledQuantity": 0.0,
+  "IsExportedToManagementAccounting": false,
+  "CanceledTimestamp": null,
+  "UndoneTimestamp": null,
+  "ReservationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

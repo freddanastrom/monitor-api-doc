@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ConfigurationCommentUpdate
+
+   Type, Introduced in version 23.8
+
+   Represents a selection comment for a group row and variable update.
+
+   Used by SelectionGroupRowUpdate and VariableUpdate.
+
+Properties
+
+   Name Type Summary Introduced in
+   SelectionCommentDocumentOverrides Int32? The document type overrides to
+   set on the selection.
+     * CustomerOrder: 1
+     * ManufacturingOrder: 2
+     * PurchaseOrder: 4
+
+   Introduced in version 23.8
+   SelectionCommentText String The text to set on the comment.
+   Introduced in version 23.8
+   SelectionCommentRawText String The raw text to set on the comment. In
+   MONITOR this is exclusively used for
+   indexing purposes and is not shown anywhere in the system.
+   Introduced in version 23.8
+
+Example
+
+{
+  "SelectionCommentDocumentOverrides": null,
+  "SelectionCommentText": null,
+  "SelectionCommentRawText": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

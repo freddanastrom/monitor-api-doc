@@ -1,0 +1,49 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AccountsPayableCashDiscountLevels
+
+   Queryable, Introduced in version 22.5
+GET https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayableCashDiscoun
+tLevels
+
+   Represents a cash discount level for an accounts payable.
+
+GUID
+
+402ef94a-1bfb-416e-89e5-8e5613c5ec02
+
+Required permission
+
+Show accounts payable
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the cash discount level.
+   ParentId Int64 The business key identifier of the accounts payable the
+   cash discount level belongs to.
+     * References AccountsPayables
+
+   Discount Decimal? The discount in percent for the cash discount level.
+   DiscountDate DateTimeOffset? The date to which the discount applies.
+   RowIndex Int32? The row index of the cash discount level.
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": 0,
+  "Discount": null,
+  "DiscountDate": null,
+  "RowIndex": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

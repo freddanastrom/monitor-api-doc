@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePartUnitUsage
+
+   Command, Introduced in version 2.32
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdatePartUnitUsage
+
+   Updates a part unit usage.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the part unit usage was added to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   updated part unit usage. References PartUnitUsages
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartUnitUsageId Int64 The business key identifier of the part unit
+   usage to update.
+     * Mandatory
+
+   ConversionFactor NotNullDecimalInput The conversion factor between the
+   default part unit usage and this part unit usage.
+   UsageType NotNullIntegerInput The usage type to set for the part unit
+   usage. If None, the previous usage type is assigned to the part unit
+   usage of the part's default unit, otherwise the usage type is removed
+   from its previous part unit usage and moved to the specified part unit
+   usage.
+     * None: 0
+     * ManufacturingMaterialWithdrawal: 1
+     * PurchaseOrder: 2
+     * ArrivalReporting: 4
+     * CustomerOrder: 8
+     * DeliveryReporting: 16
+     * PhysicalInventoryAndStockReporting: 32
+     * StatisticalUnit: 64
+     * PackForDelivery: 128
+
+Example
+
+{
+  "PartUnitUsageId": 0,
+  "ConversionFactor": null,
+  "UsageType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

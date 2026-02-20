@@ -1,0 +1,100 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddRow
+
+   Command, Introduced in version 23.8
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/BlanketOrderPurchases/AddRo
+w
+
+   Creates a new blanket order row for purchase.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the blanket order which the blanket order row was added to. References
+   BlanketOrderPurchases
+
+   The entity id of the response is the business key identifier of the new
+   blanket order row.
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderId Int64 The business key identifier of the blanket order
+   to add a row to.
+     * Mandatory
+     * References BlanketOrderPurchases
+
+   InsertRowAfterId Int64? The Id of the order row you want to insert
+   after. If null the row will be added last.
+     * References BlanketOrderPurchaseRows
+
+   PartId Int64? The business key identifier of the part to set for the
+   row.
+     * References Parts
+
+   PartDescription String The part description to set for the row.
+     * Max length is 80
+     * The part description by default
+
+   TextRowData String The text row data to set for the row.
+     * Max length is 0
+
+   OrderedQuantity Decimal The quantity to set for the row in the part's
+   purchase order unit.
+     * Mandatory
+
+   Price Decimal? The unit price to set for the row.
+     * Calculated by MONITOR by default
+
+   SetupPrice Decimal? The setup price to set for the row.
+     * Calculated by MONITOR by default
+
+   OrderRowType Int32 The order row type to set for the row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+     * Mandatory
+
+   Discount Decimal? The discount to set for the row.
+     * Calculated by MONITOR by default
+
+   SubRowContent String Creates a free text row as a child of this row
+   with the specified content if set.
+     * Max length is 0
+
+   ValidThrough DateTimeOffset? The valid through date for the row.
+     * ValidThrough from the blanket order by default
+
+Example
+
+{
+  "BlanketOrderId": 0,
+  "InsertRowAfterId": null,
+  "PartId": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": 0.0,
+  "Price": null,
+  "SetupPrice": null,
+  "OrderRowType": 0,
+  "Discount": null,
+  "SubRowContent": null,
+  "ValidThrough": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Copy
+
+   Command, Introduced in version 25.9
+POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/Copy
+
+   Copy a file or folder from one directory to another within the same
+   Path Id.
+
+   Returns true if successful, otherwise exception message will be thrown.
+
+Required permission
+
+Copy
+
+Properties
+
+   Name Type Summary Introduced in
+   FilePathId Int64 The business key identifier of the file path where the
+   file or folder will be copied.
+     * Mandatory
+     * References FilePaths
+
+   ItemPath String The relative path of the file or folder to be copied,
+   relative to the file path root.
+   E.g. "file.txt" or "subfolder/file.txt" or "folder" or
+   "subfolder/folder".
+   Avoid using absolute paths.
+     * Mandatory
+
+   TargetPath String The relative target path where the file or folder
+   will be copied, relative to the file path root.
+   If this target path includes a different item name, the file or folder
+   will be renamed during the copy operation.
+   Avoid using absolute paths.
+     * Mandatory
+
+   ConflictResolution Int32 The option to resolve conflicts if the file or
+   folder already exists.
+   This determines how the system should handle an existing file or
+   folder:
+   Overwrite – Replace the existing item with the new one.
+   Skip – Do not save the new item and keep the existing item unchanged.
+   Rename – Save the new item with a different name to avoid conflict.
+     * Overwrite: 0
+     * Skip: 1
+     * Rename: 2
+
+     * Mandatory
+
+Example
+
+{
+  "FilePathId": 0,
+  "ItemPath": null,
+  "TargetPath": null,
+  "ConflictResolution": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

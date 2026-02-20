@@ -1,0 +1,90 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateMultipleIncomingPaymentsResponse
+
+   Type, Introduced in version 25.7
+
+   The response object for a processed incoming payments against an
+   accounts receivable.
+
+   Used by the following types:
+     * CreateMultiplePayments
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountReceivableId Int64 The business key identifier of the invoice of
+   the created payment.
+     * References AccountsReceivables
+
+   IncomingPaymentId Int64? The business key identifier of the incoming
+   payment of the created payment.
+     * References IncomingPayments
+
+   InvoiceType Int32 The invoice type of the accounts receivable belongs
+   to.
+     * Standard: 1
+     * Internal: 2
+     * CashReceipt: 3
+     * Interest: 4
+     * OnAccount: 5
+     * DebitNote: 6
+     * ServiceTax: 7
+     * CorrectionInvoice: 8
+     * CollectiveCorrectionInvoice: 9
+
+   InvoiceAccountsReceivableStatus Int32 The invoice accounts receivable
+   status of the incoming payment against the invoice.
+     * None: 0
+     * FullyPaid: 1
+     * PartiallyPaid: 2
+
+     * Bitmask
+
+   IsWriteOff Boolean The boolean field for the write-off code of the
+   incoming payment if the paid amount deviates from the invoice.
+   OnAccountId Int64? The business key identifier of the invoice of the
+   created payment for OnAccount invoice type.
+     * References AccountsReceivables
+
+Example
+
+   Special behaviour: An overpayment on an invoice produces the following
+   response:
+{
+  "$id": "1",
+  "AccountReceivableId": "123",
+  "IncomingPaymentId": "456",
+  "InvoiceType": 5,
+  "InvoiceAccountsReceivableStatus": 1,
+  "IsWriteOff": false,
+  "OnAccountId": "789"
+}
+
+   In this case, the overpaid amount creates a new AccountsReceivables
+   record, which is reflected in the OnAccountId property. The OnAccountId
+   property is only populated in overpayment scenario.
+
+   For other cases, the response follows the standard property
+   descriptions.
+
+JSON
+
+{
+  "AccountReceivableId": 0,
+  "IncomingPaymentId": null,
+  "InvoiceType": 0,
+  "InvoiceAccountsReceivableStatus": 0,
+  "IsWriteOff": false,
+  "OnAccountId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

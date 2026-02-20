@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetPaymentTerm
+
+   Command, Introduced in version 2.28
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayables/SetPayme
+ntTerm
+
+   Sets the payment term on a accounts payable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the accounts payable. References AccountsPayables
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Authorize supplier invoice
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountsPayableId Int64 The business key identifier of the accounts
+   payable.
+   References AccountsPayables
+     * Mandatory
+
+   PaymentTermId Int64 The business key identifier of the payment term to
+   set to.
+   References PaymentTerms
+     * Mandatory
+
+   RefreshPaymentTermDays Boolean Specifies if the payment term days
+   should be updated.
+     * Mandatory
+
+Example
+
+{
+  "AccountsPayableId": 0,
+  "PaymentTermId": 0,
+  "RefreshPaymentTermDays": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

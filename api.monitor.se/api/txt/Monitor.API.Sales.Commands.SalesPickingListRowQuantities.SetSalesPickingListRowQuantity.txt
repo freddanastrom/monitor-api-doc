@@ -1,0 +1,70 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Set
+
+   Command, Introduced in version 22.1.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingListRowQuantities/
+Set
+
+   Sets the sales picking list row quantity for a customer order delivery
+   row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order invoice that the delivery row belongs to.
+
+   The entity id of the response is the business key identifier of the
+   customer order delivery row.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderDeliveryRowId Int64 The business key identifier of the
+   customer order delivery row to set sales picking list quantity
+   for.
+     * Mandatory
+     * References CustomerOrderDeliveryRows
+
+   PartLocationId Int64? The business key identifier of the part location
+   to set sales picking list quantity for.
+     * References PartLocations
+
+   ProductRecordId Int64? The business key identifier of the product
+   record to set sales picking list quantity for.
+     * References ProductRecords
+
+   PartId Int64? The business key identifier of the part to set sales
+   picking list quantity for.
+     * References Parts
+
+   Quantity Decimal The quantity to set for the row.
+     * Mandatory
+
+   Included Boolean? The included state to set for the row. NULL if
+   MONITOR should calculated it, otherwise true or false.
+
+Example
+
+{
+  "CustomerOrderDeliveryRowId": 0,
+  "PartLocationId": null,
+  "ProductRecordId": null,
+  "PartId": null,
+  "Quantity": 0.0,
+  "Included": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

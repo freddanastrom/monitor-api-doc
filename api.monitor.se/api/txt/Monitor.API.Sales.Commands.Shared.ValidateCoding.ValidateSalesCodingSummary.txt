@@ -1,0 +1,32 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ValidateSalesCodingSummary
+
+   Type, Introduced in version 24.6
+
+   The summary of a sales coding validation.
+
+Properties
+
+   Name Type Summary Introduced in
+   TotalRows Int32 The number of rows validated.
+   Valid Int32 The number of rows that passed the validation.
+   Invalid Int32 The number of rows that did not pass the validation.
+
+Example
+
+{
+  "TotalRows": 0,
+  "Valid": 0,
+  "Invalid": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

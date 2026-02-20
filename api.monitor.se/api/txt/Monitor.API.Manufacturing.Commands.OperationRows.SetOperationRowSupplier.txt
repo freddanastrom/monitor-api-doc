@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetSupplier
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/OperationRows/SetSuppl
+ier
+
+   Sets the supplier for a subcontract operation row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the updated operation row belongs to. References
+   Preparations
+
+   The entity id of the response is the business key identifier of the
+   updated operation row. References OperationRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   OperationRowId Int64 The business key identifier of the operation row
+   to set a supplier for.
+   References OperationRows
+     * Mandatory
+
+   SupplierId Int64 The business key identifier of the supplier to set for
+   the operation row.
+   References Suppliers
+     * Mandatory
+
+Example
+
+{
+  "OperationRowId": 0,
+  "SupplierId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

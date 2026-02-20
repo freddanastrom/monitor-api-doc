@@ -1,0 +1,117 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.35
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrders/Cr
+eate
+
+   Creates a manufacturing order.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created manufacturing order. References ManufacturingOrders
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to manufacture.
+   References Parts
+     * Mandatory
+
+   OrderNumber String The human readable identifier of the manufacturing
+   order.
+     * Max length is 20
+     * Generated from number series and order type by default
+
+   Quantity Decimal The quantity of the part that will be manufactured.
+     * Mandatory
+
+   FinishDate DateTimeOffset? The date when the manufacturing order should
+   be finished.
+     * Calculated by MONITOR by default
+
+   CustomerId Int64? The business key identifier of the customer that the
+   order
+   belongs to.
+   References Customers
+   VariantCode String You can enter a variant code for operations and
+   materials in the BOM and routing.
+   This makes it possible to add and delete operations and materials
+   dependent of the variant code.
+   RevisionId Int64? The business key identifier of the row's revision.
+   References Revisions
+   OrderTypeId Int64? The business key identifier of the manufacturing
+   order type to use.
+   References ManufacturingOrderTypes
+     * Calculated by MONITOR by default
+
+   StartDate DateTimeOffset? The start date determines when the
+   manufacturing of the part on the order will start.
+   The start date field is empty by default for new manufacturing orders.
+   It is calculated when the order is saved by using so-called "back
+   planning" (in normal cases).
+   However, it is possible to enter another start date even if the finish
+   date is pre-filled.
+   The manufacturing order will then be "compressed" or "extended" in
+   time,
+   in relation to the start date that would have been calculated.
+   If you only enter the start date and no finish date,
+   the system will apply so-called "planning ahead" and calculate the
+   finish date instead.
+     * Calculated by MONITOR by default
+
+   Priority Int32? The priority of the manufacturing order.
+   Please note! The lower the value, the higher the priority is.
+     * Calculated by MONITOR from manufacturing order type by default
+
+   WarehouseId Int64? The business key identifier of the warehouse to
+   create the manufacturing order in.
+   References Warehouses
+     * Current warehouse by default
+
+   ProjectId Int64? The business key identifier of the project that
+   belongs to the manufacturing order.
+   References Projects
+   Comment SetComment A comment for the manufacturing order.
+   CategoryString String The category string of the manufacturing order.
+     * Max length is 15
+
+   CreatePurchaseOrder Boolean? Purchase order can be created for material
+   on material on manufacturing order which have fulfilled the following
+   criteria.
+   The part is of the type Purchased.The part's lot sizing rule is
+   Lot-for-lot or Linked requirement.The part has one or several Supplier
+   links. Purchase order becomes created for the default supplier.
+     * Calculated by MONITOR from system settings by default
+
+Example
+
+{
+  "PartId": 0,
+  "OrderNumber": null,
+  "Quantity": 0.0,
+  "FinishDate": null,
+  "CustomerId": null,
+  "VariantCode": null,
+  "RevisionId": null,
+  "OrderTypeId": null,
+  "StartDate": null,
+  "Priority": null,
+  "WarehouseId": null,
+  "ProjectId": null,
+  "Comment": null,
+  "CategoryString": null,
+  "CreatePurchaseOrder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

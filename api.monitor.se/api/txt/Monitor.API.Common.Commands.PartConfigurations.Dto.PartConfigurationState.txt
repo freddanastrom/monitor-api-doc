@@ -1,0 +1,96 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PartConfigurationState
+
+   Type, Introduced in version 2.33
+
+   Represents the state of a part configuration.
+
+   Used by:
+     * Get
+     * Update
+
+Properties
+
+   Name Type Summary Introduced in
+   SessionId Guid The session id of the part configuration.
+   ExpiresAt DateTimeOffset When the session expires on the server.
+   CustomerId Int64 The business key identifier of the customer that the
+   part configuration was
+   calculated for.
+   References Customers
+   Comment Comments The part configuration comment.
+   PartConfigurationTemplateSnapshotId Int64 The business key identifier
+   of the part configuration template snapshot that
+   the part configuration is based on.
+   References PartConfigurationTemplateSnapshot
+   PartConfigurationTemplateId Int64 The business key identifier of the
+   part configuration template that the part
+   configuration is based on.
+   References PartConfigurationTemplate
+   PartConfigurationTemplateVersion Int32 The template version of the part
+   configuration.
+   PartConfigurationId Int64 The business key identifier of the part
+   configuration.
+   References PartConfiguration
+   IsValid Boolean Specifies if the part configuration is valid.
+   AlternativePreparationCode String The resulting alternative preparation
+   code of the part configuration.
+   DiscountPercentage Decimal The calculated discount percentage of the
+   part configuration.
+   LockedDiscount Boolean Specifies if the discount of the part
+   configuration is locked.
+   LockedUnitPrice Boolean Specifies if the unit price of the part
+   configuration is locked.
+   PartId Int64 The business key identifier of the part that the part
+   configuration belongs
+   to.
+   References Parts
+   PriceFormulaFactor Decimal The price formula factor of the part
+   configuration.
+   Quantity Decimal The configured quantity of the part configuration.
+   StandardPrice Money The calculated standard price of the part
+   configuration.
+   UnitPrice Money The calculated unit price of the part configuration.
+   UnitPriceInCompanyCurrency Money The calculated unit price of the part
+   configuration in the company
+   currency.
+   WeightPerUnit Decimal? The calculated weight per unit of the part
+   configuration.
+   Sections SectionState[] The sections of the part configuration.
+
+Example
+
+{
+  "SessionId": "00000000-0000-0000-0000-000000000000",
+  "ExpiresAt": "0001-01-01T00:00:00+00:00",
+  "CustomerId": 0,
+  "Comment": null,
+  "PartConfigurationTemplateSnapshotId": 0,
+  "PartConfigurationTemplateId": 0,
+  "PartConfigurationTemplateVersion": 0,
+  "PartConfigurationId": 0,
+  "IsValid": false,
+  "AlternativePreparationCode": null,
+  "DiscountPercentage": 0.0,
+  "LockedDiscount": false,
+  "LockedUnitPrice": false,
+  "PartId": 0,
+  "PriceFormulaFactor": 0.0,
+  "Quantity": 0.0,
+  "StandardPrice": null,
+  "UnitPrice": null,
+  "UnitPriceInCompanyCurrency": null,
+  "WeightPerUnit": null,
+  "Sections": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

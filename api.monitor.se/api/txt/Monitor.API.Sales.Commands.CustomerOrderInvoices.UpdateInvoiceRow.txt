@@ -1,0 +1,102 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 2.36
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/UpdateRo
+w
+
+   Updates an invoice row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order invoice that the row belongs to. References
+   CustomerOrderInvoices
+
+   The entity id of the response is the business key identifier of the
+   updated delivery row. References CustomerOrderDeliveryRow.
+
+Required permission
+
+Modify customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the customer order invoice
+   row to update.
+   References CustomerOrderInvoiceRow.
+     * Mandatory
+
+   Discount NotNullDecimalInput The discount to set for the row.
+   TextRowData StringInput The text row data to set for the row.
+     * Max length is 0
+
+   OrderedQuantity NotNullDecimalInput The quantity to set for the row.
+   Price DecimalInput The unit price to set for the row.
+   SetupPrice DecimalInput The setup price to set for the row.
+   PartDescription StringInput The part description to set for the row.
+     * Max length is 80
+
+   SubRowContent StringInput Creates a free text row as a child of this
+   row with the specified content if set.
+     * Max length is 0
+
+   ActualDeliveryDate NotNullDateTimeInput The actual delivery date of the
+   row.
+   StandardPrice NotNullDecimalInput The standard price to set for the row
+   in the company's currency.
+   Introduced in version 22.4
+   CustomerOrderNumber StringInput The customer's order number of the
+   order invoice.
+     * Max length is 35
+
+   Introduced in version 23.8
+   PriceLockedFromAutomaticChanges NotNullBooleanInput If the rows price
+   is locked from automatic changes.
+   Introduced in version 24.2
+   RevisionId NotNullLongInput The business key identifier of the revision
+   to set for the row.
+   Introduced in version 24.6
+   ShowFreeTextIn NotNullIntegerInput The text type to set for the row.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+   Introduced in version 24.6
+   StatisticalGoodsCodeId LongInput
+   Introduced in version 25.1
+
+Example
+
+{
+  "RowId": 0,
+  "Discount": null,
+  "TextRowData": null,
+  "OrderedQuantity": null,
+  "Price": null,
+  "SetupPrice": null,
+  "PartDescription": null,
+  "SubRowContent": null,
+  "ActualDeliveryDate": null,
+  "StandardPrice": null,
+  "CustomerOrderNumber": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "RevisionId": null,
+  "ShowFreeTextIn": null,
+  "StatisticalGoodsCodeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

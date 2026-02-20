@@ -1,0 +1,195 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+InvoiceLogs
+
+   Queryable, Introduced in version 2.55
+GET https://localhost:8001/sv/001.1/api/v1/Sales/InvoiceLogs
+
+   Represents an invoice log entry.
+
+GUID
+
+bd995956-dc78-4373-ba58-c79b638861c8
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the invoice log entry.
+   InvoiceId Int64? The business key identifier of accounts receivable of
+   the log entry.
+     * References AccountsReceivables
+
+   LoggingTimestamp DateTimeOffset The date when the log entry was
+   created.
+   InvoiceDate DateTimeOffset The invoice date of the log entry.
+   InvoiceNumber Int64 The invoice number of the log entry.
+   DeliveryRowId Int64? The business key identifier for the customer order
+   delivery row of the log entry.
+     * References CustomerOrderDeliveryRows
+
+   PartId Int64? The business key identifier for the part of the log
+   entry.
+     * References Parts
+
+   PartNumber String The part number of the log entry.
+     * Max length is 20
+
+   PartCategory String The part category of the log entry.
+     * Max length is 20
+
+   PartCode String The part code of the log entry.
+     * Max length is 20
+
+   CustomerId Int64? The business key identifier for the customer of the
+   log entry.
+     * References Customers
+
+   CustomerCode String The customer code of the log entry.
+     * Max length is 10
+
+   CustomerGroup Int64? The customer account group number of the log
+   entry.
+   CustomerOrderId Int64? The business key identifier for the customer
+   order of the log entry.
+     * References CustomerOrders
+
+   CustomerOrderNumber String The customer order number of the log entry.
+     * Max length is 15
+
+   WarehouseId Int64? The business key identifier for the warehouse of the
+   log entry.
+     * References Warehouses
+
+   UserId Int64? The business key identifier for the application user of
+   the log entry.
+     * References ApplicationUsers
+
+   UserName String The user name of the log entry.
+     * Max length is 20
+
+   Seller String The seller of the log entry.
+     * Max length is 35
+
+   OrderedQuantity Decimal The ordered quantity of the log entry.
+   InvoicedQuantity Decimal The invoiced quantity of the log entry.
+   UnitCode String The unit code of the log entry.
+     * Max length is 10
+
+   Discount Decimal The discount of the log entry.
+   Price Decimal? The price of the log entry.
+   SetupPrice Decimal? The setup price of the log entry.
+   PriceInCompanyCurrency Decimal? The price in company currency of the
+   log entry.
+   SetupPriceInCompanyCurrency Decimal? The setup price in company
+   currency of the log entry.
+   StandardPrice Decimal? The standard price of the log entry.
+   WeightPerUnit Decimal? The weight per unit of the log entry.
+   ProductGroupNumber String The product group number of the log entry.
+     * Max length is 10
+
+   StatisticalGoodsCode String The statistical goods code of the log
+   entry.
+     * Max length is 14
+
+   IntrastatTransactionType Int64? The intrastat transaction type number
+   of the log entry.
+   TariffAndServiceCode String The tariff and service code of the log
+   entry.
+     * Max length is 20
+
+   CurrencyCode String The currency code of the log entry.
+     * Max length is 6
+     * Not nullable
+
+   ExchangeRate Decimal The exchange rate of the log entry.
+   CustomerOrderCategory String The customer order category of the log
+   entry.
+     * Max length is 20
+
+   BusinessContactOrderNumber String The business contact order number of
+   the log entry.
+     * Max length is 30
+
+   OrderRowType Int32 The order row type of the log entry.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+   ConversionFactor Decimal The conversion factor of the log entry.
+   DeliveryIndex Int32 The delivery index of the log entry.
+   FifoPrice Decimal? The FIFO price of the log entry.
+   ServiceType Int32? The service type of the log entry.
+   AccountNumber String The account number of the log entry.
+     * Max length is 10
+
+   DeliveryAddressAddressee String The delivery address addressee of the
+   log entry.
+     * Max length is 50
+
+   IsExportedToManagementAccounting Boolean If the log entry is exported
+   to management accounting.
+
+Example
+
+{
+  "Id": 0,
+  "InvoiceId": null,
+  "LoggingTimestamp": "0001-01-01T00:00:00+00:00",
+  "InvoiceDate": "0001-01-01T00:00:00+00:00",
+  "InvoiceNumber": 0,
+  "DeliveryRowId": null,
+  "PartId": null,
+  "PartNumber": null,
+  "PartCategory": null,
+  "PartCode": null,
+  "CustomerId": null,
+  "CustomerCode": null,
+  "CustomerGroup": null,
+  "CustomerOrderId": null,
+  "CustomerOrderNumber": null,
+  "WarehouseId": null,
+  "UserId": null,
+  "UserName": null,
+  "Seller": null,
+  "OrderedQuantity": 0.0,
+  "InvoicedQuantity": 0.0,
+  "UnitCode": null,
+  "Discount": 0.0,
+  "Price": null,
+  "SetupPrice": null,
+  "PriceInCompanyCurrency": null,
+  "SetupPriceInCompanyCurrency": null,
+  "StandardPrice": null,
+  "WeightPerUnit": null,
+  "ProductGroupNumber": null,
+  "StatisticalGoodsCode": null,
+  "IntrastatTransactionType": null,
+  "TariffAndServiceCode": null,
+  "CurrencyCode": null,
+  "ExchangeRate": 0.0,
+  "CustomerOrderCategory": null,
+  "BusinessContactOrderNumber": null,
+  "OrderRowType": 0,
+  "ConversionFactor": 0.0,
+  "DeliveryIndex": 0,
+  "FifoPrice": null,
+  "ServiceType": null,
+  "AccountNumber": null,
+  "DeliveryAddressAddressee": null,
+  "IsExportedToManagementAccounting": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

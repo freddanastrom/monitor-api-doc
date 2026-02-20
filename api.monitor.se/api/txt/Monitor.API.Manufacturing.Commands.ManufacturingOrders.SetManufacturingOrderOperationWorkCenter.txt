@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetWorkCenter
+
+   Command, Introduced in version 2.37
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ations/SetWorkCenter
+
+   Sets the work center of the specified manufacturing order operation.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key of the
+   manufacturing order that the updated operation belongs to. References
+   ManufacturingOrders
+
+   The entity id of the response is the business key of the updated
+   manufacturing order operation. References ManufacturingOrderOperations
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderOperationId Int64 The business key identifier of the
+   manufacturing order operation to update.
+   References ManufacturingOrderOperations
+     * Mandatory
+
+   WorkCenterId Int64 The business key identifier of the work center to
+   set for the manufacturing order operation row.
+   References WorkCenters
+     * Mandatory
+
+Example
+
+{
+  "ManufacturingOrderOperationId": 0,
+  "WorkCenterId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

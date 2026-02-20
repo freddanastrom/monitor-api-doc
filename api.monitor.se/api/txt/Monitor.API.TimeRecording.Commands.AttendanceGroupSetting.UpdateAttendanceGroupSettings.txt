@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Update
+
+   Command, Introduced in version 22.1
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/AttendanceGroupSetting
+s/Update
+
+   Updates the parameter group.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the attendance group setting.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify basic data for attendance
+
+Properties
+
+   Name Type Summary Introduced in
+   AttendanceGroupSettingId Int64 The attendance group setting to update.
+     * Mandatory
+     * References AttendanceGroupSettings
+
+   NonRegulatedWorkinghours NotNullBooleanInput Indication if the
+   employees have to report attendance for every day.
+
+Example
+
+{
+  "AttendanceGroupSettingId": 0,
+  "NonRegulatedWorkinghours": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

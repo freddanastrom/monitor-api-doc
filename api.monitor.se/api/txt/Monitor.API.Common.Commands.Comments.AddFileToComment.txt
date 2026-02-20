@@ -1,0 +1,89 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddFileToComment
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/AddFileToComment
+
+   Uploads and links a file to a comment.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the comment that the file was added to. References Comments
+
+   The entity id of the response is the business key identifier of the
+   newly created file link. References FileLink
+
+Properties
+
+   Name Type Summary Introduced in
+   CommentId Int64 The business key identifier of the comment to add a
+   file to.
+   References Comments.
+     * Mandatory
+
+   FileName String The file name of the file to add.
+     * Mandatory
+     * Max length is 255
+
+   FilePathId Int64 The business key identifier of the file path to put
+   the file in.
+   References FilePaths.
+     * Mandatory
+
+   Data String Base64 encoded representation of the file.
+     * Mandatory (unless file already exists at the given file path (since
+       2.29))
+
+   IsDefault Boolean Specifies if the file should be flagged as default.
+     * Mandatory
+
+   Introduced in version 2.25.2
+   AutomaticPrintOut Boolean Specifies if the file should be printed out
+   automatically.
+     * Mandatory
+
+   Introduced in version 2.25.2
+   Orientation Int32? Specifies the preferred printing orientation of the
+   file.
+     * Portrait: 0
+     * Landscape: 1
+     * Auto: 2
+
+     * Portrait by default
+
+   Introduced in version 2.38.2
+   PrinterType Int32? Specifies the preferred printer type of the file.
+   This property can only be set when AutomaticPrintOut is true.
+   If PrinterType is provided while AutomaticPrintOut is false,
+   the request will be rejected with a validation error.
+     * Automatic: 0
+     * External1: 1
+     * External2: 2
+     * External3: 3
+
+   Introduced in version 26.2
+
+Example
+
+{
+  "CommentId": 0,
+  "FileName": null,
+  "FilePathId": 0,
+  "Data": null,
+  "IsDefault": false,
+  "AutomaticPrintOut": false,
+  "Orientation": null,
+  "PrinterType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

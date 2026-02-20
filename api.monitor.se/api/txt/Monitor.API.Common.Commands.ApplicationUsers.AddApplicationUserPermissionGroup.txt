@@ -1,0 +1,57 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddPermissionGroup
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/ApplicationUsers/AddPermissio
+nGroup
+
+   Adds a permission group to an application user.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the application user that the permission group was added to.
+
+   The entity id of the response is the business key identifier of the
+   permission group that was added to the application user.
+
+Required permission
+
+Modify user
+
+Properties
+
+   Name Type Summary Introduced in
+   ApplicationUserId Int64 The business key identifier of the application
+   user to add the permission group to.
+     * Mandatory
+     * References ApplicationUsers
+
+   WarehouseId Int64 The business key identifier of the application user
+   to add the permission group to.
+     * Mandatory
+     * References Warehouses
+
+   PermissionGroupId Int64 The business key identifier of the permission
+   group to add to the application user.
+     * Mandatory
+     * References PermissionGroups
+
+Example
+
+{
+  "ApplicationUserId": 0,
+  "WarehouseId": 0,
+  "PermissionGroupId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

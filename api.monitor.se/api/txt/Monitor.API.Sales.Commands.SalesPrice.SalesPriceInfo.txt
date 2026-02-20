@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesPriceInfo
+
+   Type, Introduced in version 25.5
+
+   Represents price information.
+
+   Used by the following types:
+     * GetCustomerPrice
+     * GetPriceListPrice
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part that the price
+   information applies to.
+     * References Parts
+
+   CalculatedTotalPrice Decimal The calcualted total price including
+   discount, setup price and requested quantity.
+   PriceEach Decimal? Price for one item in requested unit not including
+   discount, setup price or staggered prices.
+   Discount Decimal The discount for the request.
+   SetupPrice Decimal? The setup price.
+   StaggeredPrices StaggeredPrice[] The resulting staggered prices of the
+   calculation.
+
+Example
+
+{
+  "PartId": 0,
+  "CalculatedTotalPrice": 0.0,
+  "PriceEach": null,
+  "Discount": 0.0,
+  "SetupPrice": null,
+  "StaggeredPrices": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

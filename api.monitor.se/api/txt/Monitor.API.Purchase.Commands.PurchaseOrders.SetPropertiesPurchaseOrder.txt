@@ -1,0 +1,138 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrders/SetPropertie
+s
+
+   Updates a purchase order.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated purchase order. References PurchaseOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderId Int64 The business key identifier of the purchase order
+   to update.
+   References PurchaseOrders
+     * Mandatory
+
+   Status NotNullIntegerInput The status of the purchase order.
+     * PendingAuthorization: 0
+     * Registered: 1
+     * PurchaseOrderPrinted: 2
+     * PartiallyDelivered: 5
+     * Declined: 8
+     * History: 9
+
+   PaymentTermId LongInput The business key identifier of the payment term
+   of the purchase order.
+   References PaymentTerms
+   PaymentTermDescription StringInput The payment term description of the
+   purchase order.
+     * Max length is 35
+
+   GracePeriodInDays IntegerInput The purchase order's grace period in
+   days.
+   DeliveryTermId LongInput The business key identifier of the purchase
+   order's delivery term.
+   References DeliveryTerms
+   DeliveryTermDescription StringInput The delivery term description of
+   the purchase order.
+     * Max length is 35
+
+   DeliveryMethodId LongInput The business key identifier of the purchase
+   order's delivery method.
+   References DeliveryMethods
+   DeliveryMethodDescription StringInput The delivery method description
+   of the purchase order.
+     * Max length is 35
+
+   WarehouseId NotNullLongInput The business key identifier of the
+   warehouse that the purchase order belongs to.
+   References
+   ProjectId LongInput The business key identifier of the purchase order's
+   project.
+   References Project
+   OurReferenceId LongInput The business key identifier of our reference
+   for the purchase order.
+   Reference Persons
+   OurReferenceName StringInput The name of our reference for the purchase
+   order.
+   BusinessContactReferenceId LongInput The business key identifier of the
+   supplier's reference for the purchase order.
+   References BusinessContactReferences
+   BusinessContactReferenceName StringInput The name of the supplier's
+   reference for the purchase order.
+   BusinessContactOrderNumber StringInput The supplier's order number for
+   the purchase order.
+   OrderDate NotNullDateTimeInput The order date of the purchase order.
+   GoodsLabel1 StringInput The goods label of the purchase order.
+     * Max length is 80
+
+   GoodsLabel2 StringInput The goods label of the purchase order.
+     * Max length is 80
+
+   Priority NotNullIntegerInput The priority of the purchase order.
+   Priority must be between 1 through 9.
+   Introduced in version 2.54
+   InvoiceBusinessContactId NotNullLongInput The business key identifier
+   of the purchase order's supplier sending the invoice.
+     * References Suppliers
+
+   Introduced in version 2.54
+   CategoryString StringInput The category string of the purchase order.
+     * Max length is 15
+
+   Introduced in version 23.8
+   TransportTime IntegerInput The transport time of the purchase order in
+   workdays.
+   Introduced in version 24.2
+
+Example
+
+{
+  "PurchaseOrderId": 0,
+  "Status": null,
+  "PaymentTermId": null,
+  "PaymentTermDescription": null,
+  "GracePeriodInDays": null,
+  "DeliveryTermId": null,
+  "DeliveryTermDescription": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethodDescription": null,
+  "WarehouseId": null,
+  "ProjectId": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "BusinessContactReferenceId": null,
+  "BusinessContactReferenceName": null,
+  "BusinessContactOrderNumber": null,
+  "OrderDate": null,
+  "GoodsLabel1": null,
+  "GoodsLabel2": null,
+  "Priority": null,
+  "InvoiceBusinessContactId": null,
+  "CategoryString": null,
+  "TransportTime": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

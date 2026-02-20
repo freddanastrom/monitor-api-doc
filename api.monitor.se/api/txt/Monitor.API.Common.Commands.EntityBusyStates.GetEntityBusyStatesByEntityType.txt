@@ -1,0 +1,34 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetByEntityType
+
+   Command, Introduced in version 22.5
+POST https://localhost:8001/sv/001.1/api/v1/Common/EntityBusyStates/GetByEntityT
+ype
+
+   Gets all current busy states for entities of a given type.
+
+   Returns EntityBusyState[].
+
+Properties
+
+   Name Type Summary Introduced in
+   EntityTypeId Guid The GUID type identifier of the entities to get busy
+   states for.
+     * Mandatory
+
+Example
+
+{
+  "EntityTypeId": "00000000-0000-0000-0000-000000000000"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

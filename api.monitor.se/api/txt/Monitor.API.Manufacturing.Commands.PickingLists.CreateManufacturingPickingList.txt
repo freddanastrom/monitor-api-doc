@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.48
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingPickingLi
+sts/Create
+
+   Creates a picking list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created picking list.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   CreatedByPersonId Int64? The business key identifier of the person that
+   created the picking list.
+     * References Persons
+     * by default
+
+   Grouping Int32 The grouping for the picking list.
+     * Order: 0
+     * Material: 1
+     * NoGrouping: 2
+
+   Sorting Int32 The sorting for the picking list.
+     * Location: 0
+     * MainLocation: 1
+     * MaterialPartNumber: 2
+     * LocationSortingOrder: 3
+     * MainLocationSortingOrder: 4
+
+   ReserveMaterials Boolean Specifies if the materials should get reserved
+   to the picking list.
+   MaterialIds Int64[] Collection of the material ids that should be added
+   to the picking list.
+
+Example
+
+{
+  "CreatedByPersonId": null,
+  "Grouping": 0,
+  "Sorting": 0,
+  "ReserveMaterials": false,
+  "MaterialIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

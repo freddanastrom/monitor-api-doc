@@ -1,0 +1,254 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>ReportManufacturingOrderOperation | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="ReportManufacturingOrderOperation | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation">
+<h1 id="reportmanufacturingorderoperation">ReportManufacturingOrderOperation</h1>
+
+<p><em>Command, Introduced in version 2.18</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/Reporting/ReportManufacturingOrderOperation
+</code></pre>
+<p>Reports a manufacturing order operation.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the resulting report number.</p>
+<p>The entity id of the response is the same as the root entity id.</p>
+<p>The <code>Data</code> property of the response is populated with the resulting manufacturing label
+generation data (<a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.CreateManufacturingTransportLabel.html">CreateManufacturingTransportLabel</a>[]) encoded as JSON.</p>
+<p>When reporting subcontract operations this command is limited. Please use <a class="xref" href="Monitor.API.Purchase.Commands.ArrivalReporting.ReportArrival.html">ReportArrivals</a> if you can't achieve the desired outcome using this command.
+<see cref="P:Monitor.API.Purchase.Commands.ArrivalReporting.ReportArrival.DeliveryNoteNumber"></see> , <see cref="P:Monitor.API.Purchase.Commands.ArrivalReporting.ReportArrival.WaybillNumber"></see> WaybillNumner, and <see cref="P:Monitor.API.Purchase.Commands.ArrivalReporting.ReportArrival.ArrivalDate"></see> are properties that are unavailable using this command.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Report manufacturing order
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ReportNumber</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The report number of the operation to report.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity to report.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedRestQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The rest quantity to report.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>TimeUnit</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The time unit of the report times.<br><ul><li>Hours: 0</li><li>Minutes: 1</li><li>Seconds: 2</li><li>Quantity per hour: 3</li><li>Quantity per minute: 4</li><li>Quantity per second: 5</li></ul><br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The time to report.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedSetupTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The setup time to report.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>WipLocation</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The work-in-progress location to report.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportingEmployeeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the employee to report as.<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>Rejections</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.AddRejectionRow.html">AddRejectionRow</a>[]</td>
+<td>The rejections to report.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Locations</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.AddLocationRow.html">AddLocationRow</a>[]</td>
+<td>The new locations to report.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ExistingLocations</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ExistingLocationRow.html">ExistingLocationRow</a>[]</td>
+<td>The existing locations to report on.<br></td>
+<td>Introduced in version 2.34</td>
+</tr>
+<tr>
+<td>ReportingWorkCenterId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the work center to set as reporting work center.<br><br>References <a class="xref" href="Monitor.API.Manufacturing.WorkCenter.html">WorkCenters</a>.<br><br><ul><li>The operation's work center. by default</li></ul></td>
+<td>Introduced in version 2.37</td>
+</tr>
+<tr>
+<td>TraceabilityData</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.Reporting.SetManufacturingOrderOperationReportingTraceabilityData.html">SetManufacturingOrderOperationReportingTraceabilityData</a>[]</td>
+<td>The traceability data to apply when reporting the operation.<br><br><ul><li>Mandatory (if operation requires traceability data to be reported)</li></ul></td>
+<td>Introduced in version 2.43</td>
+</tr>
+<tr>
+<td>AutomaticMaterialWithdrawal</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies if material should be withdrawn automatically.<br><br><ul><li>According to system settings. by default</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>ExcludeTransportLabelInformation</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies if the <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a> should contain <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.CreateManufacturingTransportLabel.html">CreateManufacturingTransportLabel</a>[] data<br><br><ul><li>false by default</li></ul></td>
+<td>Introduced in version 24.2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;ReportNumber&quot;: 0,
+  &quot;ReportedQuantity&quot;: 0.0,
+  &quot;ReportedRestQuantity&quot;: null,
+  &quot;TimeUnit&quot;: 0,
+  &quot;ReportedTime&quot;: 0.0,
+  &quot;ReportedSetupTime&quot;: 0.0,
+  &quot;WipLocation&quot;: null,
+  &quot;ReportingEmployeeId&quot;: null,
+  &quot;Rejections&quot;: null,
+  &quot;Locations&quot;: null,
+  &quot;ExistingLocations&quot;: null,
+  &quot;ReportingWorkCenterId&quot;: null,
+  &quot;TraceabilityData&quot;: null,
+  &quot;AutomaticMaterialWithdrawal&quot;: null,
+  &quot;ExcludeTransportLabelInformation&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

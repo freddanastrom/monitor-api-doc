@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AdjustRecordingDay
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AdjustRe
+cordingDay
+
+   Adjusts attendance intervals on a specific recording day.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated or created entity.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Adjust work
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The person adjust attendance for.
+     * Mandatory
+     * References Persons
+
+   Date DateTime The date for the adjustment if there's no recording day
+   on the given day a new one will be created.
+   AttendanceAdjustments AttendanceAdjustment[] The attendance adjustments
+   to be applied.
+
+Example
+
+{
+  "PersonId": 0,
+  "Date": "0001-01-01T00:00:00",
+  "AttendanceAdjustments": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

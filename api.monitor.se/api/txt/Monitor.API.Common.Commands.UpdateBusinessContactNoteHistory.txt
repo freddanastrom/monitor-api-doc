@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateBusinessContactNoteHistory
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateBusinessContac
+tNoteHistory
+
+   Updates the contents of a business contact note.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the updated business contact note.
+
+   The entity id of the response is the same as the root entity id.
+   References BusinessContactNoteHistories.
+
+Properties
+
+   Name Type Summary Introduced in
+   BusinessContactNoteHistoryId Int64 The business key identifier of the
+   business contact note to update.
+     * Mandatory
+     * References BusinessContactNoteHistories
+
+   Subject StringInput The subject to set on the business contact note.
+     * Max length is 64
+
+   Text StringInput The text to set on the body (references Comment) of
+   the business contact note.
+   RawText StringInput The raw text to set on the body (references
+   Comment) of the business contact note.
+   /In MONITOR this is exclusively used for indexing purposes and is not
+   shown anywhere in the system.
+   CreatedByUserId NotNullLongInput The business key identifier of the
+   application user that created the business contact note.
+     * References ApplicationUsers
+
+   Introduced in version 24.9
+   CreatedTimestamp NotNullDateTimeInput The date the business contact
+   note was created.
+   Introduced in version 24.9
+
+Example
+
+{
+  "BusinessContactNoteHistoryId": 0,
+  "Subject": null,
+  "Text": null,
+  "RawText": null,
+  "CreatedByUserId": null,
+  "CreatedTimestamp": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

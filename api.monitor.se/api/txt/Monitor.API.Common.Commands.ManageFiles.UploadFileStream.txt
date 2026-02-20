@@ -1,0 +1,70 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UploadFileStream
+
+   Command, This controller command handles multipart/form-data requests.,
+   Introduced in version 25.9
+POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/UploadFileStream
+
+   Uploads a file to a file path.
+
+   Returns true if successful, otherwise exception message will be thrown.
+
+Required permission
+
+Upload file
+
+Remarks
+
+   Uses multipart/form-data for the request body.
+
+Properties
+
+   Name Type Summary Introduced in
+   FilePathId Int64 Used multipart/form-data encoding parameter
+   The business key identifier of the file path where the file will be
+   uploaded.
+     * Mandatory
+     * References FilePaths
+
+   FilePath String Used multipart/form-data encoding parameter
+   The relative path where the file will be uploaded. Must be a path
+   relative to the file path root.
+   E.g. "file.txt" or "subfolder/file.txt" or "subfolder/folder/file.txt".
+   Avoid using absolute paths.
+     * Mandatory
+
+   Data String Used multipart/form-data encoding parameter
+   The content of the file used as file type.
+     * Mandatory
+
+   ConflictResolution Int32 Used multipart/form-data encoding parameter
+   The option to resolve conflicts if the file already exists.
+   This determines how the system should handle an existing file:
+   Overwrite – Replace the existing file with the new one.
+   Skip – Do not save the new file and keep the existing file unchanged.
+   Rename – Save the new file with a different name to avoid conflict.
+     * Overwrite: 0
+     * Skip: 1
+     * Rename: 2
+
+     * Mandatory
+
+Example
+
+{
+  "FilePathId": 0,
+  "FilePath": null,
+  "Data": null,
+  "ConflictResolution": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

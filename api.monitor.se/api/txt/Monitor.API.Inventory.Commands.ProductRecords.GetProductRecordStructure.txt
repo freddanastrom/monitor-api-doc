@@ -1,0 +1,71 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetStructure
+
+   Command, Introduced in version 2.39.5
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/GetStructur
+e
+
+   Fetches the structure for a specified product record.
+
+   Returns ProductRecordStructure[]
+
+Required permission
+
+Show serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product
+   record.
+   References ProductRecords
+     * Mandatory
+
+   IncludePartsWithoutTraceability Boolean Specifies if serial
+   numbers/batches for parts that does not currently have traceability
+   active should be included in the tree structure.
+   When several commands only the value from the first will be used.
+   Introduced in version 22.6
+   IncludeStockOrder Boolean Specifies if the tree structure should
+   include stock orders.
+   When several commands only the value from the first will be used.
+   Introduced in version 22.6
+   ShowOriginalTree Boolean Specifices if the tree should add children
+   that are created in the manual level list for traceability.
+   When several commands only the value from the first will be used.
+   Introduced in version 22.6
+   PreferCache Boolean Specifies if cached structure should be preferred.
+   When set automaticReload is otherwise only done when provided
+   ProductRecordId has more StockBalanceChanges since last request.
+   Note that these automatic reloads will not be triggered for:
+   - Manually added/edited nodes
+   - Material reportings done for manufacturing order operation that is
+   not the last one.
+   - Undo reportings.
+   - Changes of other settings in this command.
+   Introduced in version 22.6
+   ShowZeroBalanceChanges Boolean Specifices if the tree should add stock
+   transactions where the balance is not changed to the tree structure
+   Introduced in version 22.8
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "IncludePartsWithoutTraceability": false,
+  "IncludeStockOrder": false,
+  "ShowOriginalTree": false,
+  "PreferCache": false,
+  "ShowZeroBalanceChanges": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

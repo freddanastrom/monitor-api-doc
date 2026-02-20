@@ -1,0 +1,104 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/ApplicationUsers/SetPropertie
+s
+
+   Updates an application user.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the update application user.
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   ApplicationUserId Int64 The business key identifier of the application
+   user to update.
+     * Mandatory
+     * References ApplicationUsers
+
+   Username StringInput The username to set for the application user.
+     * Not nullable
+     * Max length is 20
+
+   Description StringInput The description to set for the application
+   user.
+     * Not nullable
+
+   Password StringInput The password to set for the application user.
+   LanguageId NotNullLongInput The business key identifier of the language
+   to set for the application user.
+     * References LanguageCodes
+
+   WarehouseId NotNullLongInput The business key identifer of the
+   warehouse to set for the application user.
+     * References Warehouses
+
+   PersonId NotNullLongInput The business key identifier of the person to
+   link with the application user.
+     * References Persons
+
+   WindowsUserAccountName StringInput The Windows account name to set for
+   the application user.
+     * Max length is 80
+
+   CanBeSetAsResponsibleForActivity NotNullBooleanInput Sets whether or
+   not the application user can be set as responsible for activities.
+   AllowWebAccess NotNullBooleanInput Sets whether or not the application
+   user is allowed to log in via the web client.
+   CanWriteInstructions NotNullBooleanInput Sets whether or not the
+   application user is allowed to modify procedure instructions.
+   SynchronizeActivitiesWithCalendar NotNullBooleanInput Sets whether or
+   not the application user exports activities to calendar program by
+   default.
+   DefaultVoucherSeriesId LongInput The business key identifier of the
+   default voucher series to set for the application user.
+     * References VoucherSeries
+
+   UserAuthenticationMethod NotNullIntegerInput Sets the selected
+   authentication method for the application user.
+     * Password: 0
+     * WindowsIntegrated: 1
+     * Oidc: 4
+
+   Culture StringInput Sets the culture for the application user.
+   It should be in .NET format, such as for example "en-US", "sv-SE", etc.
+     * Max length is 35
+
+   Introduced in version 25.7
+
+Example
+
+{
+  "ApplicationUserId": 0,
+  "Username": null,
+  "Description": null,
+  "Password": null,
+  "LanguageId": null,
+  "WarehouseId": null,
+  "PersonId": null,
+  "WindowsUserAccountName": null,
+  "CanBeSetAsResponsibleForActivity": null,
+  "AllowWebAccess": null,
+  "CanWriteInstructions": null,
+  "SynchronizeActivitiesWithCalendar": null,
+  "DefaultVoucherSeriesId": null,
+  "UserAuthenticationMethod": null,
+  "Culture": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

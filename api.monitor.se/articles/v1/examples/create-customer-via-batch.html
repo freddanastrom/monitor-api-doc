@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Create customer via batch | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Create customer via batch | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../../images/favicon.ico">
+    <link rel="stylesheet" href="../../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../../styles/docfx.css">
+    <link rel="stylesheet" href="../../../styles/main.css">
+    <meta property="docfx:navrel" content="../../../toc.html">
+    <meta property="docfx:tocrel" content="../../toc.html">
+    
+    <meta property="docfx:rel" content="../../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="create-customer-via-batch.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Examples.CreateCustomerViaBatch">
+<h1 id="create-customer-via-batch">Create customer via batch</h1>
+
+<p>In this example we will simulate creation of a customer, add a reference to it, update some properties
+on the customer then finally get a snapshot of what it looks like all within the same transaction using
+the batch command API endpoint.</p>
+<p>See the reference documentation for more information about the commands used in this example:</p>
+<ul>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Sales.Commands.Customers.CreateCustomer.html">Create</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Sales.Commands.Customers.AddCustomerReference.html">AddReference</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Sales.Commands.Customers.SetPropertiesCustomer.html">SetProperties</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Common.Commands.Others.GetEntity.html">GetEntity</a></li>
+</ul>
+<h2 id="request">Request</h2>
+<pre><code class="lang-http">POST /sv/004.1/api/v1/Batch/Simulate HTTP/1.1
+Host: localhost:8001
+Content-Type: application/json
+Cache-Control: no-cache
+Accept: application/json
+X-Monitor-SessionId: {sessionId}
+
+[
+  {
+    &quot;Path&quot;: &quot;Sales/Customers/Create&quot;,
+    &quot;Body&quot;: { &quot;Name&quot;: &quot;Example customer&quot;, &quot;Code&quot;: &quot;EXMPL&quot; },
+    &quot;ForwardPropertyName&quot;: &quot;RootEntityId&quot;,
+    &quot;ReceivingPropertyName&quot;: null
+  },
+  {
+    &quot;Path&quot;: &quot;Sales/Customers/AddReference&quot;,
+    &quot;Body&quot;: { &quot;Name&quot;: { &quot;Value&quot;: &quot;Reference name&quot; } },
+    &quot;ForwardPropertyName&quot;: &quot;RootEntityId&quot;,
+    &quot;ReceivingPropertyName&quot;: &quot;CustomerId&quot;
+  },
+  {
+    &quot;Path&quot;: &quot;Sales/Customers/SetProperties&quot;,
+    &quot;Body&quot;: { &quot;DeliveryInstruction&quot;: { &quot;Value&quot;: &quot;Requires discrete delivery.&quot; } },
+    &quot;ForwardPropertyName&quot;: &quot;RootEntityId&quot;,
+    &quot;ReceivingPropertyName&quot;: &quot;CustomerId&quot;
+  },
+  {
+    &quot;Path&quot;: &quot;Common/Commands/GetEntity&quot;,
+    &quot;Body&quot;: { &quot;Path&quot;: &quot;Sales/Customers&quot;, &quot;Expands&quot;: [ &quot;References&quot; ] },
+    &quot;ForwardPropertyName&quot;: null,
+    &quot;ReceivingPropertyName&quot;: &quot;EntityId&quot;
+  }
+]
+</code></pre>
+<h2 id="response">Response</h2>
+<pre><code class="lang-json">HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  &quot;$id&quot;: &quot;1&quot;,
+  &quot;$type&quot;: &quot;Monitor.API.Infrastructure.BatchResponse, Monitor.API&quot;,
+  &quot;IsSuccessful&quot;: true,
+  &quot;Response&quot;: [
+    {
+      &quot;$id&quot;: &quot;2&quot;,
+      &quot;$type&quot;: &quot;Monitor.API.Infrastructure.EntityCommandResponse, Monitor.API&quot;,
+      &quot;RootEntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;EntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;CommandName&quot;: &quot;CreateCustomer&quot;,
+      &quot;Data&quot;: null
+    },
+    {
+      &quot;$id&quot;: &quot;3&quot;,
+      &quot;$type&quot;: &quot;Monitor.API.Infrastructure.EntityCommandResponse, Monitor.API&quot;,
+      &quot;RootEntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;EntityId&quot;: &quot;380497447683684461&quot;,
+      &quot;CommandName&quot;: &quot;AddCustomerReference&quot;,
+      &quot;Data&quot;: null
+    },
+    {
+      &quot;$id&quot;: &quot;4&quot;,
+      &quot;$type&quot;: &quot;Monitor.API.Infrastructure.EntityCommandResponse, Monitor.API&quot;,
+      &quot;RootEntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;EntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;CommandName&quot;: &quot;SetPropertiesCustomer&quot;,
+      &quot;Data&quot;: null
+    },
+    {
+      &quot;$id&quot;: &quot;5&quot;,
+      &quot;$type&quot;: &quot;Monitor.API.Infrastructure.EntityCommandResponse, Monitor.API&quot;,
+      &quot;RootEntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;EntityId&quot;: &quot;380497447683684471&quot;,
+      &quot;CommandName&quot;: &quot;GetEntity&quot;,
+      &quot;Data&quot;: &quot;{\&quot;Id\&quot;:380497447683684471,\&quot;Name\&quot;:\&quot;Example customer\&quot;,\&quot;Code\&quot;:\&quot;EXMPL\&quot;,\&quot;AlternativeName\&quot;:null,\&quot;CorporationIdentificationNumber\&quot;:null,\&quot;IsPrivateCustomer\&quot;:false,\&quot;PersonalNumber\&quot;:null,\&quot;VatNumber\&quot;:null,\&quot;MailingAddressId\&quot;:380497447683684460,\&quot;AccountManagerId\&quot;:null,\&quot;ActualCustomerProbabilityId\&quot;:null,\&quot;Alias\&quot;:\&quot;EXMPL\&quot;,\&quot;AlloyCost\&quot;:0,\&quot;ApplyBankCharge\&quot;:false,\&quot;ApplyInvoicingCharge\&quot;:false,\&quot;ApplyReminderCharge\&quot;:false,\&quot;AttachDatafileWithDispatchAdvice\&quot;:true,\&quot;AttachDatafileWithInvoice\&quot;:true,\&quot;AttachDatafileWithOrder\&quot;:true,\&quot;AttachDatafileWithPart\&quot;:true,\&quot;BankChargeAmount\&quot;:0.00000000,\&quot;BankGiroNo\&quot;:null,\&quot;BlockedById\&quot;:null,\&quot;BlockedContextType\&quot;:0,\&quot;BlockedFromDate\&quot;:null,\&quot;BlockedStatus\&quot;:0,\&quot;BlockedToDate\&quot;:null,\&quot;BlockMessageId\&quot;:null,\&quot;CategoryString\&quot;:null,\&quot;CommentId\&quot;:null,\&quot;CompanyId\&quot;:1,\&quot;ConfigurationPriceListId\&quot;:null,\&quot;CreditLimit\&quot;:0.00000000,\&quot;CurrencyId\&quot;:1,\&quot;DateForTransitionToActualContact\&quot;:\&quot;2018-08-22T10:44:25.665425+02:00\&quot;,\&quot;DefaultInvoiceStatusPending\&quot;:false,\&quot;DefaultOrderPrintoutVia\&quot;:1,\&quot;DefaultReferenceId\&quot;:null,\&quot;DeliveryInstruction\&quot;:\&quot;Requires discrete delivery.\&quot;,\&quot;Discount\&quot;:0.00000000,\&quot;DiscountCategoryId\&quot;:null,\&quot;DistrictId\&quot;:null,\&quot;EdiCode\&quot;:null,\&quot;Factoring\&quot;:false,\&quot;GracePeriod\&quot;:null,\&quot;InsuranceCost\&quot;:0.00000000,\&quot;InterestInvoiceDays\&quot;:null,\&quot;InterestType\&quot;:0,\&quot;InvoiceCustomerId\&quot;:null,\&quot;InvoicePrintoutMethod\&quot;:1,\&quot;InvoicePrintoutOccasion\&quot;:0,\&quot;IsCasualCustomer\&quot;:false,\&quot;LanguageId\&quot;:1,\&quot;LatePaymentFee\&quot;:null,\&quot;NumberOfInvoiceCopies\&quot;:null,\&quot;OurCodeByYou\&quot;:null,\&quot;PalletRegistrationNo\&quot;:null,\&quot;PaymentTermId\&quot;:1,\&quot;PickingListCommentId\&quot;:null,\&quot;PlusGiroNo\&quot;:null,\&quot;PriceListId\&quot;:1,\&quot;Priority\&quot;:9,\&quot;ProformaInvoicePrintoutOccasion\&quot;:1,\&quot;ResellerId\&quot;:null,\&quot;RoundOff\&quot;:true,\&quot;SellerId\&quot;:null,\&quot;ServiceAgreementId\&quot;:null,\&quot;ShowPartStatisticalGoodsCodeAndCountryOfOriginInForms\&quot;:0,\&quot;ShowPartWeightInForms\&quot;:0,\&quot;StatusId\&quot;:1,\&quot;ToleranceForEarlyDelivery\&quot;:null,\&quot;ToleranceForLateDelivery\&quot;:null,\&quot;TypeId\&quot;:null,\&quot;Url\&quot;:null,\&quot;UseComprehensiveInvoices\&quot;:false,\&quot;UseDeliveryNoteCollectionFormReport\&quot;:false,\&quot;UseForwardRate\&quot;:false,\&quot;UseInvoiceCustomersVatNumber\&quot;:false,\&quot;UseReminder\&quot;:true,\&quot;ValidityTimeId\&quot;:1,\&quot;VatRateId\&quot;:null,\&quot;Version\&quot;:2,\&quot;VisitingAddressId\&quot;:null,\&quot;InvoiceAddressId\&quot;:null,\&quot;ActiveDeliveryAddressId\&quot;:380497447683684456,\&quot;References\&quot;:[{\&quot;Id\&quot;:380497447683684461,\&quot;Category\&quot;:null,\&quot;CommentId\&quot;:null,\&quot;ExtraInformation1\&quot;:null,\&quot;ExtraInformation2\&quot;:null,\&quot;ExtraInformation3\&quot;:null,\&quot;Name\&quot;:\&quot;Reference name\&quot;,\&quot;Note\&quot;:null,\&quot;CellPhoneNumber\&quot;:null,\&quot;EmailAddress\&quot;:null,\&quot;FaxNumber\&quot;:null,\&quot;PhoneNumber\&quot;:null}]}&quot;
+    }
+  ],
+  &quot;FailingIndex&quot;: null,
+  &quot;ErrorMessage&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="create-customer-via-batch.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../../styles/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,3405 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+System parameters
+
+   This page details all the system parameters which are available via the
+   GetSystemParameters command.
+
+AllowAIAssistantDataSharingWithAzure
+
+   Type: Boolean
+
+Id
+
+   Type: Int64
+
+SystemAllowTelemetry
+
+   Type: Boolean
+
+SystemAllowBasicTelemetry
+
+   Type: Boolean
+
+LeaveMateriaRowsWithZeroAsPlannedQuantityInTheOrder
+
+   Type: Boolean
+
+CopyPartCommentForMaterial
+
+   Type: Boolean
+
+FictiousPartInformationSetting
+
+   Type: Int32
+     * Append: 0
+     * KeepExisting: 1
+     * Replace: 2
+
+FictiousPartMaterialInformationSetting
+
+   Type: Int32
+     * Append: 0
+     * KeepExisting: 1
+     * Replace: 2
+
+CreatePurchaseOrderFromManufacturingOrder
+
+   Type: Int32
+     * No: 0
+     * Optional: 1
+     * Yes: 2
+
+UpdateGoodsLabelOnPurchaseOrderFromManufacturingOrder
+
+   Type: Boolean
+
+SalesSetPriceOnFictitiousPartsInCustomerOrders
+
+   Type: Boolean
+
+SalesMergeSamePartNumberFromFictitiousPart
+
+   Type: Boolean
+
+CustomerPartialDeliveryType
+
+   Type: Int32
+     * None: 0
+     * PerOrder: 1
+     * PerRow: 2
+     * NoneDelete: 3
+     * PerDeliveryDate: 4
+
+DiscountGrouping
+
+   Type: Int32
+     * ProductGroup: 1
+     * PartCode: 2
+     * PartCategory: 3
+
+SalesEnterMaterialCostOfGoodsSoldInTheBooksUponInvoicing
+
+   Type: Boolean
+
+SalesPartRowCodingAccordingToRowAboveOnOrdersInvoices
+
+   Type: Boolean
+
+SalesSetupPriceCodingSameAsThePartsCoding
+
+   Type: Boolean
+
+DefaultPurchaseOrderType
+
+   Type: Int32
+     * Empty: 0
+     * AccordingToUser: 1
+
+SalesDefaultCodingInAdditionalOrderRowsOnOrdersInvoices
+
+   Type: Int32
+     * NoCoding: 0
+     * FromStandardAccount: 1
+     * FromOrderRowAbove: 2
+
+SalesDefaultOrderType
+
+   Type: Int32
+     * AccordingToUser: 0
+     * Empty: 1
+
+DefaultSalesOrderRowDeliveryDate
+
+   Type: Int32
+     * Today: 0
+     * TodayPlusLeadtime: 1
+
+SalesDeliveryHorizon
+
+   Type: TimeSpan
+
+ManageStaggeredDiscountRatesInDiscountCategories
+
+   Type: Boolean
+
+StockLogWipBalanceDuringStandardPriceChange
+
+   Type: Int32
+     * Started: 1
+     * Finished: 2
+     * PostCalculated: 4
+
+LogDeliveredBalanceNotInvoicedDuringPriceChange
+
+   Type: Boolean
+
+StockDefaultPartStatusForNewParts
+
+   Type: Int32
+     * Quote: 1
+     * Prototype: 2
+     * New: 3
+     * Normal: 4
+     * NewRevision: 5
+     * PhasingOut: 6
+     * Expired: 9
+     * Inactive: 99
+
+StockApplyReasonOrCodingOnUnplannedStockMovements
+
+   Type: Int32
+     * No: 0
+     * Reason: 1
+     * ReasonAndCoding: 2
+
+StockDirectReportingCopyProjectFromRowAbove
+
+   Type: Boolean
+
+SalesInvoicingChargeAmount
+
+   Type: Money
+
+SalesInvoicingChargeMinAmount
+
+   Type: Money
+
+HasFTaxBill
+
+   Type: Boolean
+
+SalesDecimalsUnderEachOnOrdersQuotesInvoices
+
+   Type: Int32
+
+SalesShowExtraInformationFieldsOnCustomerReferences
+
+   Type: Boolean
+
+SalesDefaultWarehouseForEdi
+
+   Type: Int64?
+
+SalesSetDefaultInvoiceBasisStatusToPendingOnNewCustomers
+
+   Type: Boolean
+
+PurchaseShowExtraInformationFieldsOnSupplierReferences
+
+   Type: Boolean
+
+SalesAttachXmlFileParameterDefaultValueOnNewCustomers
+
+   Type: Boolean
+
+ConfirmOrderWhenEnteringSupplierOrderNo
+
+   Type: Boolean
+
+PurchasedPartsSalesPriceAlternativeForMaterialCostOfGoodsSold
+
+   Type: Int32
+     * StandardPriceForTheDelivery: 1
+     * StandardPriceForTheDeliveryIncludingStorageOverhead: 2
+     * StandardPriceWhenInvoicing: 3
+     * StandardPriceWhenInvoicingIncludingStorageOverhead: 4
+     * AccordingToThePriceList: 7
+     * FifoPriceAtInvoicing: 8
+     * FifoPriceAtInvoicingIncludingStorageOverhead: 9
+     * MovingAveragePriceAtDelivery: 10
+     * MovingAveragePriceAtDeliveryIncludingStorageOverhead: 11
+     * MovingAveragePriceAtInvoicing: 12
+     * MovingAveragePriceAtInvoicingIncludingStorageOverhead: 13
+
+ManufacturedPartsSalesPriceAlternativeForMaterialCostOfGoodsSold
+
+   Type: Int32
+     * StandardPriceForTheDelivery: 1
+     * StandardPriceWhenInvoicing: 3
+     * MaterialCostExcludingStorageOverhead: 5
+     * MaterialCostIncludingStorageOverhead: 6
+     * AccordingToThePriceList: 7
+     * FifoPriceAtInvoicing: 8
+
+PurchasedPartsSalesPriceListAlternativeForMaterialCostOfGoodsSold
+
+   Type: Int64?
+
+ManufacturedPartsSalesPriceListAlternativeForMaterialCostOfGoodsSold
+
+   Type: Int64?
+
+PurchaseCreateInvoiceBasisAtArrivalReport
+
+   Type: Int32
+     * Acquisition: 1
+     * Subcontract: 2
+
+ManufacturingAutomaticallyReportMaterial
+
+   Type: Boolean
+
+ManufacturingAutomaticallyReportEquipment
+
+   Type: Boolean
+
+ManufacturingAutomaticallyReportSubcontractMaterial
+
+   Type: Boolean
+
+ManufacturingTimeUnitForSetupTimeAndUnitTimeForOperations
+
+   Type: Int32
+     * Hours: 0
+     * Minutes: 1
+     * Seconds: 2
+     * QuantityPerHour: 3
+     * QuantityPerMinute: 4
+     * QuantityPerSecond: 5
+
+ManufacturingSuggestMaterialSetupQuantity
+
+   Type: Int32
+     * Part: 1
+     * Tool: 2
+
+AutomaticallyReportMaterialAtStart
+
+   Type: Boolean
+
+AutomaticallyReportEquipmentAtStart
+
+   Type: Boolean
+
+GroupCreditAndDebitSeperately
+
+   Type: Boolean
+
+PurchaseAttachXmlFileParameterDefaultValueOnNewSuppliers
+
+   Type: Int32
+     * AttachDatafileWithOrder: 1
+     * AttachDatafileWithDeliverySchedule: 2
+     * AttachDatafileWithDeliveryScheduleG5: 4
+     * AttachDatafileWithCase: 8
+     * AttachDatafileWithShipmentAdvice: 16
+
+DefaultPurchaseOrderRowDeliveryDate
+
+   Type: Int32
+     * Today: 0
+     * TodayPlusLeadtime: 1
+
+PurchaseOrderUnconfirmType
+
+   Type: Int32
+     * None: 0
+     * Price: 1
+     * Quantity: 2
+     * Revision: 4
+     * SplitOrderRow: 8
+     * DeliveryDate: 16
+     * All: 31
+
+StockPurchaseAndManufactureOnProjectDefaultForNewPart
+
+   Type: Boolean
+
+CustomerSetDefaultUseInvoiceNumberOn
+
+   Type: Int32
+     * None: 0
+     * ProFormaFromPickList: 1
+     * ProFormaFromInvoiceBasis: 2
+
+ManufacturingHeadingForCostFactor1
+
+   Type: String
+
+ManufacturingHeadingForCostFactor2
+
+   Type: String
+
+ManufacturingHeadingForCostFactor3
+
+   Type: String
+
+TimeHorizonFilter
+
+   Type: Int32
+     * NewFinishDate: 0
+     * PlannedStartDate: 1
+     * PlannedFinishDate: 2
+
+CommentPreparationChanges
+
+   Type: Int32
+     * NoCommenting: 0
+     * AllowCommenting: 1
+     * MandatoryCommenting: 2
+
+AllowEditingOfChangelogCommentInBOM
+
+   Type: Boolean
+
+AffectBalanceForCaseEntry
+
+   Type: Boolean
+
+ManufacturingCostFactorColumnsWithStaffFactorEffect
+
+   Type: Int32
+     * None: 0
+     * Column1: 1
+     * Column2: 2
+     * Column3: 4
+     * All: 7
+
+ManufacturingSalesOverheadCalculationOptions
+
+   Type: Int32
+     * Material: 1
+     * Subcontract: 2
+     * Manufacturing: 4
+
+ManufacturingProfitCalculationOptions
+
+   Type: Int32
+     * Material: 1
+     * Subcontract: 2
+     * Manufacturing: 4
+
+ManufacturingDefaultCurrencyForSubcontractors
+
+   Type: Int32
+     * CompanyCurrency: 0
+     * SupplierCurrency: 1
+
+SalesTakeIntoAccountHolidaysWhenCalculatingDueDate
+
+   Type: Int32
+     * No: 0
+     * YesTakeThePreviousWorkingDay: 1
+     * YesTakeTheNextWorkingDay: 2
+
+SalesSetupTimePerOrderRow
+
+   Type: TimeSpan
+
+SalesUnitTimePerPackage
+
+   Type: TimeSpan
+
+SalesOrderRowAvailableBalanceCalculationParameter
+
+   Type: Int32
+     * None: 0
+     * DeliveryPeriod: 1
+     * Reservations: 2
+     * ReservationsAndOrders: 3
+
+SalesDefaultPaymentTermsCreditInvoice
+
+   Type: Int64?
+
+StockLevelsStandardDeviationFactor
+
+   Type: Decimal
+
+StockLevelsPrognosis
+
+   Type: Decimal
+
+CreateFreeTextRowOnPurchaseOrderRowFromCausingReqiurementOrigin
+
+   Type: Int32
+     * None: 0
+     * ManufacturingOrderMaterial: 1
+     * CustomerOrder: 2
+
+PurchaseCheckSupplierLinkInOrderRegistration
+
+   Type: Int32
+     * No: 0
+     * Yes: 1
+     * Block: 2
+
+PurchaseM2MFreeTextMatching
+
+   Type: Int32
+     * All: 0
+     * None: 1
+     * NotMatched: 2
+
+SalesM2MFreeTextMatching
+
+   Type: Int32
+     * All: 0
+     * None: 1
+     * NotMatched: 2
+
+SalesM2MDefaultDeliveryScheduleTypeId
+
+   Type: Int64?
+
+CheckCustomerLinkInOrderRegistration
+
+   Type: Boolean
+
+SalesCustomerLinkCreateUpdateSelectedOnImport
+
+   Type: Boolean
+
+SalesWarnIfContributionRatioIsLowerThenX
+
+   Type: Boolean
+
+SalesContributionRatioWarningLimit
+
+   Type: Decimal
+
+SalesComparativePrice
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+SalesComparativePriceListId
+
+   Type: Int64?
+
+SalesComparativePriceCurrencyExchangeTypeId
+
+   Type: Int64
+
+SalesApplyDeliveryNoteNumberWhenInvoiceBasisDontAffectBalance
+
+   Type: Int32
+     * No: 0
+     * YesDebitAndCredit: 1
+     * YesDebitOnly: 2
+
+SalesWarnIfPriceDifferFromImportedOrder
+
+   Type: Int32
+     * Warning: 0
+     * WarningIfNotZero: 1
+     * NoWarning: 2
+
+SalesHandlingZeroPriceOnRow
+
+   Type: Int32
+     * Inactive: 0
+     * Warn: 1
+     * Block: 2
+
+SalesEnableTemporarilyUnlockingPriceEachAndDiscount
+
+   Type: Boolean
+
+PurchaseEnableTemporarilyUnlockingPriceEachAndDiscount
+
+   Type: Boolean
+
+CustomerOrderRowSplitDialogStrategy
+
+   Type: Int32
+     * SplitWithoutDialog: 1
+     * SplitWithDialog: 2
+
+CustomerOrderRowSplitPositionStrategy
+
+   Type: Int32
+     * CalculateNewPosition: 1
+     * SameAsOnSourceRow: 2
+
+SalesAutomaticLinkBlanketOrder
+
+   Type: Boolean
+
+PurchaseAutomaticLinkBlanketOrder
+
+   Type: Boolean
+
+PurchaseOrderRowSplitDialogStrategy
+
+   Type: Int32
+     * SplitWithoutDialog: 1
+     * SplitWithDialog: 2
+
+PurchaseOrderRowSplitPositionStrategy
+
+   Type: Int32
+     * CalculateNewPosition: 1
+     * SameAsOnSourceRow: 2
+
+SystemExternalBlobStorageTypes
+
+   Type: Int32
+     * DocumentPrintout: 1
+     * Email: 2
+     * EimDocument: 4
+
+SystemExternalBlobStorageLocation
+
+   Type: String
+
+SalesPaymentPlanEnableOrderPaymentPlans
+
+   Type: Boolean
+
+SalesPaymentPlanManageSuspendedVatForPaymentOfInvoiceAdvance
+
+   Type: Boolean
+
+SalesPaymentPlanUseSeparateAccountsForInvoicedAndPaidAdvances
+
+   Type: Boolean
+
+SalesPaymentPlanAutomaticallyActivateForwardRateOnCustomerOrdersWithPaymentPl
+an
+
+   Type: Boolean
+
+SystemUseAliasInBusinessIntelligenceExport
+
+   Type: Boolean
+
+ManufacturingUseHourlyPlanningOnWorkCenter
+
+   Type: Boolean
+
+ManufacturingMergeSamePartNumberFromFictitiousPart
+
+   Type: Boolean
+
+ManufacturingKeepFictitiousPartsInOrderMaterialList
+
+   Type: Boolean
+
+ManufacturingUseNumberOfFlowsInLeadTimeCalculation
+
+   Type: Boolean
+
+ManufacturingCheckCapacityDuringOrderRegistration
+
+   Type: Int32
+     * No: 0
+     * YesWithinOrder: 1
+
+StockChangePartStatusPrototypeToNewWhenCreatingNewOrders
+
+   Type: Boolean
+
+StockChangePartStatusNewToNormalWhenCreatingNewOrders
+
+   Type: Boolean
+
+StockChangePartStatusNewRevisionToNormalWhenCreatingNewOrders
+
+   Type: Boolean
+
+StockChangePartStatusNormalToNewRevisionWhenChangingActiveRevision
+
+   Type: Boolean
+
+ManufacturingPriceAlternativeForStockedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+ManufacturingPriceAlternativeForPurchasedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+StockTransactionReportedPriceForPurchasedPart
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+StockTransactionReportedPriceForManufacturedPart
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+FifoStartDate
+
+   Type: <xref:System.DateOnly>?
+
+ManufacturingPriceListAlternativeForStockedParts
+
+   Type: Int64?
+
+ManufacturingPriceListAlternativeForPurchasedParts
+
+   Type: Int64?
+
+ManufacturingIncreaseRestQuantityOnSubsequentOperationWhenExcessReporting
+
+   Type: Boolean
+
+ManufacturingUseFixedDeliveryDayOnSubcontracts
+
+   Type: Boolean
+
+ManufacturingReplanFinishedOperationsWhenReplanningOrders
+
+   Type: Boolean
+
+MaxQuantityManufacturingOrdersStrategy
+
+   Type: Int32
+     * MultipleRootNodes: 0
+     * MultipleOrders: 1
+
+SalesMandatoryCodingOnOrderRows
+
+   Type: Boolean
+
+SalesCustomerOrderDefaultCurrencyExchangeTypeId
+
+   Type: Int64
+
+PurchasePurchaseOrderDefaultCurrencyExchangeTypeId
+
+   Type: Int64
+
+SalesIncludePartSalesCommentOnCustomerOrdersAndQuotes
+
+   Type: Boolean
+
+SalesPartSalesCommentShowInForms
+
+   Type: Int32
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+SalesWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero
+
+   Type: Boolean
+
+SalesWarningWhenOrderedQuantityLessThenMinimumQuantity
+
+   Type: Boolean
+
+SalesCreateManufacturingOrderFromCustomerOrder
+
+   Type: Boolean
+
+SalesCreatePurchaseOrderFromCustomerOrder
+
+   Type: Boolean
+
+SalesManufacturingOrderFromCustomerOrderOrderNumberStrategy
+
+   Type: Int32
+     * NumberSeries: 0
+     * CustomerOrderNumberPlusPos: 1
+
+SalesWarningWhenOrderedQuantityLessThenQuantityForLeadTime
+
+   Type: Boolean
+
+SalesManageMarkupInRegisterQuote
+
+   Type: Boolean
+
+SalesApplyQuotePriceFromPreCalculation
+
+   Type: Boolean
+
+SalesWarningWhenPartInActiveQuote
+
+   Type: Boolean
+
+SalesAllowInvoicesWithZeroPrice
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+SalesBlockReportDeliveryForMultipleUsers
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+ShowCustomerAgreementsInCustomerRegister
+
+   Type: Boolean
+
+StockShowAnnualVolumeAnnualBudgetEOQWithPace
+
+   Type: Boolean
+
+PurchasePreliminaryBookingOfAccountsPayable
+
+   Type: Boolean
+
+PurchaseSuggestSameVoucherDateAsInvoiceDate
+
+   Type: Boolean
+
+PurchaseSuggestedExchangeRateAccountsPayable
+
+   Type: Int32
+     * Current: 0
+     * FromInvoiceDate: 1
+
+PurchaseUseImportedExchangeRateOnAccountsPayable
+
+   Type: Boolean
+
+PurchaseAccountsPayablePostVATDuring
+
+   Type: Int32
+     * PreliminaryBooking: 0
+     * FinalBooking: 1
+
+PurchaseSuggestPreviousSupplierOnAccountsPayable
+
+   Type: Boolean
+
+PurchaseUseImportedVATAmountOnAccountsPayable
+
+   Type: Boolean
+
+BehaviourWhenReccuringInvoiceNumberFound
+
+   Type: Int32
+     * Block: 0
+     * Warn: 1
+
+PurchaseGetAccountsPayableSettingsFromOrder
+
+   Type: Boolean
+
+PurchaseAccountsPayableOrderDiffAmountLimitForBookingRoundoff
+
+   Type: Decimal
+
+SalesCreditLimitValidationDuringOrderRegistration
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+SalesCreditLimitValidationParameter
+
+   Type: Int32
+     * OrderStock: 1
+     * OrderStockAndAccountReceivables: 2
+     * AccountReceivables: 3
+     * OverdueAccountReceivables: 4
+
+SalesCreditLimitValidationDuringDelivery
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+SalesCreditLimitValidationParameterForDelivery
+
+   Type: Int32
+     * OrderStock: 1
+     * OrderStockAndAccountReceivables: 2
+     * AccountReceivables: 3
+     * OverdueAccountReceivables: 4
+
+SalesOverdueAccountReceivablesValidationDuringOrderRegistration
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+SalesOverDueAccountReceivablesValidationDuringDeliveryReporting
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+PurchaseOpenDocumentTabAfterArrivalReport
+
+   Type: Boolean
+
+PurchasePartRowCodingAccordingToRowAboveOnOrders
+
+   Type: Boolean
+
+PurchaseSetupPriceCodingSameAsThePartsCoding
+
+   Type: Boolean
+
+PurchaseWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero
+
+   Type: Boolean
+
+PurchaseWarningWhenOrderedQuantityLessThenMinimumQuantity
+
+   Type: Boolean
+
+PurchaseDefaultOrderQuantityOnNewRow
+
+   Type: Int32
+     * Zero: 0
+     * One: 1
+     * EOQ: 2
+
+PurchaseDefaultCodingInAdditionalOrderRowsOnOrders
+
+   Type: Int32
+     * NoCoding: 0
+     * FromStandardAccount: 1
+     * FromOrderRowAbove: 2
+
+PurchaseMandatoryCodingOnOrderRows
+
+   Type: Boolean
+
+PurchaseRecordPriceDifferencesDuringInvoiceRegistration
+
+   Type: Int32
+     * None: 0
+     * PriceOnly: 1
+     * PriceAndExchangeRate: 2
+
+PurchaseCompareInvoicePriceToPriceAlternative
+
+   Type: Int32
+     * StandardPriceForTheArrival: 0
+     * StandardPriceWhenFinalCoding: 1
+     * AccordingToPriceList: 2
+     * SupplierPrice: 3
+     * LastPurchasePrice: 4
+     * AveragePurchasePrice: 5
+     * FutureStandardPrice: 6
+     * StandardPriceForTheArrivalExcludingExpenses: 7
+     * StandardPriceWhenFinalCodingExcludingExpenses: 8
+     * PurchaseOrderPrice: 9
+
+PurchasePriceListAlternativeForPriceDifference
+
+   Type: Int64?
+
+PurchaseComparisonCurrencyExchangeTypeForPriceDifference
+
+   Type: Int64?
+
+SalesNumberOfPaymentReminders
+
+   Type: Int32
+
+SalesLatePaymentInterest
+
+   Type: Decimal
+
+SystemDateFormat
+
+   Type: Int32
+     * Date: 0
+     * Week: 1
+
+SystemMailMethod
+
+   Type: Int32
+     * ClientBasedOutlook: 0
+     * ServerBasedExchange: 2
+     * ServerBasedSmtp: 3
+     * ServerBasedExchangeOnline: 4
+
+MaxSizeForAttachmentInEmail
+
+   Type: Int32
+
+NrOfDecimalsOnPriceInPurchase
+
+   Type: Int32
+
+NrOfDecimalsOnPriceInSales
+
+   Type: Int32
+
+AuthorizePurchaseOrders
+
+   Type: Boolean
+
+ExcludeStockDrivenItemsForPurchaseOrderAuthorization
+
+   Type: Boolean
+
+ExcludePackagingPartForPurchaseOrderAuthorization
+
+   Type: Boolean
+
+UseVoucherDocuments
+
+   Type: Boolean
+
+KeepDeletedForecasts
+
+   Type: Boolean
+
+OAuthFlow
+
+   Type: Int32
+     * UsernamePassword: 0
+     * ClientSecret: 1
+
+SystemServerAddress
+
+   Type: String
+
+SystemServerPort
+
+   Type: Int32
+
+SystemSmtpUserName
+
+   Type: String
+
+SystemDocumentFilePathId
+
+   Type: Int64?
+
+MethodForCopyingFileToMonitorFolders
+
+   Type: Int32
+     * Manual: 0
+     * Automatic: 1
+
+CopyFileToMonitorFolderPathId
+
+   Type: Int64?
+
+SystemUseSameFilePathAsOriginalFile
+
+   Type: Boolean
+
+SalesDaysOfGrace
+
+   Type: Int32
+
+SalesDaysOfGraceBetweenPaymentReminders
+
+   Type: Int32
+
+SalesIncludePartExtraDescriptionOnCustomerOrdersAndQuotes
+
+   Type: Boolean
+
+SalesDirectPrintFormReports
+
+   Type: Int32
+     * Acknowledgement: 0
+     * DeliveryNote: 1
+     * AcnowledgementAndDeliveryNote: 2
+     * PurchaseOrder: 4
+     * SubcontractDeliveryNote: 8
+     * PurchaseOrderAndSubcontractDeliveryNote: 12
+
+SalesAskOnDeliveryDateChangeSettings
+
+   Type: Int32
+     * DontAskDontChange: 1
+     * DontAskChange: 2
+     * AskDefaultDontChange: 3
+     * AskDefaultChange: 4
+
+PurchaseAskOnDeliveryDateChangeSettings
+
+   Type: Int32
+     * DontAskDontChange: 1
+     * DontAskChange: 2
+     * AskDefaultDontChange: 3
+     * AskDefaultChange: 4
+
+SalesWarningWhenDeliveryTimeWithinLeadTime
+
+   Type: Boolean
+
+SalesShowPlannedDateOfArrival
+
+   Type: Boolean
+
+SalesUseCostAndCodingFromFictionalPart
+
+   Type: Boolean
+
+SalesLogOutgoingEmail
+
+   Type: Boolean
+
+StockUseArrivalLocation
+
+   Type: Boolean
+
+StockUseOutgoingPickLocation
+
+   Type: Boolean
+
+LocationValidationHandlingStrategy
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+StockIncludeExistingLocations
+
+   Type: Boolean
+
+BestBeforeDateValidationHandlingStrategy
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+RescheduleSuggestionWithinSafetytime
+
+   Type: Boolean
+
+StockLogOutgoingEmail
+
+   Type: Boolean
+
+SystemOrderDayBreakTime
+
+   Type: <xref:System.TimeOnly>
+
+SalesDefaultPackageTypeId
+
+   Type: Int64
+
+PurchaseDefaultPackageTypeId
+
+   Type: Int64
+
+SalesDefaultGoodsTypeId
+
+   Type: Int64
+
+StockUseFutureSalesPrice
+
+   Type: Boolean
+
+ExposureTimeFeature
+
+   Type: Boolean
+
+AllowExtendedPartDescription
+
+   Type: Boolean
+
+SalesDefaultToleranceForLateDelivery
+
+   Type: TimeSpan
+
+SalesDefaultToleranceForEarlyDelivery
+
+   Type: TimeSpan
+
+SalesReasonabilityCheckForExcessReporting
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+AutomaticPrintoutOfTransportLabels
+
+   Type: Boolean
+
+HidePriceAndDiscountInReportDelivery
+
+   Type: Boolean
+
+SalesReasonabilityCheckForExcessReportingPercentage
+
+   Type: Decimal
+
+SalesReasonabilityCheckForDeleteFutureRest
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+SalesReasonabilityCheckForDeleteFutureRestPercentage
+
+   Type: Decimal
+
+ManufacturingCreatePurchaseOrderInRegisterManufacturingOrder
+
+   Type: Int32
+     * DoNotCreateOrder: 0
+     * CreateOrder: 1
+
+ManufacturingCreatePurchaseOrderDefaultInRegisterManufacturingOrder
+
+   Type: Boolean
+
+ManufacturingWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero
+
+   Type: Boolean
+
+PurchaseSetPriceOnFictitiousPartsInPurchaseOrders
+
+   Type: Boolean
+
+PurchaseMergeSamePartNumberFromFictitiousPart
+
+   Type: Boolean
+
+PurchaseIncludePartExtraDescriptionOnCustomerOrdersAndQuotes
+
+   Type: Boolean
+
+PurchaseIncludePartSalesCommentOnCustomerOrdersAndQuotes
+
+   Type: Boolean
+
+PurchasePartPurchaseCommentShowInForms
+
+   Type: Int32
+     * Internal: 0
+     * Inquiry: 1
+     * Order: 2
+     * DeliverySchedule: 4
+
+PurchaseMandatoryDeliveryNoteNumberOnPurchaseOrderDelivery
+
+   Type: Boolean
+
+PurchaseMandatoryWaybillNumberOnPurchaseOrderDelivery
+
+   Type: Boolean
+
+PurchaseLogOutgoingEmail
+
+   Type: Boolean
+
+PurchaseSupplierLinkUpdateCreateSelectedOnImport
+
+   Type: Boolean
+
+PurchaseOrderUseSupplierPartLinkCurrency
+
+   Type: Boolean
+
+PurchaseDirectPrintFormReports
+
+   Type: Int32
+     * Acknowledgement: 0
+     * DeliveryNote: 1
+     * AcnowledgementAndDeliveryNote: 2
+     * PurchaseOrder: 4
+     * SubcontractDeliveryNote: 8
+     * PurchaseOrderAndSubcontractDeliveryNote: 12
+
+PurchaseReasonabilityCheckForExcessReporting
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+PurchaseReasonabilityCheckForExcessReportingPercentage
+
+   Type: Decimal
+
+PurchaseReasonabilityCheckForDeleteFutureRest
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+PurchaseReasonabilityCheckForDeleteFutureRestPercentage
+
+   Type: Decimal
+
+PurchaseOrderAutoTransferFuturePrice
+
+   Type: Boolean
+
+PurchaseDefaultToleranceForLateDelivery
+
+   Type: TimeSpan
+
+PurchaseDefaultToleranceForEarlyDelivery
+
+   Type: TimeSpan
+
+PurchaseOrderCopyOrderNumberToGoodsLabel
+
+   Type: Boolean
+
+ManufacturingOpenDocumentTabAfterDeliveryReport
+
+   Type: Boolean
+
+ManufacturingSuggestRemainingQuantity
+
+   Type: Boolean
+
+ManufacturingSuggestPlannedTimeForReportedQuantity
+
+   Type: Boolean
+
+AttachFilesUnderPartRevisionToSubcontractPurchaseOrders
+
+   Type: Boolean
+
+LinkedFilesPrintingStrategy
+
+   Type: Int32
+     * DoNotPrint: 0
+     * PrintLast: 1
+     * PrintByOrderNumber: 2
+     * PrintByPart: 3
+     * PrintByOperation: 4
+
+MandatoryCommentIfConsumedTimeExceedsPlannedTime
+
+   Type: Decimal
+
+MandatoryCommentIfConsumedTimeIsLessThanPlannedTime
+
+   Type: Decimal
+
+AssignDeliveryNoteNumberWhenReportSubcontractShipment
+
+   Type: Boolean
+
+ManufacturingCheckIfReportedQuantityExceedsPreviousOperationsReportedQuantity
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+ManufacturingCheckAgainstRestQuantityOfMaterialWhenReportingLastOperationAsFi
+nished
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+ManufacturingManufacturingOrderDefaultCurrencyExchangeTypeId
+
+   Type: Int64
+
+ManufacturingManufacturingOrderOperationRecalculateRestQuantityForRejections
+
+   Type: Boolean
+
+PurchaseSubcontractCodingFromProductGroupOn
+
+   Type: Int32
+     * MainPart: 0
+     * WorkCenter: 1
+
+SubcontractPurchaseOrderRowOrderedQuantityType
+
+   Type: Int32
+     * ManufacturingOrderOperationPlannedQuantity: 0
+     * ManufacturingOrderOperationSumOfRestAndReportedQuantities: 1
+
+StockCheckIfNegativeBalanceIsGeneratedByReporting
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+StockCheckNegativeBalanceAgainst
+
+   Type: Int32
+     * PartLocationBalance: 0
+     * PartBalance: 1
+
+ManufacturingReplanPreviousOperationsWhenReplaningOrderFromOperation
+
+   Type: Boolean
+
+StockDefaultCurrencyExchangeTypeId
+
+   Type: Int64
+
+AccountingCurrentDateAsDefaultVoucherDate
+
+   Type: Boolean
+
+AccountingDefaultCurrencyExchangeTypeId
+
+   Type: Int64
+
+AccountingVatReportSalesAndPurchaseBasis
+
+   Type: Int32
+     * AccountVatRate: 0
+     * GeneralLedgerVatRate: 1
+
+AccountingVatAccountingPeriodicity
+
+   Type: Int32
+     * Monthly: 0
+     * Quarterly: 1
+     * EveryOtherMonth: 2
+
+ECSalesAccountingPeriodicity
+
+   Type: Int32
+     * Monthly: 0
+     * Quarterly: 1
+     * EveryOtherMonth: 2
+
+ProjectCostTypeAccountingYearSource
+
+   Type: Int32
+     * Current: 0
+     * FromTransactionsAccountingYear: 1
+
+EnableExtendedEim
+
+   Type: Boolean
+
+SalesSuggestedPaymentExchangeRateType
+
+   Type: Int32
+     * CurrentRate: 0
+     * InvoiceRate: 1
+     * PaymentDateRate: 2
+     * CurrencyDatesExchangeRate: 3
+
+SalesSuggestedPaymentExchangeRateViaFileType
+
+   Type: Int32
+     * CurrentRate: 0
+     * InvoiceRate: 1
+     * PaymentDateRate: 2
+     * CurrencyDatesExchangeRate: 3
+
+SalesSuggestedPaymentExchangeRateTypeId
+
+   Type: Int64?
+
+SalesSuggestedPaymentExchangeRateViaFileTypeId
+
+   Type: Int64?
+
+SalesInterestMinAmountForInvoicing
+
+   Type: Decimal
+
+SalesDaysOfGraceForInterestInvoicing
+
+   Type: Int32
+
+SalesExchangeRateAtInvoicing
+
+   Type: Int32
+     * Current: 0
+     * InvoiceDate: 1
+
+AccountingReleaseAccrualAccountingOnLastDateInPeriod
+
+   Type: Boolean
+
+PurchaseSuggestedPaymentExchangeRateType
+
+   Type: Int32
+     * CurrentRate: 0
+     * InvoiceRate: 1
+     * PaymentDateRate: 2
+     * CurrencyDatesExchangeRate: 3
+
+PurchaseSuggestedPaymentExchangeRateViaFileType
+
+   Type: Int32
+     * CurrentRate: 0
+     * InvoiceRate: 1
+     * PaymentDateRate: 2
+     * CurrencyDatesExchangeRate: 3
+
+PurchaseSuggestedPaymentExchangeRateTypeId
+
+   Type: Int64?
+
+PurchaseSuggestedPaymentExchangeRateViaFileTypeId
+
+   Type: Int64?
+
+PurchasePaymentDateHolidayOption
+
+   Type: Int32
+     * PreviousWorkday: 0
+     * NextWorkday: 1
+
+PurchaseInvoiceImportDefaultFreightPartId
+
+   Type: Int64?
+
+PurchaseInvoiceImportDefaultPackagingPartId
+
+   Type: Int64?
+
+PurchaseInvoiceImportDefaultAlloyCostPartId
+
+   Type: Int64?
+
+SalesSetOffPaymentMethodId
+
+   Type: Int64?
+
+PurchaseDefaultPaymentTermsCreditInvoice
+
+   Type: Int64?
+
+PurchaseDefaultSupplierPaymentMethodId
+
+   Type: Int64?
+
+SalesForcedIdentificationWhenPrintingPickingList
+
+   Type: Boolean
+
+SalesValueForSenderReferenceOnShipment
+
+   Type: Int32
+     * Nothing: 0
+     * OrderNumber: 1
+     * CustomersOrderNumber: 2
+     * GoodsLabel: 3
+     * DeliveryNoteNumber: 4
+
+ShipmentValueForOurReference
+
+   Type: Int32
+     * UserEmployeeSetting: 0
+     * UsersSettings: 1
+     * OurRefOnCustomerOrder: 2
+     * None: 3
+
+SalesValueForRecipientReferenceOnShipment
+
+   Type: Int32
+     * Nothing: 0
+     * CustomersOrderNumber: 1
+
+ManufacturingCostFactorColumns
+
+   Type: Int32
+     * None: 0
+     * Column1: 1
+     * Column2: 2
+     * Column3: 4
+     * All: 7
+
+WorkDaysPerYear
+
+   Type: Int32
+
+UpdateShippingInformationOptions
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * WithQuestion: 2
+
+SalesShippingLoadPickupAddressOnShipment
+
+   Type: Int32
+     * WarehouseFromInformationSource: 1
+     * WarehouseFromCurrentUser: 2
+
+SalesShippingConsolidationPresetValueOnShipment
+
+   Type: Int32
+     * No: 0
+     * YesCustomerNumber: 1
+     * YesTodaysDate: 2
+     * YesDeliveryAddressRow1: 3
+     * YesDeliveryAddressZipCode: 4
+     * YesDeliveryAddressRow1AndZipCode: 5
+
+SalesShippingPicklistSourceOnShipment
+
+   Type: Int32
+     * Customer: 1
+     * FirstCustomerOrder: 2
+
+SalesShippingAutomaticGroupingOnShipment
+
+   Type: Int32
+     * No: 0
+     * Yes: 1
+     * Split: 2
+
+SalesDefaultNumberOfPackagesInShippingInfo
+
+   Type: Boolean
+
+SystemUseSsl
+
+   Type: Boolean
+
+ShowSerialNumberMappingDialogForAlreadyMappedReporting
+
+   Type: Boolean
+
+PartPlanningKeepCalculatedAndOrderQuantityInSync
+
+   Type: Boolean
+
+BlockStockTransactionsWhenPartStandardPriceIsZero
+
+   Type: Boolean
+
+ReportingDateCheckLevel
+
+   Type: Int32
+     * NoCheck: 0
+     * Warning: 1
+     * Error: 2
+
+HasSalesInterestServicePartId
+
+   Type: Boolean
+
+WorkshopHeadingForAbsence1
+
+   Type: String
+
+WorkshopHeadingForAbsence2
+
+   Type: String
+
+WorkshopTimeFormat
+
+   Type: Int32
+     * ClockTime: 0
+     * DecimalHours: 1
+
+WorkshopAllowOnlyRecoringWithCard
+
+   Type: Boolean
+
+WebAllowLocationChange
+
+   Type: Boolean
+
+WebAllowLocationScan
+
+   Type: Boolean
+
+WebAllowCountByScanning
+
+   Type: Boolean
+
+WebSalesScanningFields
+
+   Type: Int32
+     * Yes: 1
+     * No: 2
+
+WebSalesAllowManualInput
+
+   Type: Int32
+     * Location: 1
+     * Identity: 2
+     * Quantity: 4
+
+WebSalesShowPickingInstructions
+
+   Type: Int32
+     * Part: 1
+     * CustomerLink: 2
+     * DeliveryRow: 4
+     * CustomerOrder: 8
+     * LinkedTextRowOnOrder: 16
+     * Customer: 32
+
+WebSalesExpandPickingInstructions
+
+   Type: Boolean
+
+WorkshopTimeBeforeClearingTerminal
+
+   Type: TimeSpan
+
+WorkshopMinPlannedAbsenceTimePerDay
+
+   Type: TimeSpan
+
+WorkshopMissingOutRecordingStrategy
+
+   Type: Int32
+     * Editable: 1
+     * ScheduleEnd: 2
+     * LatestRecording: 3
+
+WorkshopAutomaticPeriodChange
+
+   Type: Boolean
+
+WorkshopAutomaticPeriodChangeTimeOfDay
+
+   Type: <xref:System.TimeOnly>
+
+WorkshopEnableTimeRecordingEducationMode
+
+   Type: Boolean
+
+WorkshopEnableAttendanceLocation
+
+   Type: Boolean
+
+BlockOverlappingAttendanceAndAbsence
+
+   Type: Boolean
+
+PurchaseWarningWhenPartInActiveInquiry
+
+   Type: Boolean
+
+SalesPrintoutOnInvoiceEmailSent
+
+   Type: Boolean
+
+SalesPrintoutOnEInvoicing
+
+   Type: Boolean
+
+SalesPrintoutOnInvoiceEmailSentNumberOfCopies
+
+   Type: Int32
+
+SalesCustomerInterestType
+
+   Type: Int32
+     * InterestInvoice: 0
+     * NextRegularInvoice: 1
+     * None: 2
+
+SalesInterestMinAmount
+
+   Type: Decimal
+
+SalesInvoiceEmailSource
+
+   Type: Int32
+     * Customer: 0
+     * Invoice: 1
+
+SalesEmptyDeliveryDateWhenQuantityIsLessThanPartsMinimumQuantity
+
+   Type: Boolean
+
+SalesInterestFreeDays
+
+   Type: Int32
+
+SalesInterestPaymentReminderFee
+
+   Type: Money
+
+SalesInterestInvoicePaymentTermId
+
+   Type: Int64?
+
+SalesInterestRateCalculationDays
+
+   Type: Int32
+
+SalesInterestServicePartId
+
+   Type: Int64?
+
+CollectiveCorrectionInvoiceServicePartId
+
+   Type: Int64?
+
+GenerateTextRowsForInvoicesIncludedInCollectiveCorrection
+
+   Type: Boolean
+
+CheckIfDeliveryDateIsLaterThanInvoiceDate
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+UseOrApplyMalaysiaServiceTax
+
+   Type: Boolean
+
+UseSeparateAccountsForUnpaidAndPaidInvoice
+
+   Type: Boolean
+
+PurchaseHoldEimInvoiceWhenLinkedOrderNotDelivered
+
+   Type: Boolean
+
+SalesDefaultWriteOffCodeIdForAutomaticIncomingPaymentMatchDiff
+
+   Type: Int64
+
+SalesDaysOfGraceForCashDiscountOnIncomingPayment
+
+   Type: Int32
+
+AccountingMandatoryProjectCostTypeOnAccountWithProject
+
+   Type: Boolean
+
+ReturnReusableToolsWhenReturnOperationReportedFinished
+
+   Type: Boolean
+
+WorkshopClearAllMaterialsAtStartOperation
+
+   Type: Boolean
+
+WorkshopAllowWorkCenterReplanningForOperation
+
+   Type: Boolean
+
+WorkshopPreviousOperationStartedCheck
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+WorkshopRequireOperatorIdForMachineRecording
+
+   Type: Boolean
+
+WorkshopReasonabilityCheckOfExcessReporting
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+WorkshopAllowedExcessReportingInPercentOfPlannedQuantity
+
+   Type: Decimal
+
+WorkshopReasonabilityCheckWhenDeletingRest
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+WorkshopMaxRestDeletionAllowedInPercentOfPlannedQuantity
+
+   Type: Decimal
+
+AccountingFinishProjectWhenFinishingLastActivity
+
+   Type: Boolean
+
+EditableStageOfCompletionInTheRevenueCalculation
+
+   Type: Boolean
+
+SalesPrintoutOnPaymentReminderEmailSent
+
+   Type: Boolean
+
+SalesPrintoutOnPaymentReminderEmailSentNumberOfCopies
+
+   Type: Int32
+
+AccountingFixedAssetDepreciationValueBasis
+
+   Type: Int32
+     * Months: 0
+     * Days: 1
+
+AccountingFixedAssetDefaultDepreciationStart
+
+   Type: Int32
+     * AcquisitionMonthStart: 0
+     * AcquisitionDate: 1
+     * MonthAfterAcquisition: 2
+     * AcquisitionYearStart: 3
+
+StockOrderReceivingInspection
+
+   Type: Boolean
+
+ShowExtraFieldIdentifier
+
+   Type: Boolean
+
+EnableSearchIndexing
+
+   Type: Boolean
+
+WarnIfPartNameIsMissingTranslations
+
+   Type: Boolean
+
+AccountingPerformFinalDepreciationOnAssetSale
+
+   Type: Boolean
+
+PurchaseSetupTimePerOrderRow
+
+   Type: TimeSpan
+
+PurchaseUnitTimePerPackage
+
+   Type: TimeSpan
+
+SalesDefaultRoundOffOnNewCustomer
+
+   Type: Boolean
+
+AccountingUnplannedStockMovementBookingSource
+
+   Type: Int32
+     * PostingMatrix: 0
+     * PostingMethod: 1
+
+CodeEntriesWithoutValue
+
+   Type: Boolean
+
+UseNumericPostingMatchForProductGroup
+
+   Type: Boolean
+
+UseCycleTimeAndIneffectiveTimeInBomAndRouting
+
+   Type: Boolean
+
+WarnIfMaterialIsNotUniqueInBomAndRouting
+
+   Type: Boolean
+
+NumberOfLevelsInBomAndRouting
+
+   Type: Int32
+
+IsIncludeCalculationMarkupInDefaultValues
+
+   Type: Boolean
+
+PurchasePaymentDateCalulationCalendarId
+
+   Type: Int64
+
+SalesDueDateCalulationCalendarId
+
+   Type: Int64
+
+UseJointPaymentRegistration
+
+   Type: Boolean
+
+SalesAgreementManageSuspendedVatOnAdvanceInvoice
+
+   Type: Boolean
+
+SalesAgreementDefaultSuspendedVatRateId
+
+   Type: Int64?
+
+SalesCopyCustomersAgreementNumberCustomerOrderNumber
+
+   Type: Boolean
+
+UseDetailedVatPosting
+
+   Type: Boolean
+
+SalesDefaultFactoringOnNewCustomer
+
+   Type: Boolean
+
+PurchaseWarningDaysBeforeInvoiceDueDate
+
+   Type: Int32
+
+UseCashBook
+
+   Type: Boolean
+
+ScheduledDepreciationMethod
+
+   Type: Int32
+     * DistributeForRemainingPeriod: 0
+     * PercentOfAcquisitionValue: 1
+
+PurchaseAllowedExchangeRatePercentageDifferenceImportedInvoice
+
+   Type: Decimal?
+
+PurchaseUseDedicatedInvoiceAuthorizerOnBookingRow
+
+   Type: Boolean
+
+AutomaticVatCodingOnVoucher
+
+   Type: Int32
+     * None: 0
+     * NetAmount: 1
+     * GrossAmount: 2
+
+AutomaticVatCodingOnOtherPayments
+
+   Type: Int32
+     * None: 0
+     * NetAmount: 1
+     * GrossAmount: 2
+
+ApplyInspectionAndRejectionLocation
+
+   Type: Boolean
+
+HidePriceAndDiscountInReportArrival
+
+   Type: Boolean
+
+SubcontractPrintTransportLabelWhenPrintingDeliveryNote
+
+   Type: Boolean
+
+PurchasePaymentDateForOverdueElectronicHolidayOption
+
+   Type: Int32
+     * Today: 0
+     * NextWorkday: 1
+
+PostDetailedVatForSupplierInvoice
+
+   Type: Boolean
+
+LatestBackupWarningInterval
+
+   Type: Int32
+
+BackupNotifierEmailSender
+
+   Type: String
+
+BackupNotifierExchangeUserName
+
+   Type: String
+
+PackageMaintainerKey
+
+   Type: Byte[]
+
+PackageMaintainerKeyFileName
+
+   Type: String
+
+DefaultCodeForInterruptionIndirectWorkCodeId
+
+   Type: Int64?
+
+SetupTimeIndirectWorkCodeId
+
+   Type: Int64?
+
+ShortStopsIndirectWorkCodeId
+
+   Type: Int64?
+
+RunningWitoutOrderWorkCodeId
+
+   Type: Int64?
+
+TimeLimitForShortStops
+
+   Type: Decimal
+
+LimitForGaugePerformanceYellowAreaPercentage
+
+   Type: Decimal
+
+LimitForGaugePerformanceGreenAreaPercentage
+
+   Type: Decimal
+
+LimitForGaugeAvailabilityYellowAreaPercentage
+
+   Type: Decimal
+
+LimitForGaugeAvailabilityGreenAreaPercentage
+
+   Type: Decimal
+
+LimitForGaugeQualityYellowAreaPercentage
+
+   Type: Decimal
+
+LimitForGaugeQualityGreenAreaPercentage
+
+   Type: Decimal
+
+CalculationSelectionForStockTransactionLog
+
+   Type: Int32
+     * Current: 0
+     * OnReporting: 1
+
+PurchaseEnableInitialBookingOfImportedExpenseAndEInvoice
+
+   Type: Boolean
+
+NumberOfStockAgeingBuckets
+
+   Type: Int32
+
+DefaultStockAgeingBucketLength
+
+   Type: Int32
+
+PostCancelledRecordsWithNegativeAmount
+
+   Type: Boolean
+
+WebManufacturingPickingListQuantityStrategy
+
+   Type: Int32
+     * Zero: 0
+     * RemainingQuantity: 1
+
+WebManufacturingPickingListAllowLocationChange
+
+   Type: Boolean
+
+WebManufacturingPickingListAllowLocationScan
+
+   Type: Boolean
+
+WebManufacturingPickingListAllowCountByScanning
+
+   Type: Boolean
+
+WebManufacturingScanningFields
+
+   Type: Int32
+     * Yes: 1
+     * No: 2
+
+WebManufacturingAllowManualInput
+
+   Type: Int32
+     * Location: 1
+     * Identity: 2
+     * Quantity: 4
+
+WebManufacturingShowPickingInstructions
+
+   Type: Int32
+     * ManufacturingOrder: 1
+     * Operation: 2
+     * Material: 4
+
+WebManufacturingExpandPickingInstructions
+
+   Type: Boolean
+
+StockTransactionUndoReportingActualDateSetting
+
+   Type: Int32
+     * CurrentDate: 0
+     * OriginalReportingDate: 1
+
+PartVersionManagement
+
+   Type: Boolean
+
+PartVersionDelimiter
+
+   Type: Int32
+     * Dash: 0
+     * Pipe: 1
+     * Colon: 2
+
+WorkshopIndirectWorkCodeIdForDeactivateWork
+
+   Type: Int64?
+
+PurchaseEnablePaymentPlanOnOrders
+
+   Type: Boolean
+
+PurchasePaymentPlanManageSuspendedVatOnAdvanceInvoice
+
+   Type: Boolean
+
+PurchaseWithholdTax
+
+   Type: Boolean
+
+PurchasePostWithholdTax
+
+   Type: Int32
+     * OutgoingPayments: 0
+     * InvoiceRegistration: 1
+
+GroupCustomerOrderRowsInPlanningView
+
+   Type: Boolean
+
+GroupQuantityFromSeveralLocations
+
+   Type: Int32
+     * No: 0
+     * Yes: 1
+     * Ask: 2
+
+IsReasonCodeTimeConsumptionActive
+
+   Type: Boolean
+
+ReferenceNumberActivatedByDefault
+
+   Type: Boolean
+
+SalesAffectBalanceIsTicked
+
+   Type: Boolean
+
+SalesEnableSplitInvoiceBasis
+
+   Type: Boolean
+
+SalesManageDeliveryDateOnOrderHeader
+
+   Type: Boolean
+
+PurchasesManageDeliveryDateOnOrderHeader
+
+   Type: Boolean
+
+PrintOnlyFirstDwgPage
+
+   Type: Boolean
+
+AccountingBlockFromChangingVoucherRows
+
+   Type: Boolean
+
+IsOrderNumberAfterSupplierInTabOrder
+
+   Type: Boolean
+
+EnableReferenceMatchingInM2mOrXmlSupplierInvoices
+
+   Type: Boolean
+
+StockPackageHandling
+
+   Type: Boolean
+
+KeepEmptyPackages
+
+   Type: Boolean
+
+AllowStockMovementOfPickListClearance
+
+   Type: Boolean
+
+UsePutawayRulesManufacturing
+
+   Type: Boolean
+
+UsePutawayRulesPurchase
+
+   Type: Boolean
+
+EnablePutawayValidations
+
+   Type: Boolean
+
+SalesOrderRowAutomaticSpecification
+
+   Type: Int32
+     * PartNumber: 1
+     * PartName: 2
+
+PurchaseOrderRowAutomaticSpecification
+
+   Type: Int32
+     * PartNumber: 1
+     * PartName: 2
+
+SalesIncrementOfPositions
+
+   Type: Int32
+     * Singulars: 0
+     * Tens: 1
+     * Hundreds: 2
+
+SalesRecalculateLockedPositions
+
+   Type: Boolean
+
+SalesPositionNumbersWhenInsertingNewRow
+
+   Type: Int32
+     * InsertPosRecalculate: 0
+     * InsertPosManually: 1
+     * RecalculateAll: 2
+
+PurchaseIncrementOfPositions
+
+   Type: Int32
+     * Singulars: 0
+     * Tens: 1
+     * Hundreds: 2
+
+PurchaseRecalculateLockedPositions
+
+   Type: Boolean
+
+PurchasePositionNumbersWhenInsertingNewRow
+
+   Type: Int32
+     * InsertPosRecalculate: 0
+     * InsertPosManually: 1
+     * RecalculateAll: 2
+
+MandatoryPersonInMoveStockBalance
+
+   Type: Boolean
+
+GroupCorporateIdInBankIntegration
+
+   Type: Boolean
+
+ZeroBalancingCashPool
+
+   Type: Boolean
+
+AccountingStandard
+
+   Type: Int32
+     * No: 0
+     * National: 1
+     * International: 2
+
+MobileClientDomainWithProtocol
+
+   Type: String
+
+UseAdditionalIds
+
+   Type: Boolean
+
+WebPurchaseMaterialRowQuantitySuggestion
+
+   Type: Int32
+     * None: 0
+     * Advice: 1
+     * RestQuantity: 2
+
+WebPurchaseSubcontractRestQuantitySuggestion
+
+   Type: Int32
+     * None: 0
+     * QuantityAtSubcontractor: 1
+     * RestQuantity: 2
+
+WebPurchaseStockOrderRestQuantitySuggestion
+
+   Type: Int32
+     * None: 0
+     * InTransit: 1
+
+WebStockCountInListHideCurrentBalanceDuringCount
+
+   Type: Boolean
+
+NegativeQuantityOnPartHandling
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+NegativeQuantityOnLocationHandling
+
+   Type: Int32
+     * None: 0
+     * Warning: 1
+     * Error: 2
+
+CalculateScheduledDepreciationFromPercentageOfAcquisitionValue
+
+   Type: Boolean
+
+WorkshopIsReduceCapacityForPlannedAbsence
+
+   Type: Boolean
+
+SalesOrderInflowCustomerOrderBaseType
+
+   Type: Int32
+     * NewSales: 1
+     * StockOrder: 2
+     * Agreement: 4
+
+SalesOrderInflowIncludeOrdersFrom
+
+   Type: Int32
+     * None: 0
+     * CustomerOrder: 1
+     * DeliveryReporting: 2
+     * CustomerOrderInvoice: 4
+     * All: -1
+
+SalesOrderInflowIncludePreliminaryCustomerOrders
+
+   Type: Boolean
+
+SalesOrderInflowIncludeAlloyCost
+
+   Type: Boolean
+
+SalesOrderInflowShowOrderInflowForDeletedOrders
+
+   Type: Boolean
+
+SalesOrderInflowShowCalledOrderRows
+
+   Type: Boolean
+
+SalesOrderInflowNewOrderInflowDate
+
+   Type: Int32
+     * DeliveryDate: 0
+     * OrderDate: 1
+     * LogDate: 2
+
+SalesOrderInflowNewOrderInflowDateAtDelivery
+
+   Type: Int32
+     * DeliveryDate: 0
+     * OrderDate: 1
+     * LogDate: 2
+
+SalesOrderInflowChangedOrderInflowDate
+
+   Type: Int32
+     * DeliveryDate: 0
+     * OrderDate: 1
+     * LogDate: 2
+
+WebDeliveryReportingParameters.WebDeliveryReportingPickingListFilter
+
+   Type: Int32
+     * Mine: 0
+     * Unassigned: 1
+     * Others: 2
+     * InProgress: 4
+
+WebDeliveryReportingParameters.WebDeliveryReportingPickingListRowOrder
+
+   Type: Int32
+     * MainPartLocation: 0
+     * PartLocation: 1
+
+WebDeliveryReportingParameters.WebDeliveryReportingDefaultPartIdForNewRows
+
+   Type: Int64?
+
+WebDeliveryReportingParameters.WebDeliveryReportingPickingListQuantityStrateg
+y
+
+   Type: Int32
+     * Zero: 0
+     * TargetQuantity: 1
+
+WebDeliveryReportingParameters.WebDeliveryReportingPrintingStrategy
+
+   Type: Int32
+     * Never: 0
+     * Confirm: 1
+     * Automatic: 2
+
+WebDeliveryReportingParameters.WebDeliveryReportingPrintingDocuments
+
+   Type: Int32
+     * None: 0
+     * TransportLabel: 1
+     * DeliveryNote: 2
+
+AgentParameters.AgentEmailSender
+
+   Type: String
+
+AgentParameters.AgentExchangeUserName
+
+   Type: String
+
+AgentParameters.AgentExchangeMailPassword
+
+   Type: String
+
+UpdatePriceDialogStandardPriceSettings.UpdatePriceDialogStandardPriceSettings
+Price
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogStandardPriceSettings.UpdatePriceDialogStandardPriceSettings
+FuturePrice
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsPrice
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsCurrency
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsStaggeredPrices
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsSetupPrice
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsDiscount
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsSupplierPartNumber
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsLeadTime
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsPriceValidThrough
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsFuturePrice
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsFutureSetupPrice
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsFutureValidThrough
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsPriceRemark
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSe
+ttingsComment
+
+   Type: Int32
+     * ReadOnly: 0
+     * CanUpdate: 1
+     * CanUpdateAndCheckedByDefault: 2
+
+CreateNewLocationForArrivalReportingStrategyParameters.CreateNewLocationForAr
+rivalReporting
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * OnlyTraceable: 2
+
+CreateNewLocationForArrivalReportingStrategyParameters.LocationNameCreationSt
+rategy
+
+   Type: Int32
+     * Manually: 0
+     * Stars: 1
+     * Sequence: 2
+
+ManufacturingCreateCaseEntryForOperationRejections.CreateCaseEntryTypeOperati
+on
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * CreateWithQuestion: 2
+
+ManufacturingCreateCaseEntryForOperationRejections.CaseTypeIdOperation
+
+   Type: Int64?
+
+ManufacturingCreateCaseEntryForMaterialRejections.CreateCaseEntryTypeMaterial
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * CreateWithQuestion: 2
+
+ManufacturingCreateCaseEntryForMaterialRejections.CaseTypeIdMaterial
+
+   Type: Int64?
+
+PurchaseCreateCaseEntryForPurchaseOrderRejections.CreateCaseEntryTypePurchase
+Order
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * CreateWithQuestion: 2
+
+PurchaseCreateCaseEntryForPurchaseOrderRejections.CaseTypeIdPurchaseOrder
+
+   Type: Int64?
+
+SystemCheckDeliveryTimeParameters.RunAnalysisAutomatically
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.UseCheckDeliveryTime
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.CheckLoading
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.LoadingOnlyWorkCenterIncludedInCDT
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.DifferenceCalculationAlternative
+
+   Type: Int32
+     * Individual: 0
+     * Puzzle: 1
+
+SystemCheckDeliveryTimeParameters.LoadingUseSuggestions
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.LoadingConsiderAvailabilityFactor
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.ReactionTime
+
+   Type: TimeSpan
+
+SystemCheckDeliveryTimeParameters.CheckMaterial
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.MaterialUseSuggestions
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.MaterialUseForecast
+
+   Type: Boolean
+
+SystemCheckDeliveryTimeParameters.ExistingOrderFinishDateAlternative
+
+   Type: Int32
+     * StoredNewFinishDate: 0
+     * OrderFinishDate: 1
+
+SystemCheckDeliveryTimeParameters.MaterialPartTemplateTypeAlternative
+
+   Type: Int32
+     * None: 0
+     * Part: 1
+     * ConsumableTool: 2
+     * ReusableTool: 4
+     * ToolList: 8
+
+SystemCheckDeliveryTimeParameters.CheckDeliveryTimeAnalyseOrderAlternative
+
+   Type: Int32
+     * None: 0
+     * MainPart: 1
+     * AllParts: 2
+
+SystemCheckDeliveryTimeParameters.UseSafetyTime
+
+   Type: Boolean
+
+PartConfigurationParameters.PartConfigurationPriceSummaryTypeOnCustomerOrderR
+ow
+
+   Type: Int32
+     * Netto: 1
+     * GrossIncludingDiscount: 2
+
+PartConfigurationParameters.PartConfigurationShowFreeTextIn
+
+   Type: Int32
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+PartConfigurationParameters.PartConfigurationShowExcludedSelectionRows
+
+   Type: Boolean
+
+PartConfigurationParameters.PartConfigurationPriceAlternativeForCalculatingCo
+ntributionMargin
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+PartConfigurationParameters.PartConfigurationPriceListForCalculatingContribut
+ionMargin
+
+   Type: Int64?
+
+PartConfigurationParameters.PartConfigurationUsePriceFormulaForWeightCalculat
+ion
+
+   Type: Boolean
+
+PartConfigurationParameters.SalesDocumentDisplayType
+
+   Type: Int32?
+     * None: 0
+     * Label: 1
+     * PartNumber: 2
+     * Name: 4
+     * Quantity: 8
+     * Price: 16
+     * Discount: 32
+     * NetPrice: 64
+     * Amount: 128
+     * Image: 256
+     * ExtendedDescription: 512
+     * AdditionalName: 1024
+
+PartConfigurationParameters.PurchaseDocumentDisplayType
+
+   Type: Int32?
+     * None: 0
+     * Label: 1
+     * PartNumber: 2
+     * Name: 4
+     * Quantity: 8
+     * Price: 16
+     * Discount: 32
+     * NetPrice: 64
+     * Amount: 128
+     * Image: 256
+     * ExtendedDescription: 512
+     * AdditionalName: 1024
+
+PartConfigurationParameters.ManufacturingDocumentDisplayType
+
+   Type: Int32?
+     * None: 0
+     * Label: 1
+     * PartNumber: 2
+     * Name: 4
+     * Quantity: 8
+     * Price: 16
+     * Discount: 32
+     * NetPrice: 64
+     * Amount: 128
+     * Image: 256
+     * ExtendedDescription: 512
+     * AdditionalName: 1024
+
+PartConfigurationParameters.UseStaggedPricesOnSelectionRows
+
+   Type: Boolean
+
+PartConfigurationParameters.PartConfigurationSelectionMergeOption
+
+   Type: Int32
+     * No: 0
+     * YesWhenSameOperation: 1
+     * YesWhenSameOperationAndPos: 2
+
+PartConfigurationParameters.CopyExtendedDescriptionToOptionComment
+
+   Type: Boolean
+
+PartConfigurationParameters.NumberOfCharactersInManagedOptionsPartIdentifierS
+earch
+
+   Type: Int32
+
+PartConfigurationParameters.IsEmissionCalculationEnabled
+
+   Type: Boolean
+
+WorkshopCreateCaseEntryForOperationRejections.CreateCaseEntryTypeOperation
+
+   Type: Int32
+     * None: 0
+     * Always: 1
+     * CreateWithQuestion: 2
+     * CreateInBackground: 3
+
+WorkshopCreateCaseEntryForOperationRejections.CaseTypeIdOperation
+
+   Type: Int64?
+
+UnplannedStockDepositPriceAlternatives.Default
+
+   Type: UnplannedStockDepositPriceAlternative
+
+UnplannedStockDepositPriceAlternatives.StockCountPriceAlternativePurchasedPar
+ts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+UnplannedStockDepositPriceAlternatives.StockCountPriceAlternativeManufactured
+Parts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+UnplannedStockDepositPriceAlternatives.UnplannedStockTransactionPriceAlternat
+ivePurchasedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+UnplannedStockDepositPriceAlternatives.UnplannedStockTransactionPriceAlternat
+iveManufacturedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+UnplannedStockDepositPriceAlternatives.NegativeReportingPriceAlternativePurch
+asedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+UnplannedStockDepositPriceAlternatives.NegativeReportingPriceAlternativeManuf
+acturedParts
+
+   Type: Int32
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

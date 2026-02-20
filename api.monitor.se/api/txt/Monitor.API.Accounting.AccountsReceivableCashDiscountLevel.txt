@@ -1,0 +1,49 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AccountsReceivableCashDiscountLevels
+
+   Queryable, Introduced in version 22.5
+GET https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsReceivableCashDisc
+ountLevels
+
+   Represents a cash discount level for an accounts receivable.
+
+GUID
+
+12EA47B2-0FAC-451F-BC95-A59F252094CA
+
+Required permission
+
+Show accounts receivable
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the cash discount level.
+   ParentId Int64 The business key identifier of the accounts receivable
+   the cash discount level belongs to.
+     * References AccountsReceivables
+
+   Discount Decimal? The discount in percent for the cash discount level.
+   DiscountDate DateTimeOffset? The date to which the discount applies.
+   RowIndex Int32? The row index of the cash discount level.
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": 0,
+  "Discount": null,
+  "DiscountDate": null,
+  "RowIndex": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

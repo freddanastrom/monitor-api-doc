@@ -1,0 +1,264 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>BlanketOrderSalesRowInformation | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="BlanketOrderSalesRowInformation | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.CustomerOrders.BlanketOrderSalesRowInformation.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Sales.Commands.CustomerOrders.BlanketOrderSalesRowInformation">
+<h1 id="blanketordersalesrowinformation">BlanketOrderSalesRowInformation</h1>
+
+<p><em>Type</em></p>
+<p>Represents a blanket order sales row information.</p>
+<p>Used by the <a class="xref" href="Monitor.API.Sales.Commands.CustomerOrders.BlanketOrderSalesInformation.html">BlanketOrderSalesInformation</a> type.</p>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BlanketOrderSalesId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the blanket order.<br><br><ul><li>References <a class="xref" href="Monitor.API.Sales.BlanketOrderSales.html">BlanketOrderSales</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BlanketOrderNumber</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The human readable identifier of the blanket order.<br><br><ul><li>Max length is 15</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BlanketOrderSalesRowId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the blanket order row.<br><br><ul><li>References <a class="xref" href="Monitor.API.Sales.BlanketOrderSalesRow.html">BlanketOrderSalesRows</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BlanketOrderStatus</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The blanket order status.<br><br><ul><li>Registered: 1</li><li>Printed: 2</li><li>PartiallyCalledOf: 7</li><li>FullyCalledOf: 8</li><li>History: 9</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity on the blanket order row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ReservedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The not available quantity on the blanket order row reserved by customer order rows.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>RemainingQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The remaining quantity on the blanket order row after reservations.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Position</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The position of the blanket order row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>RowValidThrough</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The valid through date of the blanket order row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Price</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The price of the blanket order row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceCurrency</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the row's price currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The setup price of the blanket order row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPriceCurrency</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the row's setup price currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderPriority</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The priority of the blanket order.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderValidFrom</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The valid from date of the blanket order.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderValidThrough</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The valid through date of the blanket order.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The order date of the blanket order.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderValidationPeriod</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>Specifies the validation period of the blanket order.<br><br><ul><li>OrderDate: 0</li><li>DeliveryDate: 1</li></ul></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;BlanketOrderSalesId&quot;: 0,
+  &quot;BlanketOrderNumber&quot;: null,
+  &quot;BlanketOrderSalesRowId&quot;: 0,
+  &quot;BlanketOrderStatus&quot;: 0,
+  &quot;OrderQuantity&quot;: 0.0,
+  &quot;ReservedQuantity&quot;: 0.0,
+  &quot;RemainingQuantity&quot;: 0.0,
+  &quot;Position&quot;: null,
+  &quot;RowValidThrough&quot;: null,
+  &quot;Price&quot;: null,
+  &quot;PriceCurrency&quot;: null,
+  &quot;SetupPrice&quot;: null,
+  &quot;SetupPriceCurrency&quot;: null,
+  &quot;OrderPriority&quot;: 0,
+  &quot;OrderValidFrom&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;OrderValidThrough&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;OrderDate&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;OrderValidationPeriod&quot;: 0
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Sales.Commands.CustomerOrders.BlanketOrderSalesRowInformation.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

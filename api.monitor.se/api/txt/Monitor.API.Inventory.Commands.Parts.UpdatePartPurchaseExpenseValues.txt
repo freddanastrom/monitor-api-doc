@@ -1,0 +1,165 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePartPurchaseExpenseValues
+
+   Command, Introduced in version 2.48
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdatePartPurchaseEx
+penseValues
+
+   Updates part purchase expense values for a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part. The entity id of the response is the business key identifier
+   of the updated part purchase expense values.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the part purchase expense
+   values.
+   References Parts
+     * Mandatory
+
+   Expense1PercentOfPriceValue DecimalInput Expense1 (default name:
+   Packaging) - percent of price.
+   Expense1PerEachValue DecimalInput Expense1 (default name: Packaging) -
+   per each.
+   Expense2PercentOfPriceValue DecimalInput Expense2 (default name:
+   Freight) - percent of price.
+   Expense2PerEachValue DecimalInput Expense2 (default name: Freight) -
+   per each.
+   Expense3PercentOfPriceValue DecimalInput Expense3 (default name:
+   Customs duty) - percent of price.
+   Expense3PerEachValue DecimalInput Expense3 (default name: Customs duty)
+   - per each.
+   CertificatePercentOfPriceValue DecimalInput Certificate - percent of
+   price.
+   CertificatePerEachValue DecimalInput Certificate - per each.
+   CertificatePerKgValue DecimalInput Certificate - per kg.
+   CertificatePerPackageValue DecimalInput Certificate - per package.
+   CertificatePerOrderValue DecimalInput Certificate - per order.
+   CertificatePerQuantityValue DecimalInput Certificate - per quantity.
+   CertificateQuantityValue DecimalInput Certificate - quantity.
+   Expense1PerKgValue DecimalInput Expense1 (default name: Packaging) -
+   per kg.
+   Expense1PerPackageValue DecimalInput Expense1 (default name: Packaging)
+   - per package.
+   Expense1PerOrderValue DecimalInput Expense1 (default name: Packaging) -
+   per order.
+   Expense1PerQuantityValue DecimalInput Expense1 (default name:
+   Packaging) - per quantity.
+   Expense1QuantityValue DecimalInput Expense1 (default name: Packaging) -
+   quantity.
+   Expense2PerKgValue DecimalInput Expense2 (default name: Freight) - per
+   kg.
+   Expense2PerPackageValue DecimalInput Expense2 (default name: Freight) -
+   per package.
+   Expense2PerOrderValue DecimalInput Expense2 (default name: Freight) -
+   per order.
+   Expense2PerQuantityValue DecimalInput Expense2 (default name: Freight)
+   - per quantity.
+   Expense2QuantityValue DecimalInput Expense2 (default name: Freight) -
+   quantity.
+   Expense3PerKgValue DecimalInput Expense3 (default name: Customs duty) -
+   per kg.
+   Expense3PerPackageValue DecimalInput Expense3 (default name: Customs
+   duty) - per package.
+   Expense3PerOrderValue DecimalInput Expense3 (default name: Customs
+   duty) - per order.
+   Expense3PerQuantityValue DecimalInput Expense3 (default name: Customs
+   duty) - per quantity.
+   Expense3QuantityValue DecimalInput Expense3 (default name: Customs
+   duty) - quantity.
+   Expense4PercentOfPriceValue DecimalInput Expense4 (default name:
+   Tooling) - percent of price.
+   Expense4PerEachValue DecimalInput Expense4 (default name: Tooling) -
+   per each.
+   Expense4PerKgValue DecimalInput Expense4 (default name: Tooling) - per
+   kg.
+   Expense4PerPackageValue DecimalInput Expense4 (default name: Tooling) -
+   per package.
+   Expense4PerOrderValue DecimalInput Expense4 (default name: Tooling) -
+   per order.
+   Expense4PerQuantityValue DecimalInput Expense4 (default name: Tooling)
+   - per quantity.
+   Expense4QuantityValue DecimalInput Expense4 (default name: Tooling) -
+   quantity.
+   Expense5PercentOfPriceValue DecimalInput Expense5 (default name: Other)
+   - percent of price.
+   Expense5PerEachValue DecimalInput Expense5 (default name: Other) - per
+   each.
+   Expense5PerKgValue DecimalInput Expense5 (default name: Other) - per
+   kg.
+   Expense5PerPackageValue DecimalInput Expense5 (default name: Other) -
+   per package.
+   Expense5PerOrderValue DecimalInput Expense5 (default name: Other) - per
+   order.
+   Expense5PerQuantityValue DecimalInput Expense5 (default name: Other) -
+   per quantity.
+   ///
+   Expense5QuantityValue DecimalInput Expense5 (default name: Other) -
+   quantity.
+
+Example
+
+{
+  "Id": 0,
+  "Expense1PercentOfPriceValue": null,
+  "Expense1PerEachValue": null,
+  "Expense2PercentOfPriceValue": null,
+  "Expense2PerEachValue": null,
+  "Expense3PercentOfPriceValue": null,
+  "Expense3PerEachValue": null,
+  "CertificatePercentOfPriceValue": null,
+  "CertificatePerEachValue": null,
+  "CertificatePerKgValue": null,
+  "CertificatePerPackageValue": null,
+  "CertificatePerOrderValue": null,
+  "CertificatePerQuantityValue": null,
+  "CertificateQuantityValue": null,
+  "Expense1PerKgValue": null,
+  "Expense1PerPackageValue": null,
+  "Expense1PerOrderValue": null,
+  "Expense1PerQuantityValue": null,
+  "Expense1QuantityValue": null,
+  "Expense2PerKgValue": null,
+  "Expense2PerPackageValue": null,
+  "Expense2PerOrderValue": null,
+  "Expense2PerQuantityValue": null,
+  "Expense2QuantityValue": null,
+  "Expense3PerKgValue": null,
+  "Expense3PerPackageValue": null,
+  "Expense3PerOrderValue": null,
+  "Expense3PerQuantityValue": null,
+  "Expense3QuantityValue": null,
+  "Expense4PercentOfPriceValue": null,
+  "Expense4PerEachValue": null,
+  "Expense4PerKgValue": null,
+  "Expense4PerPackageValue": null,
+  "Expense4PerOrderValue": null,
+  "Expense4PerQuantityValue": null,
+  "Expense4QuantityValue": null,
+  "Expense5PercentOfPriceValue": null,
+  "Expense5PerEachValue": null,
+  "Expense5PerKgValue": null,
+  "Expense5PerPackageValue": null,
+  "Expense5PerOrderValue": null,
+  "Expense5PerQuantityValue": null,
+  "Expense5QuantityValue": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,405 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>SetProperties | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="SetProperties | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.CustomerOrders.SetPropertiesCustomerOrder.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Sales.Commands.CustomerOrders.SetPropertiesCustomerOrder">
+<h1 id="setproperties">SetProperties</h1>
+
+<p><em>Command, Introduced in version 2.18</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetProperties
+</code></pre>
+<p>Updates a customer order.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+updated customer order. References <a class="xref" href="Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a></p>
+<p>The entity id of the response is the same as the root entity id.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify customer order
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CustomerOrderId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the customer order to update.<br><br>References <a class="xref" href="Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a><br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Status</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The status of the customer order.<br><br><ul><li>NotInitialized: 0</li><li>Registered: 1</li><li>OrderConfirmationPrinted: 2</li><li>CanNotConfirmDeliveryTime: 3</li><li>DeliveryNotePrinted: 4</li><li>PartiallyDelivered: 5</li><li>History: 9</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PaymentTermId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the payment term of the customer order.<br>            <br>References <a class="xref" href="Monitor.API.Common.PaymentTerm.html">PaymentTerms</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>PaymentTermDescription</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The payment term description of the customer order.<br><br><ul><li>Max length is 35</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>GracePeriodInDays</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The customer order's grace period in days.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PaymentMethodId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order's payment method.<br>            <br>References <see cref="P:Monitor.API.Sales.CustomerOrder.PaymentMethod"></see><br></td>
+<td></td>
+</tr>
+<tr>
+<td>InvoiceType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The invoice type of the customer order.<br><br><ul><li>Standard: 1</li><li>Internal: 2</li><li>CashReceipt: 3</li><li>Interest: 4</li><li>OnAccount: 5</li><li>DebitNote: 6</li><li>ServiceTax: 7</li><li>CorrectionInvoice: 8</li><li>CollectiveCorrectionInvoice: 9</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>DeliveryTermId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order's delivery term.<br>            <br>References <a class="xref" href="Monitor.API.Common.DeliveryTerm.html">DeliveryTerms</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>DeliveryTermDescription</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The delivery term description of the customer order.<br><br><ul><li>Max length is 35</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>DeliveryMethodId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order's delivery method.<br>            <br>References <a class="xref" href="Monitor.API.Common.DeliveryMethod.html">DeliveryMethods</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>DeliveryMethodDescription</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The delivery method description of the customer order.<br><br><ul><li>Max length is 35</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>WarehouseId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the warehouse that the customer order belongs to.<br>            <br>References <a class="xref" href="Monitor.API.Common.Warehouse.html">Warehouses</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>SellerId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order's seller.<br>            <br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>InvoiceCustomerId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the invoice customer that the customer order<br>belongs to.<br>            <br>References <a class="xref" href="Monitor.API.Sales.Customer.html">Customers</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>InvoiceStatusPending</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Specifies if the invoice created for the customer order should<br>start out as pending.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OurReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of our reference for the customer order.<br>            <br>Reference <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>OurReferenceName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The name of our reference for the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BusinessContactReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer's reference for the customer order.<br>            <br>References <a class="xref" href="Monitor.API.Common.BusinessContactReference.html">BusinessContactReferences</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>BusinessContactReferenceName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The name of the customer's reference for the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>GoodsLabel1</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The goods label of the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>GoodsLabel2</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The goods label of the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDateTimeInput.html">NotNullDateTimeInput</a></td>
+<td>The order date of the customer order.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>BusinessContactOrderNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The end-customer's order number for the customer order.<br><br><ul><li>Max length is 30</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Preliminary</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Specifies if the customer order is to be considered preliminary.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>CategoryString</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The category string on the customer order.<br><br><ul><li>Max length is 15</li></ul></td>
+<td>Introduced in version 2.39</td>
+</tr>
+<tr>
+<td>ProjectId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the project to associate the customer order with.<br><br>References <a class="xref" href="Monitor.API.Common.Project.html">Projects</a><br></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>ConsigneeReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the consignee reference to set for the customer order.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.BusinessContactReference.html">BusinessContactReferences</a></li></ul></td>
+<td>Introduced in version 2.41</td>
+</tr>
+<tr>
+<td>TransportTime</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The transport time of the customer order in workdays.<br></td>
+<td>Introduced in version 2.45</td>
+</tr>
+<tr>
+<td>PaymentPlanTemplateId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order's payment plan template.<br>            <br>References <see cref="P:Monitor.API.Sales.CustomerOrder.PaymentPlanTemplate"></see><br></td>
+<td>Introduced in version 2.48</td>
+</tr>
+<tr>
+<td>ComprehensiveInvoiceGroupingMode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>Specifies if the customer order is part of a comprehensive invoice, and how they are grouped.<br><br><ul><li>None: 0</li><li>Customer: 1</li><li>Order: 2</li><li>DeliveryNote: 3</li></ul></td>
+<td>Introduced in version 2.51</td>
+</tr>
+<tr>
+<td>Priority</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The priority of the customer order.<br><br>Priority must be between 1 through 9.<br></td>
+<td>Introduced in version 2.54</td>
+</tr>
+<tr>
+<td>PartialDeliveryType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The partial delivery type of the customer.<br><br><ul><li>None: 0</li><li>PerOrder: 1</li><li>PerRow: 2</li><li>NoneDelete: 3 (Introduced in version 22.8)</li><li>PerDeliveryDate: 4 (Introduced in version 25.3)</li></ul></td>
+<td>Introduced in version 22.6</td>
+</tr>
+<tr>
+<td>ShipmentPayer</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>Specifies who is responsible for the shipment payment for the customer order.<br><br><ul><li>BuyerPays: 1</li><li>SellerPays: 2</li><li>OtherPayer: 3</li><li>Incoterms: 4</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>DeliveryInstruction</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The delivery instruction of the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>ConsigneeReferenceName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The consignee reference name of the customer order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>DestinationForDeliveryTerm</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The destination for the delivery term.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 24.7</td>
+</tr>
+<tr>
+<td>Factoring</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if factoring is activated for the customer order.<br></td>
+<td>Introduced in version 25.7</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;CustomerOrderId&quot;: 0,
+  &quot;Status&quot;: null,
+  &quot;PaymentTermId&quot;: null,
+  &quot;PaymentTermDescription&quot;: null,
+  &quot;GracePeriodInDays&quot;: null,
+  &quot;PaymentMethodId&quot;: null,
+  &quot;InvoiceType&quot;: null,
+  &quot;DeliveryTermId&quot;: null,
+  &quot;DeliveryTermDescription&quot;: null,
+  &quot;DeliveryMethodId&quot;: null,
+  &quot;DeliveryMethodDescription&quot;: null,
+  &quot;WarehouseId&quot;: null,
+  &quot;SellerId&quot;: null,
+  &quot;InvoiceCustomerId&quot;: null,
+  &quot;InvoiceStatusPending&quot;: null,
+  &quot;OurReferenceId&quot;: null,
+  &quot;OurReferenceName&quot;: null,
+  &quot;BusinessContactReferenceId&quot;: null,
+  &quot;BusinessContactReferenceName&quot;: null,
+  &quot;GoodsLabel1&quot;: null,
+  &quot;GoodsLabel2&quot;: null,
+  &quot;OrderDate&quot;: null,
+  &quot;BusinessContactOrderNumber&quot;: null,
+  &quot;Preliminary&quot;: null,
+  &quot;CategoryString&quot;: null,
+  &quot;ProjectId&quot;: null,
+  &quot;ConsigneeReferenceId&quot;: null,
+  &quot;TransportTime&quot;: null,
+  &quot;PaymentPlanTemplateId&quot;: null,
+  &quot;ComprehensiveInvoiceGroupingMode&quot;: null,
+  &quot;Priority&quot;: null,
+  &quot;PartialDeliveryType&quot;: null,
+  &quot;ShipmentPayer&quot;: null,
+  &quot;DeliveryInstruction&quot;: null,
+  &quot;ConsigneeReferenceName&quot;: null,
+  &quot;DestinationForDeliveryTerm&quot;: null,
+  &quot;Factoring&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Sales.Commands.CustomerOrders.SetPropertiesCustomerOrder.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

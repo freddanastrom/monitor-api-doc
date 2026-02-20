@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCostForecast
+
+   Command, Introduced in version 2.46
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/UpdateCostForecast
+
+   Updates the cost forecast of a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project that the updated project cost forecast belongs to.
+   References Projects
+
+   The entity id of the response is the business key identifier of the
+   updated project cost forecast. References ProjectCostForecasts
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectId Int64 The business key identifier of the project to update
+   cost forecast on.
+     * Mandatory
+     * References Projects
+
+   ProjectCostTypeId Int64 The business key identifier of the project cost
+   type to update cost forecast on.
+     * Mandatory
+     * References ProjectCostTypes
+
+   Hours NotNullDecimalInput The time in hours to set on the project cost
+   forecast.
+   Cost NotNullDecimalInput The cost to set on the project cost forecast.
+   Income NotNullDecimalInput The income to set on the project cost
+   forecast.
+   Comment SetComment The comment to set on the project cost forecast.
+
+Example
+
+{
+  "ProjectId": 0,
+  "ProjectCostTypeId": 0,
+  "Hours": null,
+  "Cost": null,
+  "Income": null,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

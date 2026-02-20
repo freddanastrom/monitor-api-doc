@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/OperationRowControlDat
+aRows/Create
+
+   Creates measuring plan for operation row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the operation row that created measuring plan belongs to.
+
+   The entity id of the response is the business key identifier of the
+   created measuring plan.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   OperationRowId Int64 The business key identifier of the operation row
+   that the row relates to.
+     * Mandatory
+
+   MeasuringTemplateId Int64 The business key identifier of the measuring
+   template that the row relates to.
+     * Mandatory
+
+   OverriddenFormTemplateId Int64? The business key identifier of the form
+   template specified for this row.
+   OverriddenFrequencyText String The frequency text specified for this
+   row.
+   OverriddenIntervalAmount Int32? The quantity value specified for this
+   row.
+   OverriddenInterval Int32? The interval value specified for this row.
+   WorkCenterId Int64? The business key identifier of the work center that
+   the row relates to.
+
+Example
+
+{
+  "OperationRowId": 0,
+  "MeasuringTemplateId": 0,
+  "OverriddenFormTemplateId": null,
+  "OverriddenFrequencyText": null,
+  "OverriddenIntervalAmount": null,
+  "OverriddenInterval": null,
+  "WorkCenterId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+TraceabilityIdentifierGeneratorProperties
+
+   Type, Introduced in version 22.9
+
+   Properties used for generation of new traceability identifiers for
+   product records.
+
+Properties
+
+   Name Type Summary Introduced in
+   Revision String Value of revision to be used in generation of new
+   traceability identifier.
+   OrderNumber String Value of order number to be used in generation new
+   of traceability identifier.
+   Position NotNullLongInput Value of position to be used in generation of
+   new traceability identifier.
+   Node NotNullIntegerInput Value of node to be used in generation of new
+   traceability identifier.
+
+Example
+
+{
+  "Revision": null,
+  "OrderNumber": null,
+  "Position": null,
+  "Node": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

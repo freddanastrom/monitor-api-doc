@@ -1,0 +1,78 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddActivity
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/AddActivity
+
+   Add an activity to a customer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer. References Customers The entity id of the response is the
+   business key identifier of the customer relationship management
+   activity. References CustomerRelationshipManagementActivities
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of the customer to add the
+   activity to.
+     * Mandatory
+     * References Customers
+
+   ActivityTypeId Int64 The business key identifier of the activity's
+   customer relationship activity type.
+     * Mandatory
+     * References CustomerRelationshipActivityTypes
+
+   Description String The description of the activity.
+     * From the activity type by default
+
+   ResponsibleUserId Int64 The business key identifier of the application
+   user that is responsible for the activity.
+     * Mandatory
+     * References ApplicationUsers
+
+   PlannedCompletionDate DateTimeOffset The planned completion date of the
+   activity.
+     * Mandatory
+
+   OrderId Int64? The business key identifier of the activity's customer
+   order.
+     * References CustomerOrders
+
+   BusinessContactReferenceId Int64? The business key identifier of the
+   activity's business contact reference.
+     * References BusinessContactReferences
+
+   Reminder Boolean Sets whether or not a reminder should be created for
+   the activity.
+
+Example
+
+{
+  "CustomerId": 0,
+  "ActivityTypeId": 0,
+  "Description": null,
+  "ResponsibleUserId": 0,
+  "PlannedCompletionDate": "0001-01-01T00:00:00+00:00",
+  "OrderId": null,
+  "BusinessContactReferenceId": null,
+  "Reminder": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

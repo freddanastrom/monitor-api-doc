@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Remove
+
+   Command, Introduced in version 2.52
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/Remove
+
+   Removes a quote.
+
+   Returns an empty EntityCommandResponse
+
+Required permission
+
+Delete quote
+
+Properties
+
+   Name   Type                        Summary                      Introduced in
+  QuoteId Int64 The business key identifier of the quote to remove.
+     * Mandatory
+     * References Quotes
+
+Example
+
+{
+  "QuoteId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

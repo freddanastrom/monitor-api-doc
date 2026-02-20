@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetTraceabilityNodeStructure
+
+   Command, Introduced in version 22.9
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/GetTraceabi
+lityNodeStructure
+
+   Fetches the traceability structure for a specified product record. This
+   should behave the same as the tree structure in the windows client app
+   SerialNo/Batch, but instead fetches the new tree structure based on
+   traceability nodes stored in the database Returns
+   ManufacturingProductRecordStructure[]
+
+Required permission
+
+Show serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product
+   record.
+     * Mandatory
+     * References ProductRecords
+
+   MaxDepth Int32? The business key identifier of the product record.
+     * 10 by default
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "MaxDepth": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

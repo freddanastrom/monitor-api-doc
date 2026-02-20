@@ -1,0 +1,80 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/SalesForecasts/Create
+
+   Creates a sales forecast.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales forecast. References SalesForecasts
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   ForecastCode String The human readable identifier of the sales
+   forecast.
+     * Mandatory
+     * Min length is 1
+     * Max length is 8
+     * Unique
+
+   Description String The translated description of the part.
+     * Mandatory
+
+   WarehouseId Int64? The business key identifier of the warehouse that
+   the sales forecast belongs to.
+     * References Warehouses
+     * Current warehouse by default
+
+   IntervalInWorkDays Int32? The interval of the sales forecast in work
+   days.
+     * 5 by default
+
+   IsActive Boolean The flag that indicates if the sales forecast is
+   active.
+     * Mandatory
+
+   CustomerId Int64? The business key identifier for the customer of the
+   sales forecast.
+     * References Customers
+
+   CustomerAccountGroupId Int64? The business key identifier for the
+   customer account group of the sales forecast.
+     * References CustomerAccountGroups
+
+   CustomerDistrictId Int64? The business key identifier for the customer
+   district of the sales forecast.
+     * References CustomerDistricts
+
+Example
+
+{
+  "ForecastCode": null,
+  "Description": null,
+  "WarehouseId": null,
+  "IntervalInWorkDays": null,
+  "IsActive": false,
+  "CustomerId": null,
+  "CustomerAccountGroupId": null,
+  "CustomerDistrictId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

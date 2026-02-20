@@ -1,0 +1,166 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/SetProperties
+
+   Updates a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated quote. References Quotes
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote to update.
+   References Quotes
+     * Mandatory
+
+   Status IntegerInput The status of the quote.
+     * Registered: 1
+     * Printed: 2
+     * Closed: 6
+     * PartialOrder: 7
+     * OrderViaRelatedQuote: 8
+     * Order: 9
+
+   PaymentTermId LongInput The business key identifier of the quote's
+   payment term.
+   References PaymentTerms
+   PaymentTermDescription StringInput The payment term description of the
+   quote.
+     * Max length is 35
+
+   GracePeriodInDays IntegerInput The quote's grace period in days.
+   DeliveryTermId LongInput The business key identifier of the quote's
+   delivery term.
+   References DeliveryTerms
+   DeliveryTermDescription StringInput The delivery term description of
+   the quote.
+     * Max length is 35
+
+   DeliveryMethodId LongInput The business key identifier of the quote's
+   delivery method.
+   References DeliveryMethods
+   DeliveryMethodDescription StringInput The delivery method description
+   of the quote.
+     * Max length is 35
+
+   WarehouseId LongInput The business key identifier of the quote's
+   warehouse.
+   References Warehouses
+   SellerId LongInput The business key identifier of the quote's seller.
+   References Persons
+   OurReferenceId LongInput The business key identifier of our reference
+   on the quote.
+   Reference Persons
+   OurReferenceName StringInput The name of our reference on the quote.
+   BusinessContactReferenceId LongInput The business key identifier of the
+   customer's reference on the quote.
+   Reference Persons
+   BusinessContactReferenceName StringInput The name of the customer's
+   reference on the quote.
+   GoodsLabel1 StringInput The goods label of the quote.
+   GoodsLabel2 StringInput The goods label of the quote.
+   OrderDate DateTimeInput The date/time when the quote was made into an
+   order.
+   BusinessContactOrderNumber StringInput The customer's quote number.
+   QuoteDate DateTimeInput The date when the quote was made to the
+   customer.
+   QuoteDescription StringInput The description of the quote.
+   LatestContactDate DateTimeInput The last contact date on the quote.
+   RequestForQuoteDate DateTimeInput The date when the RFQ was made.
+   ValidityTimeId LongInput The business key identifier of the validity
+   time of the quote.
+   References ValidityTimes
+   ValidityTimeDescription StringInput The validity time description of
+   the quote.
+   ValidityTimeInDays IntegerInput The validity time of the quote in days.
+   ValidThroughDate DateTimeInput The valid through date of the quote.
+   ProbabilityId LongInput The business key of the quote's probability.
+   References a Probabilities
+   ReasonCodeLostQuoteId LongInput The business key identifier of the
+   reason why the quote was lost.
+   References ReasonCodeLostQuotes
+   ProjectId LongInput The business key identifier of the quote's project.
+   References Project
+   Introduced in version 2.53
+   Priority NotNullIntegerInput The priority of the quote.
+   Priority must be between 1 through 9.
+   Introduced in version 2.54
+   DeliveryTimeId LongInput The business key identifier of the quote's
+   delivery time.
+     * References DeliveryTime
+
+   Introduced in version 2.54
+   Preliminary NotNullBooleanInput Specifies if the quote is to be
+   considered preliminary.
+   Introduced in version 2.54
+   DestinationForDeliveryTerm StringInput The destination for the delivery
+   term.
+     * Max length is 80
+
+   Introduced in version 24.7
+   Factoring BooleanInput Specifies if factoring is activated for the
+   quote.
+   Introduced in version 25.7
+
+Example
+
+{
+  "QuoteId": 0,
+  "Status": null,
+  "PaymentTermId": null,
+  "PaymentTermDescription": null,
+  "GracePeriodInDays": null,
+  "DeliveryTermId": null,
+  "DeliveryTermDescription": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethodDescription": null,
+  "WarehouseId": null,
+  "SellerId": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "BusinessContactReferenceId": null,
+  "BusinessContactReferenceName": null,
+  "GoodsLabel1": null,
+  "GoodsLabel2": null,
+  "OrderDate": null,
+  "BusinessContactOrderNumber": null,
+  "QuoteDate": null,
+  "QuoteDescription": null,
+  "LatestContactDate": null,
+  "RequestForQuoteDate": null,
+  "ValidityTimeId": null,
+  "ValidityTimeDescription": null,
+  "ValidityTimeInDays": null,
+  "ValidThroughDate": null,
+  "ProbabilityId": null,
+  "ReasonCodeLostQuoteId": null,
+  "ProjectId": null,
+  "Priority": null,
+  "DeliveryTimeId": null,
+  "Preliminary": null,
+  "CategoryString": null,
+  "DestinationForDeliveryTerm": null,
+  "Factoring": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

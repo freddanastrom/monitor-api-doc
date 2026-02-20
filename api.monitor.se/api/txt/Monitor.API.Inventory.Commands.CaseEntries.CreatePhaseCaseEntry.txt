@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreatePhase
+
+   Command, Introduced in version 2.45
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntries/CreatePhase
+
+   Creates a case management phase along with activities for a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the phase was created for.
+
+   The entity id of the response is the business key identifier of the
+   created case entry phase.
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryId Int64 The business key identifier of the case entry to
+   create a phase for.
+     * Mandatory
+     * References CaseEntry
+
+   CaseManagementPhaseId Int64 The business key identifier of the case
+   management phase to base the new phase on.
+     * Mandatory
+     * References CaseManagementPhases
+
+   Description String The description to set for the phase.
+     * Calculated by MONITOR by default
+
+   ResponsibleUserId Int64 The business key identifier of the application
+   user that is responsible for the phase.
+     * Mandatory
+     * References ApplicationUsers
+
+   Activities AddActivityCaseEntry[] The activities that should be created
+   under the new phase.
+     * Mandatory
+
+Example
+
+{
+  "CaseEntryId": 0,
+  "CaseManagementPhaseId": 0,
+  "Description": null,
+  "ResponsibleUserId": 0,
+  "Activities": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

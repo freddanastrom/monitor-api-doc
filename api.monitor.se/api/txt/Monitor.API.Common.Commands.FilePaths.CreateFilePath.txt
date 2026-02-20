@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateFilePath
+
+   Command, Introduced in version 23.4
+POST https://localhost:8001/sv/001.1/api/v1/Common/FilePaths/CreateFilePath
+
+   Creates a file path.
+
+   The entity id of the response is the business key identifier of the
+   file path.
+
+Required permission
+
+Create new paths
+
+Properties
+
+   Name Type Summary Introduced in
+   Path String The server-local path of the file path.
+     * Max length is 255
+     * Not nullable
+     * Unique
+
+   Description String The description of the file path.
+   Active Boolean Specifies whether the file path is active or not.
+   Category Int32? The category of the file path.
+     * FileViewer: 1
+     * ExportAccounting: 2
+     * ExportAgent: 3
+     * ExportFactoring: 4
+     * ExportServerPrinter: 5
+
+     * File viewer by default
+
+   Introduced in version 26.3
+
+Example
+
+{
+  "Path": null,
+  "Description": null,
+  "Active": false,
+  "Category": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

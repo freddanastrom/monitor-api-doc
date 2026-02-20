@@ -1,0 +1,34 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCategoryComponentValue
+
+   Type, Introduced in version 25.5
+
+   Represents an category component values that to be created.
+
+Properties
+
+      Name      Type                    Summary                   Introduced in
+   Description String The description of the category to be added.
+     * Mandatory
+     * Max length is 200
+
+   Value       String The value of the category to be added.
+     * Mandatory
+
+Example
+
+{
+  "Description": null,
+  "Value": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

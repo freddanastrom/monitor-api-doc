@@ -1,0 +1,313 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>CustomerOrderRowInflows | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="CustomerOrderRowInflows | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.CustomerOrderRowInflow.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Sales.CustomerOrderRowInflow">
+<h1 id="customerorderrowinflows">CustomerOrderRowInflows</h1>
+
+<p><em>Queryable, Introduced in version 23.3</em></p>
+<pre><code class="lang-text">GET https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderRowInflows
+</code></pre>
+<p>Represents a customer order inflow row.</p>
+<h2 id="guid">GUID</h2>
+<pre><code class="lang-text">446FED74-283D-4566-AC69-BF3F207946AA
+</code></pre>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Show customer orders
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Id</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderRowId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows customer order row.<br><br><ul><li>References <a class="xref" href="Monitor.API.Sales.CustomerOrderRow.html">CustomerOrderRows</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderRow</td>
+<td><a class="xref" href="Monitor.API.Sales.CustomerOrderRow.html">CustomerOrderRows</a></td>
+<td>The inflow rows customer order row.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BlanketOrderSalesRowId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows blanket order sales row.<br><br><ul><li>References BlanketOrderSalesRow</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows part.<br><br><ul><li>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Part</td>
+<td><a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></td>
+<td>The inflow rows part.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>EntityIdentityString</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The human readable identifier of the entity subject of the inflow row.<br><br><ul><li>Max length is 20</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>AdditionalRowDescription</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The additional row description of the inflow row.<br><br><ul><li>Max length is 80</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Status</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The status of the inflow row.<br><br><ul><li>New: 0</li><li>Changed: 1</li><li>Removed: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>LoggingTimeStamp</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The logging timestamp of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderedQuantityChange</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The ordered quantity change of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>UnitId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows unit.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Unit</td>
+<td><a class="xref" href="Monitor.API.Common.Unit.html">Units</a></td>
+<td>The inflow rows unit.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceChange</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The price change of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceChangeCurrencyId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows price changes currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceChangeCurrency</td>
+<td><a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></td>
+<td>The inflow rows price changes currency.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPriceChange</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The setup price change of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPriceChangeCurrencyId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows setup price changes currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPriceChangeCurrency</td>
+<td><a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></td>
+<td>The inflow rows setup price changes currency.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>DiscountChange</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The discount change of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>TotalValueChange</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The total value change of the inflow row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>TotalValueChangeCurrencyId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the inflow rows total value changes currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>TotalValueChangeCurrency</td>
+<td><a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></td>
+<td>The inflow rows total value changes currency.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderRowType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The order row type of the inflow row.<br><br><ul><li>Part: 1</li><li>Additional: 2</li><li>Sum: 3</li><li>FreeText: 4</li></ul></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;Id&quot;: 0,
+  &quot;OrderRowId&quot;: null,
+  &quot;OrderRow&quot;: null,
+  &quot;BlanketOrderSalesRowId&quot;: null,
+  &quot;PartId&quot;: null,
+  &quot;Part&quot;: null,
+  &quot;EntityIdentityString&quot;: null,
+  &quot;AdditionalRowDescription&quot;: null,
+  &quot;Status&quot;: 0,
+  &quot;LoggingTimeStamp&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;OrderedQuantityChange&quot;: null,
+  &quot;UnitId&quot;: null,
+  &quot;Unit&quot;: null,
+  &quot;PriceChange&quot;: null,
+  &quot;PriceChangeCurrencyId&quot;: null,
+  &quot;PriceChangeCurrency&quot;: null,
+  &quot;SetupPriceChange&quot;: null,
+  &quot;SetupPriceChangeCurrencyId&quot;: null,
+  &quot;SetupPriceChangeCurrency&quot;: null,
+  &quot;DiscountChange&quot;: null,
+  &quot;TotalValueChange&quot;: 0.0,
+  &quot;TotalValueChangeCurrencyId&quot;: null,
+  &quot;TotalValueChangeCurrency&quot;: null,
+  &quot;OrderRowType&quot;: 0
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Sales.CustomerOrderRowInflow.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

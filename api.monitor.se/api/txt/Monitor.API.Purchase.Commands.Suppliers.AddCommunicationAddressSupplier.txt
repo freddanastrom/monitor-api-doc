@@ -1,0 +1,96 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCommunicationAddress
+
+   Command, Introduced in version 23.9
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/AddCommunicationA
+ddress
+
+   Creates a new communication address for a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier that the communication address was created for. References
+   Suppliers
+
+   The entity id of the response is the business key identifier of the
+   created communication address. References CommunicationAddresses
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to create
+   a communication address for.
+     * Mandatory
+     * References Suppliers
+
+   CommunicationAddressValue String The value of the communication
+   address.
+     * Mandatory
+     * Not nullable
+     * Max length is 80
+
+   Type Int32 The type of information stored within this particular
+   communication address instance.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+     * Phone (0) by default
+
+   Remarks String Any remarks regarding the communication address.
+     * Max length is 80
+
+   RecipientOf Int32? What the communication address should be recipient
+   of.
+     * DispatchAdvice: 8
+     * OrderConfirmationReminder: 32
+     * DeliveryReminder: 64
+     * PurchaseOrder: 256
+     * SubcontractDeliveryNote: 2048
+     * Inquiry: 4096
+     * CaseClaimReport: 8192
+     * BlanketOrderPurchase: 4194304
+     * PurchaseDeliverySchedule: 16777216
+     * AccountStatement: 67108864
+     * EInvoiceInvitation: 134217728
+     * ReturnOrder: 268435456
+
+     * None (0) by default
+
+   ContactName String The contact name of the communication address.
+     * Max length is 80
+
+   DeliveryAddressId Int64? The business key identifier of delivery
+   address to create a communication address for.
+     * References DeliveryAddresses
+
+   Introduced in version 24.4
+
+Example
+
+{
+  "SupplierId": 0,
+  "CommunicationAddressValue": null,
+  "Type": 0,
+  "Remarks": null,
+  "RecipientOf": null,
+  "ContactName": null,
+  "DeliveryAddressId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

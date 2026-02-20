@@ -1,0 +1,144 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SelectionGroupRowState
+
+   Type, Introduced in version 2.33
+
+   Represents the state of a selection group row.
+
+   Used by SelectionGroupState.
+
+Properties
+
+   Name Type Summary Introduced in
+   AlternativePreparationCode String The alternative preparation code of
+   the selection group row.
+   AutoCompleteConfigurationId Int64? The business key identifier of the
+   autocomplete configuration that is applicable
+   to the selection group row.
+   References AutoCompleteConfiguration
+   Comment Comments The comment of the selection group row.
+   DefaultQuantity Decimal? The default quantity of the selection group
+   row.
+   ExtraPercent Decimal? The extra percent of the selection group row.
+   HasSelections Boolean Specifies if the selection group row has
+   selections by default.
+   Id Int64 The business key identifier of the selection group row.
+   References ISelectionGroupRowSnapshot
+   CloneId Int32 The clone identifier of the selection group row.
+   Instruction Comments The instruction comment of the selection group
+   row.
+   IsDefaultSettings Boolean Specifies if the selection group row
+   specifies the default settings for the
+   selection group.
+   IsForCalculationOnly Boolean? Specifies if the selection group row is
+   only used for calculations.
+   MainPartId Int64? The business key identifier of the main part of the
+   selection group row.
+   References Parts
+   MaxQuantity Decimal? The maximum allowed quantity of the selection
+   group row.
+   MinQuantity Decimal? The minimum allowed quantity of the selection
+   group row.
+   PartId Int64? The business key identifier of the part of the selection
+   group row.
+   References Parts
+   Position String The position of the selection group row.
+   QuantityFormula String The quantity forumla of the selection group row.
+   RowIndex Int32 The row index of the selection group row.
+   SetupQuantity Decimal? The setup quantity of the selection group row.
+   SetupQuantityFormula String The setup quantity formula of the selection
+   group row.
+   ToOperation Int32? The to operation of the selection group row.
+   DiscountPercentage Decimal The discount percentage of the selection
+   group row.
+   LockedDiscount Boolean Specifies if discount is locked for the
+   selection group row.
+   LockedUnitPrice Boolean Specifies if unit price is locked for the
+   selection group row.
+   PriceFactor Decimal The price factor of the selection group row.
+   PriceFormulaText String The price formula text of the selection group
+   row.
+   Quantity Decimal The quantity of the selection group row.
+   SelectionComment Comments The selection comment of the selection group
+   row.
+   SelectionType Int32 The selection type of the selection group row.
+     * None: 0
+     * Initialization: 5
+     * RuleUnselect: 10
+     * Manual: 20
+     * GroupRule: 30
+     * SelectionRuleSelect: 40
+     * Locked: 50
+     * TemporaryLockedByManualSelection: 60
+
+   UnitPrice Money The calculated unit price of the selection group row.
+   UnitPriceInCompanyCurrency Money The calculated unit price of the
+   selection group row in the company currency.
+   IsSelected Boolean Specifies if the selection group row is selected.
+   IsAvailable Boolean Specifies if the selection group row is available
+   for selection.
+   ValidationResults ApiValidationResult[] The validation results of the
+   selection group row.
+   WeightPerUnit Decimal? The weight per unit of the selection group row.
+   Introduced in version 22.9
+   SelectionCommentDocumentOverrides Int32 The document type overrides of
+   the selection comment.
+     * CustomerOrder: 1
+     * ManufacturingOrder: 2
+     * PurchaseOrder: 4
+
+     * Bitmask
+
+   Introduced in version 23.8
+
+Example
+
+{
+  "AlternativePreparationCode": null,
+  "AutoCompleteConfigurationId": null,
+  "Comment": null,
+  "DefaultQuantity": null,
+  "ExtraPercent": null,
+  "HasSelections": false,
+  "Id": 0,
+  "CloneId": 0,
+  "Instruction": null,
+  "IsDefaultSettings": false,
+  "IsForCalculationOnly": null,
+  "MainPartId": null,
+  "MaxQuantity": null,
+  "MinQuantity": null,
+  "PartId": null,
+  "Position": null,
+  "QuantityFormula": null,
+  "RowIndex": 0,
+  "SetupQuantity": null,
+  "SetupQuantityFormula": null,
+  "ToOperation": null,
+  "DiscountPercentage": 0.0,
+  "LockedDiscount": false,
+  "LockedUnitPrice": false,
+  "PriceFactor": 0.0,
+  "PriceFormulaText": null,
+  "Quantity": 0.0,
+  "SelectionComment": null,
+  "SelectionType": 0,
+  "UnitPrice": null,
+  "UnitPriceInCompanyCurrency": null,
+  "IsSelected": false,
+  "IsAvailable": false,
+  "ValidationResults": null,
+  "WeightPerUnit": null,
+  "SelectionCommentDocumentOverrides": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

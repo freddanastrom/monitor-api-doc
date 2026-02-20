@@ -1,0 +1,146 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddRow
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/AddRow
+
+   Adds a row to a inquiry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the inquiry that the row was added to. References Inquiries
+
+   The entity id of the response is the business key identifier of the
+   added inquiry row. References InquiryRows
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to add a row
+   to.
+   References Inquiries
+     * Mandatory
+
+   PartId Int64? The business key identifier of the part to set on the
+   row. Only applies to part and
+   additional rows.
+   References Parts
+   AdditionalPartCode String The additional part code to set for the row.
+     * Max length is 20
+
+   PartDescription String The part description to set for the row. Only
+   applies for part and additional rows.
+     * Max length is 80
+     * Same description as the part set for the row by default
+
+   TextRowData String The text row data to set for the row. Only applies
+   to text rows.
+     * Max length is 0
+
+   OrderedQuantity Decimal The quantity to set for the row in the part's
+   purchase order unit.
+     * Mandatory
+
+   Price Decimal? The price to set for the row in the inquiry currency.
+     * Calculated by MONITOR by default
+
+   SetupPrice Decimal? The setup price to set for the row in the inquiry
+   currency.
+     * Calculated by MONITOR by default
+
+   WarehouseId Int64? The business key identifier of the warehouse to set
+   for the inquiry row.
+   References Warehouses
+     * Same warehouse as the inquiry by default
+
+   OrderRowType Int32 The row type to set for the inquiry row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+     * Mandatory
+
+   DeliveryDate DateTimeOffset? The delivery date to set for the row.
+   Discount Decimal? Sets the discount of the row.
+     * Calculated by MONITOR by default
+
+   SubRowContent String Creates a new free text sub row of this row with
+   the specified content as text row
+   data.
+     * Max length is 0
+
+   InsertRowBeforeId Int64? The Id of the order row you want to insert
+   before. If null the row will be added last.
+   References InquiryRows.
+   Introduced in version 2.29
+   InsertRowAfterId Int64? The Id of the order row you want to insert
+   after. If null the row will be added last.
+   References InquiryRows.
+   Introduced in version 2.29
+   PartConfigurationSessionId Guid? The session id of the part
+   configuration to apply to the inquiry row.
+   This is currently not supported.
+   Introduced in version 2.33
+   WeightPerUnit Decimal? The weight per unit of the row.
+   Introduced in version 2.36
+   RowsGoodsLabel String The goods label to set for the row.
+     * Max length is 80
+
+   Introduced in version 2.46
+   PriceLockedFromAutomaticChanges Boolean? If the row's price is locked
+   from automatic changes.
+     * false by default
+
+   Introduced in version 24.2
+   RevisionId Int64? The business key identifier of the revision to set
+   for the row.
+     * The active revision on the part by default
+
+   Introduced in version 24.6
+   StatisticalGoodsCodeId Int64? The business key identifier of the row's
+   statistical goods code.
+   References
+   Introduced in version 25.1
+
+Example
+
+{
+  "InquiryId": 0,
+  "PartId": null,
+  "AdditionalPartCode": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": 0.0,
+  "Price": null,
+  "SetupPrice": null,
+  "WarehouseId": null,
+  "OrderRowType": 0,
+  "DeliveryDate": null,
+  "Discount": null,
+  "SubRowContent": null,
+  "InsertRowBeforeId": null,
+  "InsertRowAfterId": null,
+  "PartConfigurationSessionId": null,
+  "WeightPerUnit": null,
+  "RowsGoodsLabel": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "RevisionId": null,
+  "StatisticalGoodsCodeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

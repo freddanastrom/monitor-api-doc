@@ -1,0 +1,78 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.29
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/Create
+
+   Creates a new part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created part. References Parts
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartNumber String The human readable identifier of the part.
+     * Not nullable
+     * Max length is 20
+     * Unique
+
+   Description String The translated description of the part.
+     * Not nullable
+     * Max length is 400
+
+   Type Int32 The part type.
+   References <xref:Monitor.API.Inventory.PartType>
+     * Purchased: 0
+     * Manufactured: 1
+     * Fictitious: 2
+     * Service: 5
+     * Subcontract: 6
+
+     * Not nullable
+
+   StandardUnitId Int64 The business key identifier of the standard unit
+   of the part.
+   References Units
+     * Not nullable
+
+   PartTemplateId NotNullLongInput The business key identifier of the part
+   template to be used when the new part is created.
+     * Template marked as preset. by default
+     * References PartTemplates
+
+   Introduced in version 23.1
+   Update SetProperties The part update to apply in conjunction with the
+   creation of the part.
+   References SetProperties
+   Introduced in version 2.44
+
+Example
+
+{
+  "PartNumber": null,
+  "Description": null,
+  "Type": 0,
+  "StandardUnitId": 0,
+  "PartTemplateId": null,
+  "Update": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

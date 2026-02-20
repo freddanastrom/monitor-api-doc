@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetTraceabilityDataForReportOrderBoundWork
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/GetTrace
+abilityDataForReportOrderBoundWork
+
+   Calculates and returns the expected traceability data structure for an
+   order-bound work reporting.
+
+   Returns SetManufacturingOrderOperationReportingTraceabilityData
+
+Required permission
+
+Report manufacturing order
+
+Properties
+
+           Name                 Type               Summary       Introduced in
+   ReportOrderBoundWork ReportOrderBoundWork The order-bound work
+   reporting command to calculate the expected traceability data structure
+   for.
+     * Mandatory
+
+Example
+
+{
+  "ReportOrderBoundWork": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

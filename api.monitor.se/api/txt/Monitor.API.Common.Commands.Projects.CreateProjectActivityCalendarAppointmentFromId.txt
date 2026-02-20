@@ -1,0 +1,57 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateProjectActivityCalendarAppointmentFromId
+
+   Command, Introduced in version 25.6
+POST https://localhost:8001/sv/001.1/api/v1/Common/ProjectActivityCalendarAppoin
+tments/CreateProjectActivityCalendarAppointmentFromId
+
+   Creates a new Project Activity Calendar Appointment from Id created in
+   the user's calendar program.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created Project Activity Calendar Appointment. References
+   ProjectActivityCalendarAppointments
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Show projects
+
+Properties
+
+   Name Type Summary Introduced in
+   CalendarAppointmentId StringInput The unique identifier of the
+   appointment created in the user's calendar program.
+     * Mandatory
+
+   ProjectActivityId NotNullLongInput The business key identifier of the
+   project activity.
+     * References ProjectActivities
+     * Mandatory
+
+   SenderPersonId NotNullLongInput The business key identifier of the
+   sender person.
+     * References Persons
+     * Mandatory
+
+Example
+
+{
+  "CalendarAppointmentId": null,
+  "ProjectActivityId": null,
+  "SenderPersonId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

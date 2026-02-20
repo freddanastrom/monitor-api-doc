@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+VariableValue
+
+   Type, Introduced in version 2.33
+
+   Represents a typed value.
+
+   Used by:
+     * VariableState
+     * VariableUpdate
+
+Properties
+
+       Name        Type                   Summary                Introduced in
+   Type          Int32 The value type of the typed value.
+     * String: 0
+     * Numeric: 1
+     * Boolean: 2
+     * Date: 3
+
+   StringValue   String   The string value of the typed value.
+   BooleanValue  Boolean  The boolean value of the typed value.
+   NumericValue  Decimal  The numeric value of the typed value.
+   DateTimeValue DateTime The date/time value of the typed value.
+
+Example
+
+{
+  "Type": 0,
+  "StringValue": null,
+  "BooleanValue": false,
+  "NumericValue": 0.0,
+  "DateTimeValue": "0001-01-01T00:00:00"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

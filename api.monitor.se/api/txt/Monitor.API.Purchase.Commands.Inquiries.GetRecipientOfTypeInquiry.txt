@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetRecipientOfType
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/GetRecipientOfTyp
+e
+
+   Retrieves communication addresses with "recipient of" of the specified
+   type for a given inquiry.
+
+   Returns CommunicationAddresses[]
+
+Required permission
+
+Show inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to get
+   communication addresses of.
+   References EntityCommandResponse
+     * Mandatory
+
+   RecipientOf Int32 Specifies which types of recipients to get
+   communication addresses for.
+     * None: 0
+     * DispatchAdvice: 8
+     * OrderConfirmationReminder: 32
+     * DeliveryReminder: 64
+     * PurchaseOrder: 256
+     * SubcontractDeliveryNote: 2048
+     * Inquiry: 4096
+     * CaseClaimReport: 8192
+     * BlanketOrderPurchase: 4194304
+
+     * Mandatory
+     * Bitmask
+
+   Type Int32 Specifies which types of communication addresses to get.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+     * Mandatory
+
+Example
+
+{
+  "InquiryId": 0,
+  "RecipientOf": 0,
+  "Type": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

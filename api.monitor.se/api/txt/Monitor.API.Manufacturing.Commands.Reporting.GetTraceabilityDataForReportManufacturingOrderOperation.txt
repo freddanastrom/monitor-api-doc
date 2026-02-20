@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetTraceabilityDataForReportManufacturingOrderOperation
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/Reporting/GetTraceabil
+ityDataForReportManufacturingOrderOperation
+
+   Calculates and returns the expected traceability data structure for a
+   manufacturing order operation report command.
+
+   Returns SetManufacturingOrderOperationReportingTraceabilityData
+
+Required permission
+
+Report manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ReportManufacturingOrderOperation ReportManufacturingOrderOperation The
+   manufacturing order operation reporting command to calculate the
+   traceability data structure for.
+     * Mandatory
+
+Example
+
+{
+  "ReportManufacturingOrderOperation": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

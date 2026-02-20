@@ -1,0 +1,405 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>SetProperties | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="SetProperties | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.Commands.Suppliers.SetPropertiesSupplier.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Purchase.Commands.Suppliers.SetPropertiesSupplier">
+<h1 id="setproperties">SetProperties</h1>
+
+<p><em>Command, Introduced in version 22.6</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/SetProperties
+</code></pre>
+<p>Updates properties on a supplier.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the supplier.
+References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a></p>
+<p>The entity id of the response is the same as the root entity id.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify supplier
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SupplierId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the supplier to update properties on.<br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a></li><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Name</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The name of the supplier.<br><br><ul><li>Max length is 100</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>VatNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The VAT number of the supplier.<br><br><ul><li>Max length is 30</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CorporationIdentificationNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The corporation identification number of the supplier.<br><br><ul><li>Max length is 30</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PaymentTermId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier's payment term.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PaymentTerm.html">PaymentTerms</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PaymentMethodId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier's payment method.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PaymentMethod.html">PaymentMethods</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>VatGroupId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier's VAT group.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.VatGroup.html">VatGroups</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CurrencyId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier's currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CurrencyExchangeTypeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier's currency exchange type.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.CurrencyExchangeType.html">CurrencyExchangeTypes</a></li></ul></td>
+<td>Introduced in version 22.9</td>
+</tr>
+<tr>
+<td>BankGiroNo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The bank giro number of the supplier.<br><br><ul><li>Max length is 15</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>PlusGiroNo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The plus giro number of the supplier.<br><br><ul><li>Max length is 15</li></ul></td>
+<td>Introduced in version 23.7</td>
+</tr>
+<tr>
+<td>StatusId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier status.<br><br>References <a class="xref" href="Monitor.API.Purchase.SupplierStatus.html">SupplierStatuses</a><br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.SupplierStatus.html">SupplierStatuses</a></li></ul></td>
+<td>Introduced in version 23.8</td>
+</tr>
+<tr>
+<td>Role</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The role of the supplier.<br><br><ul><li>MaterialSupplier: 1</li><li>SubContractor: 2</li><li>ShippingAgent: 4</li><li>Miscelaneous: 8</li><li>CustomsSupplier: 16</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ResponseTimeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the supplier response time.<br><br>References <see cref="P:Monitor.API.Purchase.Supplier.ResponseTime"></see><br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.ResponseTime.html">ResponseTimes</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>Discount</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The discount of the supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>DiscountCategoryId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the supplier discount category.<br><br>References <see cref="P:Monitor.API.Purchase.Supplier.DiscountCategory"></see><br><br><ul><li>References <a class="xref" href="Monitor.API.Common.DiscountCategory.html">DiscountCategories</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>LanguageId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier language.<br><br>References <a class="xref" href="Monitor.API.Common.LanguageCode.html">LanguageCodes</a><br><br><ul><li>References <a class="xref" href="Monitor.API.Common.LanguageCode.html">LanguageCodes</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ReceivingInspectionType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The receiving inspection type of the supplier.<br><br><ul><li>None: 0</li><li>Always: 1</li><li>VariableInspection: 2</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ReceivingInspecionFromDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The receiving inspection from date for supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ReceivingInspecionEndDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The receiving inspection end date for supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ArrivalReportingInstruction</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.SetComment.html">SetComment</a></td>
+<td>The arrival reporting instruction of the supplier.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ToleranceForEarlyDelivery</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The tolerance value in day for early delivery by the supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>ToleranceForLateDelivery</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The tolerance value for late delivery by the supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>AlternativeName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The alternative name of the supplier.<br><br><ul><li>Max length is 100</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>PayViaId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the supplier that the current supplier payments<br>should go through.<br><br>References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a><br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>UseReferenceNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Specifies if the supplier use reference number.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>FixedReferenceNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The fixed reference number of the supplier.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>CategoryString</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The category string of the supplier.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>Priority</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The priority of the supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>OurCodeByYou</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The human readable identifier that the the supplier uses to identify the current company.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>InvoiceSupplierId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the supplier invoice supplier.<br><br>References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a><br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</a></li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>IsPrivateSupplier</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>The private person setting of supplier.<br></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>PersonalNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The name of private person if is private supplier enabled.<br><br><ul><li>Max length is 13</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>EORINumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The eori of supplier. mainly used for validation to retrieve business address.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 23.9</td>
+</tr>
+<tr>
+<td>DefaultReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the default reference of the supplier.<br><br>References <a class="xref" href="Monitor.API.Common.BusinessContactReference.html">BusinessContactReferences</a><br></td>
+<td>Introduced in version 24.3</td>
+</tr>
+<tr>
+<td>MinimumOrderValue</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The minimum order value of supplier.<br></td>
+<td>Introduced in version 24.5</td>
+</tr>
+<tr>
+<td>TinNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The supplier’s income tax reference number<br></td>
+<td>Introduced in version 25.9</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;SupplierId&quot;: 0,
+  &quot;Name&quot;: null,
+  &quot;VatNumber&quot;: null,
+  &quot;CorporationIdentificationNumber&quot;: null,
+  &quot;PaymentTermId&quot;: null,
+  &quot;PaymentMethodId&quot;: null,
+  &quot;VatGroupId&quot;: null,
+  &quot;CurrencyId&quot;: null,
+  &quot;CurrencyExchangeTypeId&quot;: null,
+  &quot;BankGiroNo&quot;: null,
+  &quot;PlusGiroNo&quot;: null,
+  &quot;StatusId&quot;: null,
+  &quot;Role&quot;: null,
+  &quot;ResponseTimeId&quot;: null,
+  &quot;Discount&quot;: null,
+  &quot;DiscountCategoryId&quot;: null,
+  &quot;LanguageId&quot;: null,
+  &quot;ReceivingInspectionType&quot;: null,
+  &quot;ReceivingInspecionFromDate&quot;: null,
+  &quot;ReceivingInspecionEndDate&quot;: null,
+  &quot;ArrivalReportingInstruction&quot;: null,
+  &quot;ToleranceForEarlyDelivery&quot;: null,
+  &quot;ToleranceForLateDelivery&quot;: null,
+  &quot;AlternativeName&quot;: null,
+  &quot;PayViaId&quot;: null,
+  &quot;UseReferenceNumber&quot;: null,
+  &quot;FixedReferenceNumber&quot;: null,
+  &quot;CategoryString&quot;: null,
+  &quot;Priority&quot;: null,
+  &quot;OurCodeByYou&quot;: null,
+  &quot;InvoiceSupplierId&quot;: null,
+  &quot;IsPrivateSupplier&quot;: null,
+  &quot;PersonalNumber&quot;: null,
+  &quot;EORINumber&quot;: null,
+  &quot;DefaultReferenceId&quot;: null,
+  &quot;MinimumOrderValue&quot;: null,
+  &quot;TinNumber&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Purchase.Commands.Suppliers.SetPropertiesSupplier.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

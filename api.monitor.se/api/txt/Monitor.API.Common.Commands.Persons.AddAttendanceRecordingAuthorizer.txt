@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddAttendanceRecordingAuthorizer
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/Persons/AddAttendanceR
+ecordingAuthorizer
+
+   Added an attendance recording authorizer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the person.
+
+   The entity id of the response is the business key identifier of the
+   attendance recording authorizer.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The business key identifier of the person.
+     * Mandatory
+     * References Persons
+
+   ApplicationUserId Int64 The business key identifier of the application
+   user.
+     * Mandatory
+     * References ApplicationUsers
+
+   AllowWorkAdjustments Boolean? The option to allow the adjustment of
+   work.
+     * true by default
+
+   AllowAttendanceAdjustments Boolean? The option to allow the adjustment
+   of attendance.
+     * true by default
+
+   AttendanceRecordingAuthorizerType Int32 The authorizing type of
+   attendance recording authorizer.
+     * AuthorizationNotAllowed: 0
+     * MainAuthorizer: 1
+     * SecondAuthorizer: 2
+
+     * Bitmask
+
+Example
+
+{
+  "PersonId": 0,
+  "ApplicationUserId": 0,
+  "AllowWorkAdjustments": null,
+  "AllowAttendanceAdjustments": null,
+  "AttendanceRecordingAuthorizerType": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

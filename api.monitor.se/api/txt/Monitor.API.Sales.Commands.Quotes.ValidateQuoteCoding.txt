@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ValidateCoding
+
+   Command, Introduced in version 24.6
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/ValidateCoding
+
+   Validates the generated coding of a transient quote.
+
+   Returns ValidateSalesCodingResponse
+
+Required permission
+
+Show quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteTypeId Int64 The business key identifier of the quote type to base
+   the validation on.
+     * Mandatory
+     * References QuoteTypes
+
+   CustomerId Int64 The business key identifier of the customer to base
+   the validation on.
+     * Mandatory
+     * References Customers
+
+   Rows SalesRowValidationTemplate[] The rows to validate.
+     * Mandatory
+
+   CustomerAccountGroupId Int64? The business key identifier of the
+   customer account group to base the validation on.
+     * According to customer by default
+     * References CustomerAccountGroups
+
+Example
+
+{
+  "QuoteTypeId": 0,
+  "CustomerId": 0,
+  "Rows": null,
+  "CustomerAccountGroupId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

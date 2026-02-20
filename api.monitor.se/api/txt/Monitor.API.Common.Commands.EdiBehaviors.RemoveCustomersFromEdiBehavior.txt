@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveCustomersFromEdiBehavior
+
+   Command, Introduced in version 25.4
+POST https://localhost:8001/sv/001.1/api/v1/Common/EdiBehaviors/RemoveCustomersF
+romEdiBehavior
+
+   Remove list of customers and invoice customers for edi behavior.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the edi behavior. References EdiBehaviors
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Delete EDI settings
+
+Properties
+
+   Name Type Summary Introduced in
+   EdiBehaviorId Int64 The business key identifier of the edi behaviour
+     * References EdiBehaviors
+     * Mandatory
+
+   CustomerIds Int64[] The list of business keys' identifier of the
+   customer.
+     * References Customers
+
+   InvoiceCustomerIds Int64[] The list of business keys' identifier of the
+   invoice customer.
+     * References Customers
+
+Example
+
+{
+  "EdiBehaviorId": 0,
+  "CustomerIds": null,
+  "InvoiceCustomerIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Request | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Request | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../../images/favicon.ico">
+    <link rel="stylesheet" href="../../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../../styles/docfx.css">
+    <link rel="stylesheet" href="../../../styles/main.css">
+    <meta property="docfx:navrel" content="../../../toc.html">
+    <meta property="docfx:tocrel" content="../../toc.html">
+    
+    <meta property="docfx:rel" content="../../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="request.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Queries.Request">
+<h1 id="request">Request</h1>
+
+<p>This page details the basis of a query request against the API.</p>
+<h2 id="http">HTTP</h2>
+<pre><code class="lang-http">GET /{languageCode}/{companyNumber}/api/v1/{module}/{entity}/{id?} HTTP/1.1
+Host: {host}:8001
+Content-Type: application/json
+Cache-Control: no-cache
+Accept: application/json
+X-Monitor-SessionId: {sessionId}
+</code></pre>
+<h3 id="post-queries">POST queries</h3>
+<p>The body of the POST query request must be a URL-encoded string of <a class="xref" href="query-options.html">Query options</a></p>
+<pre><code class="lang-http">POST /{languageCode}/{companyNumber}/api/v1/{module}/{entity} HTTP/1.1
+Host: {host}:8001
+Content-Type: x-www-form-urlencoded
+Cache-Control: no-cache
+Accept: application/json
+X-Monitor-SessionId: {sessionId}
+
+{body}
+</code></pre>
+<h3 id="parameters">Parameters</h3>
+<h4 id="languagecode">{languageCode}</h4>
+<p>The language code of the language that you want any translatable data translated as.</p>
+<h4 id="companynumber">{companyNumber}</h4>
+<p>The number of the Monitor ERP company that you want to query data from.</p>
+<h4 id="module">{module}</h4>
+<p>The API module that the queryable entity belongs to.</p>
+<h4 id="entity">{entity}</h4>
+<p>The name of the entity that you want to query.</p>
+<h4 id="id">{id?}</h4>
+<p>The business key of the entity that you want to query.</p>
+<p><em>Note: This segment is optional and can be left out in order to query the entire data set.</em></p>
+<h4 id="host">{host}</h4>
+<p>The host where the Monitor ERP server is located.</p>
+<h4 id="sessionid">{sessionId}</h4>
+<p>The session identifier that you received upon authentication against the API.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="request.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../../styles/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,111 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ShipmentPackageInformations
+
+   Queryable, Introduced in version 23.1
+GET https://localhost:8001/sv/001.1/api/v1/Sales/ShipmentPackageInformations
+
+   Represents a shipment package information.
+
+GUID
+
+DDF592AF-F818-4EA7-BD4E-69F660E14F7A
+
+Required permission
+
+Show shipment
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the shipment package
+   information.
+   InformationSourceId Int64? The business key identifier of the
+   information source of the package information.
+     * References ShipmentInformationSources
+
+   Count Int32 The number of packages of the package information.
+   PackageTypeName String The package type name of the package
+   information.
+     * Max length is 80
+
+   PackageType Int64? The business key identifier of the package type of
+   the package information.
+     * References PackageTypes
+
+   GoodsTypeName String The goods type name of the package information.
+     * Max length is 80
+
+   GoodsType Int64? The business key identifier of the goods type of the
+   package information.
+     * References GoodsTypes
+
+   PackageIdentification String The package identification of the package
+   information.
+     * Not nullable
+     * Max length is 20
+
+   PackageTypeCode String The package type code of the package
+   information.
+     * Max length is 16
+
+   Volume Decimal The volume of the package information.
+   GrossWeight Decimal The gross weight of the package information.
+   LoadingMeters Decimal The loading meters of the package information.
+   Length Decimal The length of the package information.
+   Width Decimal The width of the package information.
+   Height Decimal The height of the package information.
+   GoodsLabel String The GoodsLabel of the package information.
+     * Max length is 50
+
+   PackageNumber String The PackageNumber to identify a package with a
+   Shipping Partner of the package information.
+     * Max length is 80
+
+   Introduced in version 24.3
+   ShippingAgentsPackageNumbers ShipmentPackageInformationPackageNumbers[]
+   The Real PackageNumbers from shipping agent or edited manually of the
+   package information.
+     * Expandable
+
+   Introduced in version 24.3
+   ShipmentId Int64? The business key identifier of the shipment of the
+   package information.
+     * References Shipments
+
+   RowIndex Int32? The row index of the package information.
+
+Example
+
+{
+  "Id": 0,
+  "InformationSourceId": null,
+  "Count": 0,
+  "PackageTypeName": null,
+  "PackageType": null,
+  "GoodsTypeName": null,
+  "GoodsType": null,
+  "PackageIdentification": null,
+  "PackageTypeCode": null,
+  "Volume": 0.0,
+  "GrossWeight": 0.0,
+  "LoadingMeters": 0.0,
+  "Length": 0.0,
+  "Width": 0.0,
+  "Height": 0.0,
+  "GoodsLabel": null,
+  "PackageNumber": null,
+  "ShippingAgentsPackageNumbers": null,
+  "ShipmentId": null,
+  "RowIndex": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

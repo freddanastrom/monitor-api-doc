@@ -1,0 +1,23 @@
+{
+  "updated_at": "2026-02-20T11:27:29.885657+01:00",
+  "openapi_synced": true,
+  "skill_synced": true,
+  "api": {
+    "changed": [
+      "Monitor.API.Infrastructure.ApiMultipartFormCommandAttribute.txt",
+      "Monitor.API.Sales.Customer.txt"
+    ],
+    "added": [
+      "Monitor.API.Sales.Commands.Customers.ResetToCountryDocumentSettings.txt",
+      "Monitor.API.Sales.Commands.Customers.SetCustomerCountryDocumentSettings.txt",
+      "Monitor.API.Sales.CountryDocumentSettings.txt",
+      "Monitor.API.Sales.CustomerCountryDocumentSettings.txt"
+    ],
+    "deleted": []
+  },
+  "articles": {
+    "changed": [],
+    "added": [],
+    "deleted": []
+  }
+}

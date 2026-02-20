@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ProjectActivityRelations
+
+   Queryable, Introduced in version 2.50
+GET https://localhost:8001/sv/001.1/api/v1/Common/ProjectActivityRelations
+
+   Represents a relation between two project activities.
+
+GUID
+
+7c32d185-ae8e-4296-8902-8e0d8f4ec99b
+
+Required permission
+
+Show Activity list – Project
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the project activity relation.
+   ParentId Int64 The business key identifier of the activity that the
+   relation belongs to.
+     * References ProjectActivities
+
+   DependentOnEntityId Int64 The business key identifier of the activity
+   that the relation depends on.
+     * References ProjectActivities
+
+   Type Int32 The type of activitity relation.
+     * FinishedBeforeStart: 0
+     * StartedBeforeStart: 1
+
+   RowIndex Int32 The row index of the activity relation.
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": 0,
+  "DependentOnEntityId": 0,
+  "Type": 0,
+  "RowIndex": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

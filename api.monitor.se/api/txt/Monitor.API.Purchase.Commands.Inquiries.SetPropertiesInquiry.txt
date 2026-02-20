@@ -1,0 +1,120 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/SetProperties
+
+   Updates an inquiry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated inquiry. References Inquiries
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to update.
+   References Inquiries
+     * Mandatory
+
+   Status IntegerInput The status of the inquiry.
+     * Registered: 1
+     * Printed: 2
+     * Responded: 3
+     * Closed: 6
+     * PartialOrder: 7
+     * OrderViaRelatedInquiry: 8
+     * Order: 9
+
+   PaymentTermId LongInput The business key identifier of the inquiry's
+   payment term.
+   References PaymentTerms
+   PaymentTermDescription StringInput The payment term description of the
+   inquiry.
+     * Max length is 35
+
+   GracePeriodInDays IntegerInput The inquiry's grace period in days.
+   DeliveryTermId LongInput The business key identifier of the inquiry's
+   delivery term.
+   References DeliveryTerms
+   DeliveryTermDescription StringInput The delivery term description of
+   the inquiry.
+     * Max length is 35
+
+   DeliveryMethodId LongInput The business key identifier of the inquiry's
+   delivery method.
+   References DeliveryMethods
+   DeliveryMethodDescription StringInput The delivery method description
+   of the inquiry.
+     * Max length is 35
+
+   WarehouseId LongInput The business key identifier of the inquiry's
+   warehouse.
+   References Warehouses
+   OurReferenceId LongInput The business key identifier of our reference
+   on the inquiry.
+   Reference Persons
+   OurReferenceName StringInput The name of our reference on the inquiry.
+   BusinessContactReferenceId LongInput The business key identifier of the
+   supplier's reference on the inquiry.
+   Reference Persons
+   BusinessContactReferenceName StringInput The name of the supplier's
+   reference on the inquiry.
+   GoodsLabel1 StringInput The goods label of the inquiry.
+   GoodsLabel2 StringInput The goods label of the inquiry.
+   OrderDate DateTimeInput The date/time when the inquiry was made.
+   BusinessContactOrderNumber StringInput The supplier's inquiry number.
+   InquiryDate DateTimeInput The date when the inquiry was made to the
+   supplier.
+   InquiryDescription StringInput The description of the inquiry.
+   LatestContactDate DateTimeInput The last contact date on the inquiry.
+   ValidThroughDate DateTimeInput The valid through date of the inquiry.
+   Priority NotNullIntegerInput The priority of the inquiry.
+   Priority must be between 1 through 9.
+   Introduced in version 2.54
+
+Example
+
+{
+  "InquiryId": 0,
+  "Status": null,
+  "PaymentTermId": null,
+  "PaymentTermDescription": null,
+  "GracePeriodInDays": null,
+  "DeliveryTermId": null,
+  "DeliveryTermDescription": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethodDescription": null,
+  "WarehouseId": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "BusinessContactReferenceId": null,
+  "BusinessContactReferenceName": null,
+  "GoodsLabel1": null,
+  "GoodsLabel2": null,
+  "OrderDate": null,
+  "BusinessContactOrderNumber": null,
+  "InquiryDate": null,
+  "InquiryDescription": null,
+  "LatestContactDate": null,
+  "ValidThroughDate": null,
+  "Priority": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

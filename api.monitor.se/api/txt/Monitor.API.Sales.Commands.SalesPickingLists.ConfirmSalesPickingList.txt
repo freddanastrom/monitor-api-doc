@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Confirm
+
+   Command, Introduced in version 22.1.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/Confirm
+
+   Confirms a sales picking list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the confirmed sales picking list. References SalesPickingLists.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PickingListId Int64 The business key identifier of the picking list to
+   confirm.
+     * Mandatory
+     * References SalesPickingLists
+
+   PrintedByApplicationUserId Int64? The business key identifier of the
+   applicaiton user to set as "printed by" for the sales picking list.
+     * Current user by default
+     * References ApplicationUsers
+
+   PrintedByPersonId Int64? The business key identifier of the person to
+   set as "printed by" for the sales picking list.
+     * References Persons
+
+Example
+
+{
+  "PickingListId": 0,
+  "PrintedByApplicationUserId": null,
+  "PrintedByPersonId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

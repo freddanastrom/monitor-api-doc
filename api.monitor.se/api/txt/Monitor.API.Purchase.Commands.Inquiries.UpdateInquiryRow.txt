@@ -1,0 +1,102 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 2.31
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/UpdateRow
+
+   Updates an inquiry row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the inquiry that the updated row belongs to. References Inquiries
+
+   The entity id of the response is the business key identifier of the
+   updated inquiry row. References InquiryRows
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the inquiry row.
+   References InquiryRows
+     * Mandatory
+
+   PartId LongInput The business key identifier of the part to set on the
+   row. Only applies to part and
+   additional rows.
+   References Parts
+   AdditionalPartCode StringInput The additional part code to set for the
+   row.
+   PartDescription StringInput The part description to set for the row.
+   Only applies for part and additional rows.
+   TextRowData StringInput The text row data to set for the row. Only
+   applies to text rows.
+   OrderedQuantity NotNullDecimalInput The quantity to set for the row in
+   the part's purchase order unit.
+   Price DecimalInput The price to set for the row in the inquiry
+   currency.
+   SetupPrice DecimalInput The price to set for the row in the inquiry
+   currency.
+   WarehouseId LongInput The business key identifier of the warehouse to
+   set for the inquiry row.
+   References Warehouses
+   OrderRowType NotNullIntegerInput The row type to set for the inquiry
+   row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+   DeliveryDate DateTimeInput The delivery date to set for the row.
+   Discount DecimalInput Sets the discount of the row.
+   SubRowContent StringInput Creates a new free text sub row of this row
+   with the specified content as text row
+   data.
+   RowsGoodsLabel StringInput The goods label to set for the row.
+   PriceLockedFromAutomaticChanges NotNullBooleanInput If the row's price
+   is locked from automatic changes.
+   Introduced in version 24.2
+   RevisionId NotNullLongInput The business key identifier of the revision
+   to set for the row.
+   Introduced in version 24.6
+   StatisticalGoodsCodeId LongInput The business key identifier of the
+   row's statistical goods code.
+   References
+   Introduced in version 25.1
+
+Example
+
+{
+  "RowId": 0,
+  "PartId": null,
+  "AdditionalPartCode": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": null,
+  "Price": null,
+  "SetupPrice": null,
+  "WarehouseId": null,
+  "OrderRowType": null,
+  "DeliveryDate": null,
+  "Discount": null,
+  "SubRowContent": null,
+  "RowsGoodsLabel": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "RevisionId": null,
+  "StatisticalGoodsCodeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

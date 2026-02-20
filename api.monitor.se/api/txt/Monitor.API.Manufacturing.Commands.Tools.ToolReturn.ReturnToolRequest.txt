@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReturnToolRequest
+
+   Type, Introduced in version 24.8
+
+   Represents a single tool return entry within a tool return request.
+
+   Used by the Create command.
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product record
+   that is used for this tool return request.
+     * Mandatory
+     * References ProductRecords
+
+   BalanceChange Decimal The balance change for this tool return request.
+     * Mandatory
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "BalanceChange": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

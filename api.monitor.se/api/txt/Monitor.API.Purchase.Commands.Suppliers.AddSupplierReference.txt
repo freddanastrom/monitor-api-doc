@@ -1,0 +1,79 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddReference
+
+   Command, Introduced in version 23.9
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/AddReference
+
+   Adds a reference to a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier that the reference was added to. References Suppliers
+
+   The entity id of the response is the business key identifier of the
+   added supplier reference. References BusinessContactReferences
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to add a
+   reference
+   to.
+     * References Suppliers
+     * Mandatory
+
+   Name String The name of the business contact reference.
+     * Max length is 40
+     * Mandatory
+     * Not nullable
+
+   Category String The category of the business contact reference.
+     * Max length is 20
+
+   Note String Any extra notes regarding the business contact reference.
+     * Max length is 80
+
+   CellPhoneNumber String The value of the communication address.
+     * Max length is 80
+
+   PhoneNumber String The value of the communication address.
+     * Max length is 80
+
+   EmailAddress String The value of the communication address.
+     * Max length is 80
+
+   FaxNumber String The value of the communication address.
+     * Max length is 80
+
+   Comment SetComment The comment that is linked to the the business
+   contact reference.
+
+Example
+
+{
+  "SupplierId": 0,
+  "Name": null,
+  "Category": null,
+  "Note": null,
+  "CellPhoneNumber": null,
+  "PhoneNumber": null,
+  "EmailAddress": null,
+  "FaxNumber": null,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

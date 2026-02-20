@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+EmailAttachmentInformation
+
+   Type, Introduced in version 24.6
+
+   Add an email attachment to an email information.
+
+   Used by the CreateEmailOnEntity command.
+
+Properties
+
+   Name Type Summary Introduced in
+   FilePathId Int64? The business key identifier of the file path to add
+   the attachment from.
+   Only the data in the file is used by the command to create new BLOB
+   data.
+   So it is possible to use a temporary file existing only during the
+   execution of the command here.
+     * Mandatory (If data has not been provided)
+     * References FilePaths
+
+   FileName String The file name of the attachment.
+   If Data is provided only the filename will be used.If Data is not
+   provided this is the relative path to the attachment file based on
+   FilePathId.
+     * Mandatory
+
+   Data String The base64 encoded data of the attachment.
+     * Mandatory (If file path has not been provided)
+
+Example
+
+{
+  "FilePathId": null,
+  "FileName": null,
+  "Data": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

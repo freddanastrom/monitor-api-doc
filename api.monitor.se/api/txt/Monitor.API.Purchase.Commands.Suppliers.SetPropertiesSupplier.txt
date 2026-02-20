@@ -1,0 +1,235 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 22.6
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/SetProperties
+
+   Updates properties on a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier. References Suppliers
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to update
+   properties on.
+     * References Suppliers
+     * Mandatory
+
+   Name StringInput The name of the supplier.
+     * Max length is 100
+
+   VatNumber StringInput The VAT number of the supplier.
+     * Max length is 30
+
+   CorporationIdentificationNumber StringInput The corporation
+   identification number of the supplier.
+     * Max length is 30
+
+   PaymentTermId NotNullLongInput The business key identifier of the
+   supplier's payment term.
+     * References PaymentTerms
+
+   PaymentMethodId NotNullLongInput The business key identifier of the
+   supplier's payment method.
+     * References PaymentMethods
+
+   VatGroupId NotNullLongInput The business key identifier of the
+   supplier's VAT group.
+     * References VatGroups
+
+   CurrencyId NotNullLongInput The business key identifier of the
+   supplier's currency.
+     * References Currencies
+
+   CurrencyExchangeTypeId NotNullLongInput The business key identifier of
+   the supplier's currency exchange type.
+     * References CurrencyExchangeTypes
+
+   Introduced in version 22.9
+   BankGiroNo StringInput The bank giro number of the supplier.
+     * Max length is 15
+
+   Introduced in version 23.7
+   PlusGiroNo StringInput The plus giro number of the supplier.
+     * Max length is 15
+
+   Introduced in version 23.7
+   StatusId NotNullLongInput The business key identifier of the supplier
+   status.
+   References SupplierStatuses
+     * References SupplierStatuses
+
+   Introduced in version 23.8
+   Role NotNullIntegerInput The role of the supplier.
+     * MaterialSupplier: 1
+     * SubContractor: 2
+     * ShippingAgent: 4
+     * Miscelaneous: 8
+     * CustomsSupplier: 16
+
+   Introduced in version 23.9
+   ResponseTimeId LongInput The business key identifier of the supplier
+   response time.
+   References
+     * References ResponseTimes
+
+   Introduced in version 23.9
+   Discount DecimalInput The discount of the supplier.
+   Introduced in version 23.9
+   DiscountCategoryId LongInput The business key identifier of the
+   supplier discount category.
+   References
+     * References DiscountCategories
+
+   Introduced in version 23.9
+   LanguageId NotNullLongInput The business key identifier of the supplier
+   language.
+   References LanguageCodes
+     * References LanguageCodes
+
+   Introduced in version 23.9
+   ReceivingInspectionType NotNullIntegerInput The receiving inspection
+   type of the supplier.
+     * None: 0
+     * Always: 1
+     * VariableInspection: 2
+
+   Introduced in version 23.9
+   ReceivingInspecionFromDate DateTimeInput The receiving inspection from
+   date for supplier.
+   Introduced in version 23.9
+   ReceivingInspecionEndDate DateTimeInput The receiving inspection end
+   date for supplier.
+   Introduced in version 23.9
+   ArrivalReportingInstruction SetComment The arrival reporting
+   instruction of the supplier.
+     * References Comments
+
+   Introduced in version 23.9
+   ToleranceForEarlyDelivery IntegerInput The tolerance value in day for
+   early delivery by the supplier.
+   Introduced in version 23.9
+   ToleranceForLateDelivery IntegerInput The tolerance value for late
+   delivery by the supplier.
+   Introduced in version 23.9
+   AlternativeName StringInput The alternative name of the supplier.
+     * Max length is 100
+
+   Introduced in version 23.9
+   PayViaId LongInput The business key identifier of the supplier that the
+   current supplier payments
+   should go through.
+   References Suppliers
+     * References Suppliers
+
+   Introduced in version 23.9
+   UseReferenceNumber NotNullBooleanInput Specifies if the supplier use
+   reference number.
+   Introduced in version 23.9
+   FixedReferenceNumber StringInput The fixed reference number of the
+   supplier.
+     * Max length is 20
+
+   Introduced in version 23.9
+   CategoryString StringInput The category string of the supplier.
+     * Max length is 20
+
+   Introduced in version 23.9
+   Priority NotNullIntegerInput The priority of the supplier.
+   Introduced in version 23.9
+   OurCodeByYou StringInput The human readable identifier that the the
+   supplier uses to identify the current company.
+     * Max length is 20
+
+   Introduced in version 23.9
+   InvoiceSupplierId NotNullLongInput The business key identifier of the
+   supplier invoice supplier.
+   References Suppliers
+     * References Suppliers
+
+   Introduced in version 23.9
+   IsPrivateSupplier NotNullBooleanInput The private person setting of
+   supplier.
+   Introduced in version 23.9
+   PersonalNumber StringInput The name of private person if is private
+   supplier enabled.
+     * Max length is 13
+
+   Introduced in version 23.9
+   EORINumber StringInput The eori of supplier. mainly used for validation
+   to retrieve business address.
+     * Max length is 35
+
+   Introduced in version 23.9
+   DefaultReferenceId NotNullLongInput The business key identifier of the
+   default reference of the supplier.
+   References BusinessContactReferences
+   Introduced in version 24.3
+   MinimumOrderValue NotNullDecimalInput The minimum order value of
+   supplier.
+   Introduced in version 24.5
+   TinNumber StringInput The supplier’s income tax reference number
+   Introduced in version 25.9
+
+Example
+
+{
+  "SupplierId": 0,
+  "Name": null,
+  "VatNumber": null,
+  "CorporationIdentificationNumber": null,
+  "PaymentTermId": null,
+  "PaymentMethodId": null,
+  "VatGroupId": null,
+  "CurrencyId": null,
+  "CurrencyExchangeTypeId": null,
+  "BankGiroNo": null,
+  "PlusGiroNo": null,
+  "StatusId": null,
+  "Role": null,
+  "ResponseTimeId": null,
+  "Discount": null,
+  "DiscountCategoryId": null,
+  "LanguageId": null,
+  "ReceivingInspectionType": null,
+  "ReceivingInspecionFromDate": null,
+  "ReceivingInspecionEndDate": null,
+  "ArrivalReportingInstruction": null,
+  "ToleranceForEarlyDelivery": null,
+  "ToleranceForLateDelivery": null,
+  "AlternativeName": null,
+  "PayViaId": null,
+  "UseReferenceNumber": null,
+  "FixedReferenceNumber": null,
+  "CategoryString": null,
+  "Priority": null,
+  "OurCodeByYou": null,
+  "InvoiceSupplierId": null,
+  "IsPrivateSupplier": null,
+  "PersonalNumber": null,
+  "EORINumber": null,
+  "DefaultReferenceId": null,
+  "MinimumOrderValue": null,
+  "TinNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

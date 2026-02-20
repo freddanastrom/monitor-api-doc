@@ -1,0 +1,66 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReportRow
+
+   Command, Introduced in version 22.8
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/PhysicalInventoryLists/Rep
+ortRow
+
+   Reports a physical inventory row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the physical inventory list that the row belongs to.
+
+   The entity id of the response is the business key identifier of the
+   reported physical inventory row.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   PhysicalInventoryRowId Int64 The business key identifier of the
+   physical inventory row.
+     * Mandatory
+     * References PhysicalInventoryRows
+
+   ReportedQuantity Decimal The quantity to report for the physical
+   inventory row.
+     * Mandatory
+
+   RevisionId Int64? The business key identifier for the part revision of
+   the physical inventory row to report.
+     * References Revisions
+
+   SerialNumber String The serial number for the physical inventory row.
+   Will create a new serial number if the given human readable identifier
+   does not exist.
+   BatchNumber String The batch number for the physical inventory row.
+   Will create a new batch number if the given human readable identifier
+   does not exist.
+   Comment SetComment The comment of the physical inventory row to report.
+
+Example
+
+{
+  "PhysicalInventoryRowId": 0,
+  "ReportedQuantity": 0.0,
+  "RevisionId": null,
+  "SerialNumber": null,
+  "BatchNumber": null,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

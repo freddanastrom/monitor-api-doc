@@ -1,0 +1,82 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCommunicationAddress
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/AddCommunicationAddress
+
+   Adds a communication address to a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the updated address belongs to. References Customers
+
+   The entity id of the response is the business key identifier of the
+   updated address. References CommunicationAddresses
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote to add a
+   communication address
+   for.
+   References Quotes
+     * Mandatory
+
+   CommunicationAddressValue String The value of the communication
+   address.
+     * Mandatory
+
+   Type Int32? The type of information stored within this particular
+   communication address instance.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+   Remarks String Any remarks regarding the communication address.
+   RecipientOf Int32? Specifies what types of communication the address
+   should be recipient of.
+     * None: 0
+     * Invoice: 1
+     * Reminder: 2
+     * OrderConfirmation: 4
+     * DispatchAdvice: 8
+     * ShippingAgentAdvice: 16
+     * Quote: 512
+     * ShippingAgentSmsAdvice: 1024
+     * Proforma: 131072
+     * ProjectReportExternal: 262144
+     * CustomerDeliveryNote: 1048576
+     * TraceabilityProtocol: 2097152
+
+   ContactName String The contact name of the communication address.
+     * Max length is 80
+
+   Introduced in version 2.51
+
+Example
+
+{
+  "QuoteId": 0,
+  "CommunicationAddressValue": null,
+  "Type": null,
+  "Remarks": null,
+  "RecipientOf": null,
+  "ContactName": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

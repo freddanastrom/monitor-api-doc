@@ -1,0 +1,130 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Update
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/OperationRows/Update
+
+   Updates the requested operation row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the updated operation row belongs to. References
+   Preparations
+
+   The entity id of the response is the business key identifier of the
+   updated operation row. References OperationRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   OperationRowId Int64 The business key identifier of the operation row
+   to update.
+   References OperationRows
+     * Mandatory
+
+   OperationNumber NotNullIntegerInput The operation number to set for the
+   operation row.
+   Description StringInput The description to set for the operation row.
+   This will update the translation
+   for the current language that the API is invoked with.
+   ExtraQuantityPercent NotNullDecimalInput Sets the extra quantity
+   percentage of the operation row.
+   IsForCalculationOnly NotNullBooleanInput Specifies if the operation
+   should only appear on the calculation.
+   NumberOfFlows DecimalInput Sets the number of flows of the operation,
+   overriding the amount specified
+   on the work center.
+   OverlapPercent NotNullDecimalInput Sets the overlap percentage of the
+   operation.
+   SetupQuantity NotNullDecimalInput Sets the setup quantity of the
+   operation.
+   SetupStaffingFactor DecimalInput Sets the staffing factor of the
+   operation.
+   TimeCode NotNullIntegerInput Sets the time code of the operation.
+     * NotInitialized: 0
+     * Calculated: 1
+     * Studied: 2
+
+   TimeUnit NotNullIntegerInput Sets the time unit of the operation.
+     * Hours: 0
+     * Minutes: 1
+     * Seconds: 2
+     * QuantityPerHour: 3
+     * QuantityPerMinute: 4
+     * QuantityPerSecond: 5
+
+   SetupTime NotNullLongInput Sets the setup time of the operation in C#
+   ticks.
+   See Types for more information about C# ticks.
+   UnitTime NotNullLongInput Sets the unit time of the operation in C#
+   ticks.
+   See Types for more information about C# ticks.
+   QueueTime LongInput Sets the queue time of the operation in C# ticks.
+   See Types for more information about C# ticks.
+   FixedLeadTime LongInput Sets the fixed lead time of the operation in C#
+   ticks.
+   See Types for more information about C# ticks.
+   UseQueueTimeWholeDayRoundOf BooleanInput Specifies if queue time should
+   be rounded to full day.
+   Comment SetComment The instruction for the operation row.
+   Introduced in version 23.3
+   UnitStaffingFactor DecimalInput Sets the unit staffing factor of the
+   operation row.
+   Introduced in version 24.4
+   CurrencyId LongInput The business identifier key of currency
+   Sets the currency for unit cost and setup cost of operation row
+   subcontract
+     * References Currencies
+
+   Introduced in version 24.4
+   UnitCost DecimalInput Sets the unit cost of operation row subcontract
+   Introduced in version 24.4
+   SetupCost DecimalInput Sets the setup cost of operation row subcontract
+   Introduced in version 24.4
+   UnitCostFactorId LongInput The business key identifier of the unit cost
+   factor of the operation row.
+   References WorkCenterCostFactorGroup
+   Introduced in version 24.5
+
+Example
+
+{
+  "OperationRowId": 0,
+  "OperationNumber": null,
+  "Description": null,
+  "ExtraQuantityPercent": null,
+  "IsForCalculationOnly": null,
+  "NumberOfFlows": null,
+  "OverlapPercent": null,
+  "SetupQuantity": null,
+  "SetupStaffingFactor": null,
+  "TimeCode": null,
+  "TimeUnit": null,
+  "SetupTime": null,
+  "UnitTime": null,
+  "QueueTime": null,
+  "FixedLeadTime": null,
+  "UseQueueTimeWholeDayRoundOf": null,
+  "Comment": null,
+  "UnitStaffingFactor": null,
+  "CurrencyId": null,
+  "UnitCost": null,
+  "SetupCost": null,
+  "UnitCostFactorId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

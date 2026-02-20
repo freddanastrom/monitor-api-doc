@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SaveRemotePartConfigurationSession
+
+   Command, Introduced in version 23.2, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Common/PartConfigurations/SaveRemote
+PartConfigurationSession
+
+   Saves and destroy (Destroy) a part configuration session for a remote
+   customer order- / quote- row on the manufacturing company.
+
+   Returns SavePartConfigurationResponse.
+
+Properties
+
+   Name Type Summary Introduced in
+   SessionId Guid The session id of the part configuration to save.
+     * Mandatory
+
+   WarehouseId Int64 The business key identifier of the part configuration
+   is saved to.
+     * References Warehouses
+
+   PriceInfoDataRows RemotePartConfigurationPriceCommentDataRow[] The
+   remote configuration result price information rows containing price and
+   discount, used to set remote price and discount in the comment text.
+     * References RemotePartConfigurationPriceCommentDataRow
+
+   Introduced in version 24.9
+
+Example
+
+{
+  "SessionId": "00000000-0000-0000-0000-000000000000",
+  "WarehouseId": 0,
+  "PriceInfoDataRows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

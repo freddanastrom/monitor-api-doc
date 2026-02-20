@@ -1,0 +1,94 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCommunicationAddress
+
+   Command, Introduced in version 2.44
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntry/AddCommunication
+Address
+
+   Adds a communication address to a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the communication address was added to. CaseEntry
+
+   The entity id of the response is the business key identifier of the
+   added communication address.
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryId Int64 The business key identifier of the case entry to add
+   the communication address to.
+     * Mandatory
+     * References CaseEntry
+
+   CommunicationAddressValue String The value to set for the communication
+   address.
+     * Mandatory
+
+   Type Int32? The type of communication address to add.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+   Remarks String The remarks to set for the communication address.
+   RecipientOf Int32? Specifies what the communication address should be
+   recipient of.
+     * None: 0
+     * Invoice: 1
+     * Reminder: 2
+     * OrderConfirmation: 4
+     * DispatchAdvice: 8
+     * ShippingAgentAdvice: 16
+     * OrderConfirmationReminder: 32
+     * DeliveryReminder: 64
+     * DeliverySchedule: 128
+     * PurchaseOrder: 256
+     * Quote: 512
+     * ShippingAgentSmsAdvice: 1024
+     * SubcontractDeliveryNote: 2048
+     * Inquiry: 4096
+     * CaseClaimReport: 8192
+     * CaseConfirmation: 16384
+     * CaseResponse: 32768
+     * NonconformityReport: 65536
+     * Proforma: 131072
+     * ProjectReportExternal: 262144
+     * ProjectReportInternal: 524288
+     * CustomerDeliveryNote: 1048576
+     * TraceabilityProtocol: 2097152
+     * BlanketOrderPurchase: 4194304
+     * BlanketOrderSales: 8388608
+     * PurchaseDeliverySchedule: 16777216
+     * SalesAgreement: 33554432
+     * AccountStatement: 67108864
+     * EInvoiceInvitation: 134217728
+     * ReturnOrder: 268435456
+     * SubcontractProformaInvoice: 536870912
+
+Example
+
+{
+  "CaseEntryId": 0,
+  "CommunicationAddressValue": null,
+  "Type": null,
+  "Remarks": null,
+  "RecipientOf": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

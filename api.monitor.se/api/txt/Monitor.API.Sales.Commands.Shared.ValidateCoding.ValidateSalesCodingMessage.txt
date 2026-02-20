@@ -1,0 +1,28 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ValidateSalesCodingMessage
+
+   Type, Introduced in version 24.6
+
+   The message of a sales coding validation result.
+
+Properties
+
+   Name  Type         Summary       Introduced in
+   Text String The explanation text.
+
+Example
+
+{
+  "Text": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

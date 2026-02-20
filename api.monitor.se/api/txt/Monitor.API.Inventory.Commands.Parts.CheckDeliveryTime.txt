@@ -1,0 +1,83 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CheckDeliveryTime
+
+   Command, Introduced in version 22.4
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/CheckDeliveryTime
+
+   The command is used as an input to MONITOR check delivery time
+   analysis. The system settings for check delivery time is used.
+
+   Returns CheckDeliveryTimeResponse
+
+Remarks
+
+   Sending many commands in a batch also means that the analysis is done
+   in a batch, so an individual result may differ depending on context.
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of a part to check delivery
+   time for.
+     * Mandatory
+     * References Parts
+
+   WarehouseId Int64 The business key identifier of the warehouse to check
+   delivery time in.
+     * Mandatory
+     * References Warehouses
+
+   Quantity Decimal Quantity to check delivery time for.
+     * Mandatory
+
+   DesiredDeliveryDate DateTime? Desired delivery date.
+     * Today's date by default
+
+   OrderNumber String Order number is only used when a new manufacturing
+   order supplies the request and is used as a condition that can affect
+   the manufacturing order creation.
+   AlternatePreparationCode String Alternate preparation code is only used
+   when a new manufacturing order supplies the request and is used as a
+   condition that can affect the manufacturing order creation.
+   CustomerId Int64? The business key identifier of the customer to check
+   delivery time for.
+   Customer id is only used when a new manufacturing order supplies the
+   request and is used as a condition that can affect the manufacturing
+   order creation.
+     * References Customers
+
+   RevisionId Int64? The business key identifier of the parts revision to
+   check delivery time for.
+   Revision is only used when a new manufacturing order supplies the
+   request and is used as a condition that can affect the manufacturing
+   order creation.
+     * References Revisions
+
+   PartConfigurationSessionId Guid? The session id of the part
+   configuration.If session id is set, a new manufacturing order(with
+   provided part configuration) always supplies the request.
+
+Example
+
+{
+  "PartId": 0,
+  "WarehouseId": 0,
+  "Quantity": 0.0,
+  "DesiredDeliveryDate": null,
+  "OrderNumber": null,
+  "AlternatePreparationCode": null,
+  "CustomerId": null,
+  "RevisionId": null,
+  "PartConfigurationSessionId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

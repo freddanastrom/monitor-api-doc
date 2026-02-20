@@ -1,0 +1,115 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCustomerPartLink
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateCustomerPartLi
+nk
+
+   Updates an existing customer part link.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the customer part link belongs to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   customer part link that was updated. References CustomerPartLinks
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerPartLinkId Int64? The business key identifier of the customer
+   part link to update.
+     * References CustomerPartLinks
+     * Mandatory (if PartId and CustomerId are null)
+
+   Introduced in version 2.47
+   PartId Int64? The business key identifier of the part that you want to
+   modify the customer part link for.
+   References Parts
+     * Mandatory (If CustomerPartLinkId is null)
+
+   CustomerId Int64? The business key identifier of the customer that you
+   want to modify the customer part link for.
+   References Customers
+     * Mandatory (If CustomerPartLinkId is null)
+
+   Price DecimalInput The price to set for the customer part link.
+   UnitId NotNullLongInput The unit to set for the customer part link.
+   Setting this will result in a
+   recalculation of all prices for the given row.
+   References Units
+   SetupPrice DecimalInput The setup price to set for the customer part
+   link.
+   PriceCurrencyId NotNullLongInput The business key identifier of the
+   currency to set for the customer part
+   link. Setting this will result in a recalculation of all prices for the
+   customer part link.
+   References Currencies
+   Discount DecimalInput The discount to set for the customer part link.
+   CustomerPartNumber StringInput The customer part number to set for the
+   customer part link.
+     * Max length is 50
+
+   SalesCommentShowInForms NotNullIntegerInput The sales comment
+   visibility flags to set for the customer part link.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+   PriceValidThrough DateTimeInput The price valid through date to set for
+   the customer part link.
+   FuturePrice DecimalInput The future price to set for the customer part
+   link.
+   FuturePriceValidThrough DateTimeInput The future price valid through
+   date to set for the customer part link.
+   LeadTime LongInput The lead time in work days to set for the customer
+   part link.
+   QuantityForLeadTimeToCustomer DecimalInput The quantity for lead time
+   to set for the customer part link.
+   Gs1Code StringInput The GS1 code to set for the customer part link.
+   QuantityPerPackage DecimalInput The quantity per package to set for the
+   customer part link.
+   PackagingPartId LongInput The packaging part business key identifier to
+   set for the customer part link.
+
+Example
+
+{
+  "CustomerPartLinkId": null,
+  "PartId": null,
+  "CustomerId": null,
+  "Price": null,
+  "UnitId": null,
+  "SetupPrice": null,
+  "PriceCurrencyId": null,
+  "Discount": null,
+  "CustomerPartNumber": null,
+  "SalesCommentShowInForms": null,
+  "PriceValidThrough": null,
+  "FuturePrice": null,
+  "FuturePriceValidThrough": null,
+  "LeadTime": null,
+  "QuantityForLeadTimeToCustomer": null,
+  "Gs1Code": null,
+  "QuantityPerPackage": null,
+  "PackagingPartId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

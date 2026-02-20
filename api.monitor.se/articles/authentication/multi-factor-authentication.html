@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Multi-factor authentication | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Multi-factor authentication | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../images/favicon.ico">
+    <link rel="stylesheet" href="../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../styles/docfx.css">
+    <link rel="stylesheet" href="../../styles/main.css">
+    <meta property="docfx:navrel" content="../../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    
+    <meta property="docfx:rel" content="../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="multi-factor-authentication.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.Authentication.MultiFactorAuthentication">
+<h1 id="multi-factor-authentication">Multi-factor authentication</h1>
+
+<p>Multi-factor authentication can be enabled for all users. If your user requires multi-factor authentication then you will need to provide a Time-based One-Time Password (TOTP)-code in addition to your username and password.</p>
+<h2 id="device-registration">Device registration</h2>
+<p>To initiate a Multi-factor device registration you first need to call the &lt;xref:Monitor.API.Common.Commands.GetMultiFactorDeviceSecret&gt; command. Below is an example response.</p>
+<pre><code class="lang-http">HTTP/1.1 200 OK
+Content-Type: application/json
+...
+X-Monitor-SessionId: d497f3b1-a91a-4436-9ccd-45dc8c2eba79
+
+{
+  &quot;$id&quot;: &quot;1&quot;,
+  &quot;MfaToken&quot;: &quot;Whuet4ts6CH9tutCwmCsApHN4tMWHiZMVrAN6p6UWdA=&quot;,
+  &quot;Secret&quot;: &quot;N7BH4CQOCXFZZSY6NLQSAWXTWBYHIP2E&quot;,
+  &quot;QrCode&quot;: &quot;iVBORw0KGgoAAAANSU...==&quot;,
+  &quot;ExpiryDate&quot;: &quot;2023-02-21T13:32:03.5116414+01:00&quot;
+}
+</code></pre>
+<p>Then until <code>ExpiryDate</code> ends, you can use the <code>Secret</code> or <code>QrCode</code> to generate a TOTP-code that you should pass to the &lt;xref:Monitor.API.Common.Commands.SetMultiFactorAuthenticationDevice&gt; command along with the <code>MfaToken</code> to complete the device registration.</p>
+<h3 id="failure">Failure</h3>
+<p>In case of the <code>MfaToken</code> token being expired, the response would look as follows.</p>
+<pre><code class="lang-http">HTTP/1.1 400 Bad Request
+Content-Type: application/json
+
+&quot;Validation failed for command SetMultiFactorAuthenticationDevice: Invalid or expired MfaToken.&quot;
+</code></pre>
+<h2 id="authentication">Authentication</h2>
+<h3 id="response">Response</h3>
+<p>Below is an example response received after a login attempt that resulted in a multi-factor authentication being required.</p>
+<pre><code class="lang-http">HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  &quot;$id&quot;: &quot;1&quot;,
+  &quot;SessionId&quot;: null,
+  &quot;MfaToken&quot;: &quot;5JWpAQiTXtBoZywjBOw47s4KSauoNtbEtRu0M-Ci3aghitBpiaXDHMr5fExY2Twv0&quot;
+}
+</code></pre>
+<p>The response body of the request will contain only <code>null</code> and <code>false</code> except for <code>MfaToken</code> which will contain a string that will be used as input to the <code>/login/totp</code> request.
+The <code>MfaToken</code> is valid for 1.5 minutes.</p>
+<h3 id="request">Request</h3>
+<p>Below is an example multi-factor authentication authentication request.</p>
+<pre><code class="lang-http">POST /{languageCode}/{companyNumber}/login/totp HTTP/1.1
+Host: {host}:8001
+Content-Type: application/json
+Cache-Control: no-cache
+Accept: application/json
+
+{
+  &quot;MfaToken&quot;: &quot;5JWpAQiTXtBoZywjBOw47s4KSauoNtbEtRu0M-Ci3aghitBpiaXDHMr5fExY2Twv0&quot;,
+  &quot;Code&quot;: 705005
+}
+</code></pre>
+<h3 id="success">Success</h3>
+<p>The same as a normal <a class="xref" href="../authentication.html">Authentication</a> success.</p>
+<h3 id="failure-1">Failure</h3>
+<p>In case of a multi-factor authentication failure, the responses would look as follows.</p>
+<pre><code class="lang-http">HTTP/1.1 410 Gone
+Content-Type: application/json
+
+&quot;Login failed&quot;
+</code></pre>
+<p>This typically occurs because the <code>MfaToken</code> is wrong or has expired.</p>
+<pre><code class="lang-http">HTTP/1.1 401 Unauthorized
+Content-Type: application/json
+
+&quot;Login failed&quot;
+</code></pre>
+<p>This typically occurs because the <code>Code</code> is wrong.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="multi-factor-authentication.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../styles/main.js"></script>
+  </body>
+</html>

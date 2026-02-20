@@ -1,0 +1,142 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.36
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/SetProperti
+es
+
+   Updates a product record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated product record. References ProductRecords
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product record
+   to update.
+   References ProductRecords
+     * Mandatory
+
+   HasWarranty NotNullBooleanInput Specifies if the product is covered by
+   warranty.
+   When enabling warranty without supplying a start date the current time
+   will be used as warranty start date.
+   WarrantyStartDate DateTimeInput The date when the warranty started.
+   Only applicable when product has warranty.
+   WarrantyEndDate DateTimeInput The date when the warranty expires.
+   Only applicable when product has warranty.
+   WarrantyMonths NotNullIntegerInput The length of the warranty period in
+   months. Setting this will also update
+   the warranty expiration date.
+   Only applicable when product has warranty.
+   OurReferenceId LongInput The business key identifier of our reference
+   References Persons
+   Introduced in version 2.40
+   CustomerReferenceId LongInput The business key identifier of the
+   customer reference
+   References BusinessContactReferences
+   Introduced in version 2.40
+   CustomerOrderId LongInput The business key identifier of the customer
+   order of the product record.
+     * References CustomerOrders
+
+   Introduced in version 2.52
+   InstallationCode StringInput The code that is applying to the
+   installation of the product record.
+     * Max length is 10
+
+   Introduced in version 2.52
+   PlannedDeliveryDate DateTimeInput The planned delivery date for the
+   customer order of the product record.
+   Introduced in version 2.52
+   TypeDescription StringInput The type description for the customer order
+   of the product record.
+   Introduced in version 2.52
+   ActualDeliveryDate DateTimeInput The actual delivery date for the
+   customer order of the product record.
+   Introduced in version 2.52
+   RegistrationNo StringInput The registration number for the
+   manufacturing order of the product record.
+   Introduced in version 2.52
+   InstalledBy LongInput The business key identifier of the person that is
+   linked to the installation of the product record.
+     * References Persons
+
+   Introduced in version 2.52
+   InstallationDate DateTimeInput The date when the installation of the
+   product record will take place.
+   Introduced in version 2.52
+   Status NotNullIntegerInput The status of the product record.
+     * NotInitialized: 0
+     * Registrered: 1
+     * Manufacturing: 2
+     * ManufacturingPending: 3
+     * Inventory: 4
+     * Blocked: 5
+     * Packed: 6
+     * PackedAndMarked: 7
+     * Historical: 9
+
+   Introduced in version 22.6
+   ChargeNumber StringInput The charge number of the product record.
+     * Max length is 30
+
+   Introduced in version 22.7
+   PurchaseOrderId LongInput The business key identifier of the purchase
+   order that is linked to the product record.
+     * References PurchaseOrders
+
+   Introduced in version 23.2
+   BestBeforeDate DateTimeInput The best before date of the product
+   record.
+   Introduced in version 23.5
+   WarrantyCode StringInput The code that is applying to the installation
+   of the product record.
+     * Max length is 40
+
+   Introduced in version 25.1
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "HasWarranty": null,
+  "WarrantyStartDate": null,
+  "WarrantyEndDate": null,
+  "WarrantyMonths": null,
+  "OurReferenceId": null,
+  "CustomerReferenceId": null,
+  "CustomerOrderId": null,
+  "InstallationCode": null,
+  "PlannedDeliveryDate": null,
+  "TypeDescription": null,
+  "ActualDeliveryDate": null,
+  "RegistrationNo": null,
+  "InstalledBy": null,
+  "InstallationDate": null,
+  "Status": null,
+  "ChargeNumber": null,
+  "PurchaseOrderId": null,
+  "BestBeforeDate": null,
+  "WarrantyCode": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

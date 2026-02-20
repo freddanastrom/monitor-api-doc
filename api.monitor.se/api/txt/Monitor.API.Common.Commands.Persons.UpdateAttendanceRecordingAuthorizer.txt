@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateAttendanceRecordingAuthorizer
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/Persons/UpdateAttendan
+ceRecordingAuthorizer
+
+   Updated an attendance recording authorizer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the person that the updated attendance recording authorizer.
+
+   The entity id of the response is the business key identifier of the
+   updated attendance recording authorizer.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the updated attendance
+   recording authorizer.
+     * Mandatory
+     * References AttendanceRecordingAuthorizers
+
+   ApplicationUserId LongInput The business key identifier of the
+   application user.
+   AllowWorkAdjustments NotNullBooleanInput The option to allow the
+   adjustment of work.
+   AllowAttendanceAdjustments NotNullBooleanInput The option to allow the
+   adjustment of attendance.
+   AttendanceRecordingAuthorizerType NotNullIntegerInput The authorizing
+   type of attendance recording authorizer
+     * AuthorizationNotAllowed: 0
+     * MainAuthorizer: 1
+     * SecondAuthorizer: 2
+
+Example
+
+{
+  "Id": 0,
+  "ApplicationUserId": null,
+  "AllowWorkAdjustments": null,
+  "AllowAttendanceAdjustments": null,
+  "AttendanceRecordingAuthorizerType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

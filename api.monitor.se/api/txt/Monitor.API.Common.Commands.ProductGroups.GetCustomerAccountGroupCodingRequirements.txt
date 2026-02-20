@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetCustomerAccountGroupCodingRequirements
+
+   Command, Introduced in version 22.8
+POST https://localhost:8001/sv/001.1/api/v1/Common/ProductGroups/GetCustomerAcco
+untGroupCodingRequirements
+
+   Determines coding requirements for a customer account group related
+   coding.
+
+   Returns ProductGroupCodingRequirementResult
+
+Required permission
+
+Show posting matrix
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductGroupId Int64 The business key identifier of the product group
+   to determine coding requirements for.
+     * Mandatory
+     * References ProductGroups
+
+   CustomerAccountGroupId Int64 The business key identifier of the
+   customer account group to determine coding requirements for.
+     * Mandatory
+     * References CustomerAccountGroups
+
+Example
+
+{
+  "ProductGroupId": 0,
+  "CustomerAccountGroupId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

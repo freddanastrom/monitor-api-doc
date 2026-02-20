@@ -1,0 +1,109 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.28
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/Create
+
+   Creates a new customer invoice and the corresponding customer order.
+   Only parts that does not manage stock balance are allowed for the
+   invoice rows.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the created customer order invoice.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   IsCredit Boolean Makes the invoice a credit invoice.
+   CreditInvoiceNumber Int64? The invoice that this invoice will credit.
+   CreditAccountsReceivableId Int64? The invoice that this invoice will
+   credit.
+   References AccountsReceivable.
+   Rows AddRow[] Specifies the invoice rows to add to the new invoice. It
+   is mandatory to have at least one row.
+     * Mandatory
+
+   CustomerId Int64 The business key identifier of the customer to create
+   an invoice for.
+   References Customers
+   OrderNumber String The order number to set on the new customer order
+   for the invoice.
+     * Generated from number series and order type by default
+
+   OrderTypeId Int64? The business key identifier of the order type to set
+   for the new order to the invoice.
+   References CustomerOrderTypes
+     * Last used order type by default
+
+   WarehouseId Int64? The business key identifier of the warehouse to
+   create the invoice for.
+   References Warehouses
+     * Current warehouse by default
+
+   InvoiceType Int32? Invoice type of customer order invoice
+     * Standard: 1
+     * Internal: 2
+     * CashReceipt: 3
+     * Interest: 4
+     * OnAccount: 5
+     * DebitNote: 6
+     * ServiceTax: 7
+     * CorrectionInvoice: 8
+     * CollectiveCorrectionInvoice: 9
+
+     * Standard invoice type by default
+
+   Introduced in version 2.53
+   BusinessContactOrderNumber String The customer's order number for the
+   invoice.
+     * Max length is 30
+
+   Introduced in version 2.54
+   ProjectId Int64? The business key identifier of the project to
+   associate the customer invoice with.
+     * References Projects
+
+   Introduced in version 22.9
+   ComplementFromCustomerOrderId Int64? The business key identifier of the
+   customer order the invoice is based on.
+   Note if this property have value other properties used only on customer
+   order like CustomerId and OrderTypeId is not used.
+     * References CustomerOrders
+
+   Introduced in version 23.6
+
+Example
+
+{
+  "IsCredit": false,
+  "CreditInvoiceNumber": null,
+  "CreditAccountsReceivableId": null,
+  "Rows": null,
+  "CustomerId": 0,
+  "OrderNumber": null,
+  "OrderTypeId": null,
+  "WarehouseId": null,
+  "InvoiceType": null,
+  "BusinessContactOrderNumber": null,
+  "ProjectId": null,
+  "ComplementFromCustomerOrderId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,85 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateCaseEntryAdditionalCost
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntryAdditionalCost/Cr
+eateCaseEntryAdditionalCost
+
+   Creates a case entry additional cost.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry. CaseEntry
+
+   The entity id of the response is the business key identifier of the
+   case entry additional cost. CaseEntryAdditionalCost
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryId Int64 The business key identifier of the case entry to add
+   the additional cost to.
+   References CaseEntry
+     * References CaseEntry
+     * Mandatory
+
+   CaseManagementCostId Int64 The business key identifier of the case
+   management cost for the case entry additional cost.
+   References CaseManagementCost
+     * References CaseManagementCost
+     * Mandatory
+
+   Cost Decimal The cost of the case entry additional.
+     * Mandatory
+
+   CostCurrencyId Int64 The business key identifier of the case entry
+   additional cost currency.
+   References Currencies
+     * References Currencies
+     * Mandatory
+
+   CostType Int32 The cost type of the case additional cost.
+     * Planned: 0
+     * Actual: 1
+
+     * Mandatory
+
+   Chargeable Boolean Specifies if the case additional cost is chargeable.
+     * Mandatory
+
+   Quantity Decimal? The quantity of the case entry additional cost.
+   Introduced in version 24.7
+   PartId Int64? The business key identifier of the part for the case
+   entry additional cost.
+     * References Parts
+
+   Introduced in version 25.1
+
+Example
+
+{
+  "CaseEntryId": 0,
+  "CaseManagementCostId": 0,
+  "Cost": 0.0,
+  "CostCurrencyId": 0,
+  "CostType": 0,
+  "Chargeable": false,
+  "Quantity": null,
+  "PartId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

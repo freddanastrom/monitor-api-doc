@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ManufacturingProductRecordStructure
+
+   Type, Introduced in version 22.6
+
+   Represents a tree of product records, a structure, used by the
+   GetManufacturingStructure command.
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product
+   record.
+   ConsistOf ManufacturingProductRecordStructure[] The product records
+   making up this one.
+   HasChildren Int32 Indicator that the tree structure has reached max
+   level
+   Yes = Max level has not been reached, this node has children
+   No = Max level has been reached, this node has no children
+   Unknown = MaxDepth prevented max level from being reached
+     * Unknown: 0
+     * Yes: 1
+     * No: 2
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "ConsistOf": null,
+  "HasChildren": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

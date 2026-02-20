@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Commands | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Commands | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../../images/favicon.ico">
+    <link rel="stylesheet" href="../../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../../styles/docfx.css">
+    <link rel="stylesheet" href="../../../styles/main.css">
+    <meta property="docfx:navrel" content="../../../toc.html">
+    <meta property="docfx:tocrel" content="../../toc.html">
+    
+    <meta property="docfx:rel" content="../../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="index.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Commands">
+<h1 id="commands">Commands</h1>
+
+<p>In order to interact with the business domain of the Monitor ERP system, the API provides a
+command interface which hooks right into the business domain.</p>
+<p>Commands are sent to the API using HTTP POST requests with a request body reflecting the
+command structure described in the reference documentation.</p>
+<h2 id="types">Types</h2>
+<p>In order to cover the most amount of use cases, commands have been split into two types.</p>
+<h3 id="state-commands">State commands</h3>
+<p>The first and most common type of command is a state command. A state command takes
+input from the API consumer and uses it to affect the state of the business domain.</p>
+<p>An example use case for a state command could be the creation of a customer order or
+updating extra information values of a product record.</p>
+<p>The return type of a state command is always <a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a>.</p>
+<h3 id="calculation-commands">Calculation commands</h3>
+<p>The second type of command is a calculation command. The calculation command takes
+input from the API consumer and then calculates an output based on the current
+state of the business domain without affecting it.</p>
+<p>An example of a calculation command would be the calculation of disposable balance
+for a given date.</p>
+<p>Return types for calculation commands vary depending on the output of the calculation.</p>
+<p>If a calculation command is batchable, it will return <a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a>
+as is the case for <a class="xref" href="https://api.monitor.se/api/Monitor.API.Common.Commands.Others.GetEntity.html">GetEntity</a> for example.</p>
+<p>If a calculation command returns <a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a>,
+it will populate the <code>Data</code> property with the calculated output serialized as JSON.</p>
+<h2 id="examples">Examples</h2>
+<ul>
+<li><a class="xref" href="../examples/create-customer-order.html">Create customer order</a></li>
+<li><a class="xref" href="../examples/create-customer-via-batch.html">Create customer via batch</a></li>
+</ul>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="index.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../../styles/main.js"></script>
+  </body>
+</html>

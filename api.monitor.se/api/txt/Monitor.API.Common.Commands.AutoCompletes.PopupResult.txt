@@ -1,0 +1,31 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PopupResult
+
+   Type, Introduced in version 2.46
+
+   Contains the data of a single record result from an auto-complete
+   search.
+
+Properties
+
+    Name    Type                     Summary                  Introduced in
+   Values String[] The column values of the result row.
+   Value  String   The primary string value of the result row.
+
+Example
+
+{
+  "Values": null,
+  "Value": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

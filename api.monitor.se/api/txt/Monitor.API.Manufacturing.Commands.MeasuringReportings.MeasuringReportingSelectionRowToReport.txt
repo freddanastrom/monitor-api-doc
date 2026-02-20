@@ -1,0 +1,34 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MeasuringReportingSelectionRowToReport
+
+   Type, Introduced in version 22.9
+
+   Represents information about a measuring reporting selection row.
+
+   Used by the MeasuringReportingFormToReport type.
+
+Properties
+
+   Name Type Summary Introduced in
+   RowIndex Int32 The row index of the measuring reporting selection row
+   returned from GetInfo command.
+   Rows MeasuringReportingRowToReport[] Information about measuring
+   reporting rows.
+
+Example
+
+{
+  "RowIndex": 0,
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

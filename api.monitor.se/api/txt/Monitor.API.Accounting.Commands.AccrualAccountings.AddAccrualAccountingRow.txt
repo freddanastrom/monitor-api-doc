@@ -1,0 +1,31 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddAccrualAccountingRow
+
+   Type, Introduced in version 2.30
+
+   Adds a new accrual accounting row to the entity.
+
+   Used by the Create command.
+
+Properties
+
+   Name Type Summary Introduced in
+   PeriodAmountInCompanyCurrency Decimal The period amount in company
+   currency to be set on the accrual accounting row.
+
+Example
+
+{
+  "PeriodAmountInCompanyCurrency": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

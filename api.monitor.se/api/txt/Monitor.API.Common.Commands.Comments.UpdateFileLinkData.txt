@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateData
+
+   Command, Introduced in version 2.38.2
+POST https://localhost:8001/sv/001.1/api/v1/Common/FileLinks/UpdateData
+
+   Overwrites the file that a file link is connected to. Note that if the
+   file is referenced by other file links, they will be affected as well.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the comment that the file link belongs to.
+
+   The entity id of the response is the business key identifier of the
+   file link.
+
+Properties
+
+   Name Type Summary Introduced in
+   FileLinkId Int64 The business key identifier of the file link whose
+   file data should be written.
+   References FileLink
+     * Mandatory
+
+   Data String Base64 representation of the file data to write.
+     * Mandatory
+
+Example
+
+{
+  "FileLinkId": 0,
+  "Data": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,307 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>UpdatePartPlanningInformation | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="UpdatePartPlanningInformation | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Inventory.Commands.Parts.UpdatePartPlanningInformation.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Inventory.Commands.Parts.UpdatePartPlanningInformation">
+<h1 id="updatepartplanninginformation">UpdatePartPlanningInformation</h1>
+
+<p><em>Command, Introduced in version 2.35</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdatePartPlanningInformation
+</code></pre>
+<p>Updates a part planning information.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+part that the planning information belongs to. References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></p>
+<p>The entity id of the response is the id of the part planning information.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify part
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PartPlanningInformationId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the part planning information to update.<br><br>References <a class="xref" href="Monitor.API.Inventory.PartPlanningInformation.html">PartPlanningInformation</a><br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>LotSizingRule</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The lot sizing rule for the part.<br><br><ul><li>LotForLot: 1</li><li>FixedQuantity: 2</li><li>PeriodRequirement: 3</li><li>Bucketpart: 4</li><li>Linked: 5</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>AcquisitionWarehouseId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the warehouse to refill from.<br><br>References <a class="xref" href="Monitor.API.Common.Warehouse.html">Warehouses</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>AbcCodeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the AbcCode used.<br><br>References <a class="xref" href="Monitor.API.Inventory.AbcCode.html">AbcCodes</a><br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>LeadTime</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The lead time for the part.<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>SafetyStock</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The safety stock for the part .<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>Eoq</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The economic order quantity.<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>MinQuantity</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The minimum order quantity (both purchase and manufacturing).<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>RoundingBase</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The rounding quantity for orders.<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>MaxQuantity</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The maximum quantity per order when manufacturing.<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>ContactId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the contact person of the part planning information.<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>AllowOrderCreationFromCustomerOrder</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Allow to create orders from customer order (manufacturing order for manufactured parts and purchase orders for purchased parts).<br></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>SafetyTime</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>Safety time.<br></td>
+<td>Introduced in version 2.51</td>
+</tr>
+<tr>
+<td>DefaultTransferProfileId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the default transfer profile.<br></td>
+<td>Introduced in version 22.1</td>
+</tr>
+<tr>
+<td>PlanningMethod</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The planning method of the part planning information.<br>            <br>When the planning method is of type Physical the lot sizing rule will automaticly be changed to BucketPart.<br><br><ul><li>Netting: 0</li><li>StockRefill: 1</li><li>Physical: 2</li></ul></td>
+<td>Introduced in version 22.1</td>
+</tr>
+<tr>
+<td>AnnualVolume</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The annual volume of the part planning information.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>ReorderPoint</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The reorder point of the part planning information.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>PalletQuantity</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The pallet quantity of the part planning information.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>AnnualVolumePace</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The annual volume pace of the part planning information.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>EoqPace</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
+<td>The EOQ pace of the part planning information.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>LotSizingPeriod</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The lot sizing period of the part planning information in .NET ticks.<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>DeductSalesForecast</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The deduct sales forecast of the part planning information.<br><br><ul><li>None: 0</li><li>LeadTime: 1</li><li>Now: 2</li></ul></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>DeductionMethod</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The deduction method of the part planning information.<br><br><ul><li>Percent: 0</li><li>TimeOrder: 1</li><li>Closest: 2</li><li>ClosestBefore: 3</li><li>PeriodicIntervals: 4</li></ul></td>
+<td>Introduced in version 22.3</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;PartPlanningInformationId&quot;: 0,
+  &quot;LotSizingRule&quot;: null,
+  &quot;AcquisitionWarehouseId&quot;: null,
+  &quot;AbcCodeId&quot;: null,
+  &quot;LeadTime&quot;: null,
+  &quot;SafetyStock&quot;: null,
+  &quot;Eoq&quot;: null,
+  &quot;MinQuantity&quot;: null,
+  &quot;RoundingBase&quot;: null,
+  &quot;MaxQuantity&quot;: null,
+  &quot;ContactId&quot;: null,
+  &quot;AllowOrderCreationFromCustomerOrder&quot;: null,
+  &quot;SafetyTime&quot;: null,
+  &quot;DefaultTransferProfileId&quot;: null,
+  &quot;PlanningMethod&quot;: null,
+  &quot;AnnualVolume&quot;: null,
+  &quot;ReorderPoint&quot;: null,
+  &quot;PalletQuantity&quot;: null,
+  &quot;AnnualVolumePace&quot;: null,
+  &quot;EoqPace&quot;: null,
+  &quot;LotSizingPeriod&quot;: null,
+  &quot;DeductSalesForecast&quot;: null,
+  &quot;DeductionMethod&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Inventory.Commands.Parts.UpdatePartPlanningInformation.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

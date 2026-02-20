@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>MaintenanceReportings | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="MaintenanceReportings | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Manufacturing.MaintenanceReporting.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Manufacturing.MaintenanceReporting">
+<h1 id="maintenancereportings">MaintenanceReportings</h1>
+
+<p><em>Queryable, Introduced in version 24.6</em></p>
+<pre><code class="lang-text">GET https://localhost:8001/sv/001.1/api/v1/Manufacturing/MaintenanceReportings
+</code></pre>
+<p>Represents a maintenance reporting.</p>
+<h2 id="guid">GUID</h2>
+<pre><code class="lang-text">E557EAFE-1137-42B7-A3A4-A610D9066703
+</code></pre>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Show maintenance plan
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Id</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the maintenance reporting.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SerialNumber</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The serial number of the maintenance reporting.<br><br><ul><li>Not nullable</li><li>Unique</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ManufacturingOrderId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the manufacturing order.<br><br><ul><li>References <a class="xref" href="Monitor.API.Manufacturing.ManufacturingOrder.html">ManufacturingOrders</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ManufacturingOrder</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.ManufacturingOrder.html">ManufacturingOrders</a></td>
+<td>The maintenance reporting manufacturing order.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ProductRecordId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of product record.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ProductRecord</td>
+<td><a class="xref" href="Monitor.API.Inventory.ProductRecord.html">ProductRecords</a></td>
+<td>The product record of the maintenance reporting.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>MaintenanceRowId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the maintenance row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ShortComment</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The short comment of the maintenance reporting.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>CommentId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the comment.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Comment</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The comment of the maintenance reporting.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>MaintenanceStatus</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The maintenance status of the maintenance reporting.<br><br><ul><li>Ok: 0</li><li>NotOk: 1</li><li>OkWithAction: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedById</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of person that reported on the maintenance reporting.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedBy</td>
+<td><a class="xref" href="Monitor.API.Common.Person.html">Persons</a></td>
+<td>The person that reported in the maintenance reporting.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportingStatus</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The reporting status of the maintenance reporting.<br><br><ul><li>New: 0</li><li>InProgress: 1</li><li>Finished: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ActualDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The actual date of the maintenance reporting.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Status</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The serial number status of the maintenance reporting.<br><br><ul><li>ApprovalForUse: 0</li><li>NonApproval: 1</li><li>ServicePastDue: 2</li><li>UnderServiceOrCalibration: 3</li><li>Rejected: 4</li><li>ServiceOrCalibrationBeforeUse: 5</li><li>Missing: 6</li><li>Scrapped: 7</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>NextOccurrence</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The next occurrence of the maintenance reporting.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ColorCode</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The color code of the maintenance reporting.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>InstructionId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the instruction.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Instruction</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The instruction of the maintenance reporting.<br><br><ul><li>Expandable</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>MaintenanceReportingSelectionRows</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.MaintenanceReportingSelectionRow.html">MaintenanceReportingSelectionRows</a>[]</td>
+<td>The maintenance reporting selection rows.<br><br><ul><li>Expandable</li></ul></td>
+<td>Introduced in version 25.7</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;Id&quot;: 0,
+  &quot;SerialNumber&quot;: null,
+  &quot;ManufacturingOrderId&quot;: 0,
+  &quot;ManufacturingOrder&quot;: null,
+  &quot;ProductRecordId&quot;: 0,
+  &quot;ProductRecord&quot;: null,
+  &quot;MaintenanceRowId&quot;: 0,
+  &quot;ShortComment&quot;: null,
+  &quot;CommentId&quot;: 0,
+  &quot;Comment&quot;: null,
+  &quot;MaintenanceStatus&quot;: null,
+  &quot;ReportedById&quot;: 0,
+  &quot;ReportedBy&quot;: null,
+  &quot;ReportingStatus&quot;: 0,
+  &quot;ActualDate&quot;: null,
+  &quot;Status&quot;: 0,
+  &quot;NextOccurrence&quot;: null,
+  &quot;ColorCode&quot;: null,
+  &quot;InstructionId&quot;: 0,
+  &quot;Instruction&quot;: null,
+  &quot;MaintenanceReportingSelectionRows&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Manufacturing.MaintenanceReporting.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

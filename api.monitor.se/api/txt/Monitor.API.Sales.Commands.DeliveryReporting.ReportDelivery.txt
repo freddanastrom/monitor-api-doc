@@ -1,0 +1,63 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReportDeliveries
+
+   Command, Introduced in version 2.31
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/ReportDeliverie
+s
+
+   Report deliveries on customer orders.
+
+   Returns DeliveryResult
+
+Required permission
+
+Report delivery
+
+Properties
+
+   Name Type Summary Introduced in
+   DeliveryDate DateTimeOffset? The date of the reporting.
+     * Current date by default
+
+   ReportingEmployeeId Int64? The business key identifier of the employee
+   to report as.
+   References Persons
+     * The employee of the user in this session by default
+
+   PickingListId Int64? The business key identifier of the picking list to
+   report from.
+   References PickingList
+   Rows DeliveryRow[] The customer order rows to report.
+     * Mandatory
+
+   ExternalDeliveryNoteNumber String The external delivery note number to
+   set for the delivery reporting.
+     * Max length is 80
+
+   Introduced in version 2.42
+   ExportEdi Boolean Specifies if EDI export should be performed after
+   reporting.
+   Only export EDI if the system and customer is configured for EDI.
+   Introduced in version 23.4
+
+Example
+
+{
+  "DeliveryDate": null,
+  "ReportingEmployeeId": null,
+  "PickingListId": null,
+  "Rows": null,
+  "ExternalDeliveryNoteNumber": null,
+  "ExportEdi": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

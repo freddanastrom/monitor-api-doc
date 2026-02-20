@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesRowValidationTemplate
+
+   Type, Introduced in version 24.6
+
+   Represents a transient sales row to validate.
+
+   Used by the following types:
+     * ValidateCoding
+     * ValidateCoding
+
+Properties
+
+   Name Type Summary Introduced in
+   RowIdentifier Guid The transient identifier of the row.
+     * Mandatory
+
+   OrderRowType Int32 The row's order row type.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+     * Mandatory
+
+   PartId Int64? The business key identifier of the row's part.
+     * Mandatory (if Part row type)
+
+   WarehouseId Int64? The business key identifier of the row's warehouse.
+     * Current warehouse by default
+
+   IncludeSetupCost Boolean Speicifies if the row has a setup cost.
+
+Example
+
+{
+  "RowIdentifier": "00000000-0000-0000-0000-000000000000",
+  "OrderRowType": 0,
+  "PartId": null,
+  "WarehouseId": null,
+  "IncludeSetupCost": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

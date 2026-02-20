@@ -1,0 +1,56 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Replan
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/Replan
+
+   Sets the project type on a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated project. References Projects
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectId Int64 The business key identifier of the project to update.
+   References Projects
+     * Mandatory
+
+   StartDate NotNullDateTimeInput The start date of the project.
+   EndDate NotNullDateTimeInput The end date of the project.
+   RecalculateActivityDates Boolean Decides if the activities should be
+   recalculated using the provided start or end date.
+   Activities can only be recalculated if no activity is started. If both
+   start and end date
+   are provided the start date will be used by default. A date not
+   provided will be automatically
+   set by looking at the activities after replanning.
+     * Mandatory
+
+Example
+
+{
+  "ProjectId": 0,
+  "StartDate": null,
+  "EndDate": null,
+  "RecalculateActivityDates": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

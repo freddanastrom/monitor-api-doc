@@ -1,0 +1,31 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UndoClearManufacturingOrderResponse
+
+   Type, Introduced in version 23.2
+
+   Response from the UndoClearManufacturingOrder commands. See:
+   UndoClearManufacturingOrderMaterial
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderMaterialIds Int64[] The business key identifiers of
+   the manufacturing order materials that got cleared.
+     * References ManufacturingOrderMaterials
+
+Example
+
+{
+  "ManufacturingOrderMaterialIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

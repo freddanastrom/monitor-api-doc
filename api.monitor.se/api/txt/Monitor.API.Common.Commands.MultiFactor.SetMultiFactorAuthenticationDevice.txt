@@ -1,0 +1,41 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetMultiFactorAuthenticationDevice
+
+   Command, Introduced in version 23.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/SetMultiFactorAuthen
+ticationDevice
+
+   Sets a multi-factor authentication device on the current user.
+
+   Simulation not available.
+
+   Returns bool
+
+Properties
+
+   Name Type Summary Introduced in
+   Code String A TOTP-code that is verified to ensure the device is
+   properly registered.
+     * Mandatory
+
+   MfaToken String A token that identifies the current multi-factor device
+   registration session.
+     * Mandatory
+
+Example
+
+{
+  "Code": null,
+  "MfaToken": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

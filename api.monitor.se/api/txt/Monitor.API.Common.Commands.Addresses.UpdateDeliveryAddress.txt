@@ -1,0 +1,80 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDeliveryAddress
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateDeliveryAddres
+s
+
+   Updates a delivery address.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the entity that owns the updated delivery address.
+
+   The entity id of the response is the business key identifier of the
+   updated delivery address.
+
+Properties
+
+   Name Type Summary Introduced in
+   DeliveryAddressId Int64 The business key identifier of the delivery
+   address to update.
+   Address UpdateAddress The update command for the adress fields of the
+   delivery address, AddressId is ignored for this.
+   ConsigneeReferenceId LongInput The business key identifier of the
+   consignee reference to set for the delivery address.
+     * References BusinessContactReferences
+
+   ConsigneeReferenceName StringInput The consignee reference name to set
+   for the delivery address.
+   Destination StringInput The destination to set for the delivery
+   address.
+   DeliveryInstruction StringInput The delivery instruction to set for the
+   delivery address.
+   VatRateId LongInput The business key identifier of the VAT rate to set
+   for the delivery address.
+     * References VatRates
+
+   CustomerAccountGroupId LongInput The business key identifier of the
+   customer account group to set for the delivery address.
+     * References CustomerAccountGroups
+
+   SupplierAccountGroupId LongInput The business key identifier of the
+   supplier account group to set for the delivery address.
+     * References SupplierAccountGroups
+
+   VatGroupId LongInput The business key identifier of the VAT group to
+   set for the delivery address.
+     * References VatGroups
+
+   Warehouses UpdateDeliveryAddressWarehouseInformation[] The warehouse
+   information updates to run for the delivery address, DeliveryAddressId
+   is ignored for these.
+
+Example
+
+{
+  "DeliveryAddressId": 0,
+  "Address": null,
+  "ConsigneeReferenceId": null,
+  "ConsigneeReferenceName": null,
+  "Destination": null,
+  "DeliveryInstruction": null,
+  "VatRateId": null,
+  "CustomerAccountGroupId": null,
+  "SupplierAccountGroupId": null,
+  "VatGroupId": null,
+  "Warehouses": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

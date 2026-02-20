@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MeasuringReportingBatchNumberToReport
+
+   Type, Introduced in version 24.1
+
+   Represents information about a batch number.
+
+   Used by the MeasuringReportingToReport type.
+
+Properties
+
+   Name Type Summary Introduced in
+   BatchNumber String The batch number to report.
+     * Max length is 60
+
+   IsSuggestFromBatchNumberSeries Boolean Indicates that batch number
+   suggested from batch number series will be used.
+   If this property is set to true, then value of BatchNumber property is
+   ignored.
+   QuantityNumber Int32 The quantity number of the measuring reporting
+   forms returned from GetInfo command.
+
+Example
+
+{
+  "BatchNumber": null,
+  "IsSuggestFromBatchNumberSeries": false,
+  "QuantityNumber": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

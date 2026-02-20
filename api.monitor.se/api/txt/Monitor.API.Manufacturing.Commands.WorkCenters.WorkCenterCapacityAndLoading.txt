@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+WorkCenterCapacityAndLoading
+
+   Type, Introduced in version 2.45
+
+   Capacity and loading for a work center on a specific day.
+
+Properties
+
+   Name Type Summary Introduced in
+   WorkCenterId Int64 The business key identifier of the work center to
+   get the capacity and loading for.
+     * References WorkCenters
+
+   Date DateTimeOffset The capacity and loading date.
+   WorkCenters
+   Capacity Decimal The capacity for the given date.
+   WorkCenters
+   Loading Decimal The loading for the given date.
+   WorkCenters
+
+Example
+
+{
+  "WorkCenterId": 0,
+  "Date": "0001-01-01T00:00:00+00:00",
+  "Capacity": 0.0,
+  "Loading": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

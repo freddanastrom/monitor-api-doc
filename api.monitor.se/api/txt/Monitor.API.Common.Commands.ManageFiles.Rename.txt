@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Rename
+
+   Command, Introduced in version 25.9
+POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/Rename
+
+   Rename a file or folder.
+
+   Returns true if successful, otherwise exception message will be thrown.
+
+Required permission
+
+Rename
+
+Properties
+
+   Name Type Summary Introduced in
+   FilePathId Int64 The business key identifier of the file path where the
+   file or folder will be renamed.
+     * Mandatory
+     * References FilePaths
+
+   ItemPath String The relative path of the file or folder to be renamed,
+   relative to the file path root.
+   E.g. "file.txt" or "subfolder/file.txt" or "folder" or
+   "subfolder/folder".
+   Avoid using absolute paths.
+     * Mandatory
+
+   NewItemName String The new name of the file or folder.
+     * Mandatory
+
+   ConflictResolution Int32 The option to resolve conflicts if the file or
+   folder already exists.
+   This determines how the system should handle an existing file or
+   folder:
+   Overwrite – Replace the existing item with the new one.
+   Skip – Do not save the new item and keep the existing item unchanged.
+   Rename – Save the new item with a different name to avoid conflict.
+     * Overwrite: 0
+     * Skip: 1
+     * Rename: 2
+
+     * Mandatory
+
+Example
+
+{
+  "FilePathId": 0,
+  "ItemPath": null,
+  "NewItemName": null,
+  "ConflictResolution": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

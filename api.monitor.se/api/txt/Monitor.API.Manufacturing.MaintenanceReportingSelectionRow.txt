@@ -1,0 +1,71 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MaintenanceReportingSelectionRows
+
+   Queryable, Introduced in version 25.7
+GET https://localhost:8001/sv/001.1/api/v1/Manufacturing/MaintenanceReportingSel
+ectionRows
+
+   Represents a maintenance reporting selection row.
+
+GUID
+
+46A44B24-CB52-4C7C-9DB9-A0EAC86DEF0E
+
+Required permission
+
+Show maintenance plan
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the entity.
+   Code String The human readable identifier of the maintenance reporting
+   selection row.
+     * Max length is 12
+     * Not nullable
+     * Unique
+
+   Comment Comments The comment of the maintenance reporting selection
+   row.
+     * Expandable
+
+   CommentId Int64? The business key identifier of the maintenance
+   reporting selection row's comment.
+     * References Comments
+
+   Description String The translated description of the maintenance
+   reporting selection row.
+   MaintenanceReportingId Int64 The business key identifier of the
+   maintenance reporting that the maintenance reporting selection row
+   relates to.
+     * References MaintenanceReportings
+
+   RowIndex Int32? The row index of the maintenance reporting selection
+   row.
+   MaintenanceReportingRows MaintenanceReportingRows[] The maintenance
+   reporting rows.
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "Code": null,
+  "Comment": null,
+  "CommentId": null,
+  "Description": null,
+  "MaintenanceReportingId": 0,
+  "RowIndex": null,
+  "MaintenanceReportingRows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

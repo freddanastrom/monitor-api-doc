@@ -1,0 +1,35 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ValidateSalesCodingResponse
+
+   Type, Introduced in version 24.6
+
+   The response object for sales coding validations.
+
+   Returned by the following commands:
+     * ValidateCoding
+     * ValidateCoding
+
+Properties
+
+   Name Type Summary Introduced in
+   Summary ValidateSalesCodingSummary The summarized validation result.
+   InvalidRows SalesRowValidationResult[] The rows that did not pass the
+   validation.
+
+Example
+
+{
+  "Summary": null,
+  "InvalidRows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

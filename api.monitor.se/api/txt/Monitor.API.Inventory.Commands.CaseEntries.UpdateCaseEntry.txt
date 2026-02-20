@@ -1,0 +1,172 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.22
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntry/SetProperties
+
+   Updates a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry. CaseEntry
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the case entry to update.
+   References CaseEntry
+     * Mandatory
+
+   CaseDate NotNullDateTimeInput The case date to set for the case entry.
+   RejectionCodeItemId LongInput The rejection code item id to set for the
+   case entry.
+   ActualRejectionCodeItemId LongInput The actual rejection code item id
+   to set for the case entry.
+   ReasonRejectionCodeId LongInput The business key identifier of the
+   rejection that caused the nonconformity.
+   References RejectionCodeItems
+   Introduced in version 2.36
+   ReasonPartId LongInput The business key identifier of the part that
+   caused the nonconformity.
+   References Parts
+   Introduced in version 2.36
+   ReasonSupplierId LongInput The business key identifier of the supplier
+   that caused the nonconformity.
+   References Suppliers
+   Introduced in version 2.36
+   ReasonWorkCenterId LongInput The business key identifier of the work
+   center that caused the nonconformity.
+   References WorkCenters
+   Introduced in version 2.36
+   ReasonDepartmentId LongInput The business key identifier of the
+   department that caused the nonconformity.
+   References Departments
+   Introduced in version 2.36
+   Status NotNullIntegerInput The status to set for the case entry.
+     * Registered: 1
+     * Printed: 2
+     * Started: 3
+     * Finished: 4
+     * History: 9
+     * Rejected: 99
+
+   OurReferenceId LongInput The business key identifier of our reference
+   for the case entry.
+   Reference Persons
+   Introduced in version 2.36
+   OurReferenceName StringInput The name of our reference for the case
+   entry.
+     * Max length is 80
+
+   Introduced in version 2.36
+   CustomerOrderId LongInput The business key identifier of the customer
+   order to set for the case entry.
+     * References CustomerOrders
+
+   Introduced in version 2.44
+   ProjectId LongInput The business key identifier of the project to set
+   for the case entry.
+     * References Projects
+
+   Introduced in version 2.44
+   RejectionDescription StringInput The rejection description to set for
+   the case entry.
+   Introduced in version 2.45
+   PartId LongInput The business key identifier of the used part for the
+   case.
+     * References Parts
+
+   Introduced in version 2.49
+   ProductRecordId LongInput The business key identifier of the used
+   product record for the case.
+     * References ProductRecords
+
+   Introduced in version 2.49
+   PartRevisionId LongInput The business key identifier of the revision on
+   part.
+     * References Revisions
+
+   Introduced in version 24.5
+   RejectedQuantity DecimalInput The rejected quantity of the case entry.
+   Introduced in version 2.49
+   CustomerReferenceId LongInput The business key identifier of the
+   customer's reference on case entry.
+     * References BusinessContactReferences
+
+   Introduced in version 2.54
+   CustomerReferenceName StringInput The customer's reference name on case
+   entry.
+   If property CustomerReferenceId is set then this property is ignored.
+     * Max length is 80
+
+   Introduced in version 2.54
+   CustomerCaseNumber StringInput The customer's case number on case
+   entry.
+     * Max length is 40
+
+   Introduced in version 2.54
+   DeliveredQuantity DecimalInput Delivered quantity on case entry.
+   Introduced in version 2.54
+   DeliveryDate DateTimeInput Delivery date on case entry.
+   Introduced in version 2.54
+   AccountsReceivableId LongInput The business key identifier of the
+   accounts receiveable on case entry.
+     * References AccountsReceivables
+
+   Introduced in version 2.54
+   CategoryString StringInput Category string on case entry.
+     * Max length is 20
+
+   Introduced in version 2.54
+   Description StringInput Description on case entry.
+     * Max length is 400
+
+   Introduced in version 23.9
+
+Example
+
+{
+  "Id": 0,
+  "CaseDate": null,
+  "RejectionCodeItemId": null,
+  "ActualRejectionCodeItemId": null,
+  "ReasonRejectionCodeId": null,
+  "ReasonPartId": null,
+  "ReasonSupplierId": null,
+  "ReasonWorkCenterId": null,
+  "ReasonDepartmentId": null,
+  "Status": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "CustomerOrderId": null,
+  "ProjectId": null,
+  "RejectionDescription": null,
+  "PartId": null,
+  "ProductRecordId": null,
+  "PartRevisionId": null,
+  "RejectedQuantity": null,
+  "CustomerReferenceId": null,
+  "CustomerReferenceName": null,
+  "CustomerCaseNumber": null,
+  "DeliveredQuantity": null,
+  "DeliveryDate": null,
+  "AccountsReceivableId": null,
+  "CategoryString": null,
+  "Description": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

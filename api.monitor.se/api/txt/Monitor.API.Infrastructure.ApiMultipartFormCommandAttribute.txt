@@ -1,0 +1,29 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ApiMultipartFormCommandAttribute
+
+   Type
+
+   Use this attribute to mark if command is using multipart/form body as
+   request body.
+
+Properties
+
+   This type has no properties.
+
+Example
+
+{
+  "TypeId": "Monitor.API.Infrastructure.ApiMultipartFormCommandAttribute, Monito
+r.API, Version=26.3.0.181, Culture=neutral, PublicKeyToken=null"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

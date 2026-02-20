@@ -1,0 +1,43 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+InvoiceLocation
+
+   Type, Introduced in version 25.9
+
+   Invoices from a customer order row to a part location.
+
+   Used by the SplitRow command.
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64? The business key identifier of the product
+   record to split.
+     * Mandatory (if traceability mode is batch or serial number)
+     * References ProductRecords
+
+   PartLocationId Int64? The business key identifier of the part location
+   to split.
+     * Mandatory (if traceability mode is none)
+     * References PartLocations
+
+   Quantity Decimal The quantity to split to location.
+     * Mandatory
+
+Example
+
+{
+  "ProductRecordId": null,
+  "PartLocationId": null,
+  "Quantity": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

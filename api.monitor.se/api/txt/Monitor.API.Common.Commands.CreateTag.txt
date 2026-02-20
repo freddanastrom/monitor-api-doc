@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 22.5
+POST https://localhost:8001/sv/001.1/api/v1/Common/Tags/Create
+
+   Creates a new tag.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the created tag entry. References Tags
+
+   The entity id of the response is the business key identifier of the tag
+   owner.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   OwnerTypeId Guid The GUID identifier for the type of entity that owns
+   the tag.
+     * Mandatory
+
+   OwnerId Int64 The business key identifier for the owner of the tag.
+     * Mandatory
+
+   Name String The name of the tag.
+     * Mandatory
+     * Max length is 50
+
+Example
+
+{
+  "OwnerTypeId": "00000000-0000-0000-0000-000000000000",
+  "OwnerId": 0,
+  "Name": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

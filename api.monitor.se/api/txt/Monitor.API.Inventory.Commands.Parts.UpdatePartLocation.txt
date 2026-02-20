@@ -1,0 +1,73 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateLocation
+
+   Command, Introduced in version 2.42
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateLocation
+
+   Updates a part location.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the updated location belongs to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   updated part location. References PartLocations
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartLocationId Int64 The business key identifier of the part location
+   to update.
+     * Mandatory
+     * References PartLocations
+
+   Name StringInput The name to set for the part location. Name is only
+   updatable for part locations with zero balance.
+     * Not nullable
+     * Max length is 35
+
+   Introduced in version 22.7
+   Priority IntegerInput The priority to set for the part location.
+   OutgoingPickLocation NotNullBooleanInput Whether or not to set the part
+   location as an outgoing pick location.
+   OutgoingPickLocationReorderPoint NotNullDecimalInput The reorder point
+   in percent to set for the part location.
+   WorkCenterPickingLocation NotNullBooleanInput Whether or not to set the
+   part location as a work center picking location.
+   WorkCenterPickingLocationFillingQuantity NotNullDecimalInput The
+   filling quantity to set for the part location.
+   IgnoredBalance NotNullBooleanInput Whether or not to set the part
+   location's balance as ignored.
+   ArrivalLocation NotNullBooleanInput Whether or not to set the part
+   location as arrival location.
+   Introduced in version 22.5
+
+Example
+
+{
+  "PartLocationId": 0,
+  "Name": null,
+  "Priority": null,
+  "OutgoingPickLocation": null,
+  "OutgoingPickLocationReorderPoint": null,
+  "WorkCenterPickingLocation": null,
+  "WorkCenterPickingLocationFillingQuantity": null,
+  "IgnoredBalance": null,
+  "ArrivalLocation": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

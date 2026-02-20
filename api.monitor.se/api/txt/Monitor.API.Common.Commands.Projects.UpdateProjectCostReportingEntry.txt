@@ -1,0 +1,79 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCostReportingEntry
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/UpdateCostReportingE
+ntry
+
+   Updates a project cost reporting entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project the updated project cost reporting entry belongs to.
+   References Projects
+
+   The entity id of the response is the business key identifier of the
+   updated project cost reporting entry. References
+   ProjectCostReportingEntries
+
+Required permission
+
+Report activity for any user
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectCostReportingEntryId Int64 The business key identifier of the
+   project cost reporting entry to update.
+     * Mandatory
+     * References ProjectCostReportingEntries
+
+   ReportingDate NotNullDateTimeInput The date to set on the project cost
+   reporting entry.
+   OurReferenceId LongInput The business key identifier of our reference
+   to set on the project cost reporting entry.
+     * References Persons
+
+   OurReferenceName StringInput The name of our reference to set on the
+   project cost reporting entry.
+     * Max length is 80
+
+   EmployeeId LongInput The business key identifier of the employee to set
+   on the project cost reporting entry.
+     * References Persons
+
+   WorkCenterId LongInput The business key identifier of the work center
+   to set on the project cost reporting entry.
+     * References WorkCenters
+
+   DepartmentId LongInput The business key identifier of the department to
+   set on the project cost reporting entry.
+     * References Departments
+
+   Comment SetComment The comment to set on the project cost reporting
+   entry.
+
+Example
+
+{
+  "ProjectCostReportingEntryId": 0,
+  "ReportingDate": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "EmployeeId": null,
+  "WorkCenterId": null,
+  "DepartmentId": null,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

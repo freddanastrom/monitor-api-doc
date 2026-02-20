@@ -1,0 +1,80 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/PaymentPlanTemplates/Create
+
+   Creates a new payment plan template.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created payment plan template. References PaymentPlanTemplates
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new invoicing plan
+
+Properties
+
+   Name Type Summary Introduced in
+   Number String The human readable identifier of the payment plan
+   template.
+     * Mandatory
+     * Unique
+     * Max length is 5
+
+   Description String The description of the payment plan template.
+     * Mandatory
+
+   PaymentPlanTemplateType Int32? The type of the payment plan template.
+     * ForSales: 1
+     * ForPurchase: 2
+     * ForSalesAndPurchase: 3
+
+     * Sales/Purchase (3) by default
+
+   IsActive Boolean? Specifies if the payment plan template should be
+   active.
+     * True by default
+
+   InvoiceTextTypes Int32? The invoice text types of the payment plan
+   template.
+     * OrderRowText: 1
+     * OrderRows: 2
+     * ProjectNumberAndName: 4
+     * GoodsLabel: 8
+     * OrderAdditionalText: 16
+     * ConfigurationInfo: 32
+     * OrderRowTextInPolishOrderInfo: 64
+     * ConfigurationInfoInPolishOrderInfo: 128
+
+     * None (0) by default
+
+   Rows AddPaymentPlanTemplateRow[] Specifies the payment plan template
+   rows to add to the payment plan template.
+     * Mandatory
+
+Example
+
+{
+  "Number": null,
+  "Description": null,
+  "PaymentPlanTemplateType": null,
+  "IsActive": null,
+  "InvoiceTextTypes": null,
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

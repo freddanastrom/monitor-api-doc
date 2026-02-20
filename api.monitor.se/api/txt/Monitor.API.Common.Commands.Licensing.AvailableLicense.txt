@@ -1,0 +1,56 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AvailableLicense
+
+   Type, Introduced in version 22.3
+
+   Represents an available user license.
+
+Properties
+
+         Name       Type              Summary             Introduced in
+   Kind             Int32 The kind of license.
+     * Full: 0
+     * AttendanceRecording: 1
+     * ExternalAuthorization: 2
+     * ReadOnly: 3
+     * MachineIntegration: 4
+     * MachineTerminal: 5
+     * Api: 6
+     * PersonalAttendanceRecording: 7
+     * Line: 8
+     * DailyManagement: 9
+     * Portal: 10
+     * Service: 11
+     * PortalPurchase: 12
+     * StockReporting: 13
+
+   Binding          Int32 The binding type of the license.
+     * UserBound: 0
+     * Floating: 1
+
+   Scope            Int32 The scope of the license.
+     * Disabled: 0
+     * Company: 1
+     * System: 2
+
+   NumberOfLicenses Int64 The number of licenses provided.
+
+Example
+
+{
+  "Kind": 0,
+  "Binding": 0,
+  "Scope": 0,
+  "NumberOfLicenses": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

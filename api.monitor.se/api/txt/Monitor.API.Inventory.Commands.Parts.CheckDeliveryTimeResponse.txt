@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CheckDeliveryTimeResponse
+
+   Type, Introduced in version 22.4
+
+   Response from the CheckDeliveryTime command.
+
+Properties
+
+   Name Type Summary Introduced in
+   RequestedPartId Int64 The business key identifier of the requested
+   part.
+     * References Parts
+
+   RequestedWarehouseId Int64 The business key identifier of the requested
+   warehouse.
+     * References Warehouses
+
+   RequestedQuantity Decimal Requested quantity.
+   DeliveryTime DateTimeOffset Best possible delivery time according to
+   MONITOR check delivery time analysis.
+   DesiredDeliveryDate DateTimeOffset Requested desired delivery date.If
+   no desired delivery date was requested this date is always today's
+   date.
+   Diff Int32 Number of working days you have to wait for delivery.
+   A negative value means you can get it earlier than desired delivery
+   date.
+   NeededQuantity Decimal Quantity that needs to be manufactured or
+   purchased to fulfill the request.
+
+Example
+
+{
+  "RequestedPartId": 0,
+  "RequestedWarehouseId": 0,
+  "RequestedQuantity": 0.0,
+  "DeliveryTime": "0001-01-01T00:00:00+00:00",
+  "DesiredDeliveryDate": "0001-01-01T00:00:00+00:00",
+  "Diff": 0,
+  "NeededQuantity": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

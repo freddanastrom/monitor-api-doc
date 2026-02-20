@@ -1,0 +1,43 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ClearManufacturingOrderMaterialResponse
+
+   Type, Introduced in version 23.2
+
+   Sub response in ClearManufacturingOrderResponse
+
+Properties
+
+   Name Type Summary Introduced in
+   Status Int32 The status of the material clearance for the material.
+     * AllCleared: 1
+     * PartiallyCleared: 2
+     * NoneCleared: 3
+
+   ManufacturingOrderMaterialId Int64 The manufacturing order material id
+   that material clearance was attempted for.
+   ClearedQuantity Decimal The actual cleared quantity.
+   Can be a fraction of the materials rest quantity if not all is
+   available and we allow partially cleared quantities.
+   AvailableBalanceAfterClear Decimal The available balance for material's
+   part after the clearance.
+   Is negative when the material clearance results in shortage.
+
+Example
+
+{
+  "Status": 0,
+  "ManufacturingOrderMaterialId": 0,
+  "ClearedQuantity": 0.0,
+  "AvailableBalanceAfterClear": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

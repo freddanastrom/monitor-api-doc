@@ -1,0 +1,34 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ManufacturingPickingListMaterialReporting
+
+   Type, Introduced in version 2.48
+
+   Reports the material with the given traceable material rows.
+
+   Used by the Report command.
+
+Properties
+
+   Name Type Summary Introduced in
+   MaterialId Int64 The materials id to be reported.
+   Locations ManufacturingPickingListLocationRow[] The materials info to
+   be reported.
+     * Mandatory
+
+Example
+
+{
+  "MaterialId": 0,
+  "Locations": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

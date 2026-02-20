@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateFolder
+
+   Command, Introduced in version 25.9
+POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/CreateFolder
+
+   Create a folder in a specified file path.
+
+   Returns true if successful, otherwise exception message will be thrown.
+
+Required permission
+
+Create new folder
+
+Properties
+
+   Name Type Summary Introduced in
+   FilePathId Int64 The business key identifier of the file path where the
+   folder will be created.
+     * Mandatory
+     * References FilePaths
+
+   FolderPath String The relative path of the folder to be created,
+   relative to the file path root.
+   E.g. "folder" or "subfolder/folder".
+   Avoid using absolute paths.
+     * Mandatory
+
+   ConflictResolution Int32 The option to resolve conflicts if the folder
+   already exists.
+   This determines how the system should handle an existing folder:
+   Overwrite – Replace the existing folder with the new one.
+   Skip – Do not create the new folder and keep the existing folder
+   unchanged.
+   Rename – Create the new folder with a different name to avoid conflict.
+     * Overwrite: 0
+     * Skip: 1
+     * Rename: 2
+
+     * Mandatory
+
+Example
+
+{
+  "FilePathId": 0,
+  "FolderPath": null,
+  "ConflictResolution": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

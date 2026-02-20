@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+StopIndirectWork
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/StopIndi
+rectWork
+
+   Stops an active indirect work for the specified employee. The work must
+   be currently active.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the RecordingDay that was updated. References RecordingDays
+
+   The entity id of the response is the business key identifier of the
+   updated work interval. References WorkIntervals
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 The business key identifier of the employee to create
+   the recording for.
+   References Persons.
+   TimeStamp DateTimeOffset? Timestamp for the recording. If undefined the
+   current time will be used. The timestamp is not allowed to be in the
+   future.
+   SigningEmployeeId Int64? The business key identifier of the signing
+   employee if different from the reporting employee.
+   Usually used for machine recording to indicate the operator.
+   References Persons.
+   BundleId Guid An identifier used to bundle work together.
+   IndirectWorkId Int64 The business key identifier of the indirect work
+   to Stop.
+   References IndirectWorkCodes.
+   Comment SetComment Comment to link to the recording.
+     * Mandatory (if the comment input type of the indirect work code is
+       mandatory)
+
+Example
+
+{
+  "EmployeeId": 0,
+  "TimeStamp": null,
+  "SigningEmployeeId": null,
+  "BundleId": "00000000-0000-0000-0000-000000000000",
+  "IndirectWorkId": 0,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

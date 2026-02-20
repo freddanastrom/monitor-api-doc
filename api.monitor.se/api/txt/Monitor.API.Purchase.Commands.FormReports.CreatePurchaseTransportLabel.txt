@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreatePurchaseTransportLabel
+
+   Command, Introduced in version 23.6
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/FormReports/CreatePurchaseT
+ransportLabel
+
+   Generates a purchase transport label for a purchase order delivery row.
+
+   Returns FormReportData
+
+Required permission
+
+Report arrival of purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderDeliveryRowId Int64 The business key identifier of the
+   purchase order delivery row for which to generate a transport label.
+     * Mandatory
+     * References PurchaseOrderDeliveryRows
+
+   PartLabelType Int32? Specifies the override transport label type.
+     * None: 0
+     * Transport: 1
+     * Label: 2
+     * SmallLabel: 3
+     * MultiLabel: 4
+     * SelectAtPrintout: 5
+
+     * Calculated by MONITOR by default
+
+   QuantityPerPackage Decimal? Specifies the override quantity per
+   package.
+     * Calculated by MONITOR by default
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   form report configuration to use for the purchase order transport label
+   printout.
+     * Calculated by MONITOR by default
+     * References FormReportConfigurations
+
+Example
+
+{
+  "PurchaseOrderDeliveryRowId": 0,
+  "PartLabelType": null,
+  "QuantityPerPackage": null,
+  "FormReportConfigurationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

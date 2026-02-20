@@ -1,0 +1,92 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CustomerCountryDocumentSettings
+
+   Queryable, Introduced in version 26.3
+GET https://localhost:8001/sv/001.1/api/v1/Sales/CustomerCountryDocumentSettings
+
+   Represents a customer country document setting.
+
+   Note if any setting is null or an entity for the customer, country and
+   sales form is missing the corresponding entity in
+   CountryDocumentSettings is used.
+
+GUID
+
+0eca2f98-1299-4c24-942c-859073e839a3
+
+Required permission
+
+Show customer
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the customer country document
+   setting.
+   RowIndex Int32? The row index of the document setting.
+   CustomerId Int64? The business key identifier of the document setting's
+   customer.
+     * References Customers
+
+   CountryId Int64 The business key identifier of the document setting's
+   country.
+     * References Countries
+
+   ShowInSalesForm Int32 Specifies the document type this setting applies
+   to.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+     * Bitmask
+
+   ShowCountryOfOrigin Boolean? Specifies if this setting should show
+   country of origin.
+   ShowNetWeight Boolean? Specifies if this setting should show net
+   weight.
+   ShowTradeClassificationName Boolean? Specifies if this setting should
+   show trade classification name.
+   ShowCN Boolean? Specifies if this setting should show CN.
+   ShowHS Boolean? Specifies if this setting should show HS.
+   ShowTaric Boolean? Specifies if this setting should show taric.
+   ShowHTS Boolean? Specifies if this setting should show HTS.
+   ShowNCM Boolean? Specifies if this setting should show NCM.
+   ShowECCN Boolean? Specifies if this setting should show ECCN.
+   ShowSITC Boolean? Specifies if this setting should show SITC.
+   AmountExcludedDiscount Boolean? Specifies if this setting should show
+   amount excluded discount.
+
+Example
+
+{
+  "Id": 0,
+  "RowIndex": null,
+  "CustomerId": null,
+  "CountryId": 0,
+  "ShowInSalesForm": 0,
+  "ShowCountryOfOrigin": null,
+  "ShowNetWeight": null,
+  "ShowTradeClassificationName": null,
+  "ShowCN": null,
+  "ShowHS": null,
+  "ShowTaric": null,
+  "ShowHTS": null,
+  "ShowNCM": null,
+  "ShowECCN": null,
+  "ShowSITC": null,
+  "AmountExcludedDiscount": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

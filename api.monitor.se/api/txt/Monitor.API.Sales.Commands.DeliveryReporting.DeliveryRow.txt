@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DeliveryRow
+
+   Type, Introduced in version 2.31
+
+   Report delivery of a customer order row.
+
+   Used by the ReportDeliveries command.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderRowId Int64 The business key identifier of the customer
+   order row to report.
+   References CustomerOrderRows
+     * Mandatory
+
+   Quantity Decimal The quantity to report.
+     * Mandatory
+
+   UnitId Int64? The business key identifier of the unit on the quantity
+   to report.
+   Refernces Units
+     * The standard unit on the part by default
+
+   DeleteFutureRest Boolean Specifies if rest quantity will be deleted
+   after reporting.
+     * Mandatory
+
+   Locations DeliveryReportingLocation[] The stock locations to report
+   from.
+
+Example
+
+{
+  "CustomerOrderRowId": 0,
+  "Quantity": 0.0,
+  "UnitId": null,
+  "DeleteFutureRest": false,
+  "Locations": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

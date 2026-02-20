@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeSupplier
+
+   Command, Introduced in version 2.31
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/ChangeSupplier
+
+   Changes the supplier for an inquiry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated inquiry. References Inquiries
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to change
+   the supplier for.
+   References Inquiries
+     * Mandatory
+
+   SupplierId Int64 The business key identifier of the supplier to change
+   to.
+   References Suppliers
+     * Mandatory
+
+   UpdatePrices Boolean? Specifies if prices on the inquiry should be
+   updated according to the new
+   customer.
+     * True by default
+
+   UpdateDeliveryDates Boolean? Specifies if delivery dates should be
+   updated according to the new
+   supplier.
+     * True by default
+
+Example
+
+{
+  "InquiryId": 0,
+  "SupplierId": 0,
+  "UpdatePrices": null,
+  "UpdateDeliveryDates": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

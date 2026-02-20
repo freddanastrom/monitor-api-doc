@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateCostFactorGroup
+
+   Command, Introduced in version 2.46
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/WorkCenters/CreateCost
+FactorGroup
+
+   Creates a new cost factor group for a work center.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the work center that the group was created for.
+
+   The entity id of the response is the business key identifier of the
+   created work center cost factor group.
+
+Required permission
+
+Modify work center
+
+Properties
+
+   Name Type Summary Introduced in
+   WorkCenterId Int64 The business key identifier of the work center to
+   create a cost factor group for.
+     * Mandatory
+     * References WorkCenters
+
+   Description String The translated description to set for the cost
+   factor group.
+     * Mandatory
+
+Example
+
+{
+  "WorkCenterId": 0,
+  "Description": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

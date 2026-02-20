@@ -1,0 +1,92 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddActivityProject
+
+   Type, Introduced in version 2.50
+
+   Used to define a new project activity.
+
+Properties
+
+   Name Type Summary Introduced in
+   ActivityTypeId Int64 The business key identifier of the activity type
+   to apply to the activity.
+     * Mandatory
+     * References ProjectActivityTypes
+
+   Description String The description to set for the activity.
+     * Applied from the activity type by default
+
+   ResponsibleUserId Int64? The business key identifier of the application
+   user to set as responsible for the activity.
+     * Applied from the activity type by default
+     * References ApplicationUsers
+
+   PlannedTimeInHours Decimal? The planned time to set for the activity in
+   hours.
+     * Applied from the activity type by default
+
+   PlannedStartDate DateTimeOffset The planned start date of the activity.
+     * Mandatory
+
+   PlannedCompletionDate DateTimeOffset? The planned completion date to
+   set for the activity.
+     * Calculated by MONITOR by default
+
+   Status Int32? The status to set for the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+     * Registered by default
+
+   RestTimeInHours Decimal? The rest time in hours to set for the
+   activity.
+     * Calculated by MONITOR by default
+
+   CompletionDate DateTimeOffset? The completion date to set for the
+   activity. Can only be set if the activity status is "History".
+   CompletedByUserId Int64? The business key identifier of the user who
+   completed the activity. Can only be set if the activity status is
+   "History".
+     * References ApplicationUsers
+
+   LockedDelegateWork Boolean? Whether or not to allow the activity's
+   delegated work to be started by people other than those it was
+   delegated to.
+     * Calculated by MONITOR by default
+
+   ShowInProjectReport Boolean? Whether or not the activity should be
+   shown on project reports.
+     * Applied from the activity type by default
+
+   Reminder Boolean? Whether or not to create a reminder for the activity.
+     * Applied from the activity type by default
+
+Example
+
+{
+  "ActivityTypeId": 0,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "PlannedTimeInHours": null,
+  "PlannedStartDate": "0001-01-01T00:00:00+00:00",
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "RestTimeInHours": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "LockedDelegateWork": null,
+  "ShowInProjectReport": null,
+  "Reminder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

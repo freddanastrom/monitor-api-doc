@@ -1,0 +1,86 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/Common/VatRates/Create
+
+   Creates a VAT rate.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created VAT rate.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new VAT code/VAT group
+
+Properties
+
+   Name Type Summary Introduced in
+   Number Int64 The VAT rate number.
+     * Unique
+     * Mandatory
+
+   Percentage Decimal The VAT percentage of the rate.
+   Description String The translated description of the rate.
+     * Mandatory
+
+   ReversedTax Boolean Specifies if reverse tax responsibility is
+   applicable for the rate.
+   OutputVatAccountId Int64? The business key identifier of the output
+   account for the rate.
+     * References Accounts
+
+   InputVatAccountId Int64? The business key identifier of the input
+   account for the rate.
+     * References Accounts
+
+   ReversedTaxPercentage Decimal Specifies the reverse VAT percentage of
+   the rate.
+   ReferenceText String The translated reference text of the rate.
+   EcSalesType Int32? Specifies the European Commission sales type of the
+   VAT rate.
+     * Goods trade: 1
+     * Services: 2
+     * Third party trade: 3
+
+     * GoodsTrade: 1
+     * Services: 2
+     * ThirdPartyTrade: 3
+
+   CodeType Int32 Specifies the VAT code type of the VAT rate.
+     * None: 0
+     * Sales: 1
+     * Purchase: 2
+
+     * Mandatory
+     * Bitmask
+
+Example
+
+{
+  "Number": 0,
+  "Percentage": 0.0,
+  "Description": null,
+  "ReversedTax": false,
+  "OutputVatAccountId": null,
+  "InputVatAccountId": null,
+  "ReversedTaxPercentage": 0.0,
+  "ReferenceText": null,
+  "EcSalesType": null,
+  "CodeType": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

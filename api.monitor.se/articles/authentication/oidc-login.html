@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>OpenID Connect (OIDC) Login | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="OpenID Connect (OIDC) Login | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../images/favicon.ico">
+    <link rel="stylesheet" href="../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../styles/docfx.css">
+    <link rel="stylesheet" href="../../styles/main.css">
+    <meta property="docfx:navrel" content="../../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    
+    <meta property="docfx:rel" content="../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="oidc-login.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.Authentication.Oidc">
+<h1 id="openid-connect-oidc-login">OpenID Connect (OIDC) Login</h1>
+
+<p>OpenID Connect login lets a user authenticate with an external Identity Provider (Microsoft Entra ID/Azure AD) instead of supplying a username/password directly to Monitor. It uses the Authorization Code flow with PKCE.</p>
+<p>For classic (credential) login see <a class="xref" href="../authentication.html">Authentication</a>. (Monitor internal MFA is not used with OIDC; rely on your Identity Provider's MFA policies.)</p>
+<p>Availability: OIDC login is supported in Monitor version <strong>25.8 and newer</strong>. Earlier versions do not expose the <code>/login/oidc</code> endpoints.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Before you can use OIDC login:</p>
+<ol>
+<li><strong>App registration</strong> in Microsoft Entra ID: note the Tenant (Directory) ID and the Application (Client) ID.</li>
+<li><strong>Redirect URI</strong> (web) added in the app (e.g. <code>https://app.example.com/auth/callback</code>). This must match the <code>redirectUrl</code> query value you send.</li>
+<li><strong>User account linkage</strong>: The user's Entra ID primary email must be stored in the Monitor user profile OIDC email field (one‑time linkage on first successful login).</li>
+<li><strong>User authentication mode</strong>: The user's Authentication Mode in Monitor must be set to <strong>OIDC</strong> (otherwise password login is expected and OIDC will be rejected).</li>
+<li><strong>(Optional) Permissions/Admin Consent</strong> for any Microsoft APIs your solution requires.</li>
+<li><strong>Accurate server time</strong> (NTP) to avoid token validation failures.</li>
+<li><strong>HTTPS</strong> for both the Monitor API endpoint and your redirect URL.</li>
+</ol>
+<p>If any prerequisite is missing the flow may fail with a 400/401 after redirect.</p>
+<h2 id="endpoints">Endpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Method &amp; Path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initiate OIDC flow</td>
+<td><code>POST /{languageCode}/{companyNumber}/login/oidc?redirectUrl={url}</code></td>
+</tr>
+<tr>
+<td>Complete callback</td>
+<td><code>GET /{languageCode}/{companyNumber}/login/oidc/callback?code=...&amp;state=...</code></td>
+</tr>
+</tbody>
+</table>
+<p>Both endpoints allow anonymous access and rely on a session cookie to bind the <code>state</code> parameter.</p>
+<h2 id="flow-summary">Flow Summary</h2>
+<ol>
+<li>Client calls <strong>Initiate</strong> with a (possibly minimal) <code>LoginRequest</code> body and a required <code>redirectUrl</code> query parameter.</li>
+<li>Server returns a plain text Authorization URL that already contains <code>client_id</code>, <code>scope</code>, <code>state</code>, <code>code_challenge</code>, etc.</li>
+<li>Client redirects the user agent to that URL.</li>
+<li>Identity Provider authenticates the user (and any MFA enforced at the IdP side) and redirects back with <code>code</code> + <code>state</code>.</li>
+<li>Client/browser calls the <strong>Callback</strong> endpoint. Server validates <code>state</code>, exchanges <code>code</code> using stored PKCE verifier, and creates a Monitor session.</li>
+<li>Response returns a <code>LoginResponse</code> (with <code>SessionId</code>). Cookies for session/refresh may also be set.</li>
+</ol>
+<h2 id="initiate-request">Initiate Request</h2>
+<pre><code class="lang-http">POST /{languageCode}/{companyNumber}/login/oidc?redirectUrl=https%3A%2F%2Fapp.example.com%2Fauth%2Fcallback HTTP/1.1
+Host: {host}:8001
+Content-Type: application/json
+Accept: application/json
+
+{
+  &quot;ForceRelogin&quot;: false,
+}
+</code></pre>
+<ul>
+<li>Body is a standard <code>LoginRequest</code>; <code>Username</code>/<code>Password</code> should be omitted for OIDC.</li>
+<li>Successful response body (200) is <strong>plain text</strong> containing the full Authorization URL. Example:</li>
+</ul>
+<pre><code>https://login.microsoftonline.com/&lt;tenant&gt;/oauth2/v2.0/authorize?...&amp;state=eyJ...&amp;code_challenge=...
+</code></pre>
+<p>Navigate the user agent to this URL.</p>
+<h3 id="possible-errors">Possible Errors</h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>400</td>
+<td>Missing or empty <code>redirectUrl</code></td>
+</tr>
+<tr>
+<td>400</td>
+<td>Generated Authorization URL missing <code>state</code> (configuration issue)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="callback-request">Callback Request</h2>
+<pre><code class="lang-http">GET /{languageCode}/{companyNumber}/login/oidc/callback?code=SplxlOBeZQQYbYS6WxSbIA&amp;state=eyJhbGciOi... HTTP/1.1
+Host: {host}:8001
+Accept: application/json
+Cookie: (same cookie jar as initiate)
+</code></pre>
+<p>The server:</p>
+<ol>
+<li>Validates <code>code</code> and <code>state</code> are present.</li>
+<li>Compares <code>state</code> with session value to prevent CSRF/session mix-up.</li>
+<li>Retrieves and consumes the cached <code>LoginRequest</code> + PKCE verifier (one-time use).</li>
+<li>Exchanges <code>code</code> for tokens and creates/updates the Monitor session.</li>
+<li>Returns a <code>LoginResponse</code> JSON structure.</li>
+</ol>
+<h3 id="successful-response-example-excerpt">Successful Response (example excerpt)</h3>
+<pre><code class="lang-http">HTTP/1.1 200 OK
+Content-Type: application/json
+Set-Cookie: (auth cookies)
+
+{
+  &quot;SessionId&quot;: &quot;d497f3b1-a91a-4436-9ccd-45dc8c2eba79&quot;,
+  &quot;MfaToken&quot;: null
+}
+</code></pre>
+<p><code>MfaToken</code> is expected to be <code>null</code> for OIDC logins; MFA should be enforced at the Identity Provider.</p>
+<h3 id="possible-errors-1">Possible Errors</h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>400</td>
+<td>Missing <code>code</code> or <code>state</code></td>
+</tr>
+<tr>
+<td>400</td>
+<td>Invalid <code>state</code> or missing PKCE verifier (stale/incorrect session)</td>
+</tr>
+<tr>
+<td>401</td>
+<td>Downstream auth failed</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Access denied (policy)</td>
+</tr>
+<tr>
+<td>410</td>
+<td>Flow expired</td>
+</tr>
+<tr>
+<td>429</td>
+<td>Too many attempts</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mfa">MFA</h2>
+<p>Monitor's own MFA flow is bypassed for OIDC logins. Enforce multi-factor requirements in your Identity Provider configuration (e.g. Conditional Access in Entra ID). The <code>MfaToken</code> field can be ignored.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>400 Invalid state</td>
+<td>Session cookie lost</td>
+<td>Ensure cookies preserved (same domain/proxy)</td>
+</tr>
+<tr>
+<td>Repeated 400 on callback</td>
+<td>Redirect URL mismatch</td>
+<td>Verify exact redirect URL in Entra ID &amp; request</td>
+</tr>
+<tr>
+<td>Unexpected 401</td>
+<td>User not linked</td>
+<td>Add OIDC email to user profile and retry</td>
+</tr>
+<tr>
+<td>Flow restarts often</td>
+<td>User reloads initiate page</td>
+<td>Debounce or suppress duplicate initiate requests</td>
+</tr>
+</tbody>
+</table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="oidc-login.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../styles/main.js"></script>
+  </body>
+</html>

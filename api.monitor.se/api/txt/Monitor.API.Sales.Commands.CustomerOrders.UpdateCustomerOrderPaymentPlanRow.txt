@@ -1,0 +1,94 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePaymentPlanRow
+
+   Command, Introduced in version 22.7
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/UpdatePaymentPl
+anRow
+
+   Updates properties on a customer orders payment plan row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order. References CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   payment plan row. References CustomerOrderPaymentPlanRows
+
+Required permission
+
+Modify invoicing plan
+
+Properties
+
+   Name Type Summary Introduced in
+   PaymentPlanRowId Int64? The business key identifier of the payment plan
+   row.
+   If provided, updates the corresponding payment plan row in the customer
+   order, while retaining existing dimension data unless explicitly
+   overridden.
+   If not provided, a new payment plan row will be created, and for
+   payment plan row that are not referenced, it will be removed from the
+   customer order.
+     * References CustomerOrderPaymentPlanRows
+
+   InvoicingPeriod DateTimeInput The invoicing period of the row.
+   OverrideDescription StringInput The override description of the row.
+     * Max length is 400
+
+   PartialInvoiceType NotNullIntegerInput The partial invoice type of the
+   row.
+     * NotInitialized: 0
+     * InAdvance: 1
+     * Delivery: 2
+     * InArrears: 3
+     * Text: 4
+
+   Introduced in version 25.8
+   VatRateId LongInput The business key identifier of the VAT rate of the
+   row.
+     * References VatRates
+
+   Introduced in version 25.8
+   PartId LongInput The business key identifier of the rows part.
+     * References Parts
+
+   Introduced in version 25.8
+   PaymentTermId LongInput The business key identifier of the payment term
+   for the row.
+     * References PaymentTerms
+
+   Introduced in version 25.8
+   CodingEntry AddCodingEntryAccount The coding entry to set on the row.
+   Introduced in version 25.8
+   FractionOfTotal NotNullDecimalInput The fraction of the total amount
+   for the row.
+   Introduced in version 25.8
+   Amount NotNullDecimalInput The amount of the row.
+   Introduced in version 25.8
+
+Example
+
+{
+  "PaymentPlanRowId": null,
+  "InvoicingPeriod": null,
+  "OverrideDescription": null,
+  "PartialInvoiceType": null,
+  "VatRateId": null,
+  "PartId": null,
+  "PaymentTermId": null,
+  "CodingEntry": null,
+  "FractionOfTotal": null,
+  "Amount": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

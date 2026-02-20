@@ -1,0 +1,30 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PermissionGroupNode
+
+   Type
+
+   Descriptor for a permission group.
+
+Properties
+
+   Name Type Summary Introduced in
+   Name String Name of the permission group.
+   Permissions PermissionNode[] The permissions belonging to this group.
+
+Example
+
+{
+  "Name": null,
+  "Permissions": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

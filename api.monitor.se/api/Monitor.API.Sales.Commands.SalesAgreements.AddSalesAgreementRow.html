@@ -1,0 +1,266 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>AddRow | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="AddRow | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.SalesAgreements.AddSalesAgreementRow.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Sales.Commands.SalesAgreements.AddSalesAgreementRow">
+<h1 id="addrow">AddRow</h1>
+
+<p><em>Command, Introduced in version 24.4</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesAgreements/AddRow
+</code></pre>
+<p>Adds a row to a sales agreement.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+sales agreement that the row was added to. References <a class="xref" href="Monitor.API.Sales.SalesAgreement.html">SalesAgreements</a></p>
+<p>The entity id of the response is the business key identifier of the
+added sales agreement row. References <a class="xref" href="Monitor.API.Sales.SalesAgreementRow.html">SalesAgreementRows</a></p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify agreement
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SalesAgreementId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the sales agreement to add a row to.<br><br><ul><li>Mandatory (If not used in a create command)</li><li>References <a class="xref" href="Monitor.API.Sales.SalesAgreement.html">SalesAgreements</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderRowType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The order row type of the row.<br><br>Note: type Sum(3) is not valid for sales agreement.<br><br><ul><li>Part: 1</li><li>Additional: 2</li><li>Sum: 3</li><li>FreeText: 4</li></ul><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the rows part.<br><br><ul><li>Mandatory (If OrderRowType is Part(1))</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>QuantityInOrderUnit</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity in the unit of the row.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>EntityIdentityString</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The entity identity string of the row's part number if the order row type is Additional(2).<br><br><ul><li>Max length is 20</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>AdditionalRowDescription</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The additional row description of the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>TextRowData</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The text row data for order row type FreeText(4) to set for the row.<br><br><ul><li>Max length is 100000</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Price</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The price of the row.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Discount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The discount of the row.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>FutureValidFrom</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The future valid from of the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>FutureQuantityInOrderUnit</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The future quantity in the unit of the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>FuturePriceAmount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The future price amount of the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>FutureDiscount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The future discount of the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ValidFrom</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The valid from date of the row.<br><br><ul><li>From the sales agreement by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ValidTo</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The valid to date of the row.<br><br><ul><li>From the sales agreement by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ShowFreeTextIn</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>Specifies which documents the free text data of the row should be projected on.<br><br><ul><li>None: 0</li><li>Quote: 1</li><li>Acknowledgement: 2</li><li>DeliveryNote: 4</li><li>Invoice: 8</li><li>ProFormaInvoice: 16</li></ul><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td>Introduced in version 24.8</td>
+</tr>
+<tr>
+<td>SubRowContent</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>Creates a free text row as a child of this row with the specified content if set.<br><br><ul><li>Max length is 0</li></ul></td>
+<td>Introduced in version 24.8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;SalesAgreementId&quot;: 0,
+  &quot;OrderRowType&quot;: 0,
+  &quot;PartId&quot;: null,
+  &quot;QuantityInOrderUnit&quot;: 0.0,
+  &quot;EntityIdentityString&quot;: null,
+  &quot;AdditionalRowDescription&quot;: null,
+  &quot;TextRowData&quot;: null,
+  &quot;Price&quot;: null,
+  &quot;Discount&quot;: null,
+  &quot;FutureValidFrom&quot;: null,
+  &quot;FutureQuantityInOrderUnit&quot;: null,
+  &quot;FuturePriceAmount&quot;: null,
+  &quot;FutureDiscount&quot;: null,
+  &quot;ValidFrom&quot;: null,
+  &quot;ValidTo&quot;: null,
+  &quot;ShowFreeTextIn&quot;: null,
+  &quot;SubRowContent&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Sales.Commands.SalesAgreements.AddSalesAgreementRow.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

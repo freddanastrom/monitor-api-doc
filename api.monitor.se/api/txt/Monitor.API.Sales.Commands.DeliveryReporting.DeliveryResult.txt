@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DeliveryResult
+
+   Type, Introduced in version 2.31
+
+   Represents the created customer order invoices and created / used
+   product records after deliveries are reported.
+
+   Return from the ReportDeliveries command.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderInvoiceIds Int64[] The business key identifiers of the
+   customer order invoices created when reporting deliveries.
+   References CustomerOrderInvoice
+   ProductRecordIds Int64[] The business key identifiers of the product
+   records used or created when reporting deliveries.
+   References ProductRecords
+   DeliveryNotes CreateDeliveryNoteDelivered[] Commands that can be used
+   to generate form reports for the resulting delivery notes.
+   Introduced in version 2.45
+   CollectionDeliveryNotes CreateDeliveryNoteCollectionDelivered[]
+   Commands that can be used to generate form reports for the resulting
+   collection delivery notes.
+   Introduced in version 2.45
+   TransportLabels CreateSalesTransportLabel[] Commands that can be used
+   to generate form reports for the resulting sales transport labels.
+   Introduced in version 2.45
+   TraceabilityProtocols CreateTraceabilityProtocol[] Commands that can be
+   used to generate form reports for the resulting traceability protocols.
+   Introduced in version 2.45
+
+Example
+
+{
+  "CustomerOrderInvoiceIds": null,
+  "ProductRecordIds": null,
+  "DeliveryNotes": null,
+  "CollectionDeliveryNotes": null,
+  "TransportLabels": null,
+  "TraceabilityProtocols": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

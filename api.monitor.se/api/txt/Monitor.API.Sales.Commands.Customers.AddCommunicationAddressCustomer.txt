@@ -1,0 +1,93 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCommunicationAddress
+
+   Command, Introduced in version 2.45.2
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/AddCommunicationAddr
+ess
+
+   Creates a new communication address for a customer.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the communication address was created for. References
+   Customers
+
+   The entity id of the response is the business key identifier of the
+   created communication address. References CommunicationAddresses
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of the customer to create
+   a communication address for.
+     * References Customers
+     * Mandatory
+
+   CommunicationAddressValue String The value of the communication
+   address.
+     * Mandatory
+     * Not nullable
+     * Max length is 80
+
+   Type Int32? The type of information stored within this particular
+   communication address instance.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+     * Phone (0) by default
+
+   Remarks String Any remarks regarding the communication address.
+     * Max length is 80
+
+   RecipientOf Int32? What the communication address should be recipient
+   of.
+     * None: 0
+     * Invoice: 1
+     * Reminder: 2
+     * OrderConfirmation: 4
+     * DispatchAdvice: 8
+     * ShippingAgentAdvice: 16
+     * Quote: 512
+     * ShippingAgentSmsAdvice: 1024
+     * CaseConfirmation: 16384
+     * CaseResponse: 32768
+     * Proforma: 131072
+     * ProjectReportExternal: 262144
+     * CustomerDeliveryNote: 1048576
+     * TraceabilityProtocol: 2097152
+     * BlanketOrderSales: 8388608
+     * SalesAgreement: 33554432
+
+     * None (0) by default
+
+   ContactName String The contact name of the communication address.
+     * Max length is 80
+
+Example
+
+{
+  "CustomerId": 0,
+  "CommunicationAddressValue": null,
+  "Type": null,
+  "Remarks": null,
+  "RecipientOf": null,
+  "ContactName": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

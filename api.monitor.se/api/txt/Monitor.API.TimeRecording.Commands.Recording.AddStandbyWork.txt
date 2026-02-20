@@ -1,0 +1,76 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddStandbyWork
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AddStand
+byWork
+
+   Adds work as standby to a specific employee.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the standby work. References StandbyWorks
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 The business key identifier of the employee to add the
+   standby work to.
+   References Persons
+     * Mandatory
+
+   BundleId Guid? The bundle id of the work. Used to identify if work
+   should be started as a bundle when starting.
+   Only order bound work (operations) can be bundled. If undefined an
+   identifier will be generated.
+   WorkRecordingType Int32 What type of work this represents.
+     * Indirect: 0
+     * OperationSetup: 1
+     * OperationUnit: 2
+     * ProjectActivity: 3
+
+     * Mandatory
+
+   IndirectWorkCodeId Int64? The business key identifier of the indirect
+   work code, defined when WorkRecordingType is Indirect.
+   References IndirectWorkCodes
+     * Mandatory (if WorkRecordingType is Indirect)
+
+   OperationId Int64? The business key identifier of the operation,
+   defined when WorkRecordingType is OperationSetup or OperationUnit.
+   References ManufacturingOrderOperations
+     * Mandatory (if WorkRecordingType is OperationSetup or OperationUnit)
+
+   ActivityId Int64? The business key identifier of the activity, defined
+   when WorkRecordingType is Activity.
+   References a project activity.
+     * Mandatory (if WorkRecordingType is Activity)
+
+Example
+
+{
+  "EmployeeId": 0,
+  "BundleId": null,
+  "WorkRecordingType": 0,
+  "IndirectWorkCodeId": null,
+  "OperationId": null,
+  "ActivityId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

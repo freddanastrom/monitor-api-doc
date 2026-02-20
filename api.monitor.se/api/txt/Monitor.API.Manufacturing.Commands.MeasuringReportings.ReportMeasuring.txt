@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Report
+
+   Command, Introduced in version 22.9
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/MeasuringReportings/Re
+port
+
+   The command is used to report measured values for a manufacturing order
+   operation.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the MeasuringReporting.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Report measuring data
+
+Properties
+
+   Name Type Summary Introduced in
+   ReportNumber Int64 The report number of the manufacturing order
+   operation.
+     * Mandatory
+
+   ReportedById Int64 The business key identifier of the reporting person.
+     * References Persons
+
+   UpperQuantity Int32? The last quantity number for which to report
+   measured values.
+   Use the same value of UpperQuantity parameter as it was sent in the
+   preceding GetInfo command.
+     * Planned quantity of manufacturing order operation by default
+
+   Reporting MeasuringReportingToReport Represents information about a
+   measuring reporting.
+
+Example
+
+{
+  "ReportNumber": 0,
+  "ReportedById": 0,
+  "UpperQuantity": null,
+  "Reporting": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

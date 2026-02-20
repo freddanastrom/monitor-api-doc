@@ -1,0 +1,100 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePackageInformation
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Shipments/UpdatePackageInforma
+tion
+
+   Updates a package on the shipments package information list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the shipment that the package information was updated on. References
+   Shipments
+
+   The entity id of the response is the business key identifier of the
+   updated package information. References ShipmentPackageInformations
+
+Required permission
+
+Modify shipment
+
+Properties
+
+   Name Type Summary Introduced in
+   PackageId Int64 The business key identifier of the shipment package
+   information.
+     * Mandatory
+     * References ShipmentPackageInformations
+
+   Count NotNullIntegerInput The number of packages of the package
+   information.
+   PackageTypeId LongInput The business key identifier of the package type
+   of the package information.
+     * References PackageTypes
+
+   PackageTypeName StringInput The package type name of the package
+   information should only be used if PackageTypeId is not specified.
+     * Max length is 80
+
+   PackageTypeCode StringInput The package type code of the package
+   information should only be used if PackageTypeId is not specified.
+     * Max length is 16
+
+   GoodsTypeId LongInput The business key identifier of the goods type of
+   the package information.
+     * References GoodsTypes
+
+   GrossWeight NotNullDecimalInput The gross weight of the package
+   information.
+   Volume NotNullDecimalInput The volume of the package information.
+   LoadingMeters NotNullDecimalInput The loading meters of the package
+   information.
+   Length NotNullDecimalInput The length of the package information.
+   Width NotNullDecimalInput The width of the package information.
+   Height NotNullDecimalInput The height of the package information.
+   GoodsLabel StringInput The GoodsLabel of the package information.
+     * Max length is 50
+
+   PackageNumber StringInput The PackageNumber to identify a package with
+   a Shipping Partner of the package information.
+     * Max length is 80
+
+   ShippingAgentsPackageNumbers String[] The Real PackageNumbers from
+   shipping agent of the package information.
+   Note if this is null all shipping agent package numbers is left as
+   before, anything else replaces the existing list of numbers.
+   See also See also Throws Monitor.API.Client.ApiException if individual
+   length exceeds 80
+
+Example
+
+{
+  "PackageId": 0,
+  "Count": null,
+  "PackageTypeId": null,
+  "PackageTypeName": null,
+  "PackageTypeCode": null,
+  "GoodsTypeId": null,
+  "GrossWeight": null,
+  "Volume": null,
+  "LoadingMeters": null,
+  "Length": null,
+  "Width": null,
+  "Height": null,
+  "GoodsLabel": null,
+  "PackageNumber": null,
+  "ShippingAgentsPackageNumbers": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

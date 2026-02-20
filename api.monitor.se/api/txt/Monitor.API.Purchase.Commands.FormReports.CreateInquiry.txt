@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateInquiry
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/FormReports/CreateInquiry
+
+   Creates a Inquiry document.
+
+   Returns FormReportData
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry document.
+     * Mandatory
+     * References Inquiries
+
+   PrintoutDate DateTimeOffset? The printout date on the inquiry document.
+     * Current date by default
+
+   ShowPrice Boolean Specifies if the price should be visible on the
+   inquiry document.
+     * false by default
+
+   ShowTotalPrice Boolean Specifies if the total price should be visible
+   on the inquiry document.
+     * false by default
+
+   IncludeExternalDocuments Boolean Specifies if external comment should
+   be included with the inquiry document.
+     * false by default
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   form report configuration to apply for the inquiry document.
+     * Calculated by MONITOR by default
+     * References FormReportConfigurations
+
+Example
+
+{
+  "InquiryId": 0,
+  "PrintoutDate": null,
+  "ShowPrice": false,
+  "ShowTotalPrice": false,
+  "IncludeExternalDocuments": false,
+  "FormReportConfigurationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

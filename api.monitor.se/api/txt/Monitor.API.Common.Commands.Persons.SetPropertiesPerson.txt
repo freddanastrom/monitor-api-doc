@@ -1,0 +1,179 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/Persons/SetProperties
+
+   Updates a personnel record.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated personnel record.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   PersonId Int64 The business key identifier of the personnel record to
+   update.
+     * Mandatory
+     * References Persons
+
+   FirstName StringInput The first name to set for the personnel record.
+     * Not nullable
+     * Max length is 35
+
+   LastName StringInput The last name to set for the personnel record.
+     * Not nullable
+     * Max length is 35
+
+   Initials StringInput The initials to set for the personnel record.
+     * Max length is 5
+
+   WarehouseId NotNullLongInput The business key identifier of the
+   warehouse to set for the personnel record.
+     * References Warehouses
+
+   ApplicationUserId LongInput The business key identifier of the
+   application user to tie to the personnel record.
+     * References ApplicationUsers
+
+   IdentityNumber StringInput The identity number to set for the personnel
+   record.
+     * Max length is 16
+
+   DepartmentId NotNullLongInput The department to set for the personnel
+   record.
+     * References Departments
+
+   Position StringInput The position/title to set for the personnel
+   record.
+     * Max length is 80
+
+   Category StringInput The category to set for the personnel record.
+     * Max length is 20
+
+   Signature SetBlobData The signature to set for the personnel record.
+   Introduced in version 24.5
+   BlockedContextType NotNullIntegerInput The context type of block
+   Introduced in version 24.5
+   BlockedById LongInput The business key identifier of the application
+   user that blocked the entity.
+   Introduced in version 24.5
+   BlockedFromDate NotNullDateTimeInput The date when the entity starts
+   being blocked.
+   Introduced in version 24.5
+   BlockedToDate NotNullDateTimeInput The date when the entity stops being
+   blocked.
+   Introduced in version 24.5
+   BlockedStatus NotNullIntegerInput The block status of the entity.
+   Introduced in version 24.5
+   BlockMessage SetComment The entity block message comment
+     * References SetComment
+
+   Introduced in version 24.5
+   EmailAddress StringInput The email address to set for the personnel
+   record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   PhoneNumber StringInput The phone number to set for the personnel
+   record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   CellPhoneNumber StringInput The cell phone number to set for the
+   personnel record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   InternalPhoneNumber StringInput The internal phone number to set for
+   the personnel record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   FaxNumber StringInput The fax number to set for the personnel record.
+   Introduced in version 24.5
+   PrivateEmailAddress StringInput The private email address to set for
+   the personnel record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   PrivatePhoneNumber StringInput The private phone number to set for the
+   personnel record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   PrivateCellPhoneNumber StringInput The private cell phone number to set
+   for the personnel record.
+     * Max length is 80
+
+   Introduced in version 24.5
+   Comment SetComment The comment to set for the personnel record.
+   Introduced in version 24.5
+   EmployeeRecordingType NotNullIntegerInput The employee recording type
+   to set for the personnel record.
+     * None: 0
+     * AttendanceAndWork: 1
+     * OnlyWork: 2
+
+   Introduced in version 24.5
+   GroupSettingsId LongInput The business key identifier of attendance
+   group settings to set for personnel record.
+     * References AttendanceGroupSettings
+
+   Introduced in version 24.5
+   ScheduleManagementType NotNullIntegerInput The schedule management type
+   to set for personnel record.
+   Introduced in version 24.5
+
+Example
+
+{
+  "PersonId": 0,
+  "FirstName": null,
+  "LastName": null,
+  "Initials": null,
+  "WarehouseId": null,
+  "ApplicationUserId": null,
+  "IdentityNumber": null,
+  "DepartmentId": null,
+  "Position": null,
+  "Category": null,
+  "Signature": null,
+  "BlockedContextType": null,
+  "BlockedById": null,
+  "BlockedFromDate": null,
+  "BlockedToDate": null,
+  "BlockedStatus": null,
+  "BlockMessage": null,
+  "EmailAddress": null,
+  "PhoneNumber": null,
+  "CellPhoneNumber": null,
+  "InternalPhoneNumber": null,
+  "FaxNumber": null,
+  "PrivateEmailAddress": null,
+  "PrivatePhoneNumber": null,
+  "PrivateCellPhoneNumber": null,
+  "Comment": null,
+  "EmployeeRecordingType": null,
+  "GroupSettingsId": null,
+  "ScheduleManagementType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

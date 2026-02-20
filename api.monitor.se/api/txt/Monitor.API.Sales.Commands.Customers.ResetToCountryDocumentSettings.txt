@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ResetToCountryDocumentSettings
+
+   Command, Introduced in version 26.3
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/ResetToCountryDocume
+ntSettings
+
+   Resets document settings for a customer, country and document type to
+   default by removing a document setting. References
+   CustomerCountryDocumentSettings
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that was updated. References Customers
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerCountryDocumentSettingsId Int64 The business key identifier of
+   the customer country document settings to reset / remove.
+     * Mandatory
+     * References CustomerCountryDocumentSettings
+
+Example
+
+{
+  "CustomerCountryDocumentSettingsId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

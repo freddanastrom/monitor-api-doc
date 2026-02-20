@@ -1,0 +1,78 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateActivity
+
+   Command, Introduced in version 23.4
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrders/UpdateActivi
+ty
+
+   Update a purchase order activity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the purchase order. References The entity id of the response is the
+   business key identifier of the purchase order activity. References
+   PurchaseOrderActivity
+
+Required permission
+
+Modify purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderActivityId Int64 The business key identifier of the
+   purchase order activity to update.
+     * Mandatory
+     * References PurchaseOrderActivity
+
+   ActivityTypeId NotNullLongInput The business key identifier of the
+   purchase order activity that the activity is based on.
+     * References SupplierRelationshipActivityType
+
+   Description StringInput The description of the activity.
+     * From the activity type by default
+
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   application user that is responsible for the activity.
+     * References ApplicationUsers
+
+   PlannedCompletionDate NotNullDateTimeInput The planned completion date
+   of the activity.
+   Status NotNullIntegerInput The status of the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   CompletionDate DateTimeInput The completion date of the activity.
+   CompletedByUserId LongInput The business key identifier of the
+   application user that has completed the activity.
+     * References ApplicationUsers
+
+   Reminder NotNullBooleanInput Sets whether or not a reminder should be
+   created for the activity.
+
+Example
+
+{
+  "PurchaseOrderActivityId": 0,
+  "ActivityTypeId": null,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "Reminder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

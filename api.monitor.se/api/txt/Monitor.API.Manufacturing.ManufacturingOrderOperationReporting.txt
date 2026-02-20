@@ -1,0 +1,236 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ManufacturingOrderOperationReportings
+
+   Queryable, Introduced in version 24.9
+GET https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOpera
+tionReportings
+
+   Represents a manufacturing order operation reporting.
+
+GUID
+
+F134C530-0C75-432C-8B76-8065A897202D
+
+Required permission
+
+Show manufacturing orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the manufacturing order
+   operation reporting.
+   OperationId Int64 The business key identifier of the operation that the
+   manufacturing order operation reporting applies.
+     * References ManufacturingOrderOperations
+
+   Quantity Decimal The quantity of the manufacturing order operation
+   reporting.
+   SetupTime TimeSpan? The setup time of the manufacturing order operation
+   reporting.
+   UnitTime TimeSpan? The unit time of the manufacturing order operation
+   reporting.
+   WorkCenterId Int64 The business key identifier of the work center that
+   the manufacturing order operation reporting applies.
+     * References WorkCenters
+
+   EmployeeId Int64? The business key identifier of the employee that make
+   the manufacturing order operation reporting.
+   References Persons
+     * References Persons
+
+   ReportingEmployeeId Int64? The business key identifier of the employee
+   to report as.
+   References Persons
+     * References Persons
+
+   WarehouseId Int64 The business key identifier of the warehouse the
+   manufacturing order operation reporting applies to.
+     * References Warehouses
+
+   ActualReportedDate DateTimeOffset The actual reported date of the
+   manufacturing order operation reporting.
+   PreviousRestQuantity Decimal The previous rest quantity of the
+   manufacturing order operation reporting.
+   RestQuantity Decimal The rest quantity of the manufacturing order
+   operation reporting.
+   OverReceiveQuantity Decimal The over receive quantity of the
+   manufacturing order operation reporting.
+   SetupCost Decimal? The setup cost of the manufacturing order operation
+   reporting.
+   SetupCostCurrencyId Int64? The business key identifier of the currency
+   that the setup cost of the manufacturing order operation reporting
+   applies to.
+   SetupCostFactor1 Decimal The setup cost factor 1 of the manufacturing
+   order operation reporting.
+   SetupCostFactor2 Decimal The setup cost factor 2 of the manufacturing
+   order operation reporting.
+   SetupCostFactor3 Decimal The setup cost factor 3 of the manufacturing
+   order operation reporting.
+   SetupCostInForeignCurrency Decimal? The setup cost in foreign currency
+   of the manufacturing order operation reporting.
+   SetupCostInForeignCurrencyCurrencyId Int64? The business key identifier
+   of the foreign currency that the setup cost of the manufacturing order
+   operation reporting applies to.
+   UnitCost Decimal? The unit cost of the manufacturing order operation
+   reporting.
+   UnitCostCurrencyId Int64? The business key identifier of the currency
+   that the unit cost of the manufacturing order operation reporting
+   applies to.
+   UnitCostFactor1 Decimal The unit cost factor 1 of the manufacturing
+   order operation reporting.
+   UnitCostFactor2 Decimal The unit cost factor 2 of the manufacturing
+   order operation reporting.
+   UnitCostFactor3 Decimal The unit cost factor 3 of the manufacturing
+   order operation reporting.
+   UnitCostInForeignCurrency Decimal? The unit cost in foreign currency of
+   the manufacturing order operation reporting.
+   UnitCostInForeignCurrencyCurrencyId Int64? The business key identifier
+   of the foreign currency that the unit cost of the manufacturing order
+   operation reporting applies to.
+   IsSubcontractor Boolean Specifies if the operation is subcontracted.
+   Type Int32 The type that the manufacturing order operation reporting
+   is.
+     * Regular: 0
+     * SendToSubcontractor: 1
+     * ReceiveFromSubcontractor: 2
+     * CancelRest: 3
+     * MaterialOnly: 4
+     * SubcontractorInvoicePrice: 5
+     * RecordingTerminal: 6
+     * AdjustRecording: 7
+     * UndoRegular: 8
+     * UndoRecordingTerminal: 9
+     * UndoAdjustRecording: 10
+     * SubcontractorPosteriorReport: 11
+     * SubcontractorCostsManualReport: 12
+     * PickWorkCenter: 13
+
+   SubcontractorRequestedDeliveryDate DateTimeOffset? The date requested
+   by the subcontractor for delivering the manufacturing order operation
+   reporting.
+   SubcontractorActualDeliveryDate DateTimeOffset? The actual delivery
+   date provided by the subcontractor for the manufacturing order
+   operation reporting.
+   ReportRestQuantitiesOnSubsequentOperations Boolean Indicates whether to
+   report remaining quantities on subsequent operations for the
+   manufacturing order operation reporting.
+   IsExportedToManagementAccounting Boolean Indicates whether the data has
+   been exported to management accounting for the manufacturing order
+   operation reporting.
+   WipLocation String The work in progress location for the manufacturing
+   order operation reporting.
+   PreviousWipLocation String The previous work in progress location for
+   the manufacturing order operation reporting.
+   OfWichTime TimeSpan? Represents the duration related to a specific
+   event or process.
+   CommentId Int64? The business key identifier of the manufacturing order
+   operation reporting comment.
+   References Comments
+     * References Comments
+
+   Comment Comments Additional comments or remarks related to the
+   manufacturing order operation reporting.
+     * Expandable
+
+   ReasonCodeTimeConsumptionId Int64? The business key identifier of the
+   reason code associated with time consumption for the manufacturing
+   order operation reporting applies to.
+     * References ReasonCodeTimeConsumptions
+
+   ReasonCodeTimeConsumption ReasonCodeTimeConsumptions The reason code
+   associated with time consumption for the manufacturing order operation
+   reporting applies to.
+     * Expandable
+
+   AutomaticMaterialReporting Boolean Indicates whether material reporting
+   is performed automatically for the manufacturing order operation
+   reporting.
+   PurchaseOrderDeliveryRowId Int64? The business key identifier of the
+   delivery row associated with a purchase order for the manufacturing
+   order operation reporting applies to.
+     * References PurchaseOrderDeliveryRows
+
+   PreviousNodeStatus Int32 The previous status of the manufacturing order
+   node for the manufacturing order operation reporting applies to.
+     * NotInitialized: 0
+     * Registrered: 1
+     * Printed: 2
+     * Started: 3
+     * Finished: 4
+     * PostCalculated: 5
+     * Delivered: 6
+     * Historical: 9
+
+   OriginalApprovedQuantityFromDeliveryRow Decimal? The originally
+   approved quantity from the delivery row for the manufacturing order
+   operation reporting applies to.
+   ReportingId Int64? The business key identifier of the manufacturing
+   order operation that the reporting applies to.
+   ReportingTimestamp DateTimeOffset The timestamp where the manufacturing
+   order operation reporting occurred.
+   RowNumber Int32 The row number of the manufacturing order operation
+   reporting.
+
+Example
+
+{
+  "Id": 0,
+  "OperationId": 0,
+  "Quantity": 0.0,
+  "SetupTime": null,
+  "UnitTime": null,
+  "WorkCenterId": 0,
+  "EmployeeId": null,
+  "ReportingEmployeeId": null,
+  "WarehouseId": 0,
+  "ActualReportedDate": "0001-01-01T00:00:00+00:00",
+  "PreviousRestQuantity": 0.0,
+  "RestQuantity": 0.0,
+  "OverReceiveQuantity": 0.0,
+  "SetupCost": null,
+  "SetupCostCurrencyId": null,
+  "SetupCostFactor1": 0.0,
+  "SetupCostFactor2": 0.0,
+  "SetupCostFactor3": 0.0,
+  "SetupCostInForeignCurrency": null,
+  "SetupCostInForeignCurrencyCurrencyId": null,
+  "UnitCost": null,
+  "UnitCostCurrencyId": null,
+  "UnitCostFactor1": 0.0,
+  "UnitCostFactor2": 0.0,
+  "UnitCostFactor3": 0.0,
+  "UnitCostInForeignCurrency": null,
+  "UnitCostInForeignCurrencyCurrencyId": null,
+  "IsSubcontractor": false,
+  "Type": 0,
+  "SubcontractorRequestedDeliveryDate": null,
+  "SubcontractorActualDeliveryDate": null,
+  "ReportRestQuantitiesOnSubsequentOperations": false,
+  "IsExportedToManagementAccounting": false,
+  "WipLocation": null,
+  "PreviousWipLocation": null,
+  "OfWichTime": null,
+  "CommentId": null,
+  "Comment": null,
+  "ReasonCodeTimeConsumptionId": null,
+  "ReasonCodeTimeConsumption": null,
+  "AutomaticMaterialReporting": false,
+  "PurchaseOrderDeliveryRowId": null,
+  "PreviousNodeStatus": 0,
+  "OriginalApprovedQuantityFromDeliveryRow": null,
+  "ReportingId": null,
+  "ReportingTimestamp": "0001-01-01T00:00:00+00:00",
+  "RowNumber": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

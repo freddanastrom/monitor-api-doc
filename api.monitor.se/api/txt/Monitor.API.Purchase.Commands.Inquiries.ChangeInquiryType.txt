@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeInquiryType
+
+   Command, Introduced in version 2.31
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Inquiries/ChangeInquiryType
+
+   Changes the inquiry type of an inquiry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated inquiry. References Inquiries
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify inquiry
+
+Properties
+
+   Name Type Summary Introduced in
+   InquiryId Int64 The business key identifier of the inquiry to change
+   the inquiry type of.
+   References Inquiries
+     * Mandatory
+
+   InquiryTypeId Int64 The business key identifier of the inquiry type to
+   change to.
+   References InquiryTypes
+     * Mandatory
+
+   UpdatePriority Boolean? Specifies if priorities should be updated for
+   the inquiry.
+     * True by default
+
+   UpdateCodings Boolean? Specifies if codings should be updated for the
+   inquiry.
+     * True by default
+
+   UpdateVatRates Boolean? Specifies if VAT rates should be updated for
+   the inquiry.
+     * True by default
+
+Example
+
+{
+  "InquiryId": 0,
+  "InquiryTypeId": 0,
+  "UpdatePriority": null,
+  "UpdateCodings": null,
+  "UpdateVatRates": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

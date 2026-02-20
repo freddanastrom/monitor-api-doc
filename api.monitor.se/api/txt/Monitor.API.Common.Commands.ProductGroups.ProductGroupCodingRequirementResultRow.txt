@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ProductGroupCodingRequirementResultRow
+
+   Type, Introduced in version 22.8
+
+   Represents a coding requirement.
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductGroupCodingType Int32 The coding type of the expected coding
+   row.
+     * Standard: 1
+     * Setup: 2
+     * Material: 3
+     * Inventory: 4
+     * PriceDifference: 5
+     * Cost: 6
+
+   AccountId Int64? The business key identifier of the account that will
+   be filled by default for the given product group coding type.
+     * References Accounts
+
+   Dimensions ProductGroupCodingRequirementResultRowDimension[] The
+   dimensions that will be filled by default for the given product group
+   coding type.
+
+Example
+
+{
+  "ProductGroupCodingType": 0,
+  "AccountId": null,
+  "Dimensions": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

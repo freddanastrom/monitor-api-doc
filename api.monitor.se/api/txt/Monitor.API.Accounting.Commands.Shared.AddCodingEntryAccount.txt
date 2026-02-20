@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddCodingEntryAccount
+
+   Type, Introduced in version 2.49
+
+   Used to add a new coding entry with an account to an entity.
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountId Int64 The business key identifier of the coding entry's
+   account.
+     * Mandatory
+     * References Accounts
+
+   CodingEntryDescription String The description of the coding entry.
+     * Max length is 50
+
+   CodingEntryElements AddCodingEntryElement[] The coding entry elements
+   to add to the coding entry.
+
+Example
+
+{
+  "AccountId": 0,
+  "CodingEntryDescription": null,
+  "CodingEntryElements": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

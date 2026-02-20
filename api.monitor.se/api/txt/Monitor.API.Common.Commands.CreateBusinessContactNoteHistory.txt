@@ -1,0 +1,82 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateBusinessContactNoteHistory
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/CreateBusinessContac
+tNoteHistory
+
+   Creates a business contact note on an entity.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the updated entity.
+
+   The entity id of the response is the id of the created business contact
+   note. References BusinessContactNoteHistories.
+
+Properties
+
+   Name Type Summary Introduced in
+   EntityId Int64 The business key identifier of the entity to create and
+   add a business contact note for.
+     * Mandatory
+
+   EntityType Int32 The type of entity to create and add a business
+   contact note for.
+     * Project: 1
+     * Customer: 2
+     * Supplier: 3
+     * BlanketOrderPurchase: 4
+     * BlanketOrderSales: 5
+     * CustomerOrder: 6
+     * Inquiry: 7
+     * PurchaseOrder: 8
+     * CaseEntry: 9
+     * Part: 10
+     * Person: 11
+     * Quote: 12
+     * BusinessOpportunity: 13 (Introduced in version 26.1)
+
+     * Mandatory
+
+   Subject String The subject to set on the business contact note.
+     * Max length is 64
+
+   Text String The text to set on the body (references Comment) of the
+   business contact note.
+   RawText String The raw text to set on the body (references Comment) of
+   the business contact note.
+   /In MONITOR this is exclusively used for indexing purposes and is not
+   shown anywhere in the system.
+   CreatedByUserId Int64? The business key identifier of the application
+   user that created the business contact note.
+     * References ApplicationUsers
+
+   Introduced in version 24.9
+   CreatedTimestamp DateTimeOffset? The date the business contact note was
+   created.
+   Introduced in version 24.9
+
+Example
+
+{
+  "EntityId": 0,
+  "EntityType": 0,
+  "Subject": null,
+  "Text": null,
+  "RawText": null,
+  "CreatedByUserId": null,
+  "CreatedTimestamp": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

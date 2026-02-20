@@ -1,0 +1,95 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateActivity
+
+   Command, Introduced in version 2.45
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntries/UpdateActivity
+
+   Updates a case entry activity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the updated activity belongs to. CaseEntry
+
+   The entity id of the response if the business key identifier of the
+   updated case entry activity. CaseEntryActivities
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryActivityId Int64 The business key identifier of the case entry
+   activity to update.
+     * Mandatory
+     * References CaseEntryActivities
+
+   CaseManagementActivityId NotNullLongInput The business key identifier
+   of the case management activity to set for the activity.
+     * References CaseManagementActivities
+
+   Description StringInput The description to set for the activity.
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   application user to set as responsible for the activity.
+     * References ApplicationUsers
+
+   CostPerHour NotNullDecimalInput The cost per hour to set for the
+   activity.
+   PlannedTimeInHours NotNullDecimalInput The planned time in hours to set
+   for the activity.
+   PlannedStartDate DateTimeInput The planned start date to set for the
+   activity.
+   PlannedCompletionDate NotNullDateTimeInput The planned completion date
+   to set for the activity.
+   Status NotNullIntegerInput The status to set for the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   ReportedTimeInHours DecimalInput The reported time to set for the
+   activity.
+   CompletionDate DateTimeInput The completion date to set for the
+   activity. Only available if status is set to "History".
+   CompletedByUserId LongInput The business key identifier of the
+   application user to set as the user that completed the activity.
+     * References ApplicationUsers
+
+   ShowOnDocument NotNullBooleanInput Sets whether or not to show the
+   activity on documents.
+   Reminder NotNullBooleanInput Sets whether or not a reminder should be
+   created for the activity.
+   Chargeable NotNullBooleanInput Sets whether or not the activity is
+   chargeable.
+
+Example
+
+{
+  "CaseEntryActivityId": 0,
+  "CaseManagementActivityId": null,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "CostPerHour": null,
+  "PlannedTimeInHours": null,
+  "PlannedStartDate": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "ReportedTimeInHours": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "ShowOnDocument": null,
+  "Reminder": null,
+  "Chargeable": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

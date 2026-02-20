@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MeasuringReportingToReport
+
+   Type, Introduced in version 22.9
+
+   Represents information about a measuring reporting.
+
+   Used by the Report command.
+
+Properties
+
+   Name Type Summary Introduced in
+   Forms MeasuringReportingFormToReport[] Information about measuring
+   reporting forms.
+   SerialNumbers MeasuringReportingSerialNumberToReport[] Information
+   about serial numbers.
+   BatchNumbers MeasuringReportingBatchNumberToReport[] Information about
+   batch numbers.
+
+Example
+
+{
+  "Forms": null,
+  "SerialNumbers": null,
+  "BatchNumbers": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

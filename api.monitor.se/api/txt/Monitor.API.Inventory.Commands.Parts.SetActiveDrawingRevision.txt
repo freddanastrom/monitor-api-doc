@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetActiveDrawingRevision
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/SetActiveDrawingRevi
+sion
+
+   Sets the active drawing revision for a drawing.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the drawing that the active drawing revision belongs to. References
+   Drawings
+
+   The entity id of the response is the business key identifier of the
+   drawing revision that was marked as active. References DrawingRevisions
+
+Required permission
+
+Modify part
+
+Properties
+
+       Name        Type                   Summary                  Introduced in
+ DrawingRevisionId Int64 The business key identifier of the drawing
+   revision to set as active.
+   References DrawingRevisions
+     * Mandatory
+
+Example
+
+{
+  "DrawingRevisionId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

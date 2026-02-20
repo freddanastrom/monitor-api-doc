@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+MaintenanceReportingRowToReport
+
+   Type, Introduced in version 25.7
+
+   Represents information about a maintenance reporting row to report.
+
+   Used by the Update command.
+
+Properties
+
+   Name Type Summary Introduced in
+   MaintenanceReportingRowId Int64 The business key identifier of the
+   maintenance reporting row.
+     * Mandatory
+     * References MaintenanceReportingRows
+
+   CommentText StringInput The comment to set for the maintenance
+   reporting row.
+   Checkbox BooleanInput The boolean value to set for the maintenance
+   reporting row. Use when the row stores boolean value.
+   Number DecimalInput The numeric value to set for the maintenance
+   reporting row. Use when the row stores numeric value.
+   TextValue StringInput The text value to set for the maintenance
+   reporting row. Use when the row stores text value.
+     * Max length is 80
+
+   DateTimeValue DateTimeInput The date and time value to set for the
+   maintenance reporting row. Use when the row stores date and time value.
+   RowStatus IntegerInput The maintenance status to set for the
+   maintenance reporting row.
+     * Ok: 0
+     * NotOk: 1
+     * OkWithAction: 2
+
+   ToolId LongInput The business key identifier of the tool to link with
+   the maintenance reporting row.
+     * References Parts
+
+   ToolProductRecordId LongInput The business key identifier of the serial
+   number to link with the maintenance reporting row.
+     * References ProductRecords
+
+Example
+
+{
+  "MaintenanceReportingRowId": 0,
+  "CommentText": null,
+  "Checkbox": null,
+  "Number": null,
+  "TextValue": null,
+  "DateTimeValue": null,
+  "RowStatus": null,
+  "ToolId": null,
+  "ToolProductRecordId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PrintQuote
+
+   Command, Introduced in version 2.52
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/PrintQuote
+
+   Prints a quote to the current user’s pre-configured server printer.
+
+   Returns a Boolean. True if one or more documents were printed,
+   otherwise false.
+
+Required permission
+
+Show quote
+
+Properties
+
+   Name Type Summary Introduced in
+   Command CreateQuote The create command that will generate the quote
+   document.
+     * Mandatory
+
+   PrintDocumentStructure Boolean? Specifies if the document structure
+   should be included when the quote has a document structure.
+     * False by default
+
+   Introduced in version 25.6
+
+Example
+
+{
+  "Command": null,
+  "PrintDocumentStructure": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

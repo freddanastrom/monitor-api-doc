@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Tags
+
+   Queryable, Introduced in version 22.5
+GET https://localhost:8001/sv/001.1/api/v1/Common/Tags
+
+   Represents a tag.
+
+GUID
+
+3DC6747F-6E38-47AC-8FDD-5B0CFE753285
+
+Required permission
+
+Show part
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the tag.
+   OwnerTypeId Guid The GUID identifier for the type of entity that owns
+   the tag.
+   OwnerId Int64 The business key identifier for the owner of the tag.
+   Name String The name of the tag.
+     * Max length is 50
+     * Not nullable
+
+Example
+
+{
+  "Id": 0,
+  "OwnerTypeId": "00000000-0000-0000-0000-000000000000",
+  "OwnerId": 0,
+  "Name": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

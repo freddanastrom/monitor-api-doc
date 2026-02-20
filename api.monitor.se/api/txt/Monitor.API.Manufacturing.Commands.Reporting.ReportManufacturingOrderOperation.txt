@@ -1,0 +1,117 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReportManufacturingOrderOperation
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/Reporting/ReportManufa
+cturingOrderOperation
+
+   Reports a manufacturing order operation.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the resulting report number.
+
+   The entity id of the response is the same as the root entity id.
+
+   The Data property of the response is populated with the resulting
+   manufacturing label generation data
+   (CreateManufacturingTransportLabel[]) encoded as JSON.
+
+   When reporting subcontract operations this command is limited. Please
+   use ReportArrivals if you can't achieve the desired outcome using this
+   command. , WaybillNumner, and are properties that are unavailable using
+   this command.
+
+Required permission
+
+Report manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ReportNumber Int64 The report number of the operation to report.
+     * Mandatory
+
+   ReportedQuantity Decimal The quantity to report.
+     * Mandatory
+
+   ReportedRestQuantity Decimal? The rest quantity to report.
+   TimeUnit Int32 The time unit of the report times.
+     * Hours: 0
+     * Minutes: 1
+     * Seconds: 2
+     * Quantity per hour: 3
+     * Quantity per minute: 4
+     * Quantity per second: 5
+
+     * Mandatory
+
+   ReportedTime Decimal The time to report.
+     * Mandatory
+
+   ReportedSetupTime Decimal The setup time to report.
+     * Mandatory
+
+   WipLocation String The work-in-progress location to report.
+   ReportingEmployeeId Int64? The business key identifier of the employee
+   to report as.
+   References Persons
+   Rejections AddRejectionRow[] The rejections to report.
+   Locations AddLocationRow[] The new locations to report.
+   ExistingLocations ExistingLocationRow[] The existing locations to
+   report on.
+   Introduced in version 2.34
+   ReportingWorkCenterId Int64? The business key identifier of the work
+   center to set as reporting work center.
+   References WorkCenters.
+     * The operation's work center. by default
+
+   Introduced in version 2.37
+   TraceabilityData
+   SetManufacturingOrderOperationReportingTraceabilityData[] The
+   traceability data to apply when reporting the operation.
+     * Mandatory (if operation requires traceability data to be reported)
+
+   Introduced in version 2.43
+   AutomaticMaterialWithdrawal Boolean? Specifies if material should be
+   withdrawn automatically.
+     * According to system settings. by default
+
+   Introduced in version 23.7
+   ExcludeTransportLabelInformation Boolean? Specifies if the
+   EntityCommandResponse should contain
+   CreateManufacturingTransportLabel[] data
+     * false by default
+
+   Introduced in version 24.2
+
+Example
+
+{
+  "ReportNumber": 0,
+  "ReportedQuantity": 0.0,
+  "ReportedRestQuantity": null,
+  "TimeUnit": 0,
+  "ReportedTime": 0.0,
+  "ReportedSetupTime": 0.0,
+  "WipLocation": null,
+  "ReportingEmployeeId": null,
+  "Rejections": null,
+  "Locations": null,
+  "ExistingLocations": null,
+  "ReportingWorkCenterId": null,
+  "TraceabilityData": null,
+  "AutomaticMaterialWithdrawal": null,
+  "ExcludeTransportLabelInformation": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

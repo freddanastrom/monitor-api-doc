@@ -1,0 +1,73 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeActivityCostReportingEntry
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/ChangeActivityCostRe
+portingEntry
+
+   Changes the activity on a project cost reporting entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project the updated project cost reporting entry belongs to.
+   References Projects
+
+   The entity id of the response is the business key identifier of the
+   updated project cost reporting entry. References
+   ProjectCostReportingEntries
+
+Required permission
+
+Report activity for any user
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectCostReportingEntryId Int64 The business key identifier of the
+   project cost reporting entry to update.
+     * Mandatory
+     * References ProjectCostReportingEntries
+
+   ActivityId LongInput The business key identifier of the project
+   activity to set on the project cost reporting entry.
+     * References ProjectActivities
+
+   ReportedTimeInHours NotNullDecimalInput The time in hours reported by
+   the project cost reporting entry.
+   CostTypeId LongInput The business key identifier of the cost type to
+   set on the project cost reporting entry.
+     * References ProjectCostTypes
+
+   Amount NotNullDecimalInput The reported amount to set on the project
+   cost reporting entry.
+   UpdateCostType Boolean Specifies if the cost type should be updated
+   according to the new activity.
+     * Mandatory
+
+   RecalculateAmount Boolean Specifies if the amount should be
+   recalculated according to the new cost type.
+     * Mandatory
+
+Example
+
+{
+  "ProjectCostReportingEntryId": 0,
+  "ActivityId": null,
+  "ReportedTimeInHours": null,
+  "CostTypeId": null,
+  "Amount": null,
+  "UpdateCostType": false,
+  "RecalculateAmount": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

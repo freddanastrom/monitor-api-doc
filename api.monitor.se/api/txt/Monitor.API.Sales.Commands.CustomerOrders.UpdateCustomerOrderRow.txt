@@ -1,0 +1,218 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/UpdateRow
+
+   Updates a customer order row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order that the updated row belongs to. References
+   CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   updated customer order row. References CustomerOrderRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the customer order row to
+   update.
+   References CustomerOrderRows
+     * Mandatory
+
+   PartId LongInput The business key identifier of the part to set for the
+   row.
+   References Parts
+   AdditionalPartCode StringInput The additional part code to set for the
+   row.
+     * Max length is 20
+
+   PartDescription StringInput The part description to set for the row.
+     * Max length is 80
+
+   TextRowData StringInput The text row data to set for the row.
+     * Max length is 0
+
+   OrderedQuantity NotNullDecimalInput The quantity to set for the row
+   either in the unit specified by UnitId or the part's customer order
+   unit.
+   Price DecimalInput The unit price to set for the row.
+   SetupPrice DecimalInput The setup price to set for the row.
+   WarehouseId LongInput The business key identifier of the warehouse to
+   set for the row.
+   References Warehouses
+   OrderRowType NotNullIntegerInput The order row type to set for the row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+   DeliveryDate DateTimeInput The delivery date to set for the row.
+   DesiredDeliveryDate DateTimeInput The desired delivery date to set for
+   the row.
+   Discount DecimalInput The discount to set for the row.
+   SubRowContent StringInput Creates a free text row as a child of this
+   row with the specified content if set.
+     * Max length is 0
+
+   Dock StringInput The dock to set for the row.
+     * Max length is 35
+
+   Introduced in version 2.31
+   DockName StringInput The dock name to set for the row.
+     * Max length is 80
+
+   Introduced in version 2.31
+   Storage StringInput The storage to set for the row.
+     * Max length is 35
+
+   Introduced in version 2.31
+   KanbanNumber StringInput The kanban number to set for the row.
+     * Max length is 80
+
+   Introduced in version 2.31
+   ShowFreeTextIn NotNullIntegerInput The text type to set for the row.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+   Introduced in version 2.35.3
+   UnitId Int64? The business key identifier of the unit to set for the
+   row.
+   References Units
+     * Default unit on the part when the row type is part(1) by default
+
+   Introduced in version 2.39
+   StandardPrice NotNullDecimalInput The standard price for the customer
+   order row.
+   Introduced in version 2.40
+   RowsGoodsLabel StringInput The goods label to set for the customer
+   order row.
+     * Max length is 80
+
+   Introduced in version 2.45
+   ReferenceNumberDelivery StringInput The delivery reference number to
+   set for the customer order row.
+     * Max length is 80
+
+   Introduced in version 2.45
+   ReferenceNumberManufacturing StringInput The manufacturing reference
+   number to set for the customer order row.
+     * Max length is 80
+
+   Introduced in version 2.45
+   AlternatePreparationCode StringInput The alternate preparation code to
+   set for the row.
+     * Max length is 200
+
+   Introduced in version 2.46
+   IsIncludedInPaymentPlan NotNullBooleanInput If the customer order row
+   is to be included in payment plan.
+   Introduced in version 2.48
+   CustomerOrderRowPosition StringInput The customer's order row position
+   for the row.
+     * Max length is 15
+
+   Introduced in version 22.6
+   CustomerOrderNumber StringInput The customer's order number of the
+   order.
+     * Max length is 35
+
+   Introduced in version 22.6
+   CustomerCommitmentLevel NotNullIntegerInput The customer commitment
+   level of the row.
+     * FixedOrder: 1
+     * Manufacture: 2
+     * BuyMaterial: 3
+     * Forecast: 4
+
+   Introduced in version 22.8
+   PartialQuantities
+   <xref:Monitor.API.Common.Commands.Shared.PartialQuantityValue>[] The
+   partial quantities for the row.
+   Introduced in version 23.4
+   PriceLockedFromAutomaticChanges NotNullBooleanInput If the rows price
+   is locked from automatic changes.
+   Introduced in version 24.2
+   VatRateId NotNullLongInput The business key identifier of the row's VAT
+   rate.
+     * Calculated by MONITOR by default
+     * References VatRates
+
+   Introduced in version 24.4
+   UpdateLinkedOrders NotNullBooleanInput If the orders linked to this
+   customer order should be updated.
+     * False by default
+
+   Introduced in version 24.5
+   RevisionId NotNullLongInput The business key identifier of the revision
+   to set for the row.
+   Introduced in version 24.6
+   StatisticalGoodsCodeId LongInput The business key identifier of the
+   row's statistical goods code.
+   References
+   Introduced in version 25.1
+   InitialDeliveryDate DateTimeInput The initial delivery date of the row.
+   Introduced in version 26.2
+
+Example
+
+{
+  "RowId": 0,
+  "PartId": null,
+  "AdditionalPartCode": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": null,
+  "Price": null,
+  "SetupPrice": null,
+  "WarehouseId": null,
+  "OrderRowType": null,
+  "DeliveryDate": null,
+  "DesiredDeliveryDate": null,
+  "Discount": null,
+  "SubRowContent": null,
+  "Dock": null,
+  "DockName": null,
+  "Storage": null,
+  "KanbanNumber": null,
+  "ShowFreeTextIn": null,
+  "UnitId": null,
+  "StandardPrice": null,
+  "RowsGoodsLabel": null,
+  "ReferenceNumberDelivery": null,
+  "ReferenceNumberManufacturing": null,
+  "AlternatePreparationCode": null,
+  "IsIncludedInPaymentPlan": null,
+  "CustomerOrderRowPosition": null,
+  "CustomerOrderNumber": null,
+  "CustomerCommitmentLevel": null,
+  "PartialQuantities": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "VatRateId": null,
+  "UpdateLinkedOrders": null,
+  "RevisionId": null,
+  "StatisticalGoodsCodeId": null,
+  "InitialDeliveryDate": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,41 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReceivingInspectionRejectionRow
+
+   Type, Introduced in version 24.2
+
+   Report rejection of purchase order delivery row for receiving
+   inspection.
+
+   Used by the ReceivingInspectionRow command.
+
+Properties
+
+      Name          Type                    Summary                Introduced in
+ RejectQuantity  Decimal The quantity to reject.
+     * Mandatory
+
+ RejectionCodeId Int64 The actual rejection code for the case.
+     * Mandatory
+     * References RejectionCodeItems
+
+ Comment         SetComment A comment for the rejection.
+     * Mandatory (If the rejection code requires it)
+
+Example
+
+{
+  "RejectQuantity": 0.0,
+  "RejectionCodeId": 0,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,127 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesAgreements/SetProperties
+
+   Updates a sales agreement.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales agreement. References SalesAgreements
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify agreement
+
+Properties
+
+   Name Type Summary Introduced in
+   SalesAgreementId Int64 The business key identifier of the sales
+   agreement to update.
+     * Mandatory
+     * References SalesAgreements
+
+   AgreementDate DateTimeInput The date of the agreement.
+   LastNoticeDate DateTimeInput The last notice date of the agreement.
+   TerminationDate DateTimeInput The termination date of the agreement.
+   ExtensionPeriod IntegerInput The extension period in months of the
+   agreement.
+   Can only set this if PeriodEnd have value.
+   NoticePeriod NotNullIntegerInput The notice period of the agreement.
+   OurReferenceId LongInput The business key identifier of our reference
+   on the agreement.
+     * References Persons
+
+   ResponsibleId LongInput The business key identifier of the person
+   responsible of the agreement.
+     * References Persons
+
+   BusinessContactReferenceId LongInput The business key identifier of the
+   agreements customer reference.
+     * References BusinessContactReferences
+
+   PaymentTermId LongInput The business key identifier of the agreements
+   payment term.
+     * References PaymentTerms
+
+   PaymentTermDescription StringInput The payment term description of the
+   agreement.
+     * Max length is 35
+     * Mandatory (If setting PaymentTermId to null)
+
+   DeliveryTermId LongInput The business key identifier of the delivery
+   term of the agreement.
+     * References DeliveryTerms
+
+   DeliveryTermDescription StringInput The delivery term description of
+   the agreement.
+     * Max length is 35
+     * Mandatory (If setting DeliveryTermId to null)
+
+   DeliveryMethodId LongInput The business key identifier of the
+   agreements delivery method.
+     * References DeliveryMethods
+
+   DeliveryMethodDescription StringInput The delivery method description
+   of the agreement.
+     * Max length is 35
+     * Mandatory (If setting DeliveryMethodId to null)
+
+   DestinationForDeliveryTerm StringInput The destination for delivery
+   term of the agreement.
+     * Max length is 80
+
+   Priority NotNullIntegerInput The priority of the agreement.
+   CustomerAgreementNumber StringInput The customers number of the
+   agreement.
+     * Max length is 30
+
+   Introduced in version 24.8
+   BusinessContactReferenceName StringInput The customers reference name
+   of the agreement.
+     * Max length is 80
+
+   Introduced in version 24.8
+   Factoring BooleanInput Specifies if factoring is activated for the
+   agreement.
+   Introduced in version 25.7
+
+Example
+
+{
+  "SalesAgreementId": 0,
+  "AgreementDate": null,
+  "LastNoticeDate": null,
+  "TerminationDate": null,
+  "ExtensionPeriod": null,
+  "NoticePeriod": null,
+  "OurReferenceId": null,
+  "ResponsibleId": null,
+  "BusinessContactReferenceId": null,
+  "PaymentTermId": null,
+  "PaymentTermDescription": null,
+  "DeliveryTermId": null,
+  "DeliveryTermDescription": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethodDescription": null,
+  "DestinationForDeliveryTerm": null,
+  "Priority": null,
+  "CustomerAgreementNumber": null,
+  "BusinessContactReferenceName": null,
+  "Factoring": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

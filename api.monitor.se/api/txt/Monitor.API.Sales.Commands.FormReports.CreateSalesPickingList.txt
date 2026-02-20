@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateSalesPickingList
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/CreateSalesPicking
+List
+
+   Generates a pick list document from a picking list.
+
+   Returns FormReportData
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PickingListId Int64 The business key identifier of the pick list to
+   generate the picking list document from.
+     * Mandatory
+     * References SalesPickingLists
+
+   FormReportConfigurationId Int64? The business key identifier of the
+   form report configuration to apply for the picking list.
+     * Calculated by MONITOR by default
+     * References FormReportConfigurations
+
+   PrintOutBy Int64? The business key identifier of the employee for the
+   picking list.
+     * The employee of the user in this session by default
+     * References Persons
+
+   PrintoutDate DateTimeOffset? The printout date on the picking list.
+     * Current date by default
+
+   IncludeExternalDocuments Boolean Specifies if external documents should
+   be included with the picking list.
+     * Mandatory
+
+Example
+
+{
+  "PickingListId": 0,
+  "FormReportConfigurationId": null,
+  "PrintOutBy": null,
+  "PrintoutDate": null,
+  "IncludeExternalDocuments": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

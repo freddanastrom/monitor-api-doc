@@ -1,0 +1,103 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 23.8
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesAgreements/UpdateRow
+
+   Updates a sales agreement row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales agreement that the updated row belongs to. References
+   SalesAgreements
+
+   The entity id of the response is the business key identifier of the
+   updated sales agreement row. References SalesAgreementRows
+
+Required permission
+
+Modify agreement
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the sales agreement row.
+     * Mandatory
+     * References SalesAgreementRows
+
+   ExtraFieldBool NotNullBooleanInput An extra field of type bool.
+   ExtraFieldInteger IntegerInput An extra field of type integer.
+   ExtraFieldDecimal DecimalInput An extra field of type decimal.
+   ExtraFieldDate DateTimeInput An extra field of type date.
+   ExtraFieldText StringInput An extra field of type text.
+     * Max length is 80
+
+   QuantityInOrderUnit NotNullDecimalInput The quantity in the unit of the
+   row.
+   Introduced in version 24.1
+   Price DecimalInput The price of the row.
+   Introduced in version 24.1
+   Discount NotNullDecimalInput The discount of the row.
+   Introduced in version 24.1
+   FutureValidFrom DateTimeInput The future valid from of the row.
+   Introduced in version 24.1
+   FutureQuantityInOrderUnit DecimalInput The future quantity in the unit
+   of the row.
+   Introduced in version 24.1
+   FuturePriceAmount DecimalInput The future price amount of the row.
+   Introduced in version 24.1
+   FutureDiscount DecimalInput The future discount of the row.
+   Introduced in version 24.1
+   ValidFrom DateTimeInput The valid from date of the row.
+   Introduced in version 24.1
+   ValidTo DateTimeInput The valid to date of the row.
+   Introduced in version 24.1
+   ShowFreeTextIn NotNullIntegerInput Specifies which documents the free
+   text data of the row should be projected on.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+   Introduced in version 24.8
+   SubRowContent StringInput Creates a free text row as a child of this
+   row with the specified content if set.
+     * Max length is 0
+
+   Introduced in version 24.8
+
+Example
+
+{
+  "RowId": 0,
+  "ExtraFieldBool": null,
+  "ExtraFieldInteger": null,
+  "ExtraFieldDecimal": null,
+  "ExtraFieldDate": null,
+  "ExtraFieldText": null,
+  "QuantityInOrderUnit": null,
+  "Price": null,
+  "Discount": null,
+  "FutureValidFrom": null,
+  "FutureQuantityInOrderUnit": null,
+  "FuturePriceAmount": null,
+  "FutureDiscount": null,
+  "ValidFrom": null,
+  "ValidTo": null,
+  "ShowFreeTextIn": null,
+  "SubRowContent": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

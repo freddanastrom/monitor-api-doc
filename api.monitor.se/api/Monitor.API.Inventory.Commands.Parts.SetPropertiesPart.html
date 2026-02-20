@@ -1,0 +1,622 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>SetProperties | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="SetProperties | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Inventory.Commands.Parts.SetPropertiesPart.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Inventory.Commands.Parts.SetPropertiesPart">
+<h1 id="setproperties">SetProperties</h1>
+
+<p><em>Command, Introduced in version 2.29</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/SetProperties
+</code></pre>
+<p>Updates a part.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+updated part. References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></p>
+<p>The entity id of the response is the same as the root entity id.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Create new part
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the part to update.<br><br>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a><br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The human readable identifier of the part.<br><br><ul><li>Not nullable</li><li>Max length is 20</li><li>Unique</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Description</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The translated description of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ExtraDescription</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The translated extra description of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Length</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The physical length of the part in metres.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Width</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The physical width of the part in metres.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Height</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The physical height of the part in metres.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PackagingType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The packaging type that the part specifies.<br><br><ul><li>Unspecified: 0</li><li>OuterPackaging: 1</li><li>EurPallets: 2</li><li>InnerPackaging: 3</li><li>CoverPackaging: 4</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PackageVolumeConsistsOf</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>Specifies how package volume of the part has been specified.<br><br><ul><li>SurroundingPackagingVolume: 0</li><li>PackagingVolumeAndPartVolume: 1</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PackageTypeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the package type specified by the part.<br><br>References <a class="xref" href="Monitor.API.Inventory.PackageType.html">PackageTypes</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>UseRandomLocationStorage</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if the part employs random location storage.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ShowFictiousStructureOnOrderRegistration</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if the part should show its fictitious structure when registering<br>orders.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ManageStockBalance</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if stock balance management is enabled for the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>StandardPrice</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The standard price of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>StandardPriceCurrencyId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the currency that the standard price<br>is specified in. Only the current company currency is allowed.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>FutureStandardPrice</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The future standard price of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>FutureStandardPriceCurrencyId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the currency that the future standard price<br>is specified in. Only the current company currency is allowed.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The part type.<br><br><ul><li>Purchased: 0</li><li>Manufactured: 1</li><li>Fictitious: 2</li><li>Service: 5</li><li>Subcontract: 6</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ProductGroupId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the product group that the part belongs to.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WeightPerUnit</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The weight of the part per unit in kilograms.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>StatisticalGoodsCodeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the statistical goods code that the part is<br>organized under.<br><br>References a <a class="xref" href="Monitor.API.Common.StatisticalGoodsCode.html">StatisticalGoodsCodes</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>StatisticalGoodsValue</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The statistical goods value of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>CountryOfOriginId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the part's country of origin.<br><br>References <a class="xref" href="Monitor.API.Common.Country.html">Countries</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>PartCodeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the part's part code.<br><br>References <a class="xref" href="Monitor.API.Inventory.PartCode.html">PartCodes</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>CategoryString</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The category of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>StorageOverheadMarkupId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the storage overhead markup of the part.<br><br>References <a class="xref" href="Monitor.API.Inventory.StorageOverheadMarkup.html">StorageOverheadMarkups</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>SalesOverheadMarkupId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the sales overhead markup of the part.<br><br>References <a class="xref" href="Monitor.API.Inventory.SalesOverheadMarkup.html">SalesOverheadMarkups</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>ProfitMarkupId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></td>
+<td>The business key identifier of the part's profit markup.<br><br>References <a class="xref" href="Monitor.API.Inventory.ProfitMarkup.html">ProfitMarkups</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>VolumePerUnit</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The volume per unit of the part in cubic metres.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PurchaseLabelType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The type of transport label that is used for the part when purchasing.<br><br><ul><li>None: 0</li><li>Transport: 1</li><li>Label: 2</li><li>SmallLabel: 3</li><li>MultiLabel: 4</li><li>SelectAtPrintout: 5</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CurrentAlloyId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the current part alloy.<br><br>References <a class="xref" href="Monitor.API.Inventory.Alloy.html">Alloys</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>PurchaseQuantityPerPackage</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The quantity per package of the part when purchasing.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsPackaging</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if the part is used for packaging.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PurchaseAndManufactureOnProject</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies if the part is purchased and manufactured on a project.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ServiceType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The service type of the part.<br><br><ul><li>Unspecified: 0</li><li>Freight: 1</li><li>AlloyCost: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>QuantityPerPackage</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The quantity per package of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PackagingWeightPerPackage</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The packaging weight per package.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PackagingPartId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the packaging part used for this part.<br><br>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>LoadingMetersPerUnit</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The loading metres per unit.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PackingReference</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The packing reference of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Gs1Code</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The GS1 code of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>VatRateId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the part's VAT rate.<br><br>References <a class="xref" href="Monitor.API.Common.VatRate.html">VatRates</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>TransportCost</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The transport cost of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SerialNumberGeneration</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The serial number generation method of the part.<br><br><ul><li>Never: 0</li><li>CustomerOrderRegistration: 1</li><li>ManufacturingOrderRegistration: 2</li><li>DeliveryReporting: 3</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SerialNumberGenerationSource</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The serial number generation source of the part.<br><br><ul><li>NumberSeries: 0</li><li>Manual: 1</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>GoodsType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The goods type of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>LeadTimeToCustomer</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The lead time to the customer for the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>QuantityForLeadtimeToCustomer</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The quantity for the lead time to the customer for the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SalesLabelType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The type of transport label to use for the part when selling.<br><br><ul><li>None: 0</li><li>Transport: 1</li><li>Label: 2</li><li>SmallLabel: 3</li><li>MultiLabel: 4</li><li>SelectAtPrintout: 5</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>DefaultCustomerOrderWarehouseId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the default customer order warehouse to use<br>for the part.<br><br>References <a class="xref" href="Monitor.API.Common.Warehouse.html">Warehouses</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>ManufacturingLabelType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The type of transport label to use for the part when manufacturing.<br><br><ul><li>None: 0</li><li>Transport: 1</li><li>Label: 2</li><li>SmallLabel: 3</li><li>MultiLabel: 4</li><li>SelectAtPrintout: 5</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PreparerId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the person that prepares the part.<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>GoodsTypeId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the goods type of the part.<br><br>References <a class="xref" href="Monitor.API.Inventory.GoodsType.html">GoodsTypes</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>CalculatedQuantity</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The calculated quantity of the part.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ReceivingInspectionType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>Specifies when reception inspection of the type occurs.<br><br><ul><li>None: 0</li><li>Always: 1</li><li>VariableInspection: 2</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ActiveRevisionId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the part's active revision.<br><br>References <a class="xref" href="Monitor.API.Common.Revision.html">Revisions</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>Status</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The status of the part.<br><br><ul><li>Quote: 1</li><li>Prototype: 2</li><li>New: 3</li><li>Normal: 4</li><li>NewRevision: 5</li><li>PhasingOut: 6</li><li>Expired: 9</li><li>Inactive: 99</li></ul></td>
+<td>Introduced in version 2.35</td>
+</tr>
+<tr>
+<td>TraceabilityMode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The traceability mode to set for the part.<br><br><ul><li>None: 0</li><li>Batch: 1</li><li>Individual: 2</li><li>IndividualOnlyWithdrawal: 4</li></ul></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>UseBestBeforeDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Sets whether or not best before date applies to the part.<br></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>DaysToAddToBestBeforeDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>Days to use when best before date is active.<br></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>SuggestBestBeforeDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>Sets whether or not a best before date should be suggested for the part.<br><br><ul><li>No: 0</li><li>AddDays: 1</li><li>ShortestFromReportedMaterial: 2</li></ul></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>ConfigurationTemplateId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the part configuration template that the<br>part uses for part configuration.<br><br>References PartConfigurationTemplate<br></td>
+<td>Introduced in version 22.3</td>
+</tr>
+<tr>
+<td>ProjectId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the project that the part belongs to.<br></td>
+<td>Introduced in version 22.7</td>
+</tr>
+<tr>
+<td>IsFixedWeight</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Information whether the part has a fixed weight.<br></td>
+<td>Introduced in version 23.2</td>
+</tr>
+<tr>
+<td>PartialQuantities</td>
+<td>&lt;xref:Monitor.API.Common.Commands.Shared.PartialQuantityValue&gt;[]</td>
+<td>The partial quantities for the part.<br></td>
+<td>Introduced in version 23.4</td>
+</tr>
+<tr>
+<td>MaterialValidationSetting</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>Sets the settings for serial number linked to which operation.<br></td>
+<td>Introduced in version 24.5</td>
+</tr>
+<tr>
+<td>EmissionFactorId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the material type of the part.<br></td>
+<td>Introduced in version 24.7</td>
+</tr>
+<tr>
+<td>EmissionFactor</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></td>
+<td>The emission factor for the material type of the part.<br></td>
+<td>Introduced in version 24.7</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;PartId&quot;: 0,
+  &quot;PartNumber&quot;: null,
+  &quot;Description&quot;: null,
+  &quot;ExtraDescription&quot;: null,
+  &quot;Length&quot;: null,
+  &quot;Width&quot;: null,
+  &quot;Height&quot;: null,
+  &quot;PackagingType&quot;: null,
+  &quot;PackageVolumeConsistsOf&quot;: null,
+  &quot;PackageTypeId&quot;: null,
+  &quot;UseRandomLocationStorage&quot;: null,
+  &quot;ShowFictiousStructureOnOrderRegistration&quot;: null,
+  &quot;ManageStockBalance&quot;: null,
+  &quot;StandardPrice&quot;: null,
+  &quot;StandardPriceCurrencyId&quot;: null,
+  &quot;FutureStandardPrice&quot;: null,
+  &quot;FutureStandardPriceCurrencyId&quot;: null,
+  &quot;PartType&quot;: null,
+  &quot;ProductGroupId&quot;: null,
+  &quot;WeightPerUnit&quot;: null,
+  &quot;StatisticalGoodsCodeId&quot;: null,
+  &quot;StatisticalGoodsValue&quot;: null,
+  &quot;CountryOfOriginId&quot;: null,
+  &quot;PartCodeId&quot;: null,
+  &quot;CategoryString&quot;: null,
+  &quot;StorageOverheadMarkupId&quot;: null,
+  &quot;SalesOverheadMarkupId&quot;: null,
+  &quot;ProfitMarkupId&quot;: null,
+  &quot;VolumePerUnit&quot;: null,
+  &quot;PurchaseLabelType&quot;: null,
+  &quot;CurrentAlloyId&quot;: null,
+  &quot;PurchaseQuantityPerPackage&quot;: null,
+  &quot;IsPackaging&quot;: null,
+  &quot;PurchaseAndManufactureOnProject&quot;: null,
+  &quot;ServiceType&quot;: null,
+  &quot;QuantityPerPackage&quot;: null,
+  &quot;PackagingWeightPerPackage&quot;: null,
+  &quot;PackagingPartId&quot;: null,
+  &quot;LoadingMetersPerUnit&quot;: null,
+  &quot;PackingReference&quot;: null,
+  &quot;Gs1Code&quot;: null,
+  &quot;VatRateId&quot;: null,
+  &quot;TransportCost&quot;: null,
+  &quot;SerialNumberGeneration&quot;: null,
+  &quot;SerialNumberGenerationSource&quot;: null,
+  &quot;GoodsType&quot;: null,
+  &quot;LeadTimeToCustomer&quot;: null,
+  &quot;QuantityForLeadtimeToCustomer&quot;: null,
+  &quot;SalesLabelType&quot;: null,
+  &quot;DefaultCustomerOrderWarehouseId&quot;: null,
+  &quot;ManufacturingLabelType&quot;: null,
+  &quot;PreparerId&quot;: null,
+  &quot;GoodsTypeId&quot;: null,
+  &quot;CalculatedQuantity&quot;: null,
+  &quot;ReceivingInspectionType&quot;: null,
+  &quot;ActiveRevisionId&quot;: null,
+  &quot;Status&quot;: null,
+  &quot;TraceabilityMode&quot;: null,
+  &quot;UseBestBeforeDate&quot;: null,
+  &quot;DaysToAddToBestBeforeDate&quot;: null,
+  &quot;SuggestBestBeforeDate&quot;: null,
+  &quot;ConfigurationTemplateId&quot;: null,
+  &quot;ProjectId&quot;: null,
+  &quot;IsFixedWeight&quot;: null,
+  &quot;PartialQuantities&quot;: null,
+  &quot;MaterialValidationSetting&quot;: null,
+  &quot;EmissionFactorId&quot;: null,
+  &quot;EmissionFactor&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Inventory.Commands.Parts.SetPropertiesPart.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

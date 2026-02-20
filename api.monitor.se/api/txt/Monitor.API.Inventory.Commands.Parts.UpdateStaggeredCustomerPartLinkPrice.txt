@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateStaggeredCustomerPartLinkPrice
+
+   Command, Introduced in version 22.7
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateStaggeredCusto
+merPartLinkPrice
+
+   Updates staggered prices on a customer part link.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the updated customer part link belongs to. References
+   Parts
+
+   The entity id of the response is the business key identifier of the
+   updated customer part link.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerPartLinkId Int64 The business key identifier of the customer
+   part link to update staggered prices for.
+     * Mandatory
+     * References CustomerPartLinks
+
+   StaggeredPrices UpdateStaggeredPrice[] The staggered prices to update
+   for the customer part link.
+     * Mandatory
+
+Example
+
+{
+  "CustomerPartLinkId": 0,
+  "StaggeredPrices": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

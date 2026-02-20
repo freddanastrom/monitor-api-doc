@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+WorkTimePerDayResponse
+
+   Type, Introduced in version 23.8
+
+   The response object for CalculateWorkTimePerDay
+
+Properties
+
+   Name Type Summary Introduced in
+   Day DateTime The day that is calculated
+   CalculatedTime TimeSpan The calculated time of the work interval.
+   TimeOutsideSchedule TimeSpan The difference between the input work
+   interval length and the calculated time.
+
+Example
+
+{
+  "Day": "0001-01-01T00:00:00",
+  "CalculatedTime": "00:00:00",
+  "TimeOutsideSchedule": "00:00:00"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

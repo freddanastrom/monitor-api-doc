@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReceivingInspectionResult
+
+   Type, Introduced in version 24.2
+
+   Represents the created purchase order deliveries and product records
+   that where used or created as the result of reporting receiving
+   inspections.
+
+   Return from the ReceivingInspections command.
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderDeliveryIds Int64[] The business key identifiers of the
+   purchase order deliveries created when receiving inspections.
+     * References PurchaseOrderDeliveries
+
+   ProductRecordIds Int64[] The business key identifiers of the product
+   records used or created when receiving inspections.
+     * References ProductRecords
+
+   CaseEntryIds Int64[] The business key identifiers of the case entries
+   created when receiving inspections with rejections.
+     * References CaseEntry
+
+Example
+
+{
+  "PurchaseOrderDeliveryIds": null,
+  "ProductRecordIds": null,
+  "CaseEntryIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

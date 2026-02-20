@@ -1,0 +1,96 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddActivityCaseEntry
+
+   Type, Introduced in version 2.45
+
+   Creates an activity under a case entry phase.
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseManagementActivityId Int64 The business key identifier of the case
+   management activity to base the activity on.
+     * Mandatory
+     * References CaseManagementActivities
+
+   Description String The description to set for the activity.
+     * Calculated by MONITOR by default
+
+   ResponsibleUserId Int64 The business key identifier of the application
+   user to set as responsible for the activity.
+     * Mandatory
+     * References ApplicationUsers
+
+   Comment SetComment The comment to set for the activity.
+   CostPerHour Decimal? The cost per hour to set for the activity.
+     * Calculated by MONITOR by default
+
+   PlannedTimeInHours Decimal? The planned time in hours to set for the
+   activity.
+     * Calculated by MONITOR by default
+
+   PlannedStartDate DateTimeInput The planned start date to set for the
+   activity.
+     * Current date by default
+
+   PlannedCompletionDate DateTimeOffset? The planned completion date to
+   set for the activity.
+     * Current date plus planned time by default
+
+   Status Int32? The status to set for the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+     * Registered by default
+
+   ReportedTimeInHours Decimal? The reported time in hours to set for the
+   activity.
+   CompletionDate DateTimeOffset? The completion date to set for the
+   activity. Only available if status is set to "History".
+   CompletedByUserId Int64? The business key identifier of the application
+   user that completed the activity. Only available if status is set to
+   "History".
+     * References ApplicationUsers
+
+   ShowOnDocument Boolean? Sets whether or not to show the activity on
+   documents.
+     * Calculated by MONITOR by default
+
+   Reminder Boolean? Sets whether or not a reminder should be created for
+   the activity.
+     * Calculated by MONITOR by default
+
+   Chargeable Boolean? Sets whether or not the activity is chargeable.
+     * Calculated by MONITOR by default
+
+Example
+
+{
+  "CaseManagementActivityId": 0,
+  "Description": null,
+  "ResponsibleUserId": 0,
+  "Comment": null,
+  "CostPerHour": null,
+  "PlannedTimeInHours": null,
+  "PlannedStartDate": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "ReportedTimeInHours": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "ShowOnDocument": null,
+  "Reminder": null,
+  "Chargeable": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

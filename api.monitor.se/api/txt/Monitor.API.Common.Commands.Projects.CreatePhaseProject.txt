@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreatePhase
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/CreatePhase
+
+   Creates a phase for a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project that the phase was created for. References Projects
+
+   The entity id of the response is the business key identifier of the
+   created phase. References ProjectPhases
+
+Required permission
+
+Modify project
+
+Properties
+
+   Name Type Summary Introduced in
+   ProjectId Int64 The business key identifier of the project to create a
+   phase for.
+     * Mandatory
+     * References Projects
+
+   PhaseTypeId Int64 The business key identifier of the phase type to
+   apply to the phase.
+     * References ProjectPhaseTypes
+
+   Description String The description to set for the phase.
+     * Applied from the phase type by default
+
+   ResponsibleUserId Int64? The business key identifier of the user to set
+   as responsible for the phase.
+     * Applied from the phase type by default
+     * References ApplicationUsers
+
+   Activities AddActivityProject[] The activities to add to the phase.
+
+Example
+
+{
+  "ProjectId": 0,
+  "PhaseTypeId": 0,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "Activities": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

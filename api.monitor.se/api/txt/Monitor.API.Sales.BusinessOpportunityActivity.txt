@@ -1,0 +1,124 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+BusinessOpportunityActivities
+
+   Queryable, Introduced in version 25.9
+GET https://localhost:8001/sv/001.1/api/v1/Sales/BusinessOpportunityActivities
+
+   Represents a business opportunity activity.
+
+GUID
+
+6525fbab-7229-4c61-a9ad-8d916f44b9e0
+
+Required permission
+
+Show business opportunity
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the business opportunity
+   activity.
+   OrderId Int64? The business key identifier of the activity's business
+   opportunity.
+     * References BusinessOpportunities
+
+   RowIndex Int32? The row index of the actifity.
+   ActivityTypeId Int64? The business key identifier of the activity's
+   type.
+     * References
+       <xref:Monitor.API.Common.CustomerActivityAdministratorType>
+
+   IsMandatory Boolean Specifies if the activity is mandatory.
+   IsDueDatePlannedCompletionDate Boolean Specifies if due date id planned
+   completion date on the activity.
+   IsAdministratorResponsibleUser Boolean Specifies if the administrator
+   is the responsible user of the activity.
+   Description String The translated description of the activity.
+     * Max length is 400
+
+   PlannedStartDate DateTimeOffset? The planned start date of the
+   activity.
+   ResponsibleUserId Int64? The business key identifier of the user who is
+   responsible for this activity.
+     * References ApplicationUsers
+
+   CustomerId Int64? The business key identifier of the customer on this
+   activity.
+     * References Customers
+
+   ReferenceId Int64? The business key identifier of the reference on this
+   activity.
+     * References Persons
+
+   DueDateType Int32 The due date type of the activity.
+     * RegistrationDate: 0
+     * ValidThrough: 1
+
+   CommentId Int64? The business key identifier of the activity's comment.
+     * References Comments
+
+   Comment Comments The comment of the activity.
+     * Expandable
+
+   Status Int32 The status of the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   NumberDaysFromDueDate Int32? Specifies number of days from due date on
+   this activity.
+   PlannedCompletionDate DateTimeOffset The planned completion date of the
+   activity.
+   ActualStartDate DateTimeOffset? The actual start date of the activity.
+   CompletionDate DateTimeOffset? The completion date of the activity.
+   CompletedByUserId Int64? The business key identifier of the user who
+   completed this activity.
+     * References ApplicationUsers
+
+   ReminderId Int64? The business key identifier of the activity's
+   reminder.
+     * References Reminder
+
+   CalendarAppointmentId String The calendar appointment id of the
+   activity.
+     * Max length is 256
+
+Example
+
+{
+  "Id": 0,
+  "OrderId": null,
+  "RowIndex": null,
+  "ActivityTypeId": null,
+  "IsMandatory": false,
+  "IsDueDatePlannedCompletionDate": false,
+  "IsAdministratorResponsibleUser": false,
+  "Description": null,
+  "PlannedStartDate": null,
+  "ResponsibleUserId": null,
+  "CustomerId": null,
+  "ReferenceId": null,
+  "DueDateType": 0,
+  "CommentId": null,
+  "Comment": null,
+  "Status": 0,
+  "NumberDaysFromDueDate": null,
+  "PlannedCompletionDate": "0001-01-01T00:00:00+00:00",
+  "ActualStartDate": null,
+  "CompletionDate": null,
+  "CompletedByUserId": null,
+  "ReminderId": null,
+  "CalendarAppointmentId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

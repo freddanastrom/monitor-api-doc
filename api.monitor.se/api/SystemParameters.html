@@ -1,0 +1,2748 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>System parameters | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="System parameters | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="../articles/toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="SystemParameters.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Commands.SystemParameters">
+<h1 id="system-parameters">System parameters</h1>
+
+<p>This page details all the system parameters which are available via the
+<a class="xref" href="Monitor.API.Common.Commands.Configuration.GetSystemParameters.html">GetSystemParameters</a> command.</p>
+<h3 id="allowaiassistantdatasharingwithazure">AllowAIAssistantDataSharingWithAzure</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="id">Id</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="systemallowtelemetry">SystemAllowTelemetry</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemallowbasictelemetry">SystemAllowBasicTelemetry</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="leavemateriarowswithzeroasplannedquantityintheorder">LeaveMateriaRowsWithZeroAsPlannedQuantityInTheOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="copypartcommentformaterial">CopyPartCommentForMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="fictiouspartinformationsetting">FictiousPartInformationSetting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Append: 0</li>
+<li>KeepExisting: 1</li>
+<li>Replace: 2</li>
+</ul>
+<h3 id="fictiouspartmaterialinformationsetting">FictiousPartMaterialInformationSetting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Append: 0</li>
+<li>KeepExisting: 1</li>
+<li>Replace: 2</li>
+</ul>
+<h3 id="createpurchaseorderfrommanufacturingorder">CreatePurchaseOrderFromManufacturingOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>Optional: 1</li>
+<li>Yes: 2</li>
+</ul>
+<h3 id="updategoodslabelonpurchaseorderfrommanufacturingorder">UpdateGoodsLabelOnPurchaseOrderFromManufacturingOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salessetpriceonfictitiouspartsincustomerorders">SalesSetPriceOnFictitiousPartsInCustomerOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesmergesamepartnumberfromfictitiouspart">SalesMergeSamePartNumberFromFictitiousPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="customerpartialdeliverytype">CustomerPartialDeliveryType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>PerOrder: 1</li>
+<li>PerRow: 2</li>
+<li>NoneDelete: 3</li>
+<li>PerDeliveryDate: 4</li>
+</ul>
+<h3 id="discountgrouping">DiscountGrouping</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ProductGroup: 1</li>
+<li>PartCode: 2</li>
+<li>PartCategory: 3</li>
+</ul>
+<h3 id="salesentermaterialcostofgoodssoldinthebooksuponinvoicing">SalesEnterMaterialCostOfGoodsSoldInTheBooksUponInvoicing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespartrowcodingaccordingtorowaboveonordersinvoices">SalesPartRowCodingAccordingToRowAboveOnOrdersInvoices</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salessetuppricecodingsameasthepartscoding">SalesSetupPriceCodingSameAsThePartsCoding</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="defaultpurchaseordertype">DefaultPurchaseOrderType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Empty: 0</li>
+<li>AccordingToUser: 1</li>
+</ul>
+<h3 id="salesdefaultcodinginadditionalorderrowsonordersinvoices">SalesDefaultCodingInAdditionalOrderRowsOnOrdersInvoices</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NoCoding: 0</li>
+<li>FromStandardAccount: 1</li>
+<li>FromOrderRowAbove: 2</li>
+</ul>
+<h3 id="salesdefaultordertype">SalesDefaultOrderType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>AccordingToUser: 0</li>
+<li>Empty: 1</li>
+</ul>
+<h3 id="defaultsalesorderrowdeliverydate">DefaultSalesOrderRowDeliveryDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Today: 0</li>
+<li>TodayPlusLeadtime: 1</li>
+</ul>
+<h3 id="salesdeliveryhorizon">SalesDeliveryHorizon</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="managestaggereddiscountratesindiscountcategories">ManageStaggeredDiscountRatesInDiscountCategories</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stocklogwipbalanceduringstandardpricechange">StockLogWipBalanceDuringStandardPriceChange</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Started: 1</li>
+<li>Finished: 2</li>
+<li>PostCalculated: 4</li>
+</ul>
+<h3 id="logdeliveredbalancenotinvoicedduringpricechange">LogDeliveredBalanceNotInvoicedDuringPriceChange</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockdefaultpartstatusfornewparts">StockDefaultPartStatusForNewParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Quote: 1</li>
+<li>Prototype: 2</li>
+<li>New: 3</li>
+<li>Normal: 4</li>
+<li>NewRevision: 5</li>
+<li>PhasingOut: 6</li>
+<li>Expired: 9</li>
+<li>Inactive: 99</li>
+</ul>
+<h3 id="stockapplyreasonorcodingonunplannedstockmovements">StockApplyReasonOrCodingOnUnplannedStockMovements</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>Reason: 1</li>
+<li>ReasonAndCoding: 2</li>
+</ul>
+<h3 id="stockdirectreportingcopyprojectfromrowabove">StockDirectReportingCopyProjectFromRowAbove</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesinvoicingchargeamount">SalesInvoicingChargeAmount</h3>
+<p>Type: <a class="xref" href="Monitor.API.Common.Money.html">Money</a></p>
+<h3 id="salesinvoicingchargeminamount">SalesInvoicingChargeMinAmount</h3>
+<p>Type: <a class="xref" href="Monitor.API.Common.Money.html">Money</a></p>
+<h3 id="hasftaxbill">HasFTaxBill</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdecimalsundereachonordersquotesinvoices">SalesDecimalsUnderEachOnOrdersQuotesInvoices</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesshowextrainformationfieldsoncustomerreferences">SalesShowExtraInformationFieldsOnCustomerReferences</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdefaultwarehouseforedi">SalesDefaultWarehouseForEdi</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salessetdefaultinvoicebasisstatustopendingonnewcustomers">SalesSetDefaultInvoiceBasisStatusToPendingOnNewCustomers</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseshowextrainformationfieldsonsupplierreferences">PurchaseShowExtraInformationFieldsOnSupplierReferences</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesattachxmlfileparameterdefaultvalueonnewcustomers">SalesAttachXmlFileParameterDefaultValueOnNewCustomers</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="confirmorderwhenenteringsupplierorderno">ConfirmOrderWhenEnteringSupplierOrderNo</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasedpartssalespricealternativeformaterialcostofgoodssold">PurchasedPartsSalesPriceAlternativeForMaterialCostOfGoodsSold</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>StandardPriceForTheDelivery: 1</li>
+<li>StandardPriceForTheDeliveryIncludingStorageOverhead: 2</li>
+<li>StandardPriceWhenInvoicing: 3</li>
+<li>StandardPriceWhenInvoicingIncludingStorageOverhead: 4</li>
+<li>AccordingToThePriceList: 7</li>
+<li>FifoPriceAtInvoicing: 8</li>
+<li>FifoPriceAtInvoicingIncludingStorageOverhead: 9</li>
+<li>MovingAveragePriceAtDelivery: 10</li>
+<li>MovingAveragePriceAtDeliveryIncludingStorageOverhead: 11</li>
+<li>MovingAveragePriceAtInvoicing: 12</li>
+<li>MovingAveragePriceAtInvoicingIncludingStorageOverhead: 13</li>
+</ul>
+<h3 id="manufacturedpartssalespricealternativeformaterialcostofgoodssold">ManufacturedPartsSalesPriceAlternativeForMaterialCostOfGoodsSold</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>StandardPriceForTheDelivery: 1</li>
+<li>StandardPriceWhenInvoicing: 3</li>
+<li>MaterialCostExcludingStorageOverhead: 5</li>
+<li>MaterialCostIncludingStorageOverhead: 6</li>
+<li>AccordingToThePriceList: 7</li>
+<li>FifoPriceAtInvoicing: 8</li>
+</ul>
+<h3 id="purchasedpartssalespricelistalternativeformaterialcostofgoodssold">PurchasedPartsSalesPriceListAlternativeForMaterialCostOfGoodsSold</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="manufacturedpartssalespricelistalternativeformaterialcostofgoodssold">ManufacturedPartsSalesPriceListAlternativeForMaterialCostOfGoodsSold</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasecreateinvoicebasisatarrivalreport">PurchaseCreateInvoiceBasisAtArrivalReport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Acquisition: 1</li>
+<li>Subcontract: 2</li>
+</ul>
+<h3 id="manufacturingautomaticallyreportmaterial">ManufacturingAutomaticallyReportMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingautomaticallyreportequipment">ManufacturingAutomaticallyReportEquipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingautomaticallyreportsubcontractmaterial">ManufacturingAutomaticallyReportSubcontractMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingtimeunitforsetuptimeandunittimeforoperations">ManufacturingTimeUnitForSetupTimeAndUnitTimeForOperations</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Hours: 0</li>
+<li>Minutes: 1</li>
+<li>Seconds: 2</li>
+<li>QuantityPerHour: 3</li>
+<li>QuantityPerMinute: 4</li>
+<li>QuantityPerSecond: 5</li>
+</ul>
+<h3 id="manufacturingsuggestmaterialsetupquantity">ManufacturingSuggestMaterialSetupQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Part: 1</li>
+<li>Tool: 2</li>
+</ul>
+<h3 id="automaticallyreportmaterialatstart">AutomaticallyReportMaterialAtStart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="automaticallyreportequipmentatstart">AutomaticallyReportEquipmentAtStart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="groupcreditanddebitseperately">GroupCreditAndDebitSeperately</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseattachxmlfileparameterdefaultvalueonnewsuppliers">PurchaseAttachXmlFileParameterDefaultValueOnNewSuppliers</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>AttachDatafileWithOrder: 1</li>
+<li>AttachDatafileWithDeliverySchedule: 2</li>
+<li>AttachDatafileWithDeliveryScheduleG5: 4</li>
+<li>AttachDatafileWithCase: 8</li>
+<li>AttachDatafileWithShipmentAdvice: 16</li>
+</ul>
+<h3 id="defaultpurchaseorderrowdeliverydate">DefaultPurchaseOrderRowDeliveryDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Today: 0</li>
+<li>TodayPlusLeadtime: 1</li>
+</ul>
+<h3 id="purchaseorderunconfirmtype">PurchaseOrderUnconfirmType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Price: 1</li>
+<li>Quantity: 2</li>
+<li>Revision: 4</li>
+<li>SplitOrderRow: 8</li>
+<li>DeliveryDate: 16</li>
+<li>All: 31</li>
+</ul>
+<h3 id="stockpurchaseandmanufactureonprojectdefaultfornewpart">StockPurchaseAndManufactureOnProjectDefaultForNewPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="customersetdefaultuseinvoicenumberon">CustomerSetDefaultUseInvoiceNumberOn</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>ProFormaFromPickList: 1</li>
+<li>ProFormaFromInvoiceBasis: 2</li>
+</ul>
+<h3 id="manufacturingheadingforcostfactor1">ManufacturingHeadingForCostFactor1</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="manufacturingheadingforcostfactor2">ManufacturingHeadingForCostFactor2</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="manufacturingheadingforcostfactor3">ManufacturingHeadingForCostFactor3</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="timehorizonfilter">TimeHorizonFilter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NewFinishDate: 0</li>
+<li>PlannedStartDate: 1</li>
+<li>PlannedFinishDate: 2</li>
+</ul>
+<h3 id="commentpreparationchanges">CommentPreparationChanges</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NoCommenting: 0</li>
+<li>AllowCommenting: 1</li>
+<li>MandatoryCommenting: 2</li>
+</ul>
+<h3 id="alloweditingofchangelogcommentinbom">AllowEditingOfChangelogCommentInBOM</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="affectbalanceforcaseentry">AffectBalanceForCaseEntry</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingcostfactorcolumnswithstafffactoreffect">ManufacturingCostFactorColumnsWithStaffFactorEffect</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Column1: 1</li>
+<li>Column2: 2</li>
+<li>Column3: 4</li>
+<li>All: 7</li>
+</ul>
+<h3 id="manufacturingsalesoverheadcalculationoptions">ManufacturingSalesOverheadCalculationOptions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Material: 1</li>
+<li>Subcontract: 2</li>
+<li>Manufacturing: 4</li>
+</ul>
+<h3 id="manufacturingprofitcalculationoptions">ManufacturingProfitCalculationOptions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Material: 1</li>
+<li>Subcontract: 2</li>
+<li>Manufacturing: 4</li>
+</ul>
+<h3 id="manufacturingdefaultcurrencyforsubcontractors">ManufacturingDefaultCurrencyForSubcontractors</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CompanyCurrency: 0</li>
+<li>SupplierCurrency: 1</li>
+</ul>
+<h3 id="salestakeintoaccountholidayswhencalculatingduedate">SalesTakeIntoAccountHolidaysWhenCalculatingDueDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>YesTakeThePreviousWorkingDay: 1</li>
+<li>YesTakeTheNextWorkingDay: 2</li>
+</ul>
+<h3 id="salessetuptimeperorderrow">SalesSetupTimePerOrderRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="salesunittimeperpackage">SalesUnitTimePerPackage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="salesorderrowavailablebalancecalculationparameter">SalesOrderRowAvailableBalanceCalculationParameter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>DeliveryPeriod: 1</li>
+<li>Reservations: 2</li>
+<li>ReservationsAndOrders: 3</li>
+</ul>
+<h3 id="salesdefaultpaymenttermscreditinvoice">SalesDefaultPaymentTermsCreditInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="stocklevelsstandarddeviationfactor">StockLevelsStandardDeviationFactor</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="stocklevelsprognosis">StockLevelsPrognosis</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="createfreetextrowonpurchaseorderrowfromcausingreqiurementorigin">CreateFreeTextRowOnPurchaseOrderRowFromCausingReqiurementOrigin</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>ManufacturingOrderMaterial: 1</li>
+<li>CustomerOrder: 2</li>
+</ul>
+<h3 id="purchasechecksupplierlinkinorderregistration">PurchaseCheckSupplierLinkInOrderRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>Yes: 1</li>
+<li>Block: 2</li>
+</ul>
+<h3 id="purchasem2mfreetextmatching">PurchaseM2MFreeTextMatching</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>All: 0</li>
+<li>None: 1</li>
+<li>NotMatched: 2</li>
+</ul>
+<h3 id="salesm2mfreetextmatching">SalesM2MFreeTextMatching</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>All: 0</li>
+<li>None: 1</li>
+<li>NotMatched: 2</li>
+</ul>
+<h3 id="salesm2mdefaultdeliveryscheduletypeid">SalesM2MDefaultDeliveryScheduleTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="checkcustomerlinkinorderregistration">CheckCustomerLinkInOrderRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salescustomerlinkcreateupdateselectedonimport">SalesCustomerLinkCreateUpdateSelectedOnImport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="saleswarnifcontributionratioislowerthenx">SalesWarnIfContributionRatioIsLowerThenX</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salescontributionratiowarninglimit">SalesContributionRatioWarningLimit</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="salescomparativeprice">SalesComparativePrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="salescomparativepricelistid">SalesComparativePriceListId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salescomparativepricecurrencyexchangetypeid">SalesComparativePriceCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="salesapplydeliverynotenumberwheninvoicebasisdontaffectbalance">SalesApplyDeliveryNoteNumberWhenInvoiceBasisDontAffectBalance</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>YesDebitAndCredit: 1</li>
+<li>YesDebitOnly: 2</li>
+</ul>
+<h3 id="saleswarnifpricedifferfromimportedorder">SalesWarnIfPriceDifferFromImportedOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Warning: 0</li>
+<li>WarningIfNotZero: 1</li>
+<li>NoWarning: 2</li>
+</ul>
+<h3 id="saleshandlingzeropriceonrow">SalesHandlingZeroPriceOnRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Inactive: 0</li>
+<li>Warn: 1</li>
+<li>Block: 2</li>
+</ul>
+<h3 id="salesenabletemporarilyunlockingpriceeachanddiscount">SalesEnableTemporarilyUnlockingPriceEachAndDiscount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseenabletemporarilyunlockingpriceeachanddiscount">PurchaseEnableTemporarilyUnlockingPriceEachAndDiscount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="customerorderrowsplitdialogstrategy">CustomerOrderRowSplitDialogStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>SplitWithoutDialog: 1</li>
+<li>SplitWithDialog: 2</li>
+</ul>
+<h3 id="customerorderrowsplitpositionstrategy">CustomerOrderRowSplitPositionStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CalculateNewPosition: 1</li>
+<li>SameAsOnSourceRow: 2</li>
+</ul>
+<h3 id="salesautomaticlinkblanketorder">SalesAutomaticLinkBlanketOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseautomaticlinkblanketorder">PurchaseAutomaticLinkBlanketOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseorderrowsplitdialogstrategy">PurchaseOrderRowSplitDialogStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>SplitWithoutDialog: 1</li>
+<li>SplitWithDialog: 2</li>
+</ul>
+<h3 id="purchaseorderrowsplitpositionstrategy">PurchaseOrderRowSplitPositionStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CalculateNewPosition: 1</li>
+<li>SameAsOnSourceRow: 2</li>
+</ul>
+<h3 id="systemexternalblobstoragetypes">SystemExternalBlobStorageTypes</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DocumentPrintout: 1</li>
+<li>Email: 2</li>
+<li>EimDocument: 4</li>
+</ul>
+<h3 id="systemexternalblobstoragelocation">SystemExternalBlobStorageLocation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="salespaymentplanenableorderpaymentplans">SalesPaymentPlanEnableOrderPaymentPlans</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespaymentplanmanagesuspendedvatforpaymentofinvoiceadvance">SalesPaymentPlanManageSuspendedVatForPaymentOfInvoiceAdvance</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespaymentplanuseseparateaccountsforinvoicedandpaidadvances">SalesPaymentPlanUseSeparateAccountsForInvoicedAndPaidAdvances</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespaymentplanautomaticallyactivateforwardrateoncustomerorderswithpaymentplan">SalesPaymentPlanAutomaticallyActivateForwardRateOnCustomerOrdersWithPaymentPlan</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemusealiasinbusinessintelligenceexport">SystemUseAliasInBusinessIntelligenceExport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingusehourlyplanningonworkcenter">ManufacturingUseHourlyPlanningOnWorkCenter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingmergesamepartnumberfromfictitiouspart">ManufacturingMergeSamePartNumberFromFictitiousPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingkeepfictitiouspartsinordermateriallist">ManufacturingKeepFictitiousPartsInOrderMaterialList</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingusenumberofflowsinleadtimecalculation">ManufacturingUseNumberOfFlowsInLeadTimeCalculation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingcheckcapacityduringorderregistration">ManufacturingCheckCapacityDuringOrderRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>YesWithinOrder: 1</li>
+</ul>
+<h3 id="stockchangepartstatusprototypetonewwhencreatingneworders">StockChangePartStatusPrototypeToNewWhenCreatingNewOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockchangepartstatusnewtonormalwhencreatingneworders">StockChangePartStatusNewToNormalWhenCreatingNewOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockchangepartstatusnewrevisiontonormalwhencreatingneworders">StockChangePartStatusNewRevisionToNormalWhenCreatingNewOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockchangepartstatusnormaltonewrevisionwhenchangingactiverevision">StockChangePartStatusNormalToNewRevisionWhenChangingActiveRevision</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingpricealternativeforstockedparts">ManufacturingPriceAlternativeForStockedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="manufacturingpricealternativeforpurchasedparts">ManufacturingPriceAlternativeForPurchasedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="stocktransactionreportedpriceforpurchasedpart">StockTransactionReportedPriceForPurchasedPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="stocktransactionreportedpriceformanufacturedpart">StockTransactionReportedPriceForManufacturedPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="fifostartdate">FifoStartDate</h3>
+<p>Type: &lt;xref:System.DateOnly&gt;?</p>
+<h3 id="manufacturingpricelistalternativeforstockedparts">ManufacturingPriceListAlternativeForStockedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="manufacturingpricelistalternativeforpurchasedparts">ManufacturingPriceListAlternativeForPurchasedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="manufacturingincreaserestquantityonsubsequentoperationwhenexcessreporting">ManufacturingIncreaseRestQuantityOnSubsequentOperationWhenExcessReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingusefixeddeliverydayonsubcontracts">ManufacturingUseFixedDeliveryDayOnSubcontracts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingreplanfinishedoperationswhenreplanningorders">ManufacturingReplanFinishedOperationsWhenReplanningOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="maxquantitymanufacturingordersstrategy">MaxQuantityManufacturingOrdersStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>MultipleRootNodes: 0</li>
+<li>MultipleOrders: 1</li>
+</ul>
+<h3 id="salesmandatorycodingonorderrows">SalesMandatoryCodingOnOrderRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salescustomerorderdefaultcurrencyexchangetypeid">SalesCustomerOrderDefaultCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="purchasepurchaseorderdefaultcurrencyexchangetypeid">PurchasePurchaseOrderDefaultCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="salesincludepartsalescommentoncustomerordersandquotes">SalesIncludePartSalesCommentOnCustomerOrdersAndQuotes</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespartsalescommentshowinforms">SalesPartSalesCommentShowInForms</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Quote: 1</li>
+<li>Acknowledgement: 2</li>
+<li>DeliveryNote: 4</li>
+<li>Invoice: 8</li>
+<li>ProFormaInvoice: 16</li>
+</ul>
+<h3 id="saleswarningwhenorderedquantitymoduloquantityperpackagenotzero">SalesWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="saleswarningwhenorderedquantitylessthenminimumquantity">SalesWarningWhenOrderedQuantityLessThenMinimumQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salescreatemanufacturingorderfromcustomerorder">SalesCreateManufacturingOrderFromCustomerOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salescreatepurchaseorderfromcustomerorder">SalesCreatePurchaseOrderFromCustomerOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesmanufacturingorderfromcustomerorderordernumberstrategy">SalesManufacturingOrderFromCustomerOrderOrderNumberStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NumberSeries: 0</li>
+<li>CustomerOrderNumberPlusPos: 1</li>
+</ul>
+<h3 id="saleswarningwhenorderedquantitylessthenquantityforleadtime">SalesWarningWhenOrderedQuantityLessThenQuantityForLeadTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesmanagemarkupinregisterquote">SalesManageMarkupInRegisterQuote</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesapplyquotepricefromprecalculation">SalesApplyQuotePriceFromPreCalculation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="saleswarningwhenpartinactivequote">SalesWarningWhenPartInActiveQuote</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesallowinvoiceswithzeroprice">SalesAllowInvoicesWithZeroPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="salesblockreportdeliveryformultipleusers">SalesBlockReportDeliveryForMultipleUsers</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="showcustomeragreementsincustomerregister">ShowCustomerAgreementsInCustomerRegister</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockshowannualvolumeannualbudgeteoqwithpace">StockShowAnnualVolumeAnnualBudgetEOQWithPace</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepreliminarybookingofaccountspayable">PurchasePreliminaryBookingOfAccountsPayable</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesuggestsamevoucherdateasinvoicedate">PurchaseSuggestSameVoucherDateAsInvoiceDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesuggestedexchangerateaccountspayable">PurchaseSuggestedExchangeRateAccountsPayable</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Current: 0</li>
+<li>FromInvoiceDate: 1</li>
+</ul>
+<h3 id="purchaseuseimportedexchangerateonaccountspayable">PurchaseUseImportedExchangeRateOnAccountsPayable</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseaccountspayablepostvatduring">PurchaseAccountsPayablePostVATDuring</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PreliminaryBooking: 0</li>
+<li>FinalBooking: 1</li>
+</ul>
+<h3 id="purchasesuggestprevioussupplieronaccountspayable">PurchaseSuggestPreviousSupplierOnAccountsPayable</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseuseimportedvatamountonaccountspayable">PurchaseUseImportedVATAmountOnAccountsPayable</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="behaviourwhenreccuringinvoicenumberfound">BehaviourWhenReccuringInvoiceNumberFound</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Block: 0</li>
+<li>Warn: 1</li>
+</ul>
+<h3 id="purchasegetaccountspayablesettingsfromorder">PurchaseGetAccountsPayableSettingsFromOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseaccountspayableorderdiffamountlimitforbookingroundoff">PurchaseAccountsPayableOrderDiffAmountLimitForBookingRoundoff</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="salescreditlimitvalidationduringorderregistration">SalesCreditLimitValidationDuringOrderRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="salescreditlimitvalidationparameter">SalesCreditLimitValidationParameter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>OrderStock: 1</li>
+<li>OrderStockAndAccountReceivables: 2</li>
+<li>AccountReceivables: 3</li>
+<li>OverdueAccountReceivables: 4</li>
+</ul>
+<h3 id="salescreditlimitvalidationduringdelivery">SalesCreditLimitValidationDuringDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="salescreditlimitvalidationparameterfordelivery">SalesCreditLimitValidationParameterForDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>OrderStock: 1</li>
+<li>OrderStockAndAccountReceivables: 2</li>
+<li>AccountReceivables: 3</li>
+<li>OverdueAccountReceivables: 4</li>
+</ul>
+<h3 id="salesoverdueaccountreceivablesvalidationduringorderregistration">SalesOverdueAccountReceivablesValidationDuringOrderRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="salesoverdueaccountreceivablesvalidationduringdeliveryreporting">SalesOverDueAccountReceivablesValidationDuringDeliveryReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="purchaseopendocumenttabafterarrivalreport">PurchaseOpenDocumentTabAfterArrivalReport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepartrowcodingaccordingtorowaboveonorders">PurchasePartRowCodingAccordingToRowAboveOnOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesetuppricecodingsameasthepartscoding">PurchaseSetupPriceCodingSameAsThePartsCoding</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasewarningwhenorderedquantitymoduloquantityperpackagenotzero">PurchaseWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasewarningwhenorderedquantitylessthenminimumquantity">PurchaseWarningWhenOrderedQuantityLessThenMinimumQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasedefaultorderquantityonnewrow">PurchaseDefaultOrderQuantityOnNewRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Zero: 0</li>
+<li>One: 1</li>
+<li>EOQ: 2</li>
+</ul>
+<h3 id="purchasedefaultcodinginadditionalorderrowsonorders">PurchaseDefaultCodingInAdditionalOrderRowsOnOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NoCoding: 0</li>
+<li>FromStandardAccount: 1</li>
+<li>FromOrderRowAbove: 2</li>
+</ul>
+<h3 id="purchasemandatorycodingonorderrows">PurchaseMandatoryCodingOnOrderRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaserecordpricedifferencesduringinvoiceregistration">PurchaseRecordPriceDifferencesDuringInvoiceRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>PriceOnly: 1</li>
+<li>PriceAndExchangeRate: 2</li>
+</ul>
+<h3 id="purchasecompareinvoicepricetopricealternative">PurchaseCompareInvoicePriceToPriceAlternative</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>StandardPriceForTheArrival: 0</li>
+<li>StandardPriceWhenFinalCoding: 1</li>
+<li>AccordingToPriceList: 2</li>
+<li>SupplierPrice: 3</li>
+<li>LastPurchasePrice: 4</li>
+<li>AveragePurchasePrice: 5</li>
+<li>FutureStandardPrice: 6</li>
+<li>StandardPriceForTheArrivalExcludingExpenses: 7</li>
+<li>StandardPriceWhenFinalCodingExcludingExpenses: 8</li>
+<li>PurchaseOrderPrice: 9</li>
+</ul>
+<h3 id="purchasepricelistalternativeforpricedifference">PurchasePriceListAlternativeForPriceDifference</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasecomparisoncurrencyexchangetypeforpricedifference">PurchaseComparisonCurrencyExchangeTypeForPriceDifference</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salesnumberofpaymentreminders">SalesNumberOfPaymentReminders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="saleslatepaymentinterest">SalesLatePaymentInterest</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="systemdateformat">SystemDateFormat</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Date: 0</li>
+<li>Week: 1</li>
+</ul>
+<h3 id="systemmailmethod">SystemMailMethod</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ClientBasedOutlook: 0</li>
+<li>ServerBasedExchange: 2</li>
+<li>ServerBasedSmtp: 3</li>
+<li>ServerBasedExchangeOnline: 4</li>
+</ul>
+<h3 id="maxsizeforattachmentinemail">MaxSizeForAttachmentInEmail</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="nrofdecimalsonpriceinpurchase">NrOfDecimalsOnPriceInPurchase</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="nrofdecimalsonpriceinsales">NrOfDecimalsOnPriceInSales</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="authorizepurchaseorders">AuthorizePurchaseOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="excludestockdrivenitemsforpurchaseorderauthorization">ExcludeStockDrivenItemsForPurchaseOrderAuthorization</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="excludepackagingpartforpurchaseorderauthorization">ExcludePackagingPartForPurchaseOrderAuthorization</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="usevoucherdocuments">UseVoucherDocuments</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="keepdeletedforecasts">KeepDeletedForecasts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="oauthflow">OAuthFlow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>UsernamePassword: 0</li>
+<li>ClientSecret: 1</li>
+</ul>
+<h3 id="systemserveraddress">SystemServerAddress</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="systemserverport">SystemServerPort</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="systemsmtpusername">SystemSmtpUserName</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="systemdocumentfilepathid">SystemDocumentFilePathId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="methodforcopyingfiletomonitorfolders">MethodForCopyingFileToMonitorFolders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Manual: 0</li>
+<li>Automatic: 1</li>
+</ul>
+<h3 id="copyfiletomonitorfolderpathid">CopyFileToMonitorFolderPathId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="systemusesamefilepathasoriginalfile">SystemUseSameFilePathAsOriginalFile</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdaysofgrace">SalesDaysOfGrace</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesdaysofgracebetweenpaymentreminders">SalesDaysOfGraceBetweenPaymentReminders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesincludepartextradescriptiononcustomerordersandquotes">SalesIncludePartExtraDescriptionOnCustomerOrdersAndQuotes</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdirectprintformreports">SalesDirectPrintFormReports</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Acknowledgement: 0</li>
+<li>DeliveryNote: 1</li>
+<li>AcnowledgementAndDeliveryNote: 2</li>
+<li>PurchaseOrder: 4</li>
+<li>SubcontractDeliveryNote: 8</li>
+<li>PurchaseOrderAndSubcontractDeliveryNote: 12</li>
+</ul>
+<h3 id="salesaskondeliverydatechangesettings">SalesAskOnDeliveryDateChangeSettings</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DontAskDontChange: 1</li>
+<li>DontAskChange: 2</li>
+<li>AskDefaultDontChange: 3</li>
+<li>AskDefaultChange: 4</li>
+</ul>
+<h3 id="purchaseaskondeliverydatechangesettings">PurchaseAskOnDeliveryDateChangeSettings</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DontAskDontChange: 1</li>
+<li>DontAskChange: 2</li>
+<li>AskDefaultDontChange: 3</li>
+<li>AskDefaultChange: 4</li>
+</ul>
+<h3 id="saleswarningwhendeliverytimewithinleadtime">SalesWarningWhenDeliveryTimeWithinLeadTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesshowplanneddateofarrival">SalesShowPlannedDateOfArrival</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesusecostandcodingfromfictionalpart">SalesUseCostAndCodingFromFictionalPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="saleslogoutgoingemail">SalesLogOutgoingEmail</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockusearrivallocation">StockUseArrivalLocation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockuseoutgoingpicklocation">StockUseOutgoingPickLocation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="locationvalidationhandlingstrategy">LocationValidationHandlingStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="stockincludeexistinglocations">StockIncludeExistingLocations</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="bestbeforedatevalidationhandlingstrategy">BestBeforeDateValidationHandlingStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="reschedulesuggestionwithinsafetytime">RescheduleSuggestionWithinSafetytime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stocklogoutgoingemail">StockLogOutgoingEmail</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemorderdaybreaktime">SystemOrderDayBreakTime</h3>
+<p>Type: &lt;xref:System.TimeOnly&gt;</p>
+<h3 id="salesdefaultpackagetypeid">SalesDefaultPackageTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="purchasedefaultpackagetypeid">PurchaseDefaultPackageTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="salesdefaultgoodstypeid">SalesDefaultGoodsTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="stockusefuturesalesprice">StockUseFutureSalesPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="exposuretimefeature">ExposureTimeFeature</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="allowextendedpartdescription">AllowExtendedPartDescription</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdefaulttoleranceforlatedelivery">SalesDefaultToleranceForLateDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="salesdefaulttoleranceforearlydelivery">SalesDefaultToleranceForEarlyDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="salesreasonabilitycheckforexcessreporting">SalesReasonabilityCheckForExcessReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="automaticprintoutoftransportlabels">AutomaticPrintoutOfTransportLabels</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="hidepriceanddiscountinreportdelivery">HidePriceAndDiscountInReportDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesreasonabilitycheckforexcessreportingpercentage">SalesReasonabilityCheckForExcessReportingPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="salesreasonabilitycheckfordeletefuturerest">SalesReasonabilityCheckForDeleteFutureRest</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="salesreasonabilitycheckfordeletefuturerestpercentage">SalesReasonabilityCheckForDeleteFutureRestPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="manufacturingcreatepurchaseorderinregistermanufacturingorder">ManufacturingCreatePurchaseOrderInRegisterManufacturingOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DoNotCreateOrder: 0</li>
+<li>CreateOrder: 1</li>
+</ul>
+<h3 id="manufacturingcreatepurchaseorderdefaultinregistermanufacturingorder">ManufacturingCreatePurchaseOrderDefaultInRegisterManufacturingOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingwarningwhenorderedquantitymoduloquantityperpackagenotzero">ManufacturingWarningWhenOrderedQuantityModuloQuantityPerPackageNotZero</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesetpriceonfictitiouspartsinpurchaseorders">PurchaseSetPriceOnFictitiousPartsInPurchaseOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasemergesamepartnumberfromfictitiouspart">PurchaseMergeSamePartNumberFromFictitiousPart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseincludepartextradescriptiononcustomerordersandquotes">PurchaseIncludePartExtraDescriptionOnCustomerOrdersAndQuotes</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseincludepartsalescommentoncustomerordersandquotes">PurchaseIncludePartSalesCommentOnCustomerOrdersAndQuotes</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepartpurchasecommentshowinforms">PurchasePartPurchaseCommentShowInForms</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Internal: 0</li>
+<li>Inquiry: 1</li>
+<li>Order: 2</li>
+<li>DeliverySchedule: 4</li>
+</ul>
+<h3 id="purchasemandatorydeliverynotenumberonpurchaseorderdelivery">PurchaseMandatoryDeliveryNoteNumberOnPurchaseOrderDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasemandatorywaybillnumberonpurchaseorderdelivery">PurchaseMandatoryWaybillNumberOnPurchaseOrderDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaselogoutgoingemail">PurchaseLogOutgoingEmail</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesupplierlinkupdatecreateselectedonimport">PurchaseSupplierLinkUpdateCreateSelectedOnImport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseorderusesupplierpartlinkcurrency">PurchaseOrderUseSupplierPartLinkCurrency</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasedirectprintformreports">PurchaseDirectPrintFormReports</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Acknowledgement: 0</li>
+<li>DeliveryNote: 1</li>
+<li>AcnowledgementAndDeliveryNote: 2</li>
+<li>PurchaseOrder: 4</li>
+<li>SubcontractDeliveryNote: 8</li>
+<li>PurchaseOrderAndSubcontractDeliveryNote: 12</li>
+</ul>
+<h3 id="purchasereasonabilitycheckforexcessreporting">PurchaseReasonabilityCheckForExcessReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="purchasereasonabilitycheckforexcessreportingpercentage">PurchaseReasonabilityCheckForExcessReportingPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="purchasereasonabilitycheckfordeletefuturerest">PurchaseReasonabilityCheckForDeleteFutureRest</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="purchasereasonabilitycheckfordeletefuturerestpercentage">PurchaseReasonabilityCheckForDeleteFutureRestPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="purchaseorderautotransferfutureprice">PurchaseOrderAutoTransferFuturePrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasedefaulttoleranceforlatedelivery">PurchaseDefaultToleranceForLateDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="purchasedefaulttoleranceforearlydelivery">PurchaseDefaultToleranceForEarlyDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="purchaseordercopyordernumbertogoodslabel">PurchaseOrderCopyOrderNumberToGoodsLabel</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingopendocumenttabafterdeliveryreport">ManufacturingOpenDocumentTabAfterDeliveryReport</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingsuggestremainingquantity">ManufacturingSuggestRemainingQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingsuggestplannedtimeforreportedquantity">ManufacturingSuggestPlannedTimeForReportedQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="attachfilesunderpartrevisiontosubcontractpurchaseorders">AttachFilesUnderPartRevisionToSubcontractPurchaseOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="linkedfilesprintingstrategy">LinkedFilesPrintingStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DoNotPrint: 0</li>
+<li>PrintLast: 1</li>
+<li>PrintByOrderNumber: 2</li>
+<li>PrintByPart: 3</li>
+<li>PrintByOperation: 4</li>
+</ul>
+<h3 id="mandatorycommentifconsumedtimeexceedsplannedtime">MandatoryCommentIfConsumedTimeExceedsPlannedTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="mandatorycommentifconsumedtimeislessthanplannedtime">MandatoryCommentIfConsumedTimeIsLessThanPlannedTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="assigndeliverynotenumberwhenreportsubcontractshipment">AssignDeliveryNoteNumberWhenReportSubcontractShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="manufacturingcheckifreportedquantityexceedspreviousoperationsreportedquantity">ManufacturingCheckIfReportedQuantityExceedsPreviousOperationsReportedQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="manufacturingcheckagainstrestquantityofmaterialwhenreportinglastoperationasfinished">ManufacturingCheckAgainstRestQuantityOfMaterialWhenReportingLastOperationAsFinished</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="manufacturingmanufacturingorderdefaultcurrencyexchangetypeid">ManufacturingManufacturingOrderDefaultCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="manufacturingmanufacturingorderoperationrecalculaterestquantityforrejections">ManufacturingManufacturingOrderOperationRecalculateRestQuantityForRejections</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesubcontractcodingfromproductgroupon">PurchaseSubcontractCodingFromProductGroupOn</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>MainPart: 0</li>
+<li>WorkCenter: 1</li>
+</ul>
+<h3 id="subcontractpurchaseorderroworderedquantitytype">SubcontractPurchaseOrderRowOrderedQuantityType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ManufacturingOrderOperationPlannedQuantity: 0</li>
+<li>ManufacturingOrderOperationSumOfRestAndReportedQuantities: 1</li>
+</ul>
+<h3 id="stockcheckifnegativebalanceisgeneratedbyreporting">StockCheckIfNegativeBalanceIsGeneratedByReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="stockchecknegativebalanceagainst">StockCheckNegativeBalanceAgainst</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PartLocationBalance: 0</li>
+<li>PartBalance: 1</li>
+</ul>
+<h3 id="manufacturingreplanpreviousoperationswhenreplaningorderfromoperation">ManufacturingReplanPreviousOperationsWhenReplaningOrderFromOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockdefaultcurrencyexchangetypeid">StockDefaultCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="accountingcurrentdateasdefaultvoucherdate">AccountingCurrentDateAsDefaultVoucherDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="accountingdefaultcurrencyexchangetypeid">AccountingDefaultCurrencyExchangeTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="accountingvatreportsalesandpurchasebasis">AccountingVatReportSalesAndPurchaseBasis</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>AccountVatRate: 0</li>
+<li>GeneralLedgerVatRate: 1</li>
+</ul>
+<h3 id="accountingvataccountingperiodicity">AccountingVatAccountingPeriodicity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Monthly: 0</li>
+<li>Quarterly: 1</li>
+<li>EveryOtherMonth: 2</li>
+</ul>
+<h3 id="ecsalesaccountingperiodicity">ECSalesAccountingPeriodicity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Monthly: 0</li>
+<li>Quarterly: 1</li>
+<li>EveryOtherMonth: 2</li>
+</ul>
+<h3 id="projectcosttypeaccountingyearsource">ProjectCostTypeAccountingYearSource</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Current: 0</li>
+<li>FromTransactionsAccountingYear: 1</li>
+</ul>
+<h3 id="enableextendedeim">EnableExtendedEim</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salessuggestedpaymentexchangeratetype">SalesSuggestedPaymentExchangeRateType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CurrentRate: 0</li>
+<li>InvoiceRate: 1</li>
+<li>PaymentDateRate: 2</li>
+<li>CurrencyDatesExchangeRate: 3</li>
+</ul>
+<h3 id="salessuggestedpaymentexchangerateviafiletype">SalesSuggestedPaymentExchangeRateViaFileType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CurrentRate: 0</li>
+<li>InvoiceRate: 1</li>
+<li>PaymentDateRate: 2</li>
+<li>CurrencyDatesExchangeRate: 3</li>
+</ul>
+<h3 id="salessuggestedpaymentexchangeratetypeid">SalesSuggestedPaymentExchangeRateTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salessuggestedpaymentexchangerateviafiletypeid">SalesSuggestedPaymentExchangeRateViaFileTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salesinterestminamountforinvoicing">SalesInterestMinAmountForInvoicing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="salesdaysofgraceforinterestinvoicing">SalesDaysOfGraceForInterestInvoicing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesexchangerateatinvoicing">SalesExchangeRateAtInvoicing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Current: 0</li>
+<li>InvoiceDate: 1</li>
+</ul>
+<h3 id="accountingreleaseaccrualaccountingonlastdateinperiod">AccountingReleaseAccrualAccountingOnLastDateInPeriod</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesuggestedpaymentexchangeratetype">PurchaseSuggestedPaymentExchangeRateType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CurrentRate: 0</li>
+<li>InvoiceRate: 1</li>
+<li>PaymentDateRate: 2</li>
+<li>CurrencyDatesExchangeRate: 3</li>
+</ul>
+<h3 id="purchasesuggestedpaymentexchangerateviafiletype">PurchaseSuggestedPaymentExchangeRateViaFileType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CurrentRate: 0</li>
+<li>InvoiceRate: 1</li>
+<li>PaymentDateRate: 2</li>
+<li>CurrencyDatesExchangeRate: 3</li>
+</ul>
+<h3 id="purchasesuggestedpaymentexchangeratetypeid">PurchaseSuggestedPaymentExchangeRateTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasesuggestedpaymentexchangerateviafiletypeid">PurchaseSuggestedPaymentExchangeRateViaFileTypeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasepaymentdateholidayoption">PurchasePaymentDateHolidayOption</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PreviousWorkday: 0</li>
+<li>NextWorkday: 1</li>
+</ul>
+<h3 id="purchaseinvoiceimportdefaultfreightpartid">PurchaseInvoiceImportDefaultFreightPartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchaseinvoiceimportdefaultpackagingpartid">PurchaseInvoiceImportDefaultPackagingPartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchaseinvoiceimportdefaultalloycostpartid">PurchaseInvoiceImportDefaultAlloyCostPartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salessetoffpaymentmethodid">SalesSetOffPaymentMethodId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasedefaultpaymenttermscreditinvoice">PurchaseDefaultPaymentTermsCreditInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasedefaultsupplierpaymentmethodid">PurchaseDefaultSupplierPaymentMethodId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salesforcedidentificationwhenprintingpickinglist">SalesForcedIdentificationWhenPrintingPickingList</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesvalueforsenderreferenceonshipment">SalesValueForSenderReferenceOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Nothing: 0</li>
+<li>OrderNumber: 1</li>
+<li>CustomersOrderNumber: 2</li>
+<li>GoodsLabel: 3</li>
+<li>DeliveryNoteNumber: 4</li>
+</ul>
+<h3 id="shipmentvalueforourreference">ShipmentValueForOurReference</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>UserEmployeeSetting: 0</li>
+<li>UsersSettings: 1</li>
+<li>OurRefOnCustomerOrder: 2</li>
+<li>None: 3</li>
+</ul>
+<h3 id="salesvalueforrecipientreferenceonshipment">SalesValueForRecipientReferenceOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Nothing: 0</li>
+<li>CustomersOrderNumber: 1</li>
+</ul>
+<h3 id="manufacturingcostfactorcolumns">ManufacturingCostFactorColumns</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Column1: 1</li>
+<li>Column2: 2</li>
+<li>Column3: 4</li>
+<li>All: 7</li>
+</ul>
+<h3 id="workdaysperyear">WorkDaysPerYear</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="updateshippinginformationoptions">UpdateShippingInformationOptions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>WithQuestion: 2</li>
+</ul>
+<h3 id="salesshippingloadpickupaddressonshipment">SalesShippingLoadPickupAddressOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>WarehouseFromInformationSource: 1</li>
+<li>WarehouseFromCurrentUser: 2</li>
+</ul>
+<h3 id="salesshippingconsolidationpresetvalueonshipment">SalesShippingConsolidationPresetValueOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>YesCustomerNumber: 1</li>
+<li>YesTodaysDate: 2</li>
+<li>YesDeliveryAddressRow1: 3</li>
+<li>YesDeliveryAddressZipCode: 4</li>
+<li>YesDeliveryAddressRow1AndZipCode: 5</li>
+</ul>
+<h3 id="salesshippingpicklistsourceonshipment">SalesShippingPicklistSourceOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Customer: 1</li>
+<li>FirstCustomerOrder: 2</li>
+</ul>
+<h3 id="salesshippingautomaticgroupingonshipment">SalesShippingAutomaticGroupingOnShipment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>Yes: 1</li>
+<li>Split: 2</li>
+</ul>
+<h3 id="salesdefaultnumberofpackagesinshippinginfo">SalesDefaultNumberOfPackagesInShippingInfo</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemusessl">SystemUseSsl</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="showserialnumbermappingdialogforalreadymappedreporting">ShowSerialNumberMappingDialogForAlreadyMappedReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partplanningkeepcalculatedandorderquantityinsync">PartPlanningKeepCalculatedAndOrderQuantityInSync</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="blockstocktransactionswhenpartstandardpriceiszero">BlockStockTransactionsWhenPartStandardPriceIsZero</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="reportingdatechecklevel">ReportingDateCheckLevel</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NoCheck: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="hassalesinterestservicepartid">HasSalesInterestServicePartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopheadingforabsence1">WorkshopHeadingForAbsence1</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="workshopheadingforabsence2">WorkshopHeadingForAbsence2</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="workshoptimeformat">WorkshopTimeFormat</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ClockTime: 0</li>
+<li>DecimalHours: 1</li>
+</ul>
+<h3 id="workshopallowonlyrecoringwithcard">WorkshopAllowOnlyRecoringWithCard</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="weballowlocationchange">WebAllowLocationChange</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="weballowlocationscan">WebAllowLocationScan</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="weballowcountbyscanning">WebAllowCountByScanning</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="websalesscanningfields">WebSalesScanningFields</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Yes: 1</li>
+<li>No: 2</li>
+</ul>
+<h3 id="websalesallowmanualinput">WebSalesAllowManualInput</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Location: 1</li>
+<li>Identity: 2</li>
+<li>Quantity: 4</li>
+</ul>
+<h3 id="websalesshowpickinginstructions">WebSalesShowPickingInstructions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Part: 1</li>
+<li>CustomerLink: 2</li>
+<li>DeliveryRow: 4</li>
+<li>CustomerOrder: 8</li>
+<li>LinkedTextRowOnOrder: 16</li>
+<li>Customer: 32</li>
+</ul>
+<h3 id="websalesexpandpickinginstructions">WebSalesExpandPickingInstructions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshoptimebeforeclearingterminal">WorkshopTimeBeforeClearingTerminal</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="workshopminplannedabsencetimeperday">WorkshopMinPlannedAbsenceTimePerDay</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="workshopmissingoutrecordingstrategy">WorkshopMissingOutRecordingStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Editable: 1</li>
+<li>ScheduleEnd: 2</li>
+<li>LatestRecording: 3</li>
+</ul>
+<h3 id="workshopautomaticperiodchange">WorkshopAutomaticPeriodChange</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopautomaticperiodchangetimeofday">WorkshopAutomaticPeriodChangeTimeOfDay</h3>
+<p>Type: &lt;xref:System.TimeOnly&gt;</p>
+<h3 id="workshopenabletimerecordingeducationmode">WorkshopEnableTimeRecordingEducationMode</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopenableattendancelocation">WorkshopEnableAttendanceLocation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="blockoverlappingattendanceandabsence">BlockOverlappingAttendanceAndAbsence</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasewarningwhenpartinactiveinquiry">PurchaseWarningWhenPartInActiveInquiry</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesprintoutoninvoiceemailsent">SalesPrintoutOnInvoiceEmailSent</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesprintoutoneinvoicing">SalesPrintoutOnEInvoicing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesprintoutoninvoiceemailsentnumberofcopies">SalesPrintoutOnInvoiceEmailSentNumberOfCopies</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salescustomerinteresttype">SalesCustomerInterestType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>InterestInvoice: 0</li>
+<li>NextRegularInvoice: 1</li>
+<li>None: 2</li>
+</ul>
+<h3 id="salesinterestminamount">SalesInterestMinAmount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="salesinvoiceemailsource">SalesInvoiceEmailSource</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Customer: 0</li>
+<li>Invoice: 1</li>
+</ul>
+<h3 id="salesemptydeliverydatewhenquantityislessthanpartsminimumquantity">SalesEmptyDeliveryDateWhenQuantityIsLessThanPartsMinimumQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesinterestfreedays">SalesInterestFreeDays</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesinterestpaymentreminderfee">SalesInterestPaymentReminderFee</h3>
+<p>Type: <a class="xref" href="Monitor.API.Common.Money.html">Money</a></p>
+<h3 id="salesinterestinvoicepaymenttermid">SalesInterestInvoicePaymentTermId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salesinterestratecalculationdays">SalesInterestRateCalculationDays</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="salesinterestservicepartid">SalesInterestServicePartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="collectivecorrectioninvoiceservicepartid">CollectiveCorrectionInvoiceServicePartId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="generatetextrowsforinvoicesincludedincollectivecorrection">GenerateTextRowsForInvoicesIncludedInCollectiveCorrection</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="checkifdeliverydateislaterthaninvoicedate">CheckIfDeliveryDateIsLaterThanInvoiceDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="useorapplymalaysiaservicetax">UseOrApplyMalaysiaServiceTax</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="useseparateaccountsforunpaidandpaidinvoice">UseSeparateAccountsForUnpaidAndPaidInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchaseholdeiminvoicewhenlinkedordernotdelivered">PurchaseHoldEimInvoiceWhenLinkedOrderNotDelivered</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdefaultwriteoffcodeidforautomaticincomingpaymentmatchdiff">SalesDefaultWriteOffCodeIdForAutomaticIncomingPaymentMatchDiff</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="salesdaysofgraceforcashdiscountonincomingpayment">SalesDaysOfGraceForCashDiscountOnIncomingPayment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="accountingmandatoryprojectcosttypeonaccountwithproject">AccountingMandatoryProjectCostTypeOnAccountWithProject</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="returnreusabletoolswhenreturnoperationreportedfinished">ReturnReusableToolsWhenReturnOperationReportedFinished</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopclearallmaterialsatstartoperation">WorkshopClearAllMaterialsAtStartOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopallowworkcenterreplanningforoperation">WorkshopAllowWorkCenterReplanningForOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshoppreviousoperationstartedcheck">WorkshopPreviousOperationStartedCheck</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="workshoprequireoperatoridformachinerecording">WorkshopRequireOperatorIdForMachineRecording</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopreasonabilitycheckofexcessreporting">WorkshopReasonabilityCheckOfExcessReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="workshopallowedexcessreportinginpercentofplannedquantity">WorkshopAllowedExcessReportingInPercentOfPlannedQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="workshopreasonabilitycheckwhendeletingrest">WorkshopReasonabilityCheckWhenDeletingRest</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="workshopmaxrestdeletionallowedinpercentofplannedquantity">WorkshopMaxRestDeletionAllowedInPercentOfPlannedQuantity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="accountingfinishprojectwhenfinishinglastactivity">AccountingFinishProjectWhenFinishingLastActivity</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="editablestageofcompletionintherevenuecalculation">EditableStageOfCompletionInTheRevenueCalculation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesprintoutonpaymentreminderemailsent">SalesPrintoutOnPaymentReminderEmailSent</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesprintoutonpaymentreminderemailsentnumberofcopies">SalesPrintoutOnPaymentReminderEmailSentNumberOfCopies</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="accountingfixedassetdepreciationvaluebasis">AccountingFixedAssetDepreciationValueBasis</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Months: 0</li>
+<li>Days: 1</li>
+</ul>
+<h3 id="accountingfixedassetdefaultdepreciationstart">AccountingFixedAssetDefaultDepreciationStart</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>AcquisitionMonthStart: 0</li>
+<li>AcquisitionDate: 1</li>
+<li>MonthAfterAcquisition: 2</li>
+<li>AcquisitionYearStart: 3</li>
+</ul>
+<h3 id="stockorderreceivinginspection">StockOrderReceivingInspection</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="showextrafieldidentifier">ShowExtraFieldIdentifier</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="enablesearchindexing">EnableSearchIndexing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="warnifpartnameismissingtranslations">WarnIfPartNameIsMissingTranslations</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="accountingperformfinaldepreciationonassetsale">AccountingPerformFinalDepreciationOnAssetSale</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesetuptimeperorderrow">PurchaseSetupTimePerOrderRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="purchaseunittimeperpackage">PurchaseUnitTimePerPackage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="salesdefaultroundoffonnewcustomer">SalesDefaultRoundOffOnNewCustomer</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="accountingunplannedstockmovementbookingsource">AccountingUnplannedStockMovementBookingSource</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PostingMatrix: 0</li>
+<li>PostingMethod: 1</li>
+</ul>
+<h3 id="codeentrieswithoutvalue">CodeEntriesWithoutValue</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="usenumericpostingmatchforproductgroup">UseNumericPostingMatchForProductGroup</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="usecycletimeandineffectivetimeinbomandrouting">UseCycleTimeAndIneffectiveTimeInBomAndRouting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="warnifmaterialisnotuniqueinbomandrouting">WarnIfMaterialIsNotUniqueInBomAndRouting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="numberoflevelsinbomandrouting">NumberOfLevelsInBomAndRouting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="isincludecalculationmarkupindefaultvalues">IsIncludeCalculationMarkupInDefaultValues</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepaymentdatecalulationcalendarid">PurchasePaymentDateCalulationCalendarId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="salesduedatecalulationcalendarid">SalesDueDateCalulationCalendarId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></p>
+<h3 id="usejointpaymentregistration">UseJointPaymentRegistration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesagreementmanagesuspendedvatonadvanceinvoice">SalesAgreementManageSuspendedVatOnAdvanceInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesagreementdefaultsuspendedvatrateid">SalesAgreementDefaultSuspendedVatRateId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="salescopycustomersagreementnumbercustomerordernumber">SalesCopyCustomersAgreementNumberCustomerOrderNumber</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="usedetailedvatposting">UseDetailedVatPosting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesdefaultfactoringonnewcustomer">SalesDefaultFactoringOnNewCustomer</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasewarningdaysbeforeinvoiceduedate">PurchaseWarningDaysBeforeInvoiceDueDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="usecashbook">UseCashBook</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="scheduleddepreciationmethod">ScheduledDepreciationMethod</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DistributeForRemainingPeriod: 0</li>
+<li>PercentOfAcquisitionValue: 1</li>
+</ul>
+<h3 id="purchaseallowedexchangeratepercentagedifferenceimportedinvoice">PurchaseAllowedExchangeRatePercentageDifferenceImportedInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</p>
+<h3 id="purchaseusededicatedinvoiceauthorizeronbookingrow">PurchaseUseDedicatedInvoiceAuthorizerOnBookingRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="automaticvatcodingonvoucher">AutomaticVatCodingOnVoucher</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>NetAmount: 1</li>
+<li>GrossAmount: 2</li>
+</ul>
+<h3 id="automaticvatcodingonotherpayments">AutomaticVatCodingOnOtherPayments</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>NetAmount: 1</li>
+<li>GrossAmount: 2</li>
+</ul>
+<h3 id="applyinspectionandrejectionlocation">ApplyInspectionAndRejectionLocation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="hidepriceanddiscountinreportarrival">HidePriceAndDiscountInReportArrival</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="subcontractprinttransportlabelwhenprintingdeliverynote">SubcontractPrintTransportLabelWhenPrintingDeliveryNote</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepaymentdateforoverdueelectronicholidayoption">PurchasePaymentDateForOverdueElectronicHolidayOption</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Today: 0</li>
+<li>NextWorkday: 1</li>
+</ul>
+<h3 id="postdetailedvatforsupplierinvoice">PostDetailedVatForSupplierInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="latestbackupwarninginterval">LatestBackupWarningInterval</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="backupnotifieremailsender">BackupNotifierEmailSender</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="backupnotifierexchangeusername">BackupNotifierExchangeUserName</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="packagemaintainerkey">PackageMaintainerKey</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.byte">Byte</a>[]</p>
+<h3 id="packagemaintainerkeyfilename">PackageMaintainerKeyFileName</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="defaultcodeforinterruptionindirectworkcodeid">DefaultCodeForInterruptionIndirectWorkCodeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="setuptimeindirectworkcodeid">SetupTimeIndirectWorkCodeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="shortstopsindirectworkcodeid">ShortStopsIndirectWorkCodeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="runningwitoutorderworkcodeid">RunningWitoutOrderWorkCodeId</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="timelimitforshortstops">TimeLimitForShortStops</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugeperformanceyellowareapercentage">LimitForGaugePerformanceYellowAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugeperformancegreenareapercentage">LimitForGaugePerformanceGreenAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugeavailabilityyellowareapercentage">LimitForGaugeAvailabilityYellowAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugeavailabilitygreenareapercentage">LimitForGaugeAvailabilityGreenAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugequalityyellowareapercentage">LimitForGaugeQualityYellowAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="limitforgaugequalitygreenareapercentage">LimitForGaugeQualityGreenAreaPercentage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></p>
+<h3 id="calculationselectionforstocktransactionlog">CalculationSelectionForStockTransactionLog</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Current: 0</li>
+<li>OnReporting: 1</li>
+</ul>
+<h3 id="purchaseenableinitialbookingofimportedexpenseandeinvoice">PurchaseEnableInitialBookingOfImportedExpenseAndEInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="numberofstockageingbuckets">NumberOfStockAgeingBuckets</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="defaultstockageingbucketlength">DefaultStockAgeingBucketLength</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="postcancelledrecordswithnegativeamount">PostCancelledRecordsWithNegativeAmount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="webmanufacturingpickinglistquantitystrategy">WebManufacturingPickingListQuantityStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Zero: 0</li>
+<li>RemainingQuantity: 1</li>
+</ul>
+<h3 id="webmanufacturingpickinglistallowlocationchange">WebManufacturingPickingListAllowLocationChange</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="webmanufacturingpickinglistallowlocationscan">WebManufacturingPickingListAllowLocationScan</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="webmanufacturingpickinglistallowcountbyscanning">WebManufacturingPickingListAllowCountByScanning</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="webmanufacturingscanningfields">WebManufacturingScanningFields</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Yes: 1</li>
+<li>No: 2</li>
+</ul>
+<h3 id="webmanufacturingallowmanualinput">WebManufacturingAllowManualInput</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Location: 1</li>
+<li>Identity: 2</li>
+<li>Quantity: 4</li>
+</ul>
+<h3 id="webmanufacturingshowpickinginstructions">WebManufacturingShowPickingInstructions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ManufacturingOrder: 1</li>
+<li>Operation: 2</li>
+<li>Material: 4</li>
+</ul>
+<h3 id="webmanufacturingexpandpickinginstructions">WebManufacturingExpandPickingInstructions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stocktransactionundoreportingactualdatesetting">StockTransactionUndoReportingActualDateSetting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>CurrentDate: 0</li>
+<li>OriginalReportingDate: 1</li>
+</ul>
+<h3 id="partversionmanagement">PartVersionManagement</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partversiondelimiter">PartVersionDelimiter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Dash: 0</li>
+<li>Pipe: 1</li>
+<li>Colon: 2</li>
+</ul>
+<h3 id="workshopindirectworkcodeidfordeactivatework">WorkshopIndirectWorkCodeIdForDeactivateWork</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchaseenablepaymentplanonorders">PurchaseEnablePaymentPlanOnOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepaymentplanmanagesuspendedvatonadvanceinvoice">PurchasePaymentPlanManageSuspendedVatOnAdvanceInvoice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasewithholdtax">PurchaseWithholdTax</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepostwithholdtax">PurchasePostWithholdTax</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>OutgoingPayments: 0</li>
+<li>InvoiceRegistration: 1</li>
+</ul>
+<h3 id="groupcustomerorderrowsinplanningview">GroupCustomerOrderRowsInPlanningView</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="groupquantityfromseverallocations">GroupQuantityFromSeveralLocations</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>Yes: 1</li>
+<li>Ask: 2</li>
+</ul>
+<h3 id="isreasoncodetimeconsumptionactive">IsReasonCodeTimeConsumptionActive</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="referencenumberactivatedbydefault">ReferenceNumberActivatedByDefault</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesaffectbalanceisticked">SalesAffectBalanceIsTicked</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesenablesplitinvoicebasis">SalesEnableSplitInvoiceBasis</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesmanagedeliverydateonorderheader">SalesManageDeliveryDateOnOrderHeader</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasesmanagedeliverydateonorderheader">PurchasesManageDeliveryDateOnOrderHeader</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="printonlyfirstdwgpage">PrintOnlyFirstDwgPage</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="accountingblockfromchangingvoucherrows">AccountingBlockFromChangingVoucherRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="isordernumberaftersupplierintaborder">IsOrderNumberAfterSupplierInTabOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="enablereferencematchinginm2morxmlsupplierinvoices">EnableReferenceMatchingInM2mOrXmlSupplierInvoices</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="stockpackagehandling">StockPackageHandling</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="keepemptypackages">KeepEmptyPackages</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="allowstockmovementofpicklistclearance">AllowStockMovementOfPickListClearance</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="useputawayrulesmanufacturing">UsePutawayRulesManufacturing</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="useputawayrulespurchase">UsePutawayRulesPurchase</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="enableputawayvalidations">EnablePutawayValidations</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderrowautomaticspecification">SalesOrderRowAutomaticSpecification</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PartNumber: 1</li>
+<li>PartName: 2</li>
+</ul>
+<h3 id="purchaseorderrowautomaticspecification">PurchaseOrderRowAutomaticSpecification</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>PartNumber: 1</li>
+<li>PartName: 2</li>
+</ul>
+<h3 id="salesincrementofpositions">SalesIncrementOfPositions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Singulars: 0</li>
+<li>Tens: 1</li>
+<li>Hundreds: 2</li>
+</ul>
+<h3 id="salesrecalculatelockedpositions">SalesRecalculateLockedPositions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salespositionnumberswheninsertingnewrow">SalesPositionNumbersWhenInsertingNewRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>InsertPosRecalculate: 0</li>
+<li>InsertPosManually: 1</li>
+<li>RecalculateAll: 2</li>
+</ul>
+<h3 id="purchaseincrementofpositions">PurchaseIncrementOfPositions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Singulars: 0</li>
+<li>Tens: 1</li>
+<li>Hundreds: 2</li>
+</ul>
+<h3 id="purchaserecalculatelockedpositions">PurchaseRecalculateLockedPositions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="purchasepositionnumberswheninsertingnewrow">PurchasePositionNumbersWhenInsertingNewRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>InsertPosRecalculate: 0</li>
+<li>InsertPosManually: 1</li>
+<li>RecalculateAll: 2</li>
+</ul>
+<h3 id="mandatorypersoninmovestockbalance">MandatoryPersonInMoveStockBalance</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="groupcorporateidinbankintegration">GroupCorporateIdInBankIntegration</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="zerobalancingcashpool">ZeroBalancingCashPool</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="accountingstandard">AccountingStandard</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>National: 1</li>
+<li>International: 2</li>
+</ul>
+<h3 id="mobileclientdomainwithprotocol">MobileClientDomainWithProtocol</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="useadditionalids">UseAdditionalIds</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="webpurchasematerialrowquantitysuggestion">WebPurchaseMaterialRowQuantitySuggestion</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Advice: 1</li>
+<li>RestQuantity: 2</li>
+</ul>
+<h3 id="webpurchasesubcontractrestquantitysuggestion">WebPurchaseSubcontractRestQuantitySuggestion</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>QuantityAtSubcontractor: 1</li>
+<li>RestQuantity: 2</li>
+</ul>
+<h3 id="webpurchasestockorderrestquantitysuggestion">WebPurchaseStockOrderRestQuantitySuggestion</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>InTransit: 1</li>
+</ul>
+<h3 id="webstockcountinlisthidecurrentbalanceduringcount">WebStockCountInListHideCurrentBalanceDuringCount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="negativequantityonparthandling">NegativeQuantityOnPartHandling</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="negativequantityonlocationhandling">NegativeQuantityOnLocationHandling</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Warning: 1</li>
+<li>Error: 2</li>
+</ul>
+<h3 id="calculatescheduleddepreciationfrompercentageofacquisitionvalue">CalculateScheduledDepreciationFromPercentageOfAcquisitionValue</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopisreducecapacityforplannedabsence">WorkshopIsReduceCapacityForPlannedAbsence</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderinflowcustomerorderbasetype">SalesOrderInflowCustomerOrderBaseType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>NewSales: 1</li>
+<li>StockOrder: 2</li>
+<li>Agreement: 4</li>
+</ul>
+<h3 id="salesorderinflowincludeordersfrom">SalesOrderInflowIncludeOrdersFrom</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>CustomerOrder: 1</li>
+<li>DeliveryReporting: 2</li>
+<li>CustomerOrderInvoice: 4</li>
+<li>All: -1</li>
+</ul>
+<h3 id="salesorderinflowincludepreliminarycustomerorders">SalesOrderInflowIncludePreliminaryCustomerOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderinflowincludealloycost">SalesOrderInflowIncludeAlloyCost</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderinflowshoworderinflowfordeletedorders">SalesOrderInflowShowOrderInflowForDeletedOrders</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderinflowshowcalledorderrows">SalesOrderInflowShowCalledOrderRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="salesorderinflowneworderinflowdate">SalesOrderInflowNewOrderInflowDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DeliveryDate: 0</li>
+<li>OrderDate: 1</li>
+<li>LogDate: 2</li>
+</ul>
+<h3 id="salesorderinflowneworderinflowdateatdelivery">SalesOrderInflowNewOrderInflowDateAtDelivery</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DeliveryDate: 0</li>
+<li>OrderDate: 1</li>
+<li>LogDate: 2</li>
+</ul>
+<h3 id="salesorderinflowchangedorderinflowdate">SalesOrderInflowChangedOrderInflowDate</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>DeliveryDate: 0</li>
+<li>OrderDate: 1</li>
+<li>LogDate: 2</li>
+</ul>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingpickinglistfilter">WebDeliveryReportingParameters.WebDeliveryReportingPickingListFilter</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Mine: 0</li>
+<li>Unassigned: 1</li>
+<li>Others: 2</li>
+<li>InProgress: 4</li>
+</ul>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingpickinglistroworder">WebDeliveryReportingParameters.WebDeliveryReportingPickingListRowOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>MainPartLocation: 0</li>
+<li>PartLocation: 1</li>
+</ul>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingdefaultpartidfornewrows">WebDeliveryReportingParameters.WebDeliveryReportingDefaultPartIdForNewRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingpickinglistquantitystrategy">WebDeliveryReportingParameters.WebDeliveryReportingPickingListQuantityStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Zero: 0</li>
+<li>TargetQuantity: 1</li>
+</ul>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingprintingstrategy">WebDeliveryReportingParameters.WebDeliveryReportingPrintingStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Never: 0</li>
+<li>Confirm: 1</li>
+<li>Automatic: 2</li>
+</ul>
+<h3 id="webdeliveryreportingparameterswebdeliveryreportingprintingdocuments">WebDeliveryReportingParameters.WebDeliveryReportingPrintingDocuments</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>TransportLabel: 1</li>
+<li>DeliveryNote: 2</li>
+</ul>
+<h3 id="agentparametersagentemailsender">AgentParameters.AgentEmailSender</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="agentparametersagentexchangeusername">AgentParameters.AgentExchangeUserName</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="agentparametersagentexchangemailpassword">AgentParameters.AgentExchangeMailPassword</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></p>
+<h3 id="updatepricedialogstandardpricesettingsupdatepricedialogstandardpricesettingsprice">UpdatePriceDialogStandardPriceSettings.UpdatePriceDialogStandardPriceSettingsPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogstandardpricesettingsupdatepricedialogstandardpricesettingsfutureprice">UpdatePriceDialogStandardPriceSettings.UpdatePriceDialogStandardPriceSettingsFuturePrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsprice">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingscurrency">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsCurrency</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsstaggeredprices">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsStaggeredPrices</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingssetupprice">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsSetupPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsdiscount">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsDiscount</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingssupplierpartnumber">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsSupplierPartNumber</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsleadtime">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsLeadTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingspricevalidthrough">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsPriceValidThrough</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsfutureprice">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsFuturePrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsfuturesetupprice">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsFutureSetupPrice</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingsfuturevalidthrough">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsFutureValidThrough</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingspriceremark">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsPriceRemark</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="updatepricedialogsupplierpartlinksettingsupdatepricedialogsupplierpartlinksettingscomment">UpdatePriceDialogSupplierPartLinkSettings.UpdatePriceDialogSupplierPartLinkSettingsComment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>ReadOnly: 0</li>
+<li>CanUpdate: 1</li>
+<li>CanUpdateAndCheckedByDefault: 2</li>
+</ul>
+<h3 id="createnewlocationforarrivalreportingstrategyparameterscreatenewlocationforarrivalreporting">CreateNewLocationForArrivalReportingStrategyParameters.CreateNewLocationForArrivalReporting</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>OnlyTraceable: 2</li>
+</ul>
+<h3 id="createnewlocationforarrivalreportingstrategyparameterslocationnamecreationstrategy">CreateNewLocationForArrivalReportingStrategyParameters.LocationNameCreationStrategy</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Manually: 0</li>
+<li>Stars: 1</li>
+<li>Sequence: 2</li>
+</ul>
+<h3 id="manufacturingcreatecaseentryforoperationrejectionscreatecaseentrytypeoperation">ManufacturingCreateCaseEntryForOperationRejections.CreateCaseEntryTypeOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>CreateWithQuestion: 2</li>
+</ul>
+<h3 id="manufacturingcreatecaseentryforoperationrejectionscasetypeidoperation">ManufacturingCreateCaseEntryForOperationRejections.CaseTypeIdOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="manufacturingcreatecaseentryformaterialrejectionscreatecaseentrytypematerial">ManufacturingCreateCaseEntryForMaterialRejections.CreateCaseEntryTypeMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>CreateWithQuestion: 2</li>
+</ul>
+<h3 id="manufacturingcreatecaseentryformaterialrejectionscasetypeidmaterial">ManufacturingCreateCaseEntryForMaterialRejections.CaseTypeIdMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="purchasecreatecaseentryforpurchaseorderrejectionscreatecaseentrytypepurchaseorder">PurchaseCreateCaseEntryForPurchaseOrderRejections.CreateCaseEntryTypePurchaseOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>CreateWithQuestion: 2</li>
+</ul>
+<h3 id="purchasecreatecaseentryforpurchaseorderrejectionscasetypeidpurchaseorder">PurchaseCreateCaseEntryForPurchaseOrderRejections.CaseTypeIdPurchaseOrder</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="systemcheckdeliverytimeparametersrunanalysisautomatically">SystemCheckDeliveryTimeParameters.RunAnalysisAutomatically</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersusecheckdeliverytime">SystemCheckDeliveryTimeParameters.UseCheckDeliveryTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparameterscheckloading">SystemCheckDeliveryTimeParameters.CheckLoading</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersloadingonlyworkcenterincludedincdt">SystemCheckDeliveryTimeParameters.LoadingOnlyWorkCenterIncludedInCDT</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersdifferencecalculationalternative">SystemCheckDeliveryTimeParameters.DifferenceCalculationAlternative</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Individual: 0</li>
+<li>Puzzle: 1</li>
+</ul>
+<h3 id="systemcheckdeliverytimeparametersloadingusesuggestions">SystemCheckDeliveryTimeParameters.LoadingUseSuggestions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersloadingconsideravailabilityfactor">SystemCheckDeliveryTimeParameters.LoadingConsiderAvailabilityFactor</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersreactiontime">SystemCheckDeliveryTimeParameters.ReactionTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></p>
+<h3 id="systemcheckdeliverytimeparameterscheckmaterial">SystemCheckDeliveryTimeParameters.CheckMaterial</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersmaterialusesuggestions">SystemCheckDeliveryTimeParameters.MaterialUseSuggestions</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersmaterialuseforecast">SystemCheckDeliveryTimeParameters.MaterialUseForecast</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="systemcheckdeliverytimeparametersexistingorderfinishdatealternative">SystemCheckDeliveryTimeParameters.ExistingOrderFinishDateAlternative</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>StoredNewFinishDate: 0</li>
+<li>OrderFinishDate: 1</li>
+</ul>
+<h3 id="systemcheckdeliverytimeparametersmaterialparttemplatetypealternative">SystemCheckDeliveryTimeParameters.MaterialPartTemplateTypeAlternative</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Part: 1</li>
+<li>ConsumableTool: 2</li>
+<li>ReusableTool: 4</li>
+<li>ToolList: 8</li>
+</ul>
+<h3 id="systemcheckdeliverytimeparameterscheckdeliverytimeanalyseorderalternative">SystemCheckDeliveryTimeParameters.CheckDeliveryTimeAnalyseOrderAlternative</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>MainPart: 1</li>
+<li>AllParts: 2</li>
+</ul>
+<h3 id="systemcheckdeliverytimeparametersusesafetytime">SystemCheckDeliveryTimeParameters.UseSafetyTime</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partconfigurationparameterspartconfigurationpricesummarytypeoncustomerorderrow">PartConfigurationParameters.PartConfigurationPriceSummaryTypeOnCustomerOrderRow</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Netto: 1</li>
+<li>GrossIncludingDiscount: 2</li>
+</ul>
+<h3 id="partconfigurationparameterspartconfigurationshowfreetextin">PartConfigurationParameters.PartConfigurationShowFreeTextIn</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Quote: 1</li>
+<li>Acknowledgement: 2</li>
+<li>DeliveryNote: 4</li>
+<li>Invoice: 8</li>
+<li>ProFormaInvoice: 16</li>
+</ul>
+<h3 id="partconfigurationparameterspartconfigurationshowexcludedselectionrows">PartConfigurationParameters.PartConfigurationShowExcludedSelectionRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partconfigurationparameterspartconfigurationpricealternativeforcalculatingcontributionmargin">PartConfigurationParameters.PartConfigurationPriceAlternativeForCalculatingContributionMargin</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="partconfigurationparameterspartconfigurationpricelistforcalculatingcontributionmargin">PartConfigurationParameters.PartConfigurationPriceListForCalculatingContributionMargin</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="partconfigurationparameterspartconfigurationusepriceformulaforweightcalculation">PartConfigurationParameters.PartConfigurationUsePriceFormulaForWeightCalculation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partconfigurationparameterssalesdocumentdisplaytype">PartConfigurationParameters.SalesDocumentDisplayType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</p>
+<ul>
+<li>None: 0</li>
+<li>Label: 1</li>
+<li>PartNumber: 2</li>
+<li>Name: 4</li>
+<li>Quantity: 8</li>
+<li>Price: 16</li>
+<li>Discount: 32</li>
+<li>NetPrice: 64</li>
+<li>Amount: 128</li>
+<li>Image: 256</li>
+<li>ExtendedDescription: 512</li>
+<li>AdditionalName: 1024</li>
+</ul>
+<h3 id="partconfigurationparameterspurchasedocumentdisplaytype">PartConfigurationParameters.PurchaseDocumentDisplayType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</p>
+<ul>
+<li>None: 0</li>
+<li>Label: 1</li>
+<li>PartNumber: 2</li>
+<li>Name: 4</li>
+<li>Quantity: 8</li>
+<li>Price: 16</li>
+<li>Discount: 32</li>
+<li>NetPrice: 64</li>
+<li>Amount: 128</li>
+<li>Image: 256</li>
+<li>ExtendedDescription: 512</li>
+<li>AdditionalName: 1024</li>
+</ul>
+<h3 id="partconfigurationparametersmanufacturingdocumentdisplaytype">PartConfigurationParameters.ManufacturingDocumentDisplayType</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</p>
+<ul>
+<li>None: 0</li>
+<li>Label: 1</li>
+<li>PartNumber: 2</li>
+<li>Name: 4</li>
+<li>Quantity: 8</li>
+<li>Price: 16</li>
+<li>Discount: 32</li>
+<li>NetPrice: 64</li>
+<li>Amount: 128</li>
+<li>Image: 256</li>
+<li>ExtendedDescription: 512</li>
+<li>AdditionalName: 1024</li>
+</ul>
+<h3 id="partconfigurationparametersusestaggedpricesonselectionrows">PartConfigurationParameters.UseStaggedPricesOnSelectionRows</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partconfigurationparameterspartconfigurationselectionmergeoption">PartConfigurationParameters.PartConfigurationSelectionMergeOption</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>No: 0</li>
+<li>YesWhenSameOperation: 1</li>
+<li>YesWhenSameOperationAndPos: 2</li>
+</ul>
+<h3 id="partconfigurationparameterscopyextendeddescriptiontooptioncomment">PartConfigurationParameters.CopyExtendedDescriptionToOptionComment</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="partconfigurationparametersnumberofcharactersinmanagedoptionspartidentifiersearch">PartConfigurationParameters.NumberOfCharactersInManagedOptionsPartIdentifierSearch</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<h3 id="partconfigurationparametersisemissioncalculationenabled">PartConfigurationParameters.IsEmissionCalculationEnabled</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></p>
+<h3 id="workshopcreatecaseentryforoperationrejectionscreatecaseentrytypeoperation">WorkshopCreateCaseEntryForOperationRejections.CreateCaseEntryTypeOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>None: 0</li>
+<li>Always: 1</li>
+<li>CreateWithQuestion: 2</li>
+<li>CreateInBackground: 3</li>
+</ul>
+<h3 id="workshopcreatecaseentryforoperationrejectionscasetypeidoperation">WorkshopCreateCaseEntryForOperationRejections.CaseTypeIdOperation</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</p>
+<h3 id="unplannedstockdepositpricealternativesdefault">UnplannedStockDepositPriceAlternatives.Default</h3>
+<p>Type: UnplannedStockDepositPriceAlternative</p>
+<h3 id="unplannedstockdepositpricealternativesstockcountpricealternativepurchasedparts">UnplannedStockDepositPriceAlternatives.StockCountPriceAlternativePurchasedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="unplannedstockdepositpricealternativesstockcountpricealternativemanufacturedparts">UnplannedStockDepositPriceAlternatives.StockCountPriceAlternativeManufacturedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="unplannedstockdepositpricealternativesunplannedstocktransactionpricealternativepurchasedparts">UnplannedStockDepositPriceAlternatives.UnplannedStockTransactionPriceAlternativePurchasedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="unplannedstockdepositpricealternativesunplannedstocktransactionpricealternativemanufacturedparts">UnplannedStockDepositPriceAlternatives.UnplannedStockTransactionPriceAlternativeManufacturedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="unplannedstockdepositpricealternativesnegativereportingpricealternativepurchasedparts">UnplannedStockDepositPriceAlternatives.NegativeReportingPriceAlternativePurchasedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+<h3 id="unplannedstockdepositpricealternativesnegativereportingpricealternativemanufacturedparts">UnplannedStockDepositPriceAlternatives.NegativeReportingPriceAlternativeManufacturedParts</h3>
+<p>Type: <a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></p>
+<ul>
+<li>Standard: 0</li>
+<li>PriceList: 3</li>
+<li>FuturePriceList: 4</li>
+<li>PriceFromInvoiceOrCustomerOrderRow: 5</li>
+<li>Invoice: 6</li>
+<li>PriceListStaggered: 7</li>
+<li>FuturePriceListStaggered: 8</li>
+<li>CustomerStaggered: 9</li>
+<li>FutureCustomerStaggered: 10</li>
+<li>SupplierStaggered: 11</li>
+<li>FutureSupplierStaggered: 12</li>
+<li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li>
+<li>CustomerWithFallbackPriceListOnCustomer: 14</li>
+<li>FutureSetupPrice: 15</li>
+<li>StandardPriceOnDelivery: 16</li>
+<li>StandardPriceOnInvoicing: 17</li>
+<li>StandardPriceOnFinalBookingAccountsPayable: 18</li>
+<li>PurchaseOrder: 19</li>
+<li>FifoAtInvoicing: 20</li>
+<li>LinkedConfiguredCustomOrderRow: 21</li>
+<li>HistoricalFifoPrice: 22</li>
+<li>ComparativePrice: 23</li>
+<li>ProductRecordStandardPrice: 24</li>
+<li>MovingAveragePrice: 25</li>
+<li>MovingAveragePriceAtInvoicing: 26</li>
+<li>FutureSupplier: -9998</li>
+<li>FutureCustomer: -9997</li>
+<li>None: -99</li>
+<li>ReportedStandard: -20</li>
+<li>MaterialCost: -19</li>
+<li>HistoricalStandard: -18</li>
+<li>DiscountedCustomer: -17</li>
+<li>DiscountedSupplier: -16</li>
+<li>PostCalculatedAverage: -15</li>
+<li>SavedAverage: -14</li>
+<li>Lowest: -9</li>
+<li>FIFO: -8</li>
+<li>AvarageSales: -7</li>
+<li>LatestSales: -6</li>
+<li>AveragePurchase: -5</li>
+<li>LatestPurchase: -4</li>
+<li>Customer: -3</li>
+<li>Supplier: -2</li>
+<li>FutureStandard: -1</li>
+</ul>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="SystemParameters.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

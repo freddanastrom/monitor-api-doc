@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddRevision
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/AddRevision
+
+   Adds a new revision to a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the revision was added to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   added revision. References Revisions
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to add a revision
+   to.
+   References Parts
+     * Mandatory
+
+   Number String The revision number.
+   Max length25NullableNoUniqueYes (per Part)
+     * Mandatory
+     * Max length is 25
+     * Not nullable
+     * Unique (per Part)
+
+Example
+
+{
+  "PartId": 0,
+  "Number": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

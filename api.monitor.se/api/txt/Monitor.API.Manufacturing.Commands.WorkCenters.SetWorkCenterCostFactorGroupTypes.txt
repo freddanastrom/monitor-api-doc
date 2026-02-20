@@ -1,0 +1,63 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetCostFactorGroupTypes
+
+   Command, Introduced in version 2.46
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/WorkCenters/SetCostFac
+torGroupTypes
+
+   Sets the types of a work center cost factor group.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the work center that the cost factor group belongs to.
+
+   The entity id of the response is the business key identifier of the
+   updated work center cost factor group.
+
+Required permission
+
+Modify work center
+
+Properties
+
+   Name Type Summary Introduced in
+   WorkCenterCostFactorGroupId Int64 The business key identifier of the
+   work center cost factor group to set types for.
+     * Mandatory
+     * References WorkCenterCostFactorGroups
+
+   Type Int32 The types to set for the work center cost factor group.
+     * None: 0
+     * SetupCost: 1
+     * UnitCost: 2
+
+     * Mandatory
+     * Bitmask
+
+   SetAsDefaultFor Int32? The types to set the work center cost factor
+   group as default for.
+     * None: 0
+     * SetupCost: 1
+     * UnitCost: 2
+
+     * None by default
+
+Example
+
+{
+  "WorkCenterCostFactorGroupId": 0,
+  "Type": 0,
+  "SetAsDefaultFor": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

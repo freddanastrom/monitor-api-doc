@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateForQuoteRow
+
+   Command, Introduced in version 2.33, Requires OP18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/PartConfigurations/CreateForQu
+oteRow
+
+   Creates a part configuration session for an existing part configuration
+   on a quote row.
+
+   Note that this session cannot be cloned in the future.
+
+   Returns a Guid as plain text, which is the resulting part configuration
+   session id.
+
+Required permission
+
+Create new quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteRowId Int64 The business key identifier of the quote row to create
+   a part configuration
+   session for.
+   References QuoteRows
+     * Mandatory
+
+Example
+
+{
+  "QuoteRowId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

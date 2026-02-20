@@ -1,0 +1,84 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePreparationTerm
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/OperationRows/UpdatePr
+eparationTerm
+
+   Updates the preparation term of an operation row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the updated operation row belongs to. References
+   Preparations
+
+   The entity id of the response is the updated operation row. References
+   OperationRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   OperationRowId Int64 The business key identifier of the operation row
+   to update.
+     * Mandatory
+     * References OperationRows
+
+   TermCode Int32 The term code to set for the operation row preparation
+   term.
+     * None: 0
+     * AddIfFinishDate: 1
+     * AddIfQuantity: 2
+     * AddIfCustomer: 3
+     * AddIfOrderNo: 4
+     * AddIfRevision: 5
+     * AddIfAlternativePreparationCode: 6
+     * AddIfPartStatus: 9
+     * AddIfWarehouseCode: 10
+     * ReplaceIfFinishDate: 51
+     * ReplaceIfQuantity: 52
+     * ReplaceIfCustomer: 53
+     * ReplaceIfOrderNo: 54
+     * ReplaceIfRevision: 55
+     * ReplaceIfAlternativePreparationCode: 56
+     * ReplaceIfPartStatus: 59
+     * ReplaceIfWarehouseCode: 60
+     * RemoveIfFinishDate: 101
+     * RemoveIfQuantity: 102
+     * RemoveIfCustomer: 103
+     * RemoveIfOrderNo: 104
+     * RemoveIfRevision: 105
+     * RemoveIfAlternativePreparationCode: 106
+     * RemoveIfPartStatus: 109
+     * RemoveIfWarehouseCode: 110
+
+     * Mandatory
+
+   FromValue String The from value to set for the operation row
+   preparation term.
+   ToValue String The to value to set for the operation row preparation
+   term.
+
+Example
+
+{
+  "OperationRowId": 0,
+  "TermCode": 0,
+  "FromValue": null,
+  "ToValue": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

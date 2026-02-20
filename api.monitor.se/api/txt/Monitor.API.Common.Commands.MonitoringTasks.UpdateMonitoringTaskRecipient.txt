@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRecipient
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/MonitoringTasks/UpdateRecipie
+nt
+
+   Updates a monitoring task recipient.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the monitoring task that the updated recipient.
+
+   The entity id of the response is the business key identifier of the
+   updated recipient.
+
+   References MonitoringTaskRecipients
+
+Required permission
+
+Create and handle all monitoring tasks
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier key of the monitoring task
+   recipient.
+     * Mandatory
+     * References MonitoringTaskRecipients
+
+   LanguageCodeId NotNullLongInput The business key identifier of the
+   language code used in the recipient.
+     * References LanguageCodes
+
+   RecipientType NotNullIntegerInput Specifies the type of the monitoring
+   task's recipient.
+     * EmailRecipient: 0
+     * NotificationRecipient: 1
+     * UserEmailRecipient: 2
+
+   Email StringInput Specifies the mail of recipient if recipient type is
+   email.
+     * Max length is 2500
+
+   ApplicationUserId LongInput The business key identifier of the
+   application user of the monitoring task's recipient.
+     * References ApplicationUsers
+
+Example
+
+{
+  "Id": 0,
+  "LanguageCodeId": null,
+  "RecipientType": null,
+  "Email": null,
+  "ApplicationUserId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

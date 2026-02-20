@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddExtraFieldOptionTemplate
+
+   Command, Introduced in version 25.1
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/AddExtraFieldOptionT
+emplate
+
+   Adds an extra field option template to extra field template.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the extra field template that the option template was added to.
+   References ExtraFieldTemplates
+
+   The entity id of the response is the business key identifier of the
+   added extra field option template. References ExtraFieldOptionTemplates
+
+Required permission
+
+Modify extra fields
+
+Properties
+
+   Name Type Summary Introduced in
+   ExtraFieldTemplateId Int64 The business key identifier of the extra
+   field template that the extra field option
+   template belongs to.
+     * Mandatory
+     * References ExtraFieldTemplates
+
+   Code String The human readable code of the extra field option template.
+     * Mandatory
+     * Max length is 12
+
+   Description String The translated description of the extra field option
+   template.
+   IsActive Boolean Specifies whether or not the extra field option
+   template is active in the system.
+
+Example
+
+{
+  "ExtraFieldTemplateId": 0,
+  "Code": null,
+  "Description": null,
+  "IsActive": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

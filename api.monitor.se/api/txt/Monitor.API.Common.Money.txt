@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Money
+
+   Type, Introduced in version 2.33
+
+   An object composite representing a money value.
+
+Properties
+
+   Name Type Summary Introduced in
+   Amount Decimal The money amount.
+   CurrencyId Int64? The business key identifier of the currency that the
+   amount is specified
+   in.
+   References Currencies
+
+Example
+
+{
+  "Amount": 0.0,
+  "CurrencyId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

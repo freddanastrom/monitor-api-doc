@@ -1,0 +1,90 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddBankAccount
+
+   Command, Introduced in version 23.7
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/AddBankAccount
+
+   Adds a bank account to a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier that the bank account was added to. References Suppliers
+
+   The entity id of the response is the business key identifier of the
+   added bank account. References BusinessContactBankAccounts
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to add the
+   bank account to.
+     * References Suppliers
+     * Mandatory
+
+   Number String The account number/IBAN of the bank account.
+     * Max length is 50
+     * Mandatory
+
+   BankIdentifierCode String The SWIFT/BIC of the bank account.
+     * Max length is 30
+
+   Type Int32? The type of the bank account.
+     * Iban: 1
+     * Bban: 2
+     * Upic: 3
+     * Miscellaneous: 4
+
+   ClearingNumber String The clearing number of the bank account.
+     * Max length is 20
+
+   ClearingSystem String The clearing system of the bank account.
+     * Max length is 20
+
+   CurrencyId Int64? The business key identifier of the bank account
+   currency.
+     * References Currencies
+     * Supplier currency by default
+
+   CentralBankCodeId Int64? The business key identifier of the bank
+   account central bank code.
+     * References CentralBankCodes
+
+   CountryId Int64? The business key identifier of the bank account
+   country.
+     * References Countries
+     * Supplier mailingaddress country by default
+
+   Addressee String The addressee of the address.
+     * Max length is 100
+     * Mandatory
+
+Example
+
+{
+  "SupplierId": 0,
+  "Number": null,
+  "BankIdentifierCode": null,
+  "Type": null,
+  "ClearingNumber": null,
+  "ClearingSystem": null,
+  "CurrencyId": null,
+  "CentralBankCodeId": null,
+  "CountryId": null,
+  "Addressee": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

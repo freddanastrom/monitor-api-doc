@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+WorkshopScheduleSalaryTypeRows
+
+   Queryable, Introduced in version 24.4
+GET https://localhost:8001/sv/001.1/api/v1/TimeRecording/WorkshopScheduleSalaryT
+ypeRows
+
+   Represent a workshop schedule salary type row.
+
+GUID
+
+5C3DA91E-9C7D-4590-852E-4D0FEB1CAA9D
+
+Required permission
+
+Show basic data for attendance
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the row
+   ScheduleId Int64 The business key identifier of schedule
+     * References Schedules
+
+   Start Int64? Information about the start of the salary type row
+   End Int64? Information about the end of the salary type row
+   RowNumber Int32? The row number of the workshop salary type row.
+
+Example
+
+{
+  "Id": 0,
+  "ScheduleId": 0,
+  "Start": null,
+  "End": null,
+  "RowNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveBundle
+
+   Command, Introduced in version 2.52
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ations/RemoveBundle
+
+   Resets a batch of manufacturing order operations from a common bundle
+   id.
+
+   Returns long[] (The collection of manufacturing order operation ids
+   that where reset)
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+     Name   Type          Summary         Introduced in
+   BundleId Int64 The bundle id to remove.
+     * Mandatory
+
+Example
+
+{
+  "BundleId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DeleteAdditionRecording
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/DeleteAd
+ditionRecording
+
+   Deletes an addition recording.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the recording day.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Adjust work
+
+Properties
+
+   Name Type Summary Introduced in
+   AdditionRecordingId Int64 The business key identifier for the
+   attendance addition to be deleted.
+
+Example
+
+{
+  "AdditionRecordingId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,49 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateStaggeredPrice
+
+   Type, Introduced in version 2.34
+
+   Staggered price to update.
+
+   Used by the following types:
+     * UpdateStaggeredSalesPrice
+     * UpdateStaggeredSupplierPartLinkPrice
+
+Properties
+
+   Name Type Summary Introduced in
+   StaggeredPriceId Int64 The business key identifier of the staggered
+   price.
+     * Mandatory
+     * References StaggeredPrices
+
+   LowerBoundaryQuantity Decimal The lower boundary quantity to set for
+   the staggered price entry for the price.
+     * Mandatory
+
+   Price Decimal The price to set for the staggered price entry for the
+   price.
+     * Mandatory
+
+   FuturePrice DecimalInput The future price to set for the staggered
+   price entry for the price.
+
+Example
+
+{
+  "StaggeredPriceId": 0,
+  "LowerBoundaryQuantity": 0.0,
+  "Price": 0.0,
+  "FuturePrice": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

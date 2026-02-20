@@ -1,0 +1,87 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.22
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntry/Create
+
+   Creates a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry. CaseEntry
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new case
+
+Properties
+
+   Name Type Summary Introduced in
+   Number String The human readable identifier to set for the new case
+   entry.
+     * Generated from number series by default
+     * Max length is 20
+     * Unique
+
+   CaseTypeId Int64 The business key identifier of the case management
+   type to set for the new case entry.
+   References CaseManagementType
+     * Mandatory
+
+   CustomerId Int64? The business key identifier of the customer to set
+   for the new case entry.
+   References Customers
+     * Mandatory (if base-type for case management type is
+       CustomerNonconformity)
+
+   SupplierId Int64? The business key identifier of the supplier to set
+   for the new case entry.
+   References Suppliers
+     * Mandatory (if base-type for case management type is
+       SupplierNonconformity)
+
+   OurReferenceId Int64? The business key identifier of our reference for
+   the new case entry.
+   References Persons
+   Introduced in version 2.36
+   OurReferenceName String The name of our reference for the new case
+   entry.
+     * Max length is 80
+
+   Introduced in version 2.36
+   WarehouseId Int64? The business key identifier of the warehouse the
+   case will be saved.
+     * References Warehouses
+
+   Introduced in version 2.50
+   Description StringInput The description to set for the new case entry.
+     * Max length is 400
+
+   Introduced in version 23.9
+
+Example
+
+{
+  "Number": null,
+  "CaseTypeId": 0,
+  "CustomerId": null,
+  "SupplierId": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "WarehouseId": null,
+  "Description": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

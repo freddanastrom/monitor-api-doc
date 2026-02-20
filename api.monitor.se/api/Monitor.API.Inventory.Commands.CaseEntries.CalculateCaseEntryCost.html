@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>CalculateCost | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="CalculateCost | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Inventory.Commands.CaseEntries.CalculateCaseEntryCost.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Inventory.Commands.CaseEntries.CalculateCaseEntryCost">
+<h1 id="calculatecost">CalculateCost</h1>
+
+<p><em>Command, Introduced in version 24.9</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntries/CalculateCost
+</code></pre>
+<p>Calculates cost for a case entry.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the calculated cost for case entry.</p>
+<p>The entity id of the response is the same as the root entity id.
+References <a class="xref" href="Monitor.API.Inventory.CaseEntry.html">CaseEntry</a></p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify calculation mark-up
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CaseEntryId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the case entry to calculate the cost for..<br><br><ul><li>Mandatory</li><li>References <a class="xref" href="Monitor.API.Inventory.CaseEntry.html">CaseEntry</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>MaterialCostCalculationType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The type of material cost of the case entry to calculate the cost for..<br><br><ul><li>PlannedAndReported: 0</li><li>Current: 1</li><li>Reported: 2</li></ul><br><ul><li>0 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceAlternativeForPurchasedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The price alternative for purchased part of the case entry to calculate the cost for..<br><br><ul><li>Standard: 0</li><li>PriceList: 3</li><li>FuturePriceList: 4</li><li>PriceFromInvoiceOrCustomerOrderRow: 5</li><li>Invoice: 6</li><li>PriceListStaggered: 7</li><li>FuturePriceListStaggered: 8</li><li>CustomerStaggered: 9</li><li>FutureCustomerStaggered: 10</li><li>SupplierStaggered: 11</li><li>FutureSupplierStaggered: 12</li><li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li><li>CustomerWithFallbackPriceListOnCustomer: 14</li><li>FutureSetupPrice: 15</li><li>StandardPriceOnDelivery: 16</li><li>StandardPriceOnInvoicing: 17</li><li>StandardPriceOnFinalBookingAccountsPayable: 18</li><li>PurchaseOrder: 19</li><li>FifoAtInvoicing: 20</li><li>LinkedConfiguredCustomOrderRow: 21</li><li>HistoricalFifoPrice: 22</li><li>ComparativePrice: 23</li><li>ProductRecordStandardPrice: 24</li><li>MovingAveragePrice: 25</li><li>MovingAveragePriceAtInvoicing: 26</li><li>FutureSupplier: -9998</li><li>FutureCustomer: -9997</li><li>None: -99</li><li>ReportedStandard: -20</li><li>MaterialCost: -19</li><li>HistoricalStandard: -18</li><li>DiscountedCustomer: -17</li><li>DiscountedSupplier: -16</li><li>PostCalculatedAverage: -15</li><li>SavedAverage: -14</li><li>Lowest: -9</li><li>FIFO: -8</li><li>AvarageSales: -7</li><li>LatestSales: -6</li><li>AveragePurchase: -5</li><li>LatestPurchase: -4</li><li>Customer: -3</li><li>Supplier: -2</li><li>FutureStandard: -1</li></ul><br><ul><li>0 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceListIdForPurchasedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the price list for purchased part of the case entry to calculate the cost for..<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PriceList.html">PriceLists</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CurrencyExchangeTypeIdForPurchasedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the currency exchange type for purchased part of the case entry to calculate the cost for.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.CurrencyExchangeType.html">CurrencyExchangeTypes</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>UseSetupPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies to use setup price in calculating the cost.<br><br><ul><li>false by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>UseStaggeredPrices</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies to use staggered prices in calculating the cost.<br><br><ul><li>false by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceAlternativeForStockedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The price alternative for stocked part of the case entry to calculate the cost for.<br><br><ul><li>Standard: 0</li><li>PriceList: 3</li><li>FuturePriceList: 4</li><li>PriceFromInvoiceOrCustomerOrderRow: 5</li><li>Invoice: 6</li><li>PriceListStaggered: 7</li><li>FuturePriceListStaggered: 8</li><li>CustomerStaggered: 9</li><li>FutureCustomerStaggered: 10</li><li>SupplierStaggered: 11</li><li>FutureSupplierStaggered: 12</li><li>StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice: 13</li><li>CustomerWithFallbackPriceListOnCustomer: 14</li><li>FutureSetupPrice: 15</li><li>StandardPriceOnDelivery: 16</li><li>StandardPriceOnInvoicing: 17</li><li>StandardPriceOnFinalBookingAccountsPayable: 18</li><li>PurchaseOrder: 19</li><li>FifoAtInvoicing: 20</li><li>LinkedConfiguredCustomOrderRow: 21</li><li>HistoricalFifoPrice: 22</li><li>ComparativePrice: 23</li><li>ProductRecordStandardPrice: 24</li><li>MovingAveragePrice: 25</li><li>MovingAveragePriceAtInvoicing: 26</li><li>FutureSupplier: -9998</li><li>FutureCustomer: -9997</li><li>None: -99</li><li>ReportedStandard: -20</li><li>MaterialCost: -19</li><li>HistoricalStandard: -18</li><li>DiscountedCustomer: -17</li><li>DiscountedSupplier: -16</li><li>PostCalculatedAverage: -15</li><li>SavedAverage: -14</li><li>Lowest: -9</li><li>FIFO: -8</li><li>AvarageSales: -7</li><li>LatestSales: -6</li><li>AveragePurchase: -5</li><li>LatestPurchase: -4</li><li>Customer: -3</li><li>Supplier: -2</li><li>FutureStandard: -1</li></ul><br><ul><li>0 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceListIdForStockedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the price list for stocked part of the case entry to calculate the cost for.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PriceList.html">PriceLists</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CurrencyExchangeTypeIdForStockedParts</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the currency exchange type for stocked part of the case entry to calculate the cost for.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.CurrencyExchangeType.html">CurrencyExchangeTypes</a></li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OperationCostCalculationType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The type of operation cost of the case entry to calculate the cost for.<br><br><ul><li>PlannedAndReported: 0</li><li>Current: 1</li><li>Reported: 2</li></ul><br><ul><li>0 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CostFactorColumns</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The cost factors of the case entry to calculate the cost for.<br><br><ul><li>None: 0</li><li>Column1: 1</li><li>Column2: 2</li><li>Column3: 4</li><li>All: 7</li></ul><br><ul><li>7 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CostFactorType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The price alternative of cost factor to calculate the cost for.<br><br><ul><li>Current: 0</li><li>Future: 1</li></ul><br><ul><li>0 by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CalculateWithPlannedSetupTimeForOpWithOnlyUnitTimeReported</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies whether to calculate with planned setup time for operation with only reported unit time.<br><br><ul><li>false by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SubContractMarkup</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>Specifies the subcontract markup of the case entry to calculate the cost for.<br><br><ul><li>From storage overhead markup by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>StorageOverheadMarkup</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>Specifies the storage overhead markup of the case entry to calculate the cost for.<br><br><ul><li>From storage overhead markup by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Exception1Markup</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>Specifies the exception 1 markup of the case entry to calculate the cost for.<br><br><ul><li>From storage overhead markup by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Exception2Markup</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>Specifies the exception 2 markup of the case entry to calculate the cost for.<br><br><ul><li>From storage overhead markup by default</li></ul></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;CaseEntryId&quot;: 0,
+  &quot;MaterialCostCalculationType&quot;: null,
+  &quot;PriceAlternativeForPurchasedParts&quot;: null,
+  &quot;PriceListIdForPurchasedParts&quot;: null,
+  &quot;CurrencyExchangeTypeIdForPurchasedParts&quot;: null,
+  &quot;UseSetupPrice&quot;: null,
+  &quot;UseStaggeredPrices&quot;: null,
+  &quot;PriceAlternativeForStockedParts&quot;: null,
+  &quot;PriceListIdForStockedParts&quot;: null,
+  &quot;CurrencyExchangeTypeIdForStockedParts&quot;: null,
+  &quot;OperationCostCalculationType&quot;: null,
+  &quot;CostFactorColumns&quot;: null,
+  &quot;CostFactorType&quot;: null,
+  &quot;CalculateWithPlannedSetupTimeForOpWithOnlyUnitTimeReported&quot;: null,
+  &quot;SubContractMarkup&quot;: null,
+  &quot;StorageOverheadMarkup&quot;: null,
+  &quot;Exception1Markup&quot;: null,
+  &quot;Exception2Markup&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Inventory.Commands.CaseEntries.CalculateCaseEntryCost.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AttendanceAdjustment
+
+   Type, Introduced in version 2.55
+
+   Represents an attendance adjustment
+
+Properties
+
+   Name Type Summary Introduced in
+   IntervalId Int64? The business key identifier of the interval to adjust
+   if left null a new interval will be created.
+     * References AttendanceIntervals
+
+   NewStart NotNullDateTimeInput The new start date for the interval.
+   NewEnd NotNullDateTimeInput The new end date for the interval.
+   AbsenceCodeId LongInput The new absence code for the interval.
+     * References AbsenceCodes
+
+   AbsenceKind Int32 The new absence kind for the interval.
+     * Default: 0
+     * Planned: 1
+     * Approved: 2
+     * TimeCard: 3
+     * NotContinue: 4
+
+   OvertimeTypeIdBefore LongInput The new overtime type code before the
+   interval.
+     * References OvertimeTypes
+
+   OvertimeTypeIdAfter LongInput The new overtime type code after the
+   interval.
+     * References OvertimeTypes
+
+   IsBreak NotNullBooleanInput Determines if the interval is a break, does
+   not affect existing intervals.
+   DeductedIfDailyHoursNotFulfilled BooleanInput This setting will
+   override the absence-code's setting on how the overtime will be
+   deducted.
+   Deductible overtime will always be deducted according to the system
+   settings.
+
+Example
+
+{
+  "IntervalId": null,
+  "NewStart": null,
+  "NewEnd": null,
+  "AbsenceCodeId": null,
+  "AbsenceKind": 0,
+  "OvertimeTypeIdBefore": null,
+  "OvertimeTypeIdAfter": null,
+  "IsBreak": null,
+  "DeductedIfDailyHoursNotFulfilled": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetActiveSupplierPartLink
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/SetActiveSupplierPar
+tLink
+
+   Sets a supplier part link as active.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the supplier part link was set active for. References
+   Parts
+
+   The entity id of the response is the business key identifier of the
+   supplier part link that was set as active. References SupplierPartLinks
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierPartLinkId Int64 The business key identifier of the supplier
+   part link to set as active.
+   References SupplierPartLinks
+     * Mandatory
+
+   WarehouseId Int64? The business key identifier of the warehouse to set
+   the supplier part link as active
+   on.
+   References Warehouses
+     * All warehouses by default
+
+Example
+
+{
+  "SupplierPartLinkId": 0,
+  "WarehouseId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

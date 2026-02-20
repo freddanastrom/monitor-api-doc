@@ -1,0 +1,116 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddPackageRowInformation
+
+   Command, Introduced in version 23.1
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Shipments/AddPackageRowInforma
+tion
+
+   Adds a package to the end of the shipments package information list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the shipment that the package information was added to. References
+   Shipments
+
+   The entity id of the response is the business key identifier of the
+   added package information. References ShipmentPackageInformations
+
+Required permission
+
+Create shipment
+
+Properties
+
+   Name Type Summary Introduced in
+   ShipmentId Int64 The business key identifier of the shipment to add a
+   row to.
+     * Mandatory (If not part of a create command)
+     * References Shipments
+
+   Count Int32 The number of packages of the package information.
+     * Mandatory (>0)
+
+   PackageTypeId LongInput The business key identifier of the package type
+   of the package information.
+     * Default package type from system parameter by default
+     * References PackageTypes
+
+   PackageTypeName StringInput The package type name of the package
+   information should only be used if PackageTypeId is not specified.
+     * Max length is 80
+
+   PackageTypeCode StringInput The package type code of the package
+   information should only be used if PackageTypeId is not specified.
+     * From PackageType by default
+     * Max length is 16
+
+   GoodsTypeId LongInput The business key identifier of the goods type of
+   the package information.
+     * Default package type from system parameter by default
+     * References GoodsTypes
+
+   GrossWeight Decimal The gross weight of the package information.
+     * Mandatory (>0)
+
+   Volume Decimal The volume of the package information.
+     * Mandatory
+
+   LoadingMeters Decimal The loading meters of the package information.
+     * Mandatory
+
+   Length Decimal The length of the package information.
+     * Mandatory
+
+   Width Decimal The width of the package information.
+     * Mandatory
+
+   Height Decimal The height of the package information.
+     * Mandatory
+
+   GoodsLabel String The GoodsLabel of the package information.
+     * Max length is 50
+
+   PackageNumber String The PackageNumber to identify a package with a
+   Shipping Partner of the package information.
+     * Max length is 80
+
+   Introduced in version 24.3
+   ShippingAgentsPackageNumbers String[] The Real PackageNumbers from
+   shipping agent of the package information.
+   Send all numbers in a IEnumerable<string> of type String.
+   Each number has max limit of 80 alphanumerical characters.
+   See also Throws Monitor.API.Client.ApiException if individual length
+   exceeds 80
+   Introduced in version 24.3
+
+Example
+
+{
+  "ShipmentId": 0,
+  "Count": 0,
+  "PackageTypeId": null,
+  "PackageTypeName": null,
+  "PackageTypeCode": null,
+  "GoodsTypeId": null,
+  "GrossWeight": 0.0,
+  "Volume": 0.0,
+  "LoadingMeters": 0.0,
+  "Length": 0.0,
+  "Width": 0.0,
+  "Height": 0.0,
+  "GoodsLabel": null,
+  "PackageNumber": null,
+  "ShippingAgentsPackageNumbers": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

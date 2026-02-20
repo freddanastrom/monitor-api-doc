@@ -1,0 +1,27 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+About
+
+   The first version of the API is a CQRS/REST hybrid system. Reads are
+   performed as expected of a RESTful API while interaction with the
+   business domain of Monitor ERP is performed via commands.
+
+   API flow
+
+Transport
+
+   The API leverages JSON over HTTPS to facilitate communication between
+   the consumer and Monitor ERP.
+
+   The SSL certificate used by the server is self-signed so it is
+   important that you add an exception for it in your integration.
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

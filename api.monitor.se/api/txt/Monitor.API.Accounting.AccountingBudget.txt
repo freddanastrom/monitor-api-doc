@@ -1,0 +1,72 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AccountingBudgets
+
+   Queryable, Introduced in version 23.3
+GET https://localhost:8001/sv/001.1/api/v1/Accounting/AccountingBudgets
+
+   Represents an accounting budget.
+
+GUID
+
+646D760D-C81E-4B0A-90B1-6DD8C78F7B55
+
+Required permission
+
+Show budget
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the accounting budget.
+   AccountYearSettingId Int64 The business key identifier of the account
+   year setting the budget belongs to.
+     * References AccountYearSettings
+
+   AccountingYearId Int64 The business key identifier of the accounting
+   year the budget belongs to.
+     * References AccountingYears
+
+   BalanceId Int64 The business key identifier of the budget's balance.
+     * References Balances
+
+   BudgetChartId Int64 The business key identifier of the budget's budget
+   chart.
+     * References BudgetCharts
+
+   BudgetTypeId Int64 The business key identifier of the budget type.
+     * References AccountingBudgetTypes
+
+   CodingEntryId Int64 The business key identifier of the budget's coding
+   entry.
+     * References CodingEntries
+
+   CodingEntry CodingEntries The coding entry of the budget.
+     * Expandable
+
+   Periods AccountingBudgetPeriods[] The periods of the accounting budget.
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "AccountYearSettingId": 0,
+  "AccountingYearId": 0,
+  "BalanceId": 0,
+  "BudgetChartId": 0,
+  "BudgetTypeId": 0,
+  "CodingEntryId": 0,
+  "CodingEntry": null,
+  "Periods": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Release
+
+   Command, Introduced in version 22.5
+POST https://localhost:8001/sv/001.1/api/v1/Common/EntityBusyStates/Release
+
+   Releases the busy state of a specific entity.
+
+   Returns Boolean, true if release otherwise false.
+
+Properties
+
+   Name Type Summary Introduced in
+   EntityTypeId Guid The GUID type identifier of the entity to release the
+   busy state for.
+     * Mandatory
+
+   EntityId Int64 The business key identifier of the entity to release the
+   busy state for.
+     * Mandatory
+
+   SessionId Guid? The identifier of the user session that owns the busy
+   state.
+
+Example
+
+{
+  "EntityTypeId": "00000000-0000-0000-0000-000000000000",
+  "EntityId": 0,
+  "SessionId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

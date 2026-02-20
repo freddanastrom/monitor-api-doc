@@ -1,0 +1,86 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+StockCount
+
+   Command, Introduced in version 25.8
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/StockCount
+
+   Reports stock count for a part. Replaces ReportStockCount command and
+   supports approval
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that was stock counted. References Parts
+
+   The entity id of the response is the business key identifier of the
+   updated or created part location.
+
+Required permission
+
+Report stock count
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to stock count.
+   References Parts
+     * Mandatory
+
+   WarehouseId Int64? The business key identifier of the warehouse to
+   stock count.
+   References Warehouses
+     * Mandatory (If PartLocationId is null)
+
+   Name String The name of the part location to create.
+     * Mandatory (If PartLocationId is null)
+
+   Balance Decimal The balance to stock count.
+     * Mandatory
+
+   PartLocationId Int64? The business key identifier of the part location.
+   References PartLocation
+     * Mandatory (If Name is null)
+
+   DeliveryDate DateTimeOffset? The explicit delivery date for the stock
+   count.
+     * Current date by default
+
+   SerialNumber String The serial number for the stock count.
+   Will create a new serial number if the given human readable identifier
+   does not exist.
+   BatchNumber String The batch number for the stock count.
+   Will create a new batch number if the given human readable identifier
+   does not exist.
+   BestBeforeDate DateTimeOffset? The best before date for the given
+   serial number or batch number.
+   Comment SetComment The comment for the stock count.
+   ChargeNumber String The charge number for the stock count.
+   If not provided, the charge number will originate from product record.
+   Introduced in version 26.1
+
+Example
+
+{
+  "PartId": 0,
+  "WarehouseId": null,
+  "Name": null,
+  "Balance": 0.0,
+  "PartLocationId": null,
+  "DeliveryDate": null,
+  "SerialNumber": null,
+  "BatchNumber": null,
+  "BestBeforeDate": null,
+  "Comment": null,
+  "ChargeNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,20 @@
+# Backup files
+openapi.yaml.bak
+
+# Legacy progress tracking (replaced by changes.json)
+openapi-progress.json
+
+# Vacuum lint reports
+vacuum-*.json
+
+# Static web assets downloaded by wget – not API content
+api.monitor.se/fonts/
+api.monitor.se/images/
+api.monitor.se/styles/
+
+# Claude Code local settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc

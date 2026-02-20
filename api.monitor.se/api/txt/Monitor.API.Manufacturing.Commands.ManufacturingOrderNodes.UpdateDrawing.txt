@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDrawing
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderNode
+s/UpdateDrawing
+
+   Updates a drawing.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing order node that the updated drawing belongs to.
+   References ManufacturingOrderNodes
+
+   The entity id of the response is the business key identifier of the
+   drawing that was updated. References Drawings
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   DrawingId Int64 The business key identifier of the drawing to update.
+     * Mandatory
+     * References Drawings
+
+   DrawingNumber StringInput The human readable number of the drawing.
+     * Not nullable
+     * Max length is 80
+     * Unique (per ManufacturingOrderNode)
+
+Example
+
+{
+  "DrawingId": 0,
+  "DrawingNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

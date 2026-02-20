@@ -1,0 +1,72 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PurchaseOrderDeliveries
+
+   Queryable, Introduced in version 2.26
+GET https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrderDeliveries
+
+   Represents a purchase order delivery entry
+
+GUID
+
+5CC82877-BA9A-4BE9-9ACF-E9825F9B40C1
+
+Required permission
+
+Show purchase orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the purchase order delivery.
+   PurchaseOrderId Int64 The business key identifier of the purchase
+   order.
+   References PurchaseOrders
+   ConfirmationDate DateTimeOffset? The confirmation date of the of
+   purchase order delivery.
+     * Obsolete since version 25.5 (This field has been removed as it was
+       never used.)
+
+   AdviceDate DateTimeOffset? The advice date of the of purchase order
+   delivery.
+     * Obsolete since version 25.5 (This field has been removed as it was
+       never used.)
+
+   DeliveryNoteNumber String The human readable delivery note number of
+   the purchase order delivery.
+     * Max length is 35
+
+   WayBillNumber String The human readable way bill number of the purchase
+   order delivery.
+     * Max length is 35
+
+   Rows PurchaseOrderDeliveryRows[] The rows of the purchase order
+   delivery.
+     * Expandable
+
+   ArrivalNoteNumber Int64 The arrival note number of the purchase order
+   delivery.
+   Introduced in version 25.6
+
+Example
+
+{
+  "Id": 0,
+  "PurchaseOrderId": 0,
+  "ConfirmationDate": null,
+  "AdviceDate": null,
+  "DeliveryNoteNumber": null,
+  "WayBillNumber": null,
+  "Rows": null,
+  "ArrivalNoteNumber": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

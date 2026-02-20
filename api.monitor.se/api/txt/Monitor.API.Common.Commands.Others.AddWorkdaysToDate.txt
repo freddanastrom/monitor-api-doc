@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddWorkdaysToDate
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/AddWorkdaysToDate
+
+   Returns the next date available after the specified number of work
+   days. The calculation will take the warehouse calendar holidays into
+   account when calculating the date.
+
+   Returns DateTimeOffset
+
+Properties
+
+   Name Type Summary Introduced in
+   WarehouseId Int64 The warehouse that has the holiday calendar to apply
+   when calculating the result.
+   References Warehouses
+     * Mandatory
+
+   StartDate DateTimeOffset? The start date to begin counting the work
+   days from.
+     * Current date by default
+
+   WorkdayCount Int32 The number of work days to count from the specified
+   StartDate.
+     * 0 by default
+
+Example
+
+   Given that the holiday calendar for the warehouse with id 1 has the
+   following dates marked as holidays:
+     * 2017-02-04
+     * 2017-02-06
+     * 2017-02-08
+
+   And sending the following request to the API given that the current
+   date is 2017-02-03:
+{
+  "WarehouseId": "1",
+  "WorkdayCount": 3
+}
+
+   Would result in the following response as it is the next available work
+   day after adding the WorkdayCount to the StartDate:
+"2017-02-09T00:00:00+01:00"
+
+JSON
+
+{
+  "WarehouseId": 0,
+  "StartDate": null,
+  "WorkdayCount": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

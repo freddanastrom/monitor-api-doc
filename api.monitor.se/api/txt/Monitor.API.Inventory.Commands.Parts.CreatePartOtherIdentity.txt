@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreatePartOtherIdentity
+
+   Command, Introduced in version 2.47
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/CreatePartOtherIdent
+ity
+
+   Creates an alternate identity for a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the alternate identity was created for. References Parts
+
+   The entity id of the response is the business key identifier of the
+   created alternate identity. References PartOtherIdentities
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part to create an
+   alternate identity for.
+     * Mandatory
+     * References Parts
+
+   TypeId Int64 The business key identifier of the alternate identity type
+   to set for the alternate identity.
+     * Mandatory
+     * References PartIdentityTypes
+
+   Value String The value of the alternate identity.
+     * Mandatory
+
+Example
+
+{
+  "PartId": 0,
+  "TypeId": 0,
+  "Value": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

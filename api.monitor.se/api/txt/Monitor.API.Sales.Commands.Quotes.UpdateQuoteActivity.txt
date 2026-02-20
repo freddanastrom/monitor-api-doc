@@ -1,0 +1,71 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateActivity
+
+   Command, Introduced in version 24.8
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/UpdateActivity
+
+   Updates a quote activity.
+
+   Returns EntityCommandResponse
+
+   The root entity of the response is the business key identifier of the
+   quote, References Quotes
+
+   The entity id of the response is the business key identifier of the
+   quote activity, References QuoteActivities
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteActivityId Int64 The business key identifier of the quote
+   activity.
+     * Mandatory
+     * References QuoteActivities
+
+   ActivityTypeId NotNullLongInput The business key identifier of the
+   activity's type.
+     * References CustomerRelationshipActivityTypes
+
+   Description StringInput The translated description of the activity.
+     * From the activity type by default
+
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   user who is responsible for this activity.
+     * References ApplicationUsers
+
+   PlannedCompletionDate NotNullDateTimeInput The planned completion date
+   of the activity.
+   Status NotNullIntegerInput The status of the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   Reminder NotNullBooleanInput Specifies a reminder should be created for
+   the activity.
+
+Example
+
+{
+  "QuoteActivityId": 0,
+  "ActivityTypeId": null,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "Reminder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

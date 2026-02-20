@@ -1,0 +1,30 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PermissionModuleNode
+
+   Type
+
+   Descriptor for a permission module
+
+Properties
+
+   Name Type Summary Introduced in
+   Name String Name of the module in the permission tree.
+   Groups PermissionGroupNode[] The groups belonging to this module.
+
+Example
+
+{
+  "Name": null,
+  "Groups": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

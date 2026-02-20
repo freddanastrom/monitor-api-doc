@@ -1,0 +1,65 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetPutawayLocationSuggestions
+
+   Command, Introduced in version 24.8, Requires OP238
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Putaways/GetPutawayLocatio
+nSuggestions
+
+   Get location suggestions for stock putaway Returns
+   EntityCommandResponse
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part for which to
+   retrieve stock putaway suggestions.
+     * Mandatory
+     * References Parts
+
+   WarehouseId Int64 The business key identifier of the warehouse for
+   which to retrieve stock putaway suggestions.
+     * Mandatory
+     * References Warehouses
+
+   QuantityToDistribute Int64 The quantity of parts to distribute.
+     * Mandatory
+
+   Context Int32 The putaway context.
+     * Stock: 0
+     * Purchase: 1
+     * Manufacturing: 2
+
+     * Mandatory
+
+   QuantityPerPackage Int64? The number of parts per package. The
+   suggestion logic will fallback as follows:
+   1. This property if provided and > 0
+   2. The QuantityPerPackage setting for the Part, depending on context
+   UnitId Int64? The business key identifier of the unit for which to
+   retrieve stock putaway suggestions.
+   If not supplied, the Part unit usage setting for
+   AlternativeUsageType.PhysicalInventoryAndStockReporting
+   will be used
+     * References Units
+
+Example
+
+{
+  "PartId": 0,
+  "WarehouseId": 0,
+  "QuantityToDistribute": 0,
+  "Context": 0,
+  "QuantityPerPackage": null,
+  "UnitId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

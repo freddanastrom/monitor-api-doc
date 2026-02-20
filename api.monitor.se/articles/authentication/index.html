@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Authentication | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Authentication | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../images/favicon.ico">
+    <link rel="stylesheet" href="../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../styles/docfx.css">
+    <link rel="stylesheet" href="../../styles/main.css">
+    <meta property="docfx:navrel" content="../../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    
+    <meta property="docfx:rel" content="../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="index.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.Authentication">
+<h1 id="authentication">Authentication</h1>
+
+<p>Authentication against the API is performed using the credentials of a normal
+Monitor ERP user. This allows the API to interact like a normal user against the
+system with change-track logging, etc.</p>
+<p>New (v25.8+): Passwordless browser-based login via OpenID Connect is supported. See <a class="xref" href="oidc-login.html">OpenID Connect (OIDC) Login</a> for the OIDC flow (Authorization Code with PKCE) and prerequisites if you prefer delegating authentication to Microsoft Entra ID / an external Identity Provider.</p>
+<h2 id="request">Request</h2>
+<p>Below is an example authentication request.</p>
+<pre><code class="lang-http">POST /{languageCode}/{companyNumber}/login HTTP/1.1
+Host: {host}:8001
+Content-Type: application/json
+Cache-Control: no-cache
+Accept: application/json
+
+{
+  &quot;Username&quot;: &quot;EXAMPLE&quot;,
+  &quot;Password&quot;: &quot;passwd&quot;,
+  &quot;ForceRelogin&quot;: true
+}
+</code></pre>
+<h3 id="forcerelogin">ForceRelogin</h3>
+<p>Setting the <code>ForceRelogin</code> parameter to <code>true</code> will close all other active sessions
+for the given user.</p>
+<h2 id="response">Response</h2>
+<p>There are two types of <code>200 OK</code> responses to an authentication request to <code>/login</code>.
+You will need to parse the response body and look at the <code>MfaToken</code> property to determine if a multi-factor authentication is required for the user.</p>
+<ul>
+<li>If the <code>MfaToken</code> property is <code>null</code>, then the user don't need to perform a multi-factor authentication according to <strong>Success</strong>.</li>
+<li>If the <code>MfaToken</code> property contains a string, then the user will need to follow the steps described in <a class="xref" href="multi-factor-authentication.html">Multi-factor authentication</a>.</li>
+</ul>
+<h3 id="success">Success</h3>
+<p>Below is an example response received after a successful login attempt.</p>
+<pre><code class="lang-http">HTTP/1.1 200 OK
+Content-Type: application/json
+...
+X-Monitor-SessionId: CfDJ8AAAAAAAAAAAAAAAAAAAAAC0MJtDu3SHpztOTLQjhGQeCOTbMKuJD6zKUkrdGqXHymVjJ2thF4yF_QuU5_xjYXtZT3IKX4O3__3vsG8
+
+{
+  &quot;$id&quot;: &quot;1&quot;,
+  &quot;SessionId&quot;: &quot;d497f3b1-a91a-4436-9ccd-45dc8c2eba79&quot;,
+  &quot;MfaToken&quot;: null
+}
+</code></pre>
+<p>The response body of the request should be ignored as it only contains some serializer
+metadata. The important part of the response is the <code>X-Monitor-SessionId</code> header,
+put the value of the header aside as this is the identifier you will use to
+authenticate your requests with.</p>
+<p>To authenticate a request with your session id, simply attach a <code>X-Monitor-SessionId</code>
+header to your request with the value of the identifier that you pulled from the
+authentication response.</p>
+<h3 id="failure">Failure</h3>
+<p>In case of a login failure, the responses would look as follows.</p>
+<pre><code class="lang-http">HTTP/1.1 403 Forbidden
+Content-Type: application/json
+
+&quot;User login failed&quot;
+</code></pre>
+<p>This typically occurs if the username or password is invalid.</p>
+<pre><code class="lang-http">HTTP/1.1 403 Forbidden
+Content-Type: application/json
+
+&quot;MFA required but user setup missing&quot;
+</code></pre>
+<p>This typically occurs if the user is blocked by not having setup a multi-factor authentication device.
+See <a class="xref" href="multi-factor-authentication.html">Multi-factor authentication</a> for more information on how to setup an multi-factor authentication device.</p>
+<h2 id="remarks">Remarks</h2>
+<p>Authentication with the API is valid per-company which means that you cannot carry
+over your authenticated session from one company to another.</p>
+<p>You may only have one active session per user at a time.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="index.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../styles/main.js"></script>
+  </body>
+</html>

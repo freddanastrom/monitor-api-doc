@@ -1,0 +1,76 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateAddress
+
+   Command, Introduced in version 2.43
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateAddress
+
+   Updates an address.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the entity that owns the updated address.
+
+   The entity id of the response is the business key identifier of the
+   update address.
+
+Properties
+
+   Name Type Summary Introduced in
+   AddressId Int64 The business key identifier of the address to update.
+     * Mandatory
+     * References Addresses
+
+   Addressee StringInput The addressee to set.
+   Field1 StringInput The first field value to set for the address.
+   Field2 StringInput The second field value to set for the address.
+   Field3 StringInput The third field value to set for the address.
+   Field4 StringInput The fourth field value to set for the address
+   Field5 StringInput The fifth field value to set for the address.
+   FormReportTranslationGroupId LongInput The business key identifier of
+   the form report translation group to set for the address.
+     * References FormReportTranslationGroup
+
+   LanguageId NotNullLongInput The business key identifier of the language
+   to set for the address.
+     * References LanguageCodes
+
+   Locality StringInput The locality to set for the address.
+   PostalCode StringInput The postal code to set for the address.
+   PostalCodeId LongInput The business key identifier of the postal code
+   to set for the address.
+     * References PostalCode
+
+   Region StringInput The locality to set for the address.
+   SetAddressCountry SetAddressCountry The country information to set for
+   the address.
+
+Example
+
+{
+  "AddressId": 0,
+  "Addressee": null,
+  "Field1": null,
+  "Field2": null,
+  "Field3": null,
+  "Field4": null,
+  "Field5": null,
+  "FormReportTranslationGroupId": null,
+  "LanguageId": null,
+  "Locality": null,
+  "PostalCode": null,
+  "PostalCodeId": null,
+  "Region": null,
+  "SetAddressCountry": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

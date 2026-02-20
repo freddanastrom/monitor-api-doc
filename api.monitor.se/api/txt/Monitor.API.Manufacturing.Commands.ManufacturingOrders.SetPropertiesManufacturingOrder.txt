@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.53
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrders/Se
+tProperties
+
+   Updates properties on a manufacturing order entity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated manufacturing order. References ManufacturingOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderId Int64 The business key identifier of the
+   manufacturing order to update.
+     * Mandatory
+     * References ManufacturingOrders
+
+   VariantCode StringInput The variant code on the manufacturing order.
+   After a change of variant code, it is possible to run "Synchronize with
+   BOM and routing" in MONITOR in order to synchronize the change.
+     * Max length is 200
+
+   CategoryString StringInput The category string on the manufacturing
+   order.
+     * Max length is 20
+
+   ProjectId LongInput The business key identifier of the project on the
+   manufacturing order.
+     * References Projects
+
+   CustomerId LongInput The business key identifier of the customer on the
+   manufacturing order.
+   After a change of customer, it is possible to run "Synchronize with BOM
+   and routing" in MONITOR in order to synchronize the change.
+     * References Customers
+
+   InitialFinishDate NotNullDateTimeInput The initial finish date on the
+   manufacturing order.
+   Priority NotNullIntegerInput The priority of the manufacturing order.
+
+Example
+
+{
+  "ManufacturingOrderId": 0,
+  "VariantCode": null,
+  "CategoryString": null,
+  "ProjectId": null,
+  "CustomerId": null,
+  "InitialFinishDate": null,
+  "Priority": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

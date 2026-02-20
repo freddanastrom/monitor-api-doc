@@ -1,0 +1,114 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CaseEntryActivities
+
+   Queryable, Introduced in version 2.45
+GET https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntryActivities
+
+   Represents a case entry activity.
+
+GUID
+
+EED439CC-248F-4370-B235-F9C585730CE8
+
+Required permission
+
+Show case
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the activity.
+   CaseEntryId Int64 The business key identifier of the case entry that
+   the activity belongs to.
+     * References CaseEntry
+
+   PlannedTime TimeSpan The planned time of the activity.
+   ReportedTime TimeSpan? The reported time of the activity.
+   ShowOnDocuments Boolean Specifies if the activity should be shown on
+   documents or not.
+   ReportingType Int32 The reporting type specified for the activity.
+     * Manual: 0
+     * Automatic: 1
+
+   Mandatory Boolean Specifies whether or not the activity is mandatory.
+   CostPerHour Decimal? The cost per hour of the activity.
+   CostPerHourCurrencyId Int64? The business key identifier of the
+   currency that the cost per hour is specified in.
+     * References Currencies
+
+   Chargeable Boolean Specifies whether or not the activity is chargeable.
+   ActivityTypeId Int64 The business key identifier of the case management
+   activity that the activity is based on.
+     * References CaseManagementActivities
+
+   CalendarAppointmentId String The calendar appointment id of the
+   activity.
+   CompletedByUserId Int64? The business key identifier of the user that
+   completed the activity.
+     * References ApplicationUsers
+
+   ResponsibleUserId Int64 The business key identifier of the user that is
+   responsible for the activity.
+     * References ApplicationUsers
+
+   Description String The description of the activity.
+   CommentId Int64? The business key identifier of the activity's comment.
+     * References Comments
+
+   Comment Comments The activity's comment.
+     * Expandable
+
+   Status Int32 The status of the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   ReminderId Int64? The business key identifier of the reminder that is
+   linked with the activity.
+     * References Reminder
+
+   PlannedCompletionDate DateTimeOffset The planned completion date of the
+   activity.
+   CompletionDate DateTimeOffset? The completion date of the activity.
+   PlannedStartDate DateTimeOffset? The planned start date of the
+   activity.
+   ActualStartDate DateTimeOffset? The actual start date of the activity.
+
+Example
+
+{
+  "Id": 0,
+  "CaseEntryId": 0,
+  "PlannedTime": "00:00:00",
+  "ReportedTime": null,
+  "ShowOnDocuments": false,
+  "ReportingType": 0,
+  "Mandatory": false,
+  "CostPerHour": null,
+  "CostPerHourCurrencyId": null,
+  "Chargeable": false,
+  "ActivityTypeId": 0,
+  "CalendarAppointmentId": null,
+  "CompletedByUserId": null,
+  "ResponsibleUserId": 0,
+  "Description": null,
+  "CommentId": null,
+  "Comment": null,
+  "Status": 0,
+  "ReminderId": null,
+  "PlannedCompletionDate": "0001-01-01T00:00:00+00:00",
+  "CompletionDate": null,
+  "PlannedStartDate": null,
+  "ActualStartDate": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

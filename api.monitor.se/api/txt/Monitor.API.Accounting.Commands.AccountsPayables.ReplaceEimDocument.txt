@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReplaceEimDocument
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayables/ReplaceE
+imDocument
+
+   Creates or replaces the EIM document of an accounts payable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the accounts payable the EIM document was replaced on. References
+   AccountsPayables
+
+   The entity id of the response is the business key identifier of the
+   newly created or replaced EIM document. References EimDocuments
+
+Required permission
+
+Authorize supplier invoice
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountsPayableId Int64 The business key identifier of the
+   AccountsPayable to replace the file for.
+     * Mandatory
+     * References AccountsPayables
+
+   Data String The EIM document represented as a Base64 string.
+     * Mandatory
+
+   DocumentTypeId Int64? The business key identifier of the EimDocument
+   type.
+     * References EimDocumentTypes
+     * The type of the replaced document by default
+
+   Introduced in version 25.9
+   EimDocumentId Int64? The business key identifier of the document to
+   replace.
+     * References EimDocuments
+
+   Introduced in version 25.9
+
+Example
+
+{
+  "AccountsPayableId": 0,
+  "Data": null,
+  "DocumentTypeId": null,
+  "EimDocumentId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

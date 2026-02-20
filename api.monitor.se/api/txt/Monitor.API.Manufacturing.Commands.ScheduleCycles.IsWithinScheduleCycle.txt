@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+IsWithin
+
+   Command, Introduced in version 2.52
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ScheduleCycles/IsWithi
+n
+
+   Looks at a specified schedule cycle and its working intervals to find
+   out if the timestamp is within a working interval or not.
+
+   Returns bool
+
+Required permission
+
+Show work center
+
+Properties
+
+   Name Type Summary Introduced in
+   ScheduleCycleId Int64 The business key identifier of the schedule cycle
+   to make the check against.
+     * Mandatory
+
+   Timestamp DateTimeOffset The timestamp of the date/time that should be
+   within the schedule cycle date/time interval.
+     * Mandatory
+
+Example
+
+{
+  "ScheduleCycleId": 0,
+  "Timestamp": "0001-01-01T00:00:00+00:00"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

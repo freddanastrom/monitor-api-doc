@@ -1,0 +1,390 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>SelectionGroupRowState | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="SelectionGroupRowState | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Common.Commands.PartConfigurations.Dto.SelectionGroupRowState.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Common.Commands.PartConfigurations.Dto.SelectionGroupRowState">
+<h1 id="selectiongrouprowstate">SelectionGroupRowState</h1>
+
+<p><em>Type, Introduced in version 2.33</em></p>
+<p>Represents the state of a selection group row.</p>
+<p>Used by <a class="xref" href="Monitor.API.Common.Commands.PartConfigurations.Dto.SelectionGroupState.html">SelectionGroupState</a>.</p>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AlternativePreparationCode</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The alternative preparation code of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>AutoCompleteConfigurationId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the autocomplete configuration that is applicable<br>to the selection group row.<br><br>References AutoCompleteConfiguration<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Comment</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The comment of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>DefaultQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The default quantity of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ExtraPercent</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The extra percent of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>HasSelections</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if the selection group row has selections by default.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Id</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the selection group row.<br><br>References ISelectionGroupRowSnapshot<br></td>
+<td></td>
+</tr>
+<tr>
+<td>CloneId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The clone identifier of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Instruction</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The instruction comment of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsDefaultSettings</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if the selection group row specifies the default settings for the<br>selection group.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsForCalculationOnly</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies if the selection group row is only used for calculations.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>MainPartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the main part of the selection group row.<br><br>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>MaxQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The maximum allowed quantity of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>MinQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The minimum allowed quantity of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the part of the selection group row.<br><br>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>Position</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The position of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>QuantityFormula</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The quantity forumla of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>RowIndex</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The row index of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The setup quantity of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupQuantityFormula</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The setup quantity formula of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ToOperation</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The to operation of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>DiscountPercentage</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The discount percentage of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>LockedDiscount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if discount is locked for the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>LockedUnitPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if unit price is locked for the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceFactor</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The price factor of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>PriceFormulaText</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The price formula text of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Quantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SelectionComment</td>
+<td><a class="xref" href="Monitor.API.Common.Comment.html">Comments</a></td>
+<td>The selection comment of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>SelectionType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The selection type of the selection group row.<br><br><ul><li>None: 0</li><li>Initialization: 5</li><li>RuleUnselect: 10</li><li>Manual: 20</li><li>GroupRule: 30</li><li>SelectionRuleSelect: 40</li><li>Locked: 50</li><li>TemporaryLockedByManualSelection: 60</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>UnitPrice</td>
+<td><a class="xref" href="Monitor.API.Common.Money.html">Money</a></td>
+<td>The calculated unit price of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>UnitPriceInCompanyCurrency</td>
+<td><a class="xref" href="Monitor.API.Common.Money.html">Money</a></td>
+<td>The calculated unit price of the selection group row in the company currency.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsSelected</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if the selection group row is selected.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsAvailable</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if the selection group row is available for selection.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ValidationResults</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.ApiValidationResult.html">ApiValidationResult</a>[]</td>
+<td>The validation results of the selection group row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WeightPerUnit</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The weight per unit of the selection group row.<br></td>
+<td>Introduced in version 22.9</td>
+</tr>
+<tr>
+<td>SelectionCommentDocumentOverrides</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The document type overrides of the selection comment.<br><br><ul><li>CustomerOrder: 1</li><li>ManufacturingOrder: 2</li><li>PurchaseOrder: 4</li></ul><br><ul><li>Bitmask</li></ul></td>
+<td>Introduced in version 23.8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;AlternativePreparationCode&quot;: null,
+  &quot;AutoCompleteConfigurationId&quot;: null,
+  &quot;Comment&quot;: null,
+  &quot;DefaultQuantity&quot;: null,
+  &quot;ExtraPercent&quot;: null,
+  &quot;HasSelections&quot;: false,
+  &quot;Id&quot;: 0,
+  &quot;CloneId&quot;: 0,
+  &quot;Instruction&quot;: null,
+  &quot;IsDefaultSettings&quot;: false,
+  &quot;IsForCalculationOnly&quot;: null,
+  &quot;MainPartId&quot;: null,
+  &quot;MaxQuantity&quot;: null,
+  &quot;MinQuantity&quot;: null,
+  &quot;PartId&quot;: null,
+  &quot;Position&quot;: null,
+  &quot;QuantityFormula&quot;: null,
+  &quot;RowIndex&quot;: 0,
+  &quot;SetupQuantity&quot;: null,
+  &quot;SetupQuantityFormula&quot;: null,
+  &quot;ToOperation&quot;: null,
+  &quot;DiscountPercentage&quot;: 0.0,
+  &quot;LockedDiscount&quot;: false,
+  &quot;LockedUnitPrice&quot;: false,
+  &quot;PriceFactor&quot;: 0.0,
+  &quot;PriceFormulaText&quot;: null,
+  &quot;Quantity&quot;: 0.0,
+  &quot;SelectionComment&quot;: null,
+  &quot;SelectionType&quot;: 0,
+  &quot;UnitPrice&quot;: null,
+  &quot;UnitPriceInCompanyCurrency&quot;: null,
+  &quot;IsSelected&quot;: false,
+  &quot;IsAvailable&quot;: false,
+  &quot;ValidationResults&quot;: null,
+  &quot;WeightPerUnit&quot;: null,
+  &quot;SelectionCommentDocumentOverrides&quot;: 0
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Common.Commands.PartConfigurations.Dto.SelectionGroupRowState.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

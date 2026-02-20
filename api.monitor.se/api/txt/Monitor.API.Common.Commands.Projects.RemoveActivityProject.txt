@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveActivity
+
+   Command, Introduced in version 2.50
+POST https://localhost:8001/sv/001.1/api/v1/Common/Projects/RemoveActivity
+
+   Removes an activity from a project.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the project that the activity belonged to. References Projects
+
+   The entity id of the response is the business key identifier of the
+   phase that the activity belonged to. References ProjectPhases
+
+Required permission
+
+Modify project
+
+Properties
+
+       Name        Type                   Summary                  Introduced in
+ ProjectActivityId Int64 The business key identifier of the project
+   activity to remove.
+     * Mandatory
+     * References ProjectActivities
+
+Example
+
+{
+  "ProjectActivityId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

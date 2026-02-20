@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+EntityModificationInformation
+
+   Type, Introduced in version 22.2
+
+   Represents information about when an entity was created and modified.
+
+Properties
+
+   Name Type Summary Introduced in
+   CreatedBy String The name of the application user that created the
+   entity.
+   CreatedWhen DateTimeOffset The date/time when the entity was created.
+   LastModifiedBy String The name of the application user that made the
+   most recent modification to the entity.
+   LastModifiedWhen DateTimeOffset The date/time when the entity was last
+   modified.
+
+Example
+
+{
+  "CreatedBy": null,
+  "CreatedWhen": "0001-01-01T00:00:00+00:00",
+  "LastModifiedBy": null,
+  "LastModifiedWhen": "0001-01-01T00:00:00+00:00"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,88 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCommunicationAddress
+
+   Command, Introduced in version 2.45.2
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/UpdateCommunicationA
+ddress
+
+   Updates a customer's communication address.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that owns the updated communication address. References
+   Customers
+
+   The entity id of the response is the business key identifier of the
+   updated communication address. References CommunicationAddresses
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   CommunicationAddressId Int64 The business key identifier of the
+   communication address to update.
+     * Mandatory
+     * References CommunicationAddresses
+
+   Type IntegerInput The type of information stored within this particular
+   communication address instance.
+     * Phone: 0
+     * Fax: 1
+     * Email: 2
+     * CellPhone: 3
+
+   CommunicationAddressValue StringInput The value of the communication
+   address.
+     * Not nullable
+     * Max length is 80
+
+   Remarks StringInput Any remarks regarding the communication address.
+     * Max length is 80
+
+   RecipientOf IntegerInput What the communication address should be
+   recipient of.
+     * None: 0
+     * Invoice: 1
+     * Reminder: 2
+     * OrderConfirmation: 4
+     * DispatchAdvice: 8
+     * ShippingAgentAdvice: 16
+     * Quote: 512
+     * ShippingAgentSmsAdvice: 1024
+     * CaseConfirmation: 16384
+     * CaseResponse: 32768
+     * Proforma: 131072
+     * ProjectReportExternal: 262144
+     * CustomerDeliveryNote: 1048576
+     * TraceabilityProtocol: 2097152
+     * BlanketOrderSales: 8388608
+     * SalesAgreement: 33554432
+
+   ContactName StringInput The contact name of the communication address.
+     * Max length is 80
+
+Example
+
+{
+  "CommunicationAddressId": 0,
+  "Type": null,
+  "CommunicationAddressValue": null,
+  "Remarks": null,
+  "RecipientOf": null,
+  "ContactName": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

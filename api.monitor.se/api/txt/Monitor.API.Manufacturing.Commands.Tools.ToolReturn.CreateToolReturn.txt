@@ -1,0 +1,57 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.8
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ToolReturns/Create
+
+   Create a new tool return request.
+
+   Returns a boolean, indicating true whether one or more requests were
+   created (true) or not (false).
+
+Properties
+
+   Name Type Summary Introduced in
+   WarehouseId Int64 The business key identifier of the warehouse to
+   create the tool return request for.
+     * Mandatory
+     * References Warehouses
+
+   ReportingPersonId Int64 The business key identifier of the personnel
+   record to add the tool return request to.
+     * Mandatory
+     * References Persons
+
+   ReasonCodeId Int64? The business key identifier of the reason code to
+   use for the tool return request.
+     * References ReasonCodes
+
+   ReportingDate DateTimeOffset? The date of the tool return request
+   reporting entry.
+   ExpectedReturnDate DateTimeOffset? The expected date of the tool return
+   request to be returned.
+     * Mandatory
+
+   ReturnToolRequests ReturnToolRequest[] The tools to be returned.
+
+Example
+
+{
+  "WarehouseId": 0,
+  "ReportingPersonId": 0,
+  "ReasonCodeId": null,
+  "ReportingDate": null,
+  "ExpectedReturnDate": null,
+  "ReturnToolRequests": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

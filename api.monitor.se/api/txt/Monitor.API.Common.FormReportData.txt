@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+FormReportData
+
+   Type
+
+   Represents form report data from MONITOR.
+
+   Used by the following types:
+     * CreateManufacturingTransportLabel
+     * GetCustomReport
+     * CreateDeliveryNoteDelivered
+     * CreateDeliveryNoteCollectionDelivered
+     * CreateQuote
+     * CreateAcknowledgement
+     * CreateManufacturingTraveler
+     * CreateSalesAgreement
+
+Properties
+
+   Name Type Summary Introduced in
+   Name String The name of the form report.
+   Data String The form report PDF data represented as a Base64 string.
+   FileLinkIds Int64[] The business key identifiers of the file links
+   associated with this report.
+   References FileLink.
+   Introduced in version 2.41
+
+Example
+
+{
+  "Name": null,
+  "Data": null,
+  "FileLinkIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

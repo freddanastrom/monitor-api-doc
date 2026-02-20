@@ -1,0 +1,66 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SelectionGroupState
+
+   Type, Introduced in version 2.33
+
+   Represents the state of a selection group.
+
+   Used by SectionState
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The component identifier of the selection group.
+   CanEditSelectedQuantity Boolean Specifies if selected quantity can be
+   edited on the selection group.
+   Code String The human readable identifier of the selection group.
+   Comment Comments The comment of the selection group.
+   Description String The description of the selection group.
+   MaximumSelectedQuantity Decimal? The maximum allowed selected quantity
+   of the selection group.
+   MaximumSelectedRows Int32? The maximum amount of selected rows allowed
+   on the selection group.
+   MinimumSelectedQuantity Decimal? The minimum allowed selected quantity
+   of the selection group.
+   MinimumSelectedRows Int32? The minimum amount of selected rows allowed
+   on the selection group.
+   RowIndex Int32? The row index of the selection group. Value is valid
+   only for saved configurations.
+   Rows SelectionGroupRowState[] The rows of the selection group.
+   SelectionGroups SelectionGroupState[] The states of the child selection
+   groups.
+   SourceVersion Int32 The source version of the selection group.
+   IsAvailable Boolean Specifies if the selection group is available.
+   ValidationResults ApiValidationResult[] The validation results of the
+   selection group.
+
+Example
+
+{
+  "Id": 0,
+  "CanEditSelectedQuantity": false,
+  "Code": null,
+  "Comment": null,
+  "Description": null,
+  "MaximumSelectedQuantity": null,
+  "MaximumSelectedRows": null,
+  "MinimumSelectedQuantity": null,
+  "MinimumSelectedRows": null,
+  "RowIndex": null,
+  "Rows": null,
+  "SelectionGroups": null,
+  "SourceVersion": 0,
+  "IsAvailable": false,
+  "ValidationResults": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCodingEntryElement
+
+   Type, Introduced in version 2.30
+
+   Updates a coding entry element belonging to a coding entry.
+
+   Used by the SetDeliveryRowCoding command.
+
+Properties
+
+   Name Type Summary Introduced in
+   CodingEntryElementId Int64 The business key identifier of the coding
+   entry element.
+   References CodingEntryElements
+     * Mandatory
+
+   RefencingEntityId Int64? The business key identifier of the referencing
+   entity to set for the coding entry element.
+   References an entity of type according to the coding dimension's
+   ReferenceEntityType, or CodingElements if None.
+     * Mandatory
+
+Example
+
+{
+  "CodingEntryElementId": 0,
+  "RefencingEntityId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

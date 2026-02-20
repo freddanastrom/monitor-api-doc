@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetSupplierAccountGroupCodingRequirements
+
+   Command, Introduced in version 22.8
+POST https://localhost:8001/sv/001.1/api/v1/Common/ProductGroups/GetSupplierAcco
+untGroupCodingRequirements
+
+   Determines coding requirements for a supplier account group related
+   coding.
+
+   Returns ProductGroupCodingRequirementResult
+
+Required permission
+
+Show posting matrix
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductGroupId Int64 The business key identifier of the product group
+   to determine coding requirements for.
+     * Mandatory
+     * References ProductGroups
+
+   SupplierAccountGroupId Int64 The business key identifier of the
+   supplier account group to determine coding requirements for.
+     * Mandatory
+     * References SupplierAccountGroups
+
+Example
+
+{
+  "ProductGroupId": 0,
+  "SupplierAccountGroupId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

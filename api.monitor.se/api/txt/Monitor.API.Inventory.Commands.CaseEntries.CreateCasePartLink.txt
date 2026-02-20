@@ -1,0 +1,107 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateCasePartLink
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntryPartLinks/CreateC
+asePartLink
+
+   Creates a new case part link.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry. References CaseEntry
+
+   The entity id of the response is the business key identifier of the
+   created case part link.
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseId Int64 The business key identifier of the case entry this case
+   part link belongs to.
+     * References CaseEntry
+     * Mandatory
+
+   PartId Int64 The business key identifier of the referenced part.
+     * References Parts
+     * Mandatory
+
+   ProductRecordId Int64? The business key identifier of the referenced
+   product record.
+     * References ProductRecords
+
+   IsDefault Boolean Defines if the part is considered default part on
+   this case.
+   Can only be set on one part in a case.
+     * false by default
+
+   PartRevisionId Int64? The business key identifier of the revision on
+   part.
+     * References Revisions
+
+   RejectionCodeItemId Int64? The business key identifier of the rejection
+   code for this case part link.
+     * References RejectionCodeItems
+
+   RejectedQuantity Decimal? The rejected quantity for this case part
+   link.
+     * References RejectionCodeItems
+     * 0 by default
+
+   RejectionDescription String The rejection description for this case
+   part link.
+     * Max length is 400
+
+   ProductRecordBatchId Int64? The business key identifier of the
+   referenced product record batch.
+     * References ProductRecords
+
+   CompensationCustomerOrderId Int64? The business key identifier of
+   compensation customer order for this part case link.
+     * References CustomerOrders
+
+   CompensationAccountsReceivableId Int64? The business key identifier of
+   compensation accounts receivable for this part case link.
+     * References AccountsReceivables
+
+   CompensationPurchaseOrderId Int64? The business key identifier of
+   compensation purchase order for this part case link.
+     * References PurchaseOrders
+
+   CompensationAccountsPayableId Int64? The business key identifier of
+   compensation accounts payable for this part case link.
+     * References AccountsPayables
+
+Example
+
+{
+  "CaseId": 0,
+  "PartId": 0,
+  "ProductRecordId": null,
+  "IsDefault": false,
+  "PartRevisionId": null,
+  "RejectionCodeItemId": null,
+  "RejectedQuantity": null,
+  "RejectionDescription": null,
+  "ProductRecordBatchId": null,
+  "CompensationCustomerOrderId": null,
+  "CompensationAccountsReceivableId": null,
+  "CompensationPurchaseOrderId": null,
+  "CompensationAccountsPayableId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

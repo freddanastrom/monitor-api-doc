@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ReplanQuantity
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrders/Re
+planQuantity
+
+   Replans a manufacturing orders quantity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing order. References ManufacturingOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderId Int64 The business key identifier of the
+   manufacturing order to be replanned.
+     * Mandatory
+     * References ManufacturingOrders
+
+   NewQuantity Decimal The new quantity for the manufacturing order.
+   The value will be rounded to 6 decimals.
+   ManufacturingOrderNodeId Int64? The business key identifier of a
+   specific manufacturing order node to be replanned.
+     * Main node by default
+     * References ManufacturingOrderNodes
+
+   PartialQuantities
+   <xref:Monitor.API.Common.Commands.Shared.PartialQuantityValue>[] The
+   partial quantities for the manufacturing order.
+   Introduced in version 23.4
+
+Example
+
+{
+  "ManufacturingOrderId": 0,
+  "NewQuantity": 0.0,
+  "ManufacturingOrderNodeId": null,
+  "PartialQuantities": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

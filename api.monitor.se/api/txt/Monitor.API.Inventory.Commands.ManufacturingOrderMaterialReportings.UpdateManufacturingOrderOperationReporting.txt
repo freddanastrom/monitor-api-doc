@@ -1,0 +1,59 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateManufacturingOrderOperationReporting
+
+   Command, Requires OP220, Introduced in version 23.8
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ationReportings/UpdateManufacturingOrderOperationReporting
+
+   Update manufacturing order operation reporting.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing order operation reporting. References
+   ManufacturingOrderOperationReporting The entity id of the response is
+   the same as the root entity id.
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the manufacturing order
+   operation reporting to update.
+   References ManufacturingOrderOperationReporting
+     * Mandatory
+
+   UnitCostFactor1 NotNullDecimalInput The value to set as UnitCostFactor1
+   on manufacturing order operation reporting.
+   UnitCostFactor2 NotNullDecimalInput The value to set as UnitCostFactor2
+   on manufacturing order operation reporting.
+   UnitCostFactor3 NotNullDecimalInput The value to set as UnitCostFactor3
+   on manufacturing order operation reporting.
+   SetupCostFactor1 NotNullDecimalInput The value to set as
+   SetupCostFactor1 on manufacturing order operation reporting.
+   SetupCostFactor2 NotNullDecimalInput The value to set as
+   SetupCostFactor2 on manufacturing order operation reporting.
+   SetupCostFactor3 NotNullDecimalInput The value to set as
+   SetupCostFactor3 on manufacturing order operation reporting.
+
+Example
+
+{
+  "Id": 0,
+  "UnitCostFactor1": null,
+  "UnitCostFactor2": null,
+  "UnitCostFactor3": null,
+  "SetupCostFactor1": null,
+  "SetupCostFactor2": null,
+  "SetupCostFactor3": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

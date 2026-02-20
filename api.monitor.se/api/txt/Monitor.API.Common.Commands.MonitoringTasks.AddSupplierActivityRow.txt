@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddSupplierActivityRow
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/MonitoringTasks/AddSupplierAc
+tivityRow
+
+   Adds a monitoring task row with monitoring type of SupplierActivity.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the monitoring task that the row created.
+
+   The entity id of the response is the business key identifier of the
+   created row. References MonitoringTaskRows
+
+Required permission
+
+Create and handle all monitoring tasks
+
+Properties
+
+   Name Type Summary Introduced in
+   TaskId Int64 The business key identifier of the monitoring task that
+   the row belongs to.
+     * Mandatory
+     * References MonitoringTasks
+
+   SupplierRelationshipManagementActivityId Int64 The business key
+   identifier of the supplier relationship management activity that the
+   row belongs to.
+   References SupplierRelationshipManagementActivity
+     * Mandatory
+
+   ConditionType Int32 The condition type for monitoring task type of
+   SupplierActivity.
+     * Started: 0
+     * Ended: 1
+
+   Message String The message of row to be sent to recipient.
+
+Example
+
+{
+  "TaskId": 0,
+  "SupplierRelationshipManagementActivityId": 0,
+  "ConditionType": 0,
+  "Message": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

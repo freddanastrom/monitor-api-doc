@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Troubleshooting | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Troubleshooting | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../images/favicon.ico">
+    <link rel="stylesheet" href="../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../styles/docfx.css">
+    <link rel="stylesheet" href="../../styles/main.css">
+    <meta property="docfx:navrel" content="../../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    
+    <meta property="docfx:rel" content="../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="troubleshooting.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Troubleshooting">
+<h1 id="troubleshooting">Troubleshooting</h1>
+
+<p>This article goes over some common errors that the Monitor ERP server might produce
+when interacting with the API.</p>
+<h2 id="general">General</h2>
+<p>These are general failure states that are not specific to commands or queries.</p>
+<h3 id="monitorapi-is-not-available">Monitor.API is not available</h3>
+<pre><code class="lang-http">HTTP/1.1 403 Forbidden
+
+&quot;Monitor.API is not available for this system&quot;
+</code></pre>
+<p>This error occurs on any request to an API endpoint in case the customer system
+does not have the API option enabled.</p>
+<h3 id="unhandled-exception">Unhandled exception</h3>
+<pre><code class="lang-http">HTTP/1.1 500 Internal Server Error
+</code></pre>
+<p>This error occurs if an unhandled exception is triggered in the server.</p>
+<h3 id="invalid-session-id">Invalid session id</h3>
+<pre><code class="lang-http">HTTP/1.1 401 Unauthorized
+</code></pre>
+<p>This occurs if the <code>X-Monitor-SessionId</code> header is either not set or if it contains
+a session identifier that is not valid.</p>
+<p>See <a class="xref" href="../authentication.html">Authentication</a> for more information.</p>
+<h3 id="suspended-session">Suspended session</h3>
+<pre><code class="lang-http">HTTP/1.1 403 Session suspended
+</code></pre>
+<p>This occurs if another person has authenticated as the user your session belongs
+to as there can only be one active session per user at a time.</p>
+<h2 id="commands">Commands</h2>
+<p>These failure states can only occur when sending commands to the API via POST requests.</p>
+<h3 id="command-not-found">Command not found</h3>
+<pre><code class="lang-http">HTTP/1.1 404 Not Found
+</code></pre>
+<p>This occurs when the command you requested could not be found. Verify the command URL
+against the reference documentation and make sure that it is correct.</p>
+<h3 id="validation-failure">Validation failure</h3>
+<pre><code class="lang-http">HTTP/1.1 400 Bad Request
+
+&quot;Validation failed for command {command}: {message}&quot;
+</code></pre>
+<p>This occurs when the command handler determines that something is wrong with the input
+data. The message in the response body will contain more information.</p>
+<h3 id="entity-not-found">Entity not found</h3>
+<pre><code class="lang-http">HTTP/1.1 404 Not Found
+
+&quot;{entity} {business key identifier} was not found...&quot;
+</code></pre>
+<p>This occurs when the command handler attempts to retrieve an entity that does not exist
+when processing a command.</p>
+<h3 id="conflict">Conflict</h3>
+<pre><code class="lang-http">HTTP/1.1 409 Conflict
+</code></pre>
+<p>This occurs when a command attempts to save an entity that has changed since it was first
+read by the command processor. This can usually be resolved by sending the command again.</p>
+<h2 id="queries">Queries</h2>
+<p>These failure states can only occur when querying the API via GET requests.</p>
+<h3 id="entity-not-found-1">Entity not found</h3>
+<pre><code class="lang-http">HTTP/1.1 404 Not Found
+</code></pre>
+<p>This occurs when the query provider or entity cannot be found.</p>
+<h3 id="invalid-identifier">Invalid identifier</h3>
+<pre><code class="lang-http">HTTP/1.1 400 Bad Request
+
+&quot;Id is not a valid identifier&quot;
+</code></pre>
+<p>This occurs when the id parameter of the query cannot be converted to a long value.</p>
+<h3 id="invalid-filter-clause">Invalid filter clause</h3>
+<pre><code class="lang-http">HTTP/1.1 400 Bad Request
+
+&quot;One or more problems were encountered when parsing the filter: {error}&quot;
+</code></pre>
+<p>This occurs when an invalid filter clause is provided on the <code>$filter</code> parameter of
+the query.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="troubleshooting.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../styles/main.js"></script>
+  </body>
+</html>

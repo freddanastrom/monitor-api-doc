@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ClockOut
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/ClockOut
+
+   Command for clocking out an employee. Will clock-out any work that is
+   active and clock the employee out.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the RecordingDay that was updated. References RecordingDays
+
+   The entity id of the response is the business key identifier of the
+   updated attendance interval or zero if no interval was updated
+   (employee may not have attendance recording enabled). References
+   AttendanceIntervals
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 Employee to create recording for
+     * Mandatory
+
+   TimeStamp DateTimeOffset? Timestamp for the recording. If undefined the
+   current time will be used. The timestamp is not allowed to be in the
+   future.
+   Message String Recording message that if defined will be appended to
+   the recording comment on the RecordingDay
+     * Max length is 1000000
+
+   AbsenceCodeId Int64? Absence code to start after clock out. Required if
+   absence check is enabled on the employee and the schedule has not yet
+   ended.
+   References AbsenceCodes.
+     * Mandatory (if clocking out within schedule and absence check is
+       enabled on the employee)
+
+   OvertimeTypeId Int64? The business key identifier for the overtime type
+   to record if recording overtime.
+   References OvertimeTypes.
+
+Example
+
+{
+  "EmployeeId": 0,
+  "TimeStamp": null,
+  "Message": null,
+  "AbsenceCodeId": null,
+  "OvertimeTypeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,30 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ErrorCommandResponse
+
+   Type, Introduced in version 2.18
+
+   This is the response type returned if an error occurs when invoking a
+   command.
+
+Properties
+
+   Name Type Summary Introduced in
+   ErrorMessage String The message of the error that caused the command to
+   fail.
+
+Example
+
+{
+  "ErrorMessage": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

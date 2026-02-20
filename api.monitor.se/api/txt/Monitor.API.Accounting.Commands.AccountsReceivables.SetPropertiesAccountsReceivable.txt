@@ -1,0 +1,99 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.44
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsReceivables/SetPr
+operties
+
+   Sets properties of an accounts receivable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated accounts receivable. References AccountsReceivables
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify accounts receivable
+
+Properties
+
+   Name Type Summary Introduced in
+   AccountsReceivableId Int64 The business key identifier of the accounts
+   receivable to update.
+     * Mandatory
+
+   ChineseVatInvoiceNumber StringInput The Chinese VAT invoice number to
+   set for the accounts receivable.
+     * Max length is 100
+
+   ChineseVatInvoiceDate DateTimeInput The Chinese VAT invoice date to set
+   for the accounts receivable.
+   DueDate NotNullDateTimeInput The due date of the accounts receivable.
+   Introduced in version 22.9
+   CTCReportingInvoiceNumber StringInput The invoice number for accounts
+   receivable from CTC reporting system.
+     * Max length is 50
+
+   Introduced in version 25.6
+   CTCReportingReasonForRejection StringInput The reason for rejection
+   accounts receivable in CTC reporting system.
+     * Max length is 500
+
+   Introduced in version 25.6
+   CTCReportingStatus IntegerInput The accounts receivable's status from
+   CTC reporting system.
+     * NotSent: 0
+     * SentForApproval: 1
+     * Approved: 2
+     * NotApproved: 3
+     * Cancelled: 4
+
+   Introduced in version 25.6
+   CTCReportingInvoiceDate DateTimeInput The accounts receivable's invoice
+   date from CTC reporting system.
+   Introduced in version 25.6
+   CTCReportingIdentifier StringInput The accounts receivable's identifier
+   from CTC reporting system.
+     * Max length is 50
+
+   Introduced in version 25.6
+   CTCReportingElectronicConfirmationURL StringInput The official
+   electronic confirmation URL of receipt from CTC reporting system.
+     * Max length is 250
+
+   Introduced in version 25.6
+   CTCReportingElectronicConfirmationNumber StringInput The official
+   electronic confirmation number of receipt from CTC reporting system.
+     * Max length is 100
+
+   Introduced in version 25.6
+
+Example
+
+{
+  "AccountsReceivableId": 0,
+  "ChineseVatInvoiceNumber": null,
+  "ChineseVatInvoiceDate": null,
+  "DueDate": null,
+  "CTCReportingInvoiceNumber": null,
+  "CTCReportingReasonForRejection": null,
+  "CTCReportingStatus": null,
+  "CTCReportingInvoiceDate": null,
+  "CTCReportingIdentifier": null,
+  "CTCReportingElectronicConfirmationURL": null,
+  "CTCReportingElectronicConfirmationNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

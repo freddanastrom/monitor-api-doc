@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Rename
+
+   Command, Introduced in version 2.46
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/Rename
+
+   Renames the product record serial number.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the subject product record. The entity id of the response is the same
+   as the root entity id.
+
+Required permission
+
+Modify serial number
+
+Properties
+
+   Name Type Summary Introduced in
+   ProductRecordId Int64 The business key identifier of the product record
+   to rename.
+     * References ProductRecords
+     * Mandatory
+
+   NewSerialNumber String The serial number that the product record will
+   be renamed to.
+     * Mandatory
+
+Example
+
+{
+  "ProductRecordId": 0,
+  "NewSerialNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

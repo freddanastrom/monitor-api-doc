@@ -1,0 +1,85 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Types
+
+   This article details how the the various types are handled and
+   presented in the API as well as the documentation.
+
+   As Monitor ERP is built on .NET, all types in the documentation are
+   derived from their .NET equivalents.
+
+Notations
+
+Arrays
+
+   A type name suffixed by [] specifies that it is an array of objects
+   with the specified type.
+
+Nullable
+
+   A nullable type will be suffixed with ?. All value types except String
+   must have a value and cannot be provided as null.
+
+   If a String property is not nullable, it will have the Not nullable
+   attribute specified in the summary.
+
+Serialization
+
+   Below is a table of serialized example values and their respective
+   value type.
+        Type                       JSON
+   Int32          42
+   Int64          "9223372036854775807"
+   String         "Example"
+   Boolean        true
+   Decimal        329125.1231
+   DateTimeOffset "2017-02-09T00:00:00+01:00"
+   Guid           "588D53FE-EC54-43F1-9FCF-C4C35C55BEB5"
+   TimeSpan       "864000000000"
+
+Int64
+
+   The reason that we have to serialize and deserialize Int64 as a string
+   is because the maximum 64-bit value in JavaScript and inherently JSON
+   is only 9007199254740991 while the maximum 64-bit value in .NET is
+   9223372036854775807.
+
+   This means that if we would serialize or deserialize the .NET value as
+   a JSON number, it would not parse correctly and important values like
+   business key identifiers would come out wrong.
+
+   Values lesser than or equal to 9007199254740991 can however be
+   serialized/deserialized normally.
+
+Decimal
+
+   As Decimal has a much higher precision than its JavaScript equivalent,
+   it is recommended that this type is also serialized as a string
+   whenever precision is prioritized.
+
+TimeSpan
+
+   The TimeSpan type is serialized and deserialized to/from a Int64 value
+   specifying an amount of ticks.
+
+   See TicksPerSecond for more information.
+
+Bitmasks
+
+   A bitmask value is an Int32 or Int64 value that can hold multiple
+   "flags".
+
+   Some properties in the API define an All flag with the value of -1
+   (~0), this will select all available values.
+
+   See Wikipedia for more information about masks.
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

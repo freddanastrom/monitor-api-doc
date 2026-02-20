@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveCommunicationAddress
+
+   Command, Introduced in version 23.6
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntry/RemoveCommunicat
+ionAddress
+
+   Removes a communication address from a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry that the communication address was removed from.
+   References CaseEntry
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify case
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryId Int64 The business key identifier of the case entry to
+   remove the communication address from.
+     * References CaseEntry
+     * Mandatory
+
+   CommunicationAddressId Int64 The business key identifier of the
+   communication address to remove.
+     * References CommunicationAddresses
+     * Mandatory
+
+Example
+
+{
+  "CaseEntryId": 0,
+  "CommunicationAddressId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

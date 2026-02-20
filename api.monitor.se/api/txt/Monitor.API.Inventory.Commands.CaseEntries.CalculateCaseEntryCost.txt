@@ -1,0 +1,243 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CalculateCost
+
+   Command, Introduced in version 24.9
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntries/CalculateCost
+
+   Calculates cost for a case entry.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the calculated cost for case entry.
+
+   The entity id of the response is the same as the root entity id.
+   References CaseEntry
+
+Required permission
+
+Modify calculation mark-up
+
+Properties
+
+   Name Type Summary Introduced in
+   CaseEntryId Int64 The business key identifier of the case entry to
+   calculate the cost for..
+     * Mandatory
+     * References CaseEntry
+
+   MaterialCostCalculationType Int32? The type of material cost of the
+   case entry to calculate the cost for..
+     * PlannedAndReported: 0
+     * Current: 1
+     * Reported: 2
+
+     * 0 by default
+
+   PriceAlternativeForPurchasedParts Int32? The price alternative for
+   purchased part of the case entry to calculate the cost for..
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+     * 0 by default
+
+   PriceListIdForPurchasedParts Int64? The business key identifier of the
+   price list for purchased part of the case entry to calculate the cost
+   for..
+     * References PriceLists
+
+   CurrencyExchangeTypeIdForPurchasedParts Int64? The business key
+   identifier of the currency exchange type for purchased part of the case
+   entry to calculate the cost for.
+     * References CurrencyExchangeTypes
+
+   UseSetupPrice Boolean? Specifies to use setup price in calculating the
+   cost.
+     * false by default
+
+   UseStaggeredPrices Boolean? Specifies to use staggered prices in
+   calculating the cost.
+     * false by default
+
+   PriceAlternativeForStockedParts Int32? The price alternative for
+   stocked part of the case entry to calculate the cost for.
+     * Standard: 0
+     * PriceList: 3
+     * FuturePriceList: 4
+     * PriceFromInvoiceOrCustomerOrderRow: 5
+     * Invoice: 6
+     * PriceListStaggered: 7
+     * FuturePriceListStaggered: 8
+     * CustomerStaggered: 9
+     * FutureCustomerStaggered: 10
+     * SupplierStaggered: 11
+     * FutureSupplierStaggered: 12
+     * StandardPriceFromCustomerOrderRowWithFallbackToPartStandardPrice:
+       13
+     * CustomerWithFallbackPriceListOnCustomer: 14
+     * FutureSetupPrice: 15
+     * StandardPriceOnDelivery: 16
+     * StandardPriceOnInvoicing: 17
+     * StandardPriceOnFinalBookingAccountsPayable: 18
+     * PurchaseOrder: 19
+     * FifoAtInvoicing: 20
+     * LinkedConfiguredCustomOrderRow: 21
+     * HistoricalFifoPrice: 22
+     * ComparativePrice: 23
+     * ProductRecordStandardPrice: 24
+     * MovingAveragePrice: 25
+     * MovingAveragePriceAtInvoicing: 26
+     * FutureSupplier: -9998
+     * FutureCustomer: -9997
+     * None: -99
+     * ReportedStandard: -20
+     * MaterialCost: -19
+     * HistoricalStandard: -18
+     * DiscountedCustomer: -17
+     * DiscountedSupplier: -16
+     * PostCalculatedAverage: -15
+     * SavedAverage: -14
+     * Lowest: -9
+     * FIFO: -8
+     * AvarageSales: -7
+     * LatestSales: -6
+     * AveragePurchase: -5
+     * LatestPurchase: -4
+     * Customer: -3
+     * Supplier: -2
+     * FutureStandard: -1
+
+     * 0 by default
+
+   PriceListIdForStockedParts Int64? The business key identifier of the
+   price list for stocked part of the case entry to calculate the cost
+   for.
+     * References PriceLists
+
+   CurrencyExchangeTypeIdForStockedParts Int64? The business key
+   identifier of the currency exchange type for stocked part of the case
+   entry to calculate the cost for.
+     * References CurrencyExchangeTypes
+
+   OperationCostCalculationType Int32? The type of operation cost of the
+   case entry to calculate the cost for.
+     * PlannedAndReported: 0
+     * Current: 1
+     * Reported: 2
+
+     * 0 by default
+
+   CostFactorColumns Int32? The cost factors of the case entry to
+   calculate the cost for.
+     * None: 0
+     * Column1: 1
+     * Column2: 2
+     * Column3: 4
+     * All: 7
+
+     * 7 by default
+
+   CostFactorType Int32? The price alternative of cost factor to calculate
+   the cost for.
+     * Current: 0
+     * Future: 1
+
+     * 0 by default
+
+   CalculateWithPlannedSetupTimeForOpWithOnlyUnitTimeReported Boolean?
+   Specifies whether to calculate with planned setup time for operation
+   with only reported unit time.
+     * false by default
+
+   SubContractMarkup Decimal? Specifies the subcontract markup of the case
+   entry to calculate the cost for.
+     * From storage overhead markup by default
+
+   StorageOverheadMarkup Decimal? Specifies the storage overhead markup of
+   the case entry to calculate the cost for.
+     * From storage overhead markup by default
+
+   Exception1Markup Decimal? Specifies the exception 1 markup of the case
+   entry to calculate the cost for.
+     * From storage overhead markup by default
+
+   Exception2Markup Decimal? Specifies the exception 2 markup of the case
+   entry to calculate the cost for.
+     * From storage overhead markup by default
+
+Example
+
+{
+  "CaseEntryId": 0,
+  "MaterialCostCalculationType": null,
+  "PriceAlternativeForPurchasedParts": null,
+  "PriceListIdForPurchasedParts": null,
+  "CurrencyExchangeTypeIdForPurchasedParts": null,
+  "UseSetupPrice": null,
+  "UseStaggeredPrices": null,
+  "PriceAlternativeForStockedParts": null,
+  "PriceListIdForStockedParts": null,
+  "CurrencyExchangeTypeIdForStockedParts": null,
+  "OperationCostCalculationType": null,
+  "CostFactorColumns": null,
+  "CostFactorType": null,
+  "CalculateWithPlannedSetupTimeForOpWithOnlyUnitTimeReported": null,
+  "SubContractMarkup": null,
+  "StorageOverheadMarkup": null,
+  "Exception1Markup": null,
+  "Exception2Markup": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,41 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesCodingValidationResult
+
+   Type, Introduced in version 24.6
+
+   The validation result of a coding.
+
+Properties
+
+   Name Type Summary Introduced in
+   CodingType Int32 The type of the coding.
+     * Standard: 1
+     * Setup: 2
+     * Material: 3
+     * Inventory: 4
+     * PriceDifference: 5
+     * Cost: 6
+
+   Account CodingAccountValidationResult The validation result of the
+   account.
+   CodingElements CodingElementValidationResult[] The coding elements that
+   did not pass the validation.
+
+Example
+
+{
+  "CodingType": 0,
+  "Account": null,
+  "CodingElements": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

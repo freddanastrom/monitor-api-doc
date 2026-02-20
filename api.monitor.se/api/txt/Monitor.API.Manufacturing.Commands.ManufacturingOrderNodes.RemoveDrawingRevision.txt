@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveDrawingRevision
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderNode
+s/RemoveDrawingRevision
+
+   Removes a drawing revision from its parent drawing.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the drawing that the revision was removed from. References Drawings
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+       Name        Type                   Summary                  Introduced in
+ DrawingRevisionId Int64 The business key identifier of the drawing
+   revision to remove.
+     * Mandatory
+     * References DrawingRevisions
+
+Example
+
+{
+  "DrawingRevisionId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

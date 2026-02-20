@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CompanyEmissionDetails
+
+   Queryable, Introduced in version 25.9
+GET https://localhost:8001/sv/001.1/api/v1/Common/CompanyEmissionDetails
+
+   Represents a company emission type linked to sustainability reporting
+   according to the GHG protocol.
+
+GUID
+
+57A8373B-5A6C-4D22-B057-A7094FBCC9C8
+
+Required permission
+
+Show pre-calculation
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the company emission type.
+   Code String The code of the company emission type.
+     * Max length is 20
+
+   Description String The description of the company emission type.
+     * Max length is 400
+
+   EmissionType Int32 The emission type of the company emission type.
+   Value Decimal The value of the company emission type.
+   Origin String The origin of the company emission type.
+   OriginDate DateTimeOffset? The origin date of the company emission
+   type.
+   ReliabilityIndex Decimal The reliability index of the company emission
+   type.
+   ReportingMethod Int32 The reporting method of the company emission
+   type.
+   UnitId Int64? The business key identifier of the company emission
+   type's unit.
+   Unit Units The company emission type's unit.
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "Code": null,
+  "Description": null,
+  "EmissionType": 0,
+  "Value": 0.0,
+  "Origin": null,
+  "OriginDate": null,
+  "ReliabilityIndex": 0.0,
+  "ReportingMethod": 0,
+  "UnitId": null,
+  "Unit": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

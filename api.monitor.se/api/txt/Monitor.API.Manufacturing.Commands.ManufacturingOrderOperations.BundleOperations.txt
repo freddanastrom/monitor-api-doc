@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Bundle
+
+   Command, Introduced in version 2.52
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ations/Bundle
+
+   Bundle a batch of manufacturing order operations with a common bundle
+   id. It is also possible to bundle already bundled operations, all
+   operation gets a new bundle id and the operations that where excluded
+   are reseted.
+
+   Returns long (The new generated bundle id)
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderOperationIds Int64[] Collection of operation ids to
+   bundle.
+     * Mandatory
+     * References ManufacturingOrderOperations
+
+Example
+
+{
+  "ManufacturingOrderOperationIds": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

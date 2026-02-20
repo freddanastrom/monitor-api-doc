@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeVatGroup
+
+   Command, Introduced in version 2.35
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/ChangeVatGroup
+
+   Changes the VAT group of a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated quote. References Quotes
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote to change VAT
+   group of.
+   References Quotes
+     * Mandatory
+
+   VatGroupId Int64 The business key identifier of the VAT group to change
+   to.
+   References VatGroups
+     * Mandatory
+
+   UpdateVatCode Boolean Specifies if the VAT code should be updated for
+   the quote.
+     * Mandatory
+
+Example
+
+{
+  "QuoteId": 0,
+  "VatGroupId": 0,
+  "UpdateVatCode": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

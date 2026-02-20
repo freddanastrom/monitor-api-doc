@@ -1,0 +1,95 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/MonitoringTasks/Create
+
+   Create a monitoring task.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key of the created
+   monitoring task.
+
+   The entity id of the response is the same as the root entity id.
+
+   References MonitoringTasks
+
+Required permission
+
+Create and handle all monitoring tasks
+
+Properties
+
+         Name             Type       Summary Introduced in
+   Number            String
+     * Mandatory
+     * Unique
+     * Max length is 20
+
+   Name              String
+     * Mandatory
+
+   TaskType          Int32
+     * StockBalance: 0
+     * PersonActivity: 1
+     * CustomerActivity: 2
+     * QuoteActivity: 3
+     * CustomerOrderActivity: 4
+     * SupplierActivity: 5
+     * PartActivity: 6
+     * PurchaseOrderActivity: 7
+     * InquiryActivity: 8
+     * ManufacturingOrderOperation: 9
+     * ArrivalReporting: 10
+     * OrderRowArrivalReporting: 11
+     * BlanketOrderPurchaseActivity: 12
+     * BlanketOrderSalesActivity: 13
+     * SalesAgreementActivity: 14
+     * CaseEntryActivity: 15
+     * ExposureTime: 16
+     * BusinessOpportunityActivity: 17
+     * ProductRecordActivity: 18
+
+   Status            Int32
+     * Active: 0
+     * Disabled: 1
+
+   UseSchedule       Boolean?
+     * false by default
+
+   RunOnce           Boolean?
+     * false by default
+
+   StartTime         DateTimeOffset?
+   StopTime          DateTimeOffset?
+   ApplicationUserId Int64
+     * References ApplicationUsers
+
+   Comment           SetComment
+
+Example
+
+{
+  "Number": null,
+  "Name": null,
+  "TaskType": 0,
+  "Status": 0,
+  "UseSchedule": null,
+  "RunOnce": null,
+  "StartTime": null,
+  "StopTime": null,
+  "ApplicationUserId": 0,
+  "Comment": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

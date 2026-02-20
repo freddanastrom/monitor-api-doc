@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ConfigureRow
+
+   Command, Introduced in version 2.33
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/ConfigureRow
+
+   Applies a part configuration onto a customer order row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order that the configured customer order row belongs to.
+   References CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   customer order row that was configured. References CustomerOrderRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderRowId Int64 The business key identifier of the customer
+   order row to configure.
+   References CustomerOrderRows
+   SessionId Guid The session id of the part configuration to apply to the
+   customer order.
+
+Example
+
+{
+  "CustomerOrderRowId": 0,
+  "SessionId": "00000000-0000-0000-0000-000000000000"
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

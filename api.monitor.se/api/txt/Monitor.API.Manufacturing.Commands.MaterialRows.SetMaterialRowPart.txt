@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetPart
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/MaterialRows/SetPart
+
+   Sets the part of a material row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the updated material row belongs to. References
+   Preparations
+
+   The entity id of the response is the business key of the updated
+   material row. References MaterialRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   MaterialRowId Int64 The business key identifier of the material row to
+   set a part for.
+   References MaterialRows
+     * Mandatory
+
+   PartId Int64 The business key identifier of the part to set on the
+   material row.
+   References Parts
+     * Mandatory
+
+Example
+
+{
+  "MaterialRowId": 0,
+  "PartId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

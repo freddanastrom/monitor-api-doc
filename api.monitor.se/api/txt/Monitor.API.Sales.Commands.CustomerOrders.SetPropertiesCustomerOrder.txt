@@ -1,0 +1,233 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetProperties
+
+   Updates a customer order.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated customer order. References CustomerOrders
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderId Int64 The business key identifier of the customer order
+   to update.
+   References CustomerOrders
+     * Mandatory
+
+   Status NotNullIntegerInput The status of the customer order.
+     * NotInitialized: 0
+     * Registered: 1
+     * OrderConfirmationPrinted: 2
+     * CanNotConfirmDeliveryTime: 3
+     * DeliveryNotePrinted: 4
+     * PartiallyDelivered: 5
+     * History: 9
+
+   PaymentTermId LongInput The business key identifier of the payment term
+   of the customer order.
+   References PaymentTerms
+   PaymentTermDescription StringInput The payment term description of the
+   customer order.
+     * Max length is 35
+
+   GracePeriodInDays IntegerInput The customer order's grace period in
+   days.
+   PaymentMethodId LongInput The business key identifier of the customer
+   order's payment method.
+   References
+   InvoiceType NotNullIntegerInput The invoice type of the customer order.
+     * Standard: 1
+     * Internal: 2
+     * CashReceipt: 3
+     * Interest: 4
+     * OnAccount: 5
+     * DebitNote: 6
+     * ServiceTax: 7
+     * CorrectionInvoice: 8
+     * CollectiveCorrectionInvoice: 9
+
+   DeliveryTermId LongInput The business key identifier of the customer
+   order's delivery term.
+   References DeliveryTerms
+   DeliveryTermDescription StringInput The delivery term description of
+   the customer order.
+     * Max length is 35
+
+   DeliveryMethodId LongInput The business key identifier of the customer
+   order's delivery method.
+   References DeliveryMethods
+   DeliveryMethodDescription StringInput The delivery method description
+   of the customer order.
+     * Max length is 35
+
+   WarehouseId NotNullLongInput The business key identifier of the
+   warehouse that the customer order belongs to.
+   References Warehouses
+   SellerId LongInput The business key identifier of the customer order's
+   seller.
+   References Persons
+   InvoiceCustomerId NotNullLongInput The business key identifier of the
+   invoice customer that the customer order
+   belongs to.
+   References Customers
+   InvoiceStatusPending NotNullBooleanInput Specifies if the invoice
+   created for the customer order should
+   start out as pending.
+   OurReferenceId LongInput The business key identifier of our reference
+   for the customer order.
+   Reference Persons
+   OurReferenceName StringInput The name of our reference for the customer
+   order.
+     * Max length is 80
+
+   BusinessContactReferenceId LongInput The business key identifier of the
+   customer's reference for the customer order.
+   References BusinessContactReferences
+   BusinessContactReferenceName StringInput The name of the customer's
+   reference for the customer order.
+     * Max length is 80
+
+   GoodsLabel1 StringInput The goods label of the customer order.
+     * Max length is 80
+
+   GoodsLabel2 StringInput The goods label of the customer order.
+     * Max length is 80
+
+   OrderDate NotNullDateTimeInput The order date of the customer order.
+   BusinessContactOrderNumber StringInput The end-customer's order number
+   for the customer order.
+     * Max length is 30
+
+   Preliminary NotNullBooleanInput Specifies if the customer order is to
+   be considered preliminary.
+   CategoryString StringInput The category string on the customer order.
+     * Max length is 15
+
+   Introduced in version 2.39
+   ProjectId LongInput The business key identifier of the project to
+   associate the customer order with.
+   References Projects
+   Introduced in version 2.40
+   ConsigneeReferenceId LongInput The business key identifier of the
+   consignee reference to set for the customer order.
+     * References BusinessContactReferences
+
+   Introduced in version 2.41
+   TransportTime IntegerInput The transport time of the customer order in
+   workdays.
+   Introduced in version 2.45
+   PaymentPlanTemplateId LongInput The business key identifier of the
+   customer order's payment plan template.
+   References
+   Introduced in version 2.48
+   ComprehensiveInvoiceGroupingMode NotNullIntegerInput Specifies if the
+   customer order is part of a comprehensive invoice, and how they are
+   grouped.
+     * None: 0
+     * Customer: 1
+     * Order: 2
+     * DeliveryNote: 3
+
+   Introduced in version 2.51
+   Priority NotNullIntegerInput The priority of the customer order.
+   Priority must be between 1 through 9.
+   Introduced in version 2.54
+   PartialDeliveryType NotNullIntegerInput The partial delivery type of
+   the customer.
+     * None: 0
+     * PerOrder: 1
+     * PerRow: 2
+     * NoneDelete: 3 (Introduced in version 22.8)
+     * PerDeliveryDate: 4 (Introduced in version 25.3)
+
+   Introduced in version 22.6
+   ShipmentPayer NotNullIntegerInput Specifies who is responsible for the
+   shipment payment for the customer order.
+     * BuyerPays: 1
+     * SellerPays: 2
+     * OtherPayer: 3
+     * Incoterms: 4
+
+   Introduced in version 23.7
+   DeliveryInstruction StringInput The delivery instruction of the
+   customer order.
+     * Max length is 80
+
+   Introduced in version 23.7
+   ConsigneeReferenceName StringInput The consignee reference name of the
+   customer order.
+     * Max length is 80
+
+   Introduced in version 23.7
+   DestinationForDeliveryTerm StringInput The destination for the delivery
+   term.
+     * Max length is 80
+
+   Introduced in version 24.7
+   Factoring BooleanInput Specifies if factoring is activated for the
+   customer order.
+   Introduced in version 25.7
+
+Example
+
+{
+  "CustomerOrderId": 0,
+  "Status": null,
+  "PaymentTermId": null,
+  "PaymentTermDescription": null,
+  "GracePeriodInDays": null,
+  "PaymentMethodId": null,
+  "InvoiceType": null,
+  "DeliveryTermId": null,
+  "DeliveryTermDescription": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethodDescription": null,
+  "WarehouseId": null,
+  "SellerId": null,
+  "InvoiceCustomerId": null,
+  "InvoiceStatusPending": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "BusinessContactReferenceId": null,
+  "BusinessContactReferenceName": null,
+  "GoodsLabel1": null,
+  "GoodsLabel2": null,
+  "OrderDate": null,
+  "BusinessContactOrderNumber": null,
+  "Preliminary": null,
+  "CategoryString": null,
+  "ProjectId": null,
+  "ConsigneeReferenceId": null,
+  "TransportTime": null,
+  "PaymentPlanTemplateId": null,
+  "ComprehensiveInvoiceGroupingMode": null,
+  "Priority": null,
+  "PartialDeliveryType": null,
+  "ShipmentPayer": null,
+  "DeliveryInstruction": null,
+  "ConsigneeReferenceName": null,
+  "DestinationForDeliveryTerm": null,
+  "Factoring": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

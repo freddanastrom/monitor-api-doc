@@ -1,0 +1,115 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 24.4
+POST https://localhost:8001/sv/001.1/api/v1/Common/DiscountCategoryRows/Create
+
+   Creates a new discount category row.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   this created discount category row. References DiscountCategoryRows.
+
+   The entity id of the response is the business key identifier of the
+   discount category this created row belong to. References
+   DiscountCategories.
+
+Required permission
+
+Modify discount categories
+
+Properties
+
+   Name Type Summary Introduced in
+   DiscountCategoryId Int64 The business key identifier of the discount
+   category this row belong to
+     * References DiscountCategories
+     * Mandatory
+
+   ProductGroupId LongInput The business key identifier of the product
+   group for this row.
+     * References ProductGroups
+
+   PartCodeId LongInput The business key identifier of the part code for
+   this row.
+     * References PartCodes
+
+   PartCategory StringInput The part category for this row.
+     * Max length is 20
+
+   BoundaryType Int32 The boundary type of the row.
+     * Quantity: 0
+     * Value: 1
+
+   Boundary1 NotNullDecimalInput The first boundary of this row.
+   Discount1 NotNullDecimalInput The discount for the first boundary of
+   this row.
+   Boundary2 NotNullDecimalInput The second boundary of this row.
+   Discount2 NotNullDecimalInput The discount for the second boundary of
+   this row.
+   Boundary3 NotNullDecimalInput The third boundary of this row.
+   Discount3 NotNullDecimalInput The discount for the third boundary of
+   this row.
+   Boundary4 NotNullDecimalInput The fourth boundary of this row.
+   Discount4 NotNullDecimalInput The discount for the fourth boundary of
+   this row.
+   Boundary5 NotNullDecimalInput The fifth boundary of this row.
+   Discount5 NotNullDecimalInput The discount for the fifth boundary of
+   this row.
+   Boundary6 NotNullDecimalInput The sixth boundary of this row.
+   Discount6 NotNullDecimalInput The discount for the sixth boundary of
+   this row.
+   Boundary7 NotNullDecimalInput The seventh boundary of this row.
+   Discount7 NotNullDecimalInput The discount for the seventh boundary of
+   this row.
+   Boundary8 NotNullDecimalInput The eighth boundary of this row.
+   Discount8 NotNullDecimalInput The discount for the eighth boundary of
+   this row.
+   Boundary9 NotNullDecimalInput The ninth boundary of this row.
+   Discount9 NotNullDecimalInput The discount for the ninth boundary of
+   this row.
+   Boundary10 NotNullDecimalInput The tenth boundary of this row.
+   Discount10 NotNullDecimalInput The discount for the tenth boundary of
+   this row.
+
+Example
+
+{
+  "DiscountCategoryId": 0,
+  "ProductGroupId": null,
+  "PartCodeId": null,
+  "PartCategory": null,
+  "BoundaryType": 0,
+  "Boundary1": null,
+  "Discount1": null,
+  "Boundary2": null,
+  "Discount2": null,
+  "Boundary3": null,
+  "Discount3": null,
+  "Boundary4": null,
+  "Discount4": null,
+  "Boundary5": null,
+  "Discount5": null,
+  "Boundary6": null,
+  "Discount6": null,
+  "Boundary7": null,
+  "Discount7": null,
+  "Boundary8": null,
+  "Discount8": null,
+  "Boundary9": null,
+  "Discount9": null,
+  "Boundary10": null,
+  "Discount10": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

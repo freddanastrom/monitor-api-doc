@@ -1,0 +1,76 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateReference
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/UpdateReference
+
+   Updates a customer reference.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the updated reference belongs to. References
+   Customers
+
+   The entity id of the response is the business key identifier of the
+   updated customer reference. References BusinessContactReferences
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the customer to update
+   reference for.
+   References Customers
+     * Mandatory
+
+   ReferenceId Int64 The business key identifier of the customer reference
+   to update.
+   References BusinessContactReferences
+     * Mandatory
+
+   Name StringInput The name of the business contact reference.
+   ExtraInformation1 StringInput The first extra information field of the
+   business contact reference.
+   ExtraInformation2 StringInput The second extra information field of the
+   business contact reference.
+   ExtraInformation3 StringInput The third extra information field of the
+   business contact reference.
+   Category StringInput The category of the business contact reference.
+   Note StringInput Any extra notes regarding the business contact
+   reference.
+   CellPhoneNumber StringInput The value of the communication address.
+   PhoneNumber StringInput The value of the communication address.
+   EmailAddress StringInput The value of the communication address.
+   FaxNumber StringInput The value of the communication address.
+
+Example
+
+{
+  "Id": 0,
+  "ReferenceId": 0,
+  "Name": null,
+  "ExtraInformation1": null,
+  "ExtraInformation2": null,
+  "ExtraInformation3": null,
+  "Category": null,
+  "Note": null,
+  "CellPhoneNumber": null,
+  "PhoneNumber": null,
+  "EmailAddress": null,
+  "FaxNumber": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

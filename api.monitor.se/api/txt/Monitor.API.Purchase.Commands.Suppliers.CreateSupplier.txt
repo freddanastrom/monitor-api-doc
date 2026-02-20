@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 2.53
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/Create
+
+   Creates a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier. References Suppliers
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   Name String The name to set for the new supplier.
+     * Mandatory
+     * Max length is 100
+
+   Code String The human readable identifier to set for the new supplier.
+     * Generated from number series by default
+     * Max length is 10
+     * Unique
+
+Example
+
+{
+  "Name": null,
+  "Code": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

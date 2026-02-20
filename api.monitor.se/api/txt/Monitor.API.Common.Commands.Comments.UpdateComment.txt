@@ -1,0 +1,52 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateComment
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/UpdateComment
+
+   Updates the contents of a comment.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the root entity id provided with
+   the command.
+
+   The entity id of the response is the business key identifier of the
+   comment that was updated. References Comments
+
+Properties
+
+   Name Type Summary Introduced in
+   CommentId Int64 The business key identifier of the comment to update.
+   References Comments.
+     * Mandatory
+
+   RootEntityId Int64 The business key identifier of the comment's parent.
+   This value is passed through
+   to the command response.
+     * Mandatory
+
+   Text StringInput The text to set on the comment.
+   RawText StringInput The raw text to set on the comment. In MONITOR this
+   is exclusively used for
+   indexing purposes and is not shown anywhere in the system.
+
+Example
+
+{
+  "CommentId": 0,
+  "RootEntityId": 0,
+  "Text": null,
+  "RawText": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

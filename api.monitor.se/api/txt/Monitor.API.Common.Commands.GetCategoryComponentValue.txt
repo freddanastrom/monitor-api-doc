@@ -1,0 +1,64 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetCategoryComponentValues
+
+   Command, Introduced in version 2.55
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/GetCategoryComponent
+Values
+
+   Gets the category component values for specified bundled category value
+   and category type.
+
+   Returns CategoryComponentValues[] The response will contain one
+   CategoryComponentValue for every CategoryComponent present in the
+   Category specified in the command. Note that non matching
+   CategoryComponentValues in the response will have Value = null.
+
+Required permission
+
+Show person
+
+Properties
+
+   Name Type Summary Introduced in
+   BundledValue String The bundled category value to get category
+   component values for.
+   CategoryType Int32 The category type.
+     * Part: 1
+     * Customer: 2
+     * Supplier: 3
+     * CustomerReference: 4
+     * SupplierReference: 5
+     * Project: 6
+     * FixedAsset: 7
+     * CustomerOrder: 8
+     * Case: 10
+     * WorkCenter: 11
+     * Quote: 12
+     * ManufacturingOrder: 13
+     * Inquiry: 14
+     * PurchaseOrder: 15
+     * Person: 16
+     * SelectionGroup: 20
+     * Account: 21
+     * Seller: 22
+     * BusinessOpportunity: 23
+
+     * Mandatory
+
+Example
+
+{
+  "BundledValue": null,
+  "CategoryType": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

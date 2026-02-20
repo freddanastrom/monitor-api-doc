@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 24.1
+POST https://localhost:8001/sv/001.1/api/v1/Sales/BlanketOrderSales/SetPropertie
+s
+
+   Updates a blanket order sales.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the blanket order sales. References BlanketOrderSales
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderSalesId Int64 The business key identifier of the blanket
+   order sales to update.
+     * Mandatory
+     * References BlanketOrderSales
+
+   ValidFrom NotNullDateTimeInput The valid from date of the blanket
+   order.
+   ValidThrough NotNullDateTimeInput The valid through date of the blanket
+   order.
+   CustomersOrderNumber StringInput The customer's order number of the
+   blanket order.
+     * Max length is 30
+
+   OrderDate NotNullDateTimeInput The order date of the blanket order.
+   CategoryString StringInput The category string of the blanket order.
+     * Max length is 15
+
+Example
+
+{
+  "BlanketOrderSalesId": 0,
+  "ValidFrom": null,
+  "ValidThrough": null,
+  "CustomersOrderNumber": null,
+  "OrderDate": null,
+  "CategoryString": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

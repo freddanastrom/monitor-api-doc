@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateBookingRow
+
+   Type, Introduced in version 2.31
+
+   Updates a booking row.
+
+   Used by the UpdateFinalBookingRows command.
+
+Properties
+
+   Name Type Summary Introduced in
+   BookingRowId Int64 The business key identifier of the booking row.
+   References BookingRows
+     * Mandatory
+
+   AccountId Int64 The business key identifier of the booking row's
+   account.
+   References Accounts
+     * Mandatory
+
+   DebitAmountInCompanyCurrency Decimal The debit amount in company
+   currency to set on the booking row.
+     * Mandatory
+
+   CreditAmountInCompanyCurrency Decimal The credit amount in company
+   currency to set on the booking row.
+     * Mandatory
+
+   CodingEntryElements AddCodingEntryElement[] The coding entry elements
+   to set on the booking row.
+     * Mandatory
+
+   CodingEntryDescription String The description of the coding entry.
+     * Mandatory
+
+   VatRateId LongInput The business key identifier of the VAT rate to set
+   on the booking row.
+     * References VatRates
+
+   Introduced in version 24.2
+   Quantity NotNullDecimalInput Quantity on the booking row.
+   Introduced in version 24.7
+
+Example
+
+{
+  "BookingRowId": 0,
+  "AccountId": 0,
+  "DebitAmountInCompanyCurrency": 0.0,
+  "CreditAmountInCompanyCurrency": 0.0,
+  "CodingEntryElements": null,
+  "CodingEntryDescription": null,
+  "VatRateId": null,
+  "Quantity": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

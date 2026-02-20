@@ -1,0 +1,86 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeQuoteType
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/ChangeQuoteType
+
+   Changes the quote type of a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated quote. References Quotes
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote to change the
+   quote type of.
+   References Quotes
+     * Mandatory
+
+   QuoteTypeId Int64 The business key identifier of the quote type to
+   change to.
+   References QuoteTypes
+     * Mandatory
+
+   UpdatePrices Boolean Specifies if prices should be updated for the
+   quote.
+     * Mandatory
+
+   UpdatePriority Boolean Specifies if priorities should be updated for
+   the quote.
+     * Mandatory
+
+   UpdateCodings Boolean Specifies if codings should be updated for the
+   quote.
+     * Mandatory
+
+   UpdateVatRates Boolean Specifies if VAT rates should be updated for the
+   quote.
+     * Mandatory
+
+   UpdateDocumentComponents Boolean Specifies if document components
+   should be updated for the quote.
+     * Mandatory
+
+   UpdateFormReportConfiguration Boolean Specifies if form report
+   configurations should be updated for the quote.
+     * Mandatory
+
+   UpdateOrderTypeDiscount Boolean Specifies if order type discount should
+   be recalculated on each quote row.
+     * Mandatory
+
+   Introduced in version 25.3
+
+Example
+
+{
+  "QuoteId": 0,
+  "QuoteTypeId": 0,
+  "UpdatePrices": false,
+  "UpdatePriority": false,
+  "UpdateCodings": false,
+  "UpdateVatRates": false,
+  "UpdateDocumentComponents": false,
+  "UpdateFormReportConfiguration": false,
+  "UpdateOrderTypeDiscount": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

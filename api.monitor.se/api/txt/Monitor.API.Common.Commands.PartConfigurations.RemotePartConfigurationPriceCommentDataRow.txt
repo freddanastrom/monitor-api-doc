@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemotePartConfigurationPriceCommentDataRow
+
+   Type, Introduced in version 24.9
+
+   Provides the price and discount to be used in the comment text of a
+   remote configured result row
+
+   Used by the following types:
+     * RemotePartConfigurationPriceCommentDataRow
+
+Properties
+
+   Name Type Summary Introduced in
+   OptionDescription String The name of the option group of the remote
+   configuration
+     * Mandatory
+
+   PartNumber String The part number of the result row of the remote
+   configuration
+     * Mandatory
+
+   PriceEach Decimal The price of the result row
+   Discount Decimal The discount of the result row
+   CurrencyCode String The currency of the result row
+   Introduced in version 26.2
+
+Example
+
+{
+  "OptionDescription": null,
+  "PartNumber": null,
+  "PriceEach": 0.0,
+  "Discount": 0.0,
+  "CurrencyCode": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

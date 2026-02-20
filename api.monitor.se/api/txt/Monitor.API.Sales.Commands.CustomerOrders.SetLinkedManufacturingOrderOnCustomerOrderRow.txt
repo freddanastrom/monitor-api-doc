@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetLinkedManufacturingOrder
+
+   Command, Introduced in version 24.6
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetLinkedManufa
+cturingOrder
+
+   Linked manufacturing order to customer order row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order that the customer order row set linked manufacturing
+   order to. References CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   customer order row that the manufacturing order linked to. References
+   CustomerOrderRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the customer order row to
+   link the manufacturing order.
+     * Mandatory
+     * References CustomerOrderRows
+
+   ManufacturingOrderId Int64 The business key identifier of the
+   manufacturing order linked to customer order row.
+     * Mandatory
+     * References ManufacturingOrders
+
+Example
+
+{
+  "RowId": 0,
+  "ManufacturingOrderId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

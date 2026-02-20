@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+WorkshopScheduleSalaryTypes
+
+   Queryable, Introduced in version 24.4
+GET https://localhost:8001/sv/001.1/api/v1/TimeRecording/WorkshopScheduleSalaryT
+ypes
+
+   Represent a workshop schedule salary type
+
+GUID
+
+830EA6C4-4310-44AB-9B47-565BE491ED8F
+
+Required permission
+
+Show basic data for attendance
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of workshop schedule salary type
+   WorkshopScheduleSalaryTypeRowId Int64 The business key identifier of
+   workshop schedule salary type row
+     * References WorkshopScheduleSalaryTypeRows
+
+   OvertimeTypeId Int64? The business key identifier of overtime type
+     * References OvertimeTypes
+
+   Factor Decimal? The factor of workshop schedule salary type
+   RowIndex Int32? The row index of workshop schedule salary type
+   SalaryTypes SalaryTypes[] List of salary type
+     * References SalaryTypes
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "WorkshopScheduleSalaryTypeRowId": 0,
+  "OvertimeTypeId": null,
+  "Factor": null,
+  "RowIndex": null,
+  "SalaryTypes": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

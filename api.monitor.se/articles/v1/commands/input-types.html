@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Input types | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Input types | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../../../images/favicon.ico">
+    <link rel="stylesheet" href="../../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../../styles/docfx.css">
+    <link rel="stylesheet" href="../../../styles/main.css">
+    <meta property="docfx:navrel" content="../../../toc.html">
+    <meta property="docfx:tocrel" content="../../toc.html">
+    
+    <meta property="docfx:rel" content="../../../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../../../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="input-types.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Articles.V1.Commands.InputTypes">
+<h1 id="input-types">Input types</h1>
+
+<p>In order for the API to recognize if you actually want to set a value or not when processing
+an update command, we have introduced input types. They work by wrapping a potentially
+nullable value in yet another object so that the consumer has to acknowledge that
+they want to update a value.</p>
+<p>Basically, if the API expects an input type and gets the value <code>null</code> instead, it will just
+ignore setting the value. If it receives an input type with the inner value of <code>null</code>, it
+will actually set the domain value to <code>null</code>.</p>
+<h2 id="example">Example</h2>
+<p>An example of this is the <a class="xref" href="https://api.monitor.se/api/Monitor.API.Common.Commands.Comments.UpdateComment.html">UpdateComment</a> command.</p>
+<pre><code class="lang-json">{
+	&quot;CommentId&quot;: &quot;42&quot;,
+	&quot;RootEntityId&quot;: &quot;9827&quot;,
+	&quot;Text&quot;: null,
+	&quot;RawText&quot;: { &quot;Value&quot;: null }
+}
+</code></pre>
+<p>When you issue this command, it will not first see that there is no input at all for the value
+of <code>Text</code>, however <code>RawText</code> has a value that is <code>null</code>.</p>
+<p>This means that the API will not touch the current <code>Text</code> property of the comment, but will
+set the value of <code>RawText</code> to <code>null</code>.</p>
+<h2 id="types">Types</h2>
+<ul>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.DecimalInput.html">DecimalInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.LongInput.html">LongInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.NotNullLongInput.html">NotNullLongInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.NotNullDateTimeInput.html">NotNullDateTimeInput</a></li>
+<li><a class="xref" href="https://api.monitor.se/api/Monitor.API.Infrastructure.StringInput.html">StringInput</a></li>
+</ul>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="input-types.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../../styles/main.js"></script>
+  </body>
+</html>

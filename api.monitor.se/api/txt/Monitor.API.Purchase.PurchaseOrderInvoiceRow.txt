@@ -1,0 +1,107 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PurchaseOrderInvoiceRows
+
+   Queryable, Introduced in version 2.27
+GET https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrderInvoiceRows
+
+   Represents a purchase order invoice row entry
+
+GUID
+
+1A17F9C3-677C-4E68-AA31-7720DE7355AB
+
+Required permission
+
+Show purchase orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the purchase order invoice row.
+   PurchaseOrderDeliveryRowId Int64 The business key identifier of the
+   purchase order delivery row.
+   References PurchaseOrderDeliveryRows
+   CommentId Int64? The business key identifier of the purchase order's
+   invoice row comment.
+   References Comments
+   Comment Comments The internal comment of the purchase order invoice
+   row.
+     * Expandable
+
+   Price Decimal? The price of the row.
+   PriceCurrencyId Int64? The business key identifier of the row price
+   currency.
+   References Currencies
+   PriceLockedFromAutomaticChanges Boolean Specifies if price is locked
+   from automatic changes.
+   PriceIsFuturePrice Boolean Specifies if price is a future price.
+   PriceInCompanyCurrency Decimal? The price of the row in company
+   currency.
+   PriceInCompanyCurrencyCurrencyId Int64? The business key identifier of
+   the currency for the row price in the company currency.
+   References Currencies
+   SetupPrice Decimal? The setup price of the row.
+   SetupPriceCurrencyId Int64? The business key identifier of the currency
+   for the row setup price.
+   References Currencies
+   SetupPriceInCompanyCurrency Decimal? The setup price of the row in
+   company currency.
+   SetupPriceInCompanyCurrencyCurrencyId Int64? The business key
+   identifier of the currency for row setup price in company currency.
+   References Currencies
+   VatRateId Int64 The business key identifier of the row's VAT rate.
+   References VatRates
+   Discount Decimal The discount in percent set for the row.
+   StandardPrice Decimal? The standard price of the row.
+   StandardPriceCurrencyId Int64? The business key identifier of the
+   currency for the row standard price.
+   References Currencies
+   CodingId Int64? The business key identifier of the row's coding.
+   References CodingEntries
+   Introduced in version 2.30
+   Coding Codings The coding of the row.
+     * Expandable
+
+   Introduced in version 2.30
+   LedgerId Int64? The business key identifier of the invoice row's
+   ledger.
+     * References AccountsPayables
+
+   Introduced in version 22.5
+
+Example
+
+{
+  "Id": 0,
+  "PurchaseOrderDeliveryRowId": 0,
+  "CommentId": null,
+  "Comment": null,
+  "Price": null,
+  "PriceCurrencyId": null,
+  "PriceLockedFromAutomaticChanges": false,
+  "PriceIsFuturePrice": false,
+  "PriceInCompanyCurrency": null,
+  "PriceInCompanyCurrencyCurrencyId": null,
+  "SetupPrice": null,
+  "SetupPriceCurrencyId": null,
+  "SetupPriceInCompanyCurrency": null,
+  "SetupPriceInCompanyCurrencyCurrencyId": null,
+  "VatRateId": 0,
+  "Discount": 0.0,
+  "StandardPrice": null,
+  "StandardPriceCurrencyId": null,
+  "CodingId": null,
+  "Coding": null,
+  "LedgerId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

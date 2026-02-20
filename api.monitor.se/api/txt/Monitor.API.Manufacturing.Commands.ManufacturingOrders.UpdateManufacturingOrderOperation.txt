@@ -1,0 +1,115 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Update
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ations/Update
+
+   Updates a manufacturing order operation.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key of the
+   manufacturing order that the updated operation belongs to. References
+   ManufacturingOrders
+
+   The entity id of the response is the business key of the updated
+   manufacturing order operation. References ManufacturingOrderOperations
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderOperationId Int64 The business key identifier of the
+   manufacturing order operation to update.
+   References ManufacturingOrderOperations
+     * Mandatory
+
+   Priority IntegerInput The priority to set on the manufacturing order
+   operation.
+   PlannedQuantity NotNullDecimalInput The planned quantity to set on the
+   manufacturing order operation. This will not replan the manufacturing
+   order.
+   Introduced in version 2.29
+   WipLocation StringInput The WIP location to set on the manufacturing
+   order operation.
+   Introduced in version 2.29
+   PlannedUnitTime NotNullLongInput The planned unit time in C# ticks to
+   set on the manufacturing order operation. This will not replan the
+   manufacturing order.
+   See Types for more information about C# ticks.
+   Introduced in version 2.32
+   PlannedSetupTime NotNullLongInput The planned setup time in C# ticks to
+   set on the manufacturing order operation. This will not replan the
+   manufacturing order.
+   See Types for more information about C# ticks.
+   Introduced in version 2.32
+   PlannedUnitCostInCompanyCurrency NotNullDecimalInput The planned unit
+   cost in company currency to set on the manufacturing order subcontract
+   operation.
+   Introduced in version 2.32
+   PlannedSetupCostInCompanyCurrency NotNullDecimalInput The planned setup
+   cost in company currency to set on the manufacturing order subcontract
+   operation.
+   Introduced in version 2.32
+   Description StringInput The translated description of the manufacturing
+   order operation.
+   Introduced in version 2.54
+   PartialQuantities
+   <xref:Monitor.API.Common.Commands.Shared.PartialQuantityValue>[] The
+   partial quantities for the operation.
+   Introduced in version 23.4
+   ManualOperationStatusId LongInput The business key identifier of the
+   manual operation status.
+   Introduced in version 23.5
+   PlannedStartDate NotNullDateTimeInput Set the planned start date of the
+   manufacturing order operation.
+   Introduced in version 24.5
+   PlannedFinishDate NotNullDateTimeInput Set the planned finish date of
+   the manufacturing order operation.
+   Introduced in version 24.5
+   FixedLeadTime LongInput The fixed lead time in C# ticks to set on the
+   of the manufacturing order operation.
+   See Types for more information about C# ticks.
+   Introduced in version 24.6
+   UnitStaffingFactor DecimalInput Set the unit staffing factor of the
+   manufacturing order operation.
+   Introduced in version 25.8
+   SetupStaffingFactor DecimalInput Set the setup staffing factor of the
+   manufacturing order operation.
+   Introduced in version 25.8
+
+Example
+
+{
+  "ManufacturingOrderOperationId": 0,
+  "Priority": null,
+  "PlannedQuantity": null,
+  "WipLocation": null,
+  "PlannedUnitTime": null,
+  "PlannedSetupTime": null,
+  "PlannedUnitCostInCompanyCurrency": null,
+  "PlannedSetupCostInCompanyCurrency": null,
+  "Description": null,
+  "PartialQuantities": null,
+  "ManualOperationStatusId": null,
+  "PlannedStartDate": null,
+  "PlannedFinishDate": null,
+  "FixedLeadTime": null,
+  "UnitStaffingFactor": null,
+  "SetupStaffingFactor": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

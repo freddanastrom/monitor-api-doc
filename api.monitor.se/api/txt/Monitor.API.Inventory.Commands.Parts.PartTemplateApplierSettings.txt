@@ -1,0 +1,143 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PartTemplateApplierSettings
+
+   Type, Introduced in version 2.47
+
+   Specifies the settings to use when applying a part template to a part.
+
+Properties
+
+   Name Type Summary Introduced in
+   CopyValues Boolean Whether or not to copy any of the values from the
+   template.
+   CopyPartType Boolean Whether or not to copy the part type from the
+   template.
+   CopyManageStockBalance Boolean Whether or not to copy the stock balance
+   management strategy from the template.
+   CopyCountryOfOriginId Boolean Whether or not to copy the country of
+   origin from the template.
+   CopyPartStatus Boolean Whether or not to copy the part status from the
+   template.
+   CopyCategoryString Boolean Whether or not to copy the category string
+   from the template.
+   CopyPartActivityTemplate Boolean Whether or not to copy the part
+   activity template from the template.
+   CopyPartCodeId Boolean Whether or not to copy the part code from the
+   template.
+   CopyProductGroupId Boolean Whether or not to copy the product group
+   from the template.
+   CopyAbcCodeId Boolean Whether or not to copy the ABC code from the
+   template.
+   CopyDeductSalesForecast Boolean Whether or not to copy the sales
+   forecast deduction type from the template.
+   CopyLotSizingRule Boolean Whether or not to copy the lot sizing rule
+   from the template.
+   CopySafetyTime Boolean Whether or not to copy the safety time from the
+   template.
+   CopyEoq Boolean Whether or not to copy the EOQ from the template.
+   CopySafetyStock Boolean Whether or not to copy the safety stock from
+   the template.
+   CopyAnnualVolume Boolean Whether or not to copy annual volume from the
+   template.
+   CopyReorderPoint Boolean Whether or not to copy the reorder point from
+   the template.
+   CopyTraceabilityMode Boolean Whether or not to copy the traceability
+   mode from the template.
+   CopyAutomaticReportingMode Boolean Whether or not to copy the automatic
+   reporting mode from the template.
+   CopySerialNumberGeneration Boolean Whether or not to copy the serial
+   number generation strategy from the template.
+   CopySerialNumberGenerationSource Boolean Whether or not to copy the
+   serial number generation source from the template.
+   CopyPreparerId Boolean Whether or not to copy the preparer from the
+   template.
+   CopySalesOverheadMarkup Boolean Whether or not to copy the sales
+   overhead markup from the template.
+   CopyProfitMarkupId Boolean Whether or not to copy the profit markup
+   from the template.
+   CopyDeductionMethod Boolean Whether or not to copy the sales forecast
+   deduction method from the template.
+   CopyAllowOrderCreationFromCustomerOrder Boolean Whether or not to copy
+   the customer order creation permission from the template.
+   CopyRoundingBase Boolean Whether or not to copy the rounding base from
+   the template.
+   CopyLeadTime Boolean Whether or not to copy the lead time from the
+   template.
+   CopyManufacturingLabelType Boolean Whether or not to copy the
+   manufacturing transport label type from the template.
+   CopyUseRandomLocationStorage Boolean Whether or not to copy the random
+   location storage strategy from the template.
+   CopyPurchaseLabelType Boolean Whether or not to copy the purchase
+   transport label type from the template.
+   CopySalesLabelType Boolean Whether or not to copy the sales transport
+   label type from the template.
+   ApplyInAllWarehouses Boolean Whether or not to apply copy to all
+   warehouses.
+   CopyPlanningMethod Boolean Whether or not to copy planning method from
+   the template.
+   Introduced in version 2.48
+   CopyContact Boolean Whether or not to copy contact from the template.
+   Introduced in version 2.48
+   CopyProjectId Boolean Whether or not to copy project from the template.
+   Introduced in version 2.48
+   CopyStatisticalGoodsCodeId Boolean Whether or not to copy statistical
+   goods code from the template.
+   Introduced in version 2.48
+   CopyLithuanianCountyOfOrigin Boolean? Whether or not to copy the
+   lithuanian county of origin from the template.
+   Only used in the Lithuanian country package.
+   Introduced in version 25.8
+
+Example
+
+{
+  "CopyValues": false,
+  "CopyPartType": false,
+  "CopyManageStockBalance": false,
+  "CopyCountryOfOriginId": false,
+  "CopyPartStatus": false,
+  "CopyCategoryString": false,
+  "CopyPartActivityTemplate": false,
+  "CopyPartCodeId": false,
+  "CopyProductGroupId": false,
+  "CopyAbcCodeId": false,
+  "CopyDeductSalesForecast": false,
+  "CopyLotSizingRule": false,
+  "CopySafetyTime": false,
+  "CopyEoq": false,
+  "CopySafetyStock": false,
+  "CopyAnnualVolume": false,
+  "CopyReorderPoint": false,
+  "CopyTraceabilityMode": false,
+  "CopyAutomaticReportingMode": false,
+  "CopySerialNumberGeneration": false,
+  "CopySerialNumberGenerationSource": false,
+  "CopyPreparerId": false,
+  "CopySalesOverheadMarkup": false,
+  "CopyProfitMarkupId": false,
+  "CopyDeductionMethod": false,
+  "CopyAllowOrderCreationFromCustomerOrder": false,
+  "CopyRoundingBase": false,
+  "CopyLeadTime": false,
+  "CopyManufacturingLabelType": false,
+  "CopyUseRandomLocationStorage": false,
+  "CopyPurchaseLabelType": false,
+  "CopySalesLabelType": false,
+  "ApplyInAllWarehouses": false,
+  "CopyPlanningMethod": false,
+  "CopyContact": false,
+  "CopyProjectId": false,
+  "CopyStatisticalGoodsCodeId": false,
+  "CopyLithuanianCountyOfOrigin": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,58 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+EimDocumentTypes
+
+   Queryable, Introduced in version 22.5
+GET https://localhost:8001/sv/001.1/api/v1/Purchase/EimDocumentTypes
+
+   Represents an EIM document type.
+
+GUID
+
+A5EC82C0-BD86-44D1-A6AF-DB103D802E3D
+
+Required permission
+
+Show attachment types
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the document type.
+   Number Int64 The human readable identifier of the document type.
+     * Unique
+
+   Description String The name of the document type.
+     * Max length is 400
+
+   Introduced in version 25.9
+   IsDefaultImportType Boolean Specifies if the type is the default type
+   for E-invoice imports.
+   Introduced in version 25.9
+   IsDefaultMonitorExpenseType Boolean Specifies if the type is the
+   default type for imports from Monitor Expense.
+   Introduced in version 25.9
+   IsDefaultBankIntegrationType Boolean Specifies if the type is the
+   default type for imports via bank integration.
+   Introduced in version 25.9
+
+Example
+
+{
+  "Id": 0,
+  "Number": 0,
+  "Description": null,
+  "IsDefaultImportType": false,
+  "IsDefaultMonitorExpenseType": false,
+  "IsDefaultBankIntegrationType": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

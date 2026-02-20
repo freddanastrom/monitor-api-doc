@@ -1,0 +1,273 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>AddNewOrderBoundRecording | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="AddNewOrderBoundRecording | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.TimeRecording.Commands.Recording.AddNewOrderBoundRecording.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.TimeRecording.Commands.Recording.AddNewOrderBoundRecording">
+<h1 id="addneworderboundrecording">AddNewOrderBoundRecording</h1>
+
+<p><em>Command, Introduced in version 2.27</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AddNewOrderBoundRecording
+</code></pre>
+<p>Adds a new work recording interval as an adjustment on an existing recording day.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the recording day
+that was updated. References <a class="xref" href="Monitor.API.TimeRecording.RecordingDay.html">RecordingDays</a></p>
+<p>The entity id of the response is the business key identifier of the created work interval.
+References <a class="xref" href="Monitor.API.TimeRecording.WorkInterval.html">WorkIntervals</a></p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Record
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EmployeeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the employee to create the recording for.<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a>.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SigningEmployeeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the signing employee if different from the reporting employee. <br><br>Usually used for machine recording to indicate the operator.<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a>.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>RecordingDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetime">DateTime</a></td>
+<td>The date of the day to add the recording to.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>StartTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The start of the recording.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>EndTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
+<td>The end of the recording.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>BundleId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.guid">Guid</a>?</td>
+<td>An identifier used to bundle work together. <br><br>If unspecified a new guid will be generated.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>IsSetupTime</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Specifies if this was a setup-time recording.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OperationId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the operation to report.<br><br>References <a class="xref" href="Monitor.API.Manufacturing.ManufacturingOrderOperation.html">ManufacturingOrderOperations</a>.<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity to report. Leave as zero to only report time.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WipLocation</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>Work in progress location (goods location)<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ReportingWorkcenterId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>Used to specify reporting workcenter. If not specified, the operations workcenter will be used for the reporting.<br><br>References <a class="xref" href="Monitor.API.Manufacturing.WorkCenter.html">WorkCenters</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>Rejections</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.AddRejectionRow.html">AddRejectionRow</a>[]</td>
+<td>The rejections to report. <br><br>See also <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html">ReportManufacturingOrderOperation</a>.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Locations</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.AddLocationRow.html">AddLocationRow</a>[]</td>
+<td>The new locations to create when reporting.<br>Ignored if part does not manage stock balance.<br><br>See also <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html">ReportManufacturingOrderOperation</a>.<br><br><ul><li>Mandatory (if operation is last, part manages stock balance, has non-zero reported quantity and existing locations have not been added)</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Comment</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.SetComment.html">SetComment</a></td>
+<td>Comment to link to the recording.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>ExistingLocations</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ExistingLocationRow.html">ExistingLocationRow</a>[]</td>
+<td>The existing locations to report to.<br>Ignored if part does not manage stock balance.<br><br>See also <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html">ReportManufacturingOrderOperation</a>.<br><br><ul><li>References <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ExistingLocationRow.html">ExistingLocationRow</a></li><li>Mandatory (if operation is last, part manages stock balance, has non-zero reported quantity and new locations have not been added)</li></ul></td>
+<td>Introduced in version 2.43</td>
+</tr>
+<tr>
+<td>ManufacturingOrderMaterialReportings</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderMaterial.html">ReportManufacturingOrderMaterial</a>[]</td>
+<td>The manual material reportings for the order bound recording.<br></td>
+<td>Introduced in version 22.2</td>
+</tr>
+<tr>
+<td>TraceableManufacturingOrderMaterialReportings</td>
+<td><a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.ReportTraceableManufacturingOrderMaterial.html">ReportTraceableManufacturingOrderMaterial</a>[]</td>
+<td>The manual traceable material reportings for the order bound recording.<br></td>
+<td>Introduced in version 22.2</td>
+</tr>
+<tr>
+<td>TraceabilityData</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.Reporting.SetManufacturingOrderOperationReportingTraceabilityData.html">SetManufacturingOrderOperationReportingTraceabilityData</a></td>
+<td>The traceability data to apply when reporting the operation.<br><br><ul><li>Mandatory (if operation requires traceability data to be reported)</li></ul></td>
+<td>Introduced in version 22.2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;EmployeeId&quot;: 0,
+  &quot;SigningEmployeeId&quot;: null,
+  &quot;RecordingDate&quot;: &quot;0001-01-01T00:00:00&quot;,
+  &quot;StartTime&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;EndTime&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;BundleId&quot;: null,
+  &quot;IsSetupTime&quot;: false,
+  &quot;OperationId&quot;: 0,
+  &quot;ReportedQuantity&quot;: 0.0,
+  &quot;WipLocation&quot;: null,
+  &quot;ReportingWorkcenterId&quot;: null,
+  &quot;Rejections&quot;: null,
+  &quot;Locations&quot;: null,
+  &quot;Comment&quot;: null,
+  &quot;ExistingLocations&quot;: null,
+  &quot;ManufacturingOrderMaterialReportings&quot;: null,
+  &quot;TraceableManufacturingOrderMaterialReportings&quot;: null,
+  &quot;TraceabilityData&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.TimeRecording.Commands.Recording.AddNewOrderBoundRecording.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateMailingAddress
+
+   Command, Introduced in version 22.6
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/UpdateMailingAddr
+ess
+
+   Updates the mailing address of a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier. References Suppliers
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify supplier
+
+Properties
+
+   Name Type Summary Introduced in
+   SupplierId Int64 The business key identifier of the supplier to update
+   properties on.
+     * References Suppliers
+     * Mandatory
+
+   Addressee StringInput The addressee of the address.
+     * Max length is 100
+
+   Field1 StringInput The first field of the address.
+     * Max length is 50
+
+   Field2 StringInput The second field of the address.
+     * Max length is 50
+
+   Field3 StringInput The third field of the address.
+     * Max length is 50
+
+   Field4 StringInput The fourth field of the address.
+     * Max length is 50
+
+   Field5 StringInput The fifth field of the address.
+     * Max length is 50
+
+   Locality StringInput The locality of the address.
+     * Max length is 50
+
+   Region StringInput The region of the address.
+     * Max length is 50
+
+   PostalCode StringInput The postal code of the address.
+     * Max length is 10
+
+   LanguageId NotNullLongInput The business key identifier of the language
+   code.
+     * References LanguageCodes
+
+   FormReportTranslationGroupId LongInput The business key identifier of
+   the form report translation group.
+     * References FormReportTranslationGroups
+
+   SetAddressCountry SetAddressCountry Sets the country of the delivery
+   address.
+
+Example
+
+{
+  "SupplierId": 0,
+  "Addressee": null,
+  "Field1": null,
+  "Field2": null,
+  "Field3": null,
+  "Field4": null,
+  "Field5": null,
+  "Locality": null,
+  "Region": null,
+  "PostalCode": null,
+  "LanguageId": null,
+  "FormReportTranslationGroupId": null,
+  "SetAddressCountry": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

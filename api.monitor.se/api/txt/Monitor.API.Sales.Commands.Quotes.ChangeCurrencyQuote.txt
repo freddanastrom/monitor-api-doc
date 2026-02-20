@@ -1,0 +1,62 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ChangeCurrency
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/ChangeCurrency
+
+   Changes the currency of a quote.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated quote. References Quotes
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify quote
+
+Properties
+
+   Name Type Summary Introduced in
+   QuoteId Int64 The business key identifier of the quote.
+   References Quotes
+     * Mandatory
+
+   CurrencyId Int64 The business key identifier of the currency to change
+   to.
+   References Currencies
+     * Mandatory
+
+   ConvertPrice Boolean Specifies if prices for the quote should be
+   converted to the new currency.
+     * Mandatory
+
+   UseForwardRate Boolean Specifies if a customer exchange rate should be
+   applied.
+     * Mandatory
+
+   ExchangeRate Decimal? The custom exchange rate to apply for the
+   currency change.
+
+Example
+
+{
+  "QuoteId": 0,
+  "CurrencyId": 0,
+  "ConvertPrice": false,
+  "UseForwardRate": false,
+  "ExchangeRate": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

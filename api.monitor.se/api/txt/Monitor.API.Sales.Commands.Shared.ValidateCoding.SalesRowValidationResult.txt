@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesRowValidationResult
+
+   Type, Introduced in version 24.6
+
+   The validation result of a transient row.
+
+Properties
+
+   Name Type Summary Introduced in
+   RowIdentifier Guid The transient identifier of the validated row.
+     * References SalesRowValidationTemplate
+
+   InvalidCodings SalesCodingValidationResult[] The codings that did not
+   pass the validation.
+
+Example
+
+{
+  "RowIdentifier": "00000000-0000-0000-0000-000000000000",
+  "InvalidCodings": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

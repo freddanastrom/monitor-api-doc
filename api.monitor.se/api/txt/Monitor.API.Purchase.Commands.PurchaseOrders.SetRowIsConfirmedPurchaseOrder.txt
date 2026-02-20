@@ -1,0 +1,51 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetRowIsConfirmed
+
+   Command, Introduced in version 2.41
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/PurchaseOrders/SetRowIsConf
+irmed
+
+   Sets the confirmation state of a purchase order row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the purchase order that the updated purchase order row belongs to.
+   References PurchaseOrders
+
+   The entity id of the response is the business key identifier of the
+   updated purchase order row. References PurchaseOrderRows
+
+Required permission
+
+Modify purchase order
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderRowId Int64 The business key identifier of the purchase
+   order row to set the confirmation state for.
+     * Mandatory
+     * References PurchaseOrderRows
+
+   IsConfirmed Boolean Specifies the confirmation state to set for the
+   purchase order row.
+     * Mandatory
+
+Example
+
+{
+  "PurchaseOrderRowId": 0,
+  "IsConfirmed": false
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

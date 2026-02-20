@@ -1,0 +1,47 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateVisitingAddress
+
+   Command, Introduced in version 2.46
+POST https://localhost:8001/sv/001.1/api/v1/Sales/Customers/CreateVisitingAddres
+s
+
+   Creates a visiting address for the customer if it does not have one
+   already, otherwise the information for the existing one is returned.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer that the visiting address was created for. References
+   Customers
+
+   The entity id of the response is the business key identifier of the
+   created visiting address. References Addresses
+
+Required permission
+
+Modify customer
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of the customer to create
+   a visiting address for.
+     * Mandatory
+     * References Customers
+
+Example
+
+{
+  "CustomerId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,93 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddNewIndirectWorkRecording
+
+   Command, Introduced in version 2.26
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/RecordingDays/AddNewIn
+directWorkRecording
+
+   Adds a new interval as an adjustment on an existing recording day.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the recording day that the the work was added to. References
+   RecordingDays
+
+   The entity id of the response is the business key identifier of the
+   created work interval. References WorkIntervals
+
+Required permission
+
+Record
+
+Properties
+
+   Name Type Summary Introduced in
+   EmployeeId Int64 The business key identifier of the employee to create
+   the recording for.
+   References Persons.
+     * Mandatory
+
+   SigningEmployeeId Int64? The business key identifier of the signing
+   employee if different from the reporting employee.
+   Usually used for machine recording to indicate the operator.
+   References Persons.
+   RecordingDate DateTime The date of the day to add the recording to.
+     * Mandatory
+
+   StartTime DateTimeOffset The start of the recording.
+     * Mandatory
+
+   EndTime DateTimeOffset The end of the recording.
+     * Mandatory
+
+   IndirectWorkCodeId Int64 The business key identifier of the indirect
+   work code.
+   References IndirectWorkCodes
+     * Mandatory
+
+   Comment SetComment Comment to link to the recording.
+     * Mandatory (if the comment input type of the indirect work code is
+       mandatory)
+
+   OperationId Int64? The business key identifier of an operation to link
+   the indirect work to.
+   When specified the recording will also create a manufacturing order
+   reporting linked to the
+   specified operation. The time will be reported according to the
+   indirect work code's
+   affects order setting. See IndirectWorkCodes.
+   References ManufacturingOrderOperations.
+   Introduced in version 2.27
+   ReportingWorkCenterId Int64? The business key identifier of a work
+   center used to specify reporting workcenter. If not specified,
+   the operations work center will be used for the reporting.
+   Only relevant when also supplying the business key identifier of an
+   operation (OperationId).
+   References WorkCenters.
+   Introduced in version 2.27
+
+Example
+
+{
+  "EmployeeId": 0,
+  "SigningEmployeeId": null,
+  "RecordingDate": "0001-01-01T00:00:00",
+  "StartTime": "0001-01-01T00:00:00+00:00",
+  "EndTime": "0001-01-01T00:00:00+00:00",
+  "IndirectWorkCodeId": 0,
+  "Comment": null,
+  "OperationId": null,
+  "ReportingWorkCenterId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

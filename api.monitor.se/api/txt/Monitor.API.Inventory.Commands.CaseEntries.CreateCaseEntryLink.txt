@@ -1,0 +1,50 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateCaseEntryLink
+
+   Command, Introduced in version 25.1
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/CaseEntryLinks/CreateCaseE
+ntryLink
+
+   Creates a new case entry link.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the case entry link. References CaseEntryLinks
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new case
+
+Properties
+
+   Name Type Summary Introduced in
+   ParentId Int64 The business key identifier of the case entry referenced
+   as parent.
+     * References CaseEntry
+     * Mandatory
+
+   ChildId Int64 The business key identifier of the case entry referenced
+   as child.
+     * References CaseEntry
+     * Mandatory
+
+Example
+
+{
+  "ParentId": 0,
+  "ChildId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

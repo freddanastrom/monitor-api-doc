@@ -1,0 +1,73 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateActivity
+
+   Command, Introduced in version 22.7
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateActivity
+
+   Updates an activity under a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the updated activity belongs to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   updated part activity. References PartActivities
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartActivityId Int64 The business key identifier of the part activity
+   to update.
+     * References PartActivities
+     * Mandatory
+
+   PartActivityTypeId NotNullLongInput The business key identifier for the
+   type of the activity.
+     * References PartActivityTypes
+
+   Description StringInput The description of the activity.
+     * Not nullable
+     * Max length is 80
+
+   ResponsibleUserId NotNullLongInput The business key identifier of the
+   responsible user.
+     * References ApplicationUsers
+
+   PlannedCompletionDate NotNullDateTimeInput The planned completion date
+   of the activity.
+   Status NotNullIntegerInput The status to set for the activity.
+     * Registered: 1
+     * InProgress: 2
+     * History: 9
+
+   Reminder NotNullBooleanInput Whether or not a reminder should be added
+   for the activity.
+     * true by default
+
+Example
+
+{
+  "PartActivityId": 0,
+  "PartActivityTypeId": null,
+  "Description": null,
+  "ResponsibleUserId": null,
+  "PlannedCompletionDate": null,
+  "Status": null,
+  "Reminder": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

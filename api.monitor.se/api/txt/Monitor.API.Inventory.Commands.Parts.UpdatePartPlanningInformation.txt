@@ -1,0 +1,151 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePartPlanningInformation
+
+   Command, Introduced in version 2.35
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdatePartPlanningIn
+formation
+
+   Updates a part planning information.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the planning information belongs to. References Parts
+
+   The entity id of the response is the id of the part planning
+   information.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartPlanningInformationId Int64 The business key identifier of the part
+   planning information to update.
+   References PartPlanningInformation
+     * Mandatory
+
+   LotSizingRule IntegerInput The lot sizing rule for the part.
+     * LotForLot: 1
+     * FixedQuantity: 2
+     * PeriodRequirement: 3
+     * Bucketpart: 4
+     * Linked: 5
+
+   AcquisitionWarehouseId LongInput The business key identifier of the
+   warehouse to refill from.
+   References Warehouses
+   AbcCodeId LongInput The business key identifier of the AbcCode used.
+   References AbcCodes
+   Introduced in version 2.46
+   LeadTime LongInput The lead time for the part.
+   Introduced in version 2.46
+   SafetyStock DecimalInput The safety stock for the part .
+   Introduced in version 2.46
+   Eoq DecimalInput The economic order quantity.
+   Introduced in version 2.46
+   MinQuantity DecimalInput The minimum order quantity (both purchase and
+   manufacturing).
+   Introduced in version 2.46
+   RoundingBase DecimalInput The rounding quantity for orders.
+   Introduced in version 2.46
+   MaxQuantity DecimalInput The maximum quantity per order when
+   manufacturing.
+   Introduced in version 2.46
+   ContactId LongInput The business key identifier of the contact person
+   of the part planning information.
+   References Persons
+   Introduced in version 2.46
+   AllowOrderCreationFromCustomerOrder BooleanInput Allow to create orders
+   from customer order (manufacturing order for manufactured parts and
+   purchase orders for purchased parts).
+   Introduced in version 2.46
+   SafetyTime NotNullLongInput Safety time.
+   Introduced in version 2.51
+   DefaultTransferProfileId LongInput The business key identifier of the
+   default transfer profile.
+   Introduced in version 22.1
+   PlanningMethod IntegerInput The planning method of the part planning
+   information.
+   When the planning method is of type Physical the lot sizing rule will
+   automaticly be changed to BucketPart.
+     * Netting: 0
+     * StockRefill: 1
+     * Physical: 2
+
+   Introduced in version 22.1
+   AnnualVolume NotNullDecimalInput The annual volume of the part planning
+   information.
+   Introduced in version 22.3
+   ReorderPoint NotNullDecimalInput The reorder point of the part planning
+   information.
+   Introduced in version 22.3
+   PalletQuantity NotNullDecimalInput The pallet quantity of the part
+   planning information.
+   Introduced in version 22.3
+   AnnualVolumePace NotNullDecimalInput The annual volume pace of the part
+   planning information.
+   Introduced in version 22.3
+   EoqPace NotNullDecimalInput The EOQ pace of the part planning
+   information.
+   Introduced in version 22.3
+   LotSizingPeriod NotNullLongInput The lot sizing period of the part
+   planning information in .NET ticks.
+   Introduced in version 22.3
+   DeductSalesForecast NotNullIntegerInput The deduct sales forecast of
+   the part planning information.
+     * None: 0
+     * LeadTime: 1
+     * Now: 2
+
+   Introduced in version 22.3
+   DeductionMethod NotNullIntegerInput The deduction method of the part
+   planning information.
+     * Percent: 0
+     * TimeOrder: 1
+     * Closest: 2
+     * ClosestBefore: 3
+     * PeriodicIntervals: 4
+
+   Introduced in version 22.3
+
+Example
+
+{
+  "PartPlanningInformationId": 0,
+  "LotSizingRule": null,
+  "AcquisitionWarehouseId": null,
+  "AbcCodeId": null,
+  "LeadTime": null,
+  "SafetyStock": null,
+  "Eoq": null,
+  "MinQuantity": null,
+  "RoundingBase": null,
+  "MaxQuantity": null,
+  "ContactId": null,
+  "AllowOrderCreationFromCustomerOrder": null,
+  "SafetyTime": null,
+  "DefaultTransferProfileId": null,
+  "PlanningMethod": null,
+  "AnnualVolume": null,
+  "ReorderPoint": null,
+  "PalletQuantity": null,
+  "AnnualVolumePace": null,
+  "EoqPace": null,
+  "LotSizingPeriod": null,
+  "DeductSalesForecast": null,
+  "DeductionMethod": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

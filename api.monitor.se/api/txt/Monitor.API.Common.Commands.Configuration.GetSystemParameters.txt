@@ -1,0 +1,38 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetSystemParameters
+
+   Command, Introduced in version 2.48
+POST https://localhost:8001/sv/001.1/api/v1/Common/Commands/GetSystemParameters
+
+   Retrieves the system parameters of the currently active company.
+
+   Returns a set of key value pairs where the key is always a string, see
+   System parameters.
+
+Required permission
+
+Show system settings
+
+Properties
+
+   Name Type Summary Introduced in
+   Parameters String[] Specifies which system parameters to return in the
+   result.
+     * All by default
+
+Example
+
+{
+  "Parameters": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

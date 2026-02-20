@@ -1,0 +1,40 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PrintDeliveryNoteDelivered
+
+   Command, Introduced in version 2.38
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/PrintDeliveryNoteD
+elivered
+
+   Prints a delivery note (delivered) for the given customer order
+   invoice.
+
+   Returns bool
+
+Required permission
+
+Report delivery
+
+Properties
+
+    Name              Type                       Summary           Introduced in
+   Command CreateDeliveryNoteDelivered The create command that will
+   generate the delivery note.
+   References CreateDeliveryNoteDelivered
+     * Mandatory
+
+Example
+
+{
+  "Command": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

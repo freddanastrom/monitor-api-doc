@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveScheduleCycle
+
+   Command, Introduced in version 24.5
+POST https://localhost:8001/sv/001.1/api/v1/TimeRecording/Persons/RemoveSchedule
+Cycle
+
+   Removes a person schedule cycle.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the personnel record that the person schedule cycle was removed.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify person
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the person schedule cycle to
+   remove.
+     * Mandatory
+     * References PersonScheduleCycles
+
+Example
+
+{
+  "Id": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

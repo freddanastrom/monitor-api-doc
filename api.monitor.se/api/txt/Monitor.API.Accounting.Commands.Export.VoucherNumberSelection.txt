@@ -1,0 +1,33 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+VoucherNumberSelection
+
+   Type, Introduced in version 23.9
+
+   Used to make a selection on voucher numbers.
+
+Properties
+
+      Name    Type               Summary              Introduced in
+   FromNumber Int64 The voucher number to select from.
+     * Mandatory
+
+   ToNumber   Int64 The voucher number to select to.
+     * Mandatory
+
+Example
+
+{
+  "FromNumber": 0,
+  "ToNumber": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

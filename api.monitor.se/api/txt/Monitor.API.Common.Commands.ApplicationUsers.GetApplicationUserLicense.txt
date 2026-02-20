@@ -1,0 +1,46 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+GetLicense
+
+   Command, Introduced in version 23.4
+POST https://localhost:8001/sv/001.1/api/v1/Common/ApplicationUsers/GetLicense
+
+   Get the current license information for an application user.
+
+   Gets the licence information for a user specified by either or .
+
+   Returns
+   <xref:Monitor.API.Common.Commands.ApplicationUsers.UserLicenceInformati
+   on>
+
+Required permission
+
+Show user
+
+Properties
+
+   Name Type Summary Introduced in
+   ApplicationUserId Int64? The business key identifier of the application
+   user to get license for.
+     * Mandatory (if no Username provided)
+
+   Username String The username of the user to get licence information
+   for.
+     * Mandatory (if no ApplicationUserId provided)
+
+Example
+
+{
+  "ApplicationUserId": null,
+  "Username": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

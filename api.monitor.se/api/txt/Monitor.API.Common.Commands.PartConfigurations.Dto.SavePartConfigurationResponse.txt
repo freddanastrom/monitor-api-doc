@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SavePartConfigurationResponse
+
+   Type, Introduced in version 23.2
+
+   Represents the response from a save remote part configuration session
+   command.
+
+   Used by SaveRemotePartConfigurationSession.
+
+Properties
+
+   Name Type Summary Introduced in
+   PartConfigurationId Int64 The business key identifier of the part
+   configuration.
+     * References PartConfigurations
+
+   StandardPrice Decimal? The standard price of the part configuration.
+   WeightPerUnit Decimal? The weight per unit of the part configuration.
+   FreeText String The free text the part configuration generate for
+   order- / quote- row.
+   FreeTextHtml String The free text HTML the part configuration generate
+   for order- / quote- row.
+
+Example
+
+{
+  "PartConfigurationId": 0,
+  "StandardPrice": null,
+  "WeightPerUnit": null,
+  "FreeText": null,
+  "FreeTextHtml": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

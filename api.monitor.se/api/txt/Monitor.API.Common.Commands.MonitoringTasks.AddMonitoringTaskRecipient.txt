@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddRecipient
+
+   Command, Introduced in version 24.7
+POST https://localhost:8001/sv/001.1/api/v1/Common/MonitoringTasks/AddRecipient
+
+   Adds recipient to monitoring task.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the monitoring task that the recipient was added to.
+
+   The entity id of the response is the business key identifier of the
+   added monitoring task recipient.
+
+   References MonitoringTaskRecipients
+
+Required permission
+
+Create and handle all monitoring tasks
+
+Properties
+
+   Name Type Summary Introduced in
+   TaskId Int64 The business key identifier of the monitoring task that
+   the recipient belongs to.
+     * Mandatory
+     * References MonitoringTasks
+
+   LanguageCodeId Int64 The business key identifier of the language code
+   used in the recipient.
+     * Mandatory
+     * References LanguageCodes
+
+   RecipientType Int32 Specifies the type of the monitoring task's
+   recipient.
+     * EmailRecipient: 0
+     * NotificationRecipient: 1
+     * UserEmailRecipient: 2
+
+   Email String Specifies the mail of recipient if recipient type is
+   email.
+     * Max length is 2500
+
+   ApplicationUserId Int64? The business key identifier of the application
+   user of the monitoring task's recipient.
+     * References ApplicationUsers
+
+Example
+
+{
+  "TaskId": 0,
+  "LanguageCodeId": 0,
+  "RecipientType": 0,
+  "Email": null,
+  "ApplicationUserId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

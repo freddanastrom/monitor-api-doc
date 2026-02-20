@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemovePartDefaultTransportLabel
+
+   Command, Introduced in version 24.1
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/PartDefaultTransportLabels
+/RemovePartDefaultTransportLabel
+
+   Remove a part default transport label.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the removed part default transport label. References
+   PartDefaultTransportLabels
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartDefaultTransportLabelId Int64 The business key identifier of the
+   part default transport label to remove.
+     * References PartDefaultTransportLabels
+     * Mandatory
+
+Example
+
+{
+  "PartDefaultTransportLabelId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

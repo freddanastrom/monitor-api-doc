@@ -1,0 +1,73 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 23.9
+POST https://localhost:8001/sv/001.1/api/v1/Sales/BlanketOrderSales/Create
+
+   Creates a new blanket order sales.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the created blanket order sales. References BlanketOrderSales
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Create new blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerId Int64 The business key identifier of the customer to create
+   a blanket order for.
+     * References Customers
+     * Mandatory
+
+   ValidFrom DateTimeOffset? The valid from date of the blanket order.
+     * Today by default
+
+   ValidThrough DateTimeOffset The valid through date of the blanket
+   order.
+     * Mandatory
+
+   OrderTypeId Int64? The business key identifier of the blanket order's
+   type.
+     * References BlanketOrderSalesTypes
+     * Last used order type by default
+
+   OrderNumber String The human readable identifier of the blanket order.
+     * Generated from number series and order type by default
+     * Max length is 15
+
+   WarehouseId Int64? The business key identifier of the warehouse to set
+   for the blanket order sales.
+     * Same warehouse as the logged in user by default
+
+   Introduced in version 26.2
+   Rows AddRow[] Specifies the blanket order sales rows to add to the new
+   blanket order.
+
+Example
+
+{
+  "CustomerId": 0,
+  "ValidFrom": null,
+  "ValidThrough": "0001-01-01T00:00:00+00:00",
+  "OrderTypeId": null,
+  "OrderNumber": null,
+  "WarehouseId": null,
+  "Rows": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

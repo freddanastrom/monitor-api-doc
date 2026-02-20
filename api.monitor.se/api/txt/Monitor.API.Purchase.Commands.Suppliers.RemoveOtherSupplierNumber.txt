@@ -1,0 +1,44 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+RemoveOtherSupplierNumber
+
+   Command, Introduced in version 24.2
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/Suppliers/RemoveOtherSuppli
+erNumber
+
+   Removes a other supplier number from a supplier.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the supplier. References Suppliers
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify supplier
+
+Properties
+
+           Name          Type               Summary              Introduced in
+   OtherSupplierNumberId Int64 The business key identifier of the
+   communication address to remove.
+     * Mandatory
+     * References OtherSupplierNumbers
+
+Example
+
+{
+  "OtherSupplierNumberId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

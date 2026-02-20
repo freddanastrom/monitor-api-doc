@@ -1,0 +1,286 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>SetProperties | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="SetProperties | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Inventory.Commands.ProductRecords.SetPropertiesProductRecord.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Inventory.Commands.ProductRecords.SetPropertiesProductRecord">
+<h1 id="setproperties">SetProperties</h1>
+
+<p><em>Command, Introduced in version 2.36</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Inventory/ProductRecords/SetProperties
+</code></pre>
+<p>Updates a product record.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+updated product record. References <a class="xref" href="Monitor.API.Inventory.ProductRecord.html">ProductRecords</a></p>
+<p>The entity id of the response is the same as the root entity id.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify serial number
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ProductRecordId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the product record to update.<br><br>References <a class="xref" href="Monitor.API.Inventory.ProductRecord.html">ProductRecords</a><br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>HasWarranty</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Specifies if the product is covered by warranty.<br><br>When enabling warranty without supplying a start date the current time will be used as warranty start date.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WarrantyStartDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The date when the warranty started. <br><br>Only applicable when product has warranty.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WarrantyEndDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The date when the warranty expires. <br><br>Only applicable when product has warranty.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>WarrantyMonths</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The length of the warranty period in months. Setting this will also update <br>the warranty expiration date.<br>            <br>Only applicable when product has warranty.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>OurReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of our reference<br><br>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a><br></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>CustomerReferenceId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer reference<br><br>References <a class="xref" href="Monitor.API.Common.BusinessContactReference.html">BusinessContactReferences</a><br></td>
+<td>Introduced in version 2.40</td>
+</tr>
+<tr>
+<td>CustomerOrderId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the customer order of the product record.<br><br><ul><li>References <a class="xref" href="Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a></li></ul></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>InstallationCode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The code that is applying to the installation of the product record.<br><br><ul><li>Max length is 10</li></ul></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>PlannedDeliveryDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The planned delivery date for the customer order of the product record.<br></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>TypeDescription</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The type description for the customer order of the product record.<br></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>ActualDeliveryDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The actual delivery date for the customer order of the product record.<br></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>RegistrationNo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The registration number for the manufacturing order of the product record.<br></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>InstalledBy</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the person that is linked to the installation of the product record.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a></li></ul></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>InstallationDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The date when the installation of the product record will take place.<br></td>
+<td>Introduced in version 2.52</td>
+</tr>
+<tr>
+<td>Status</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The status of the product record.<br><br><ul><li>NotInitialized: 0</li><li>Registrered: 1</li><li>Manufacturing: 2</li><li>ManufacturingPending: 3</li><li>Inventory: 4</li><li>Blocked: 5</li><li>Packed: 6</li><li>PackedAndMarked: 7</li><li>Historical: 9</li></ul></td>
+<td>Introduced in version 22.6</td>
+</tr>
+<tr>
+<td>ChargeNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The charge number of the product record.<br><br><ul><li>Max length is 30</li></ul></td>
+<td>Introduced in version 22.7</td>
+</tr>
+<tr>
+<td>PurchaseOrderId</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the purchase order that is linked to the product record.<br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.PurchaseOrder.html">PurchaseOrders</a></li></ul></td>
+<td>Introduced in version 23.2</td>
+</tr>
+<tr>
+<td>BestBeforeDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The best before date of the product record.<br></td>
+<td>Introduced in version 23.5</td>
+</tr>
+<tr>
+<td>WarrantyCode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The code that is applying to the installation of the product record.<br><br><ul><li>Max length is 40</li></ul></td>
+<td>Introduced in version 25.1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;ProductRecordId&quot;: 0,
+  &quot;HasWarranty&quot;: null,
+  &quot;WarrantyStartDate&quot;: null,
+  &quot;WarrantyEndDate&quot;: null,
+  &quot;WarrantyMonths&quot;: null,
+  &quot;OurReferenceId&quot;: null,
+  &quot;CustomerReferenceId&quot;: null,
+  &quot;CustomerOrderId&quot;: null,
+  &quot;InstallationCode&quot;: null,
+  &quot;PlannedDeliveryDate&quot;: null,
+  &quot;TypeDescription&quot;: null,
+  &quot;ActualDeliveryDate&quot;: null,
+  &quot;RegistrationNo&quot;: null,
+  &quot;InstalledBy&quot;: null,
+  &quot;InstallationDate&quot;: null,
+  &quot;Status&quot;: null,
+  &quot;ChargeNumber&quot;: null,
+  &quot;PurchaseOrderId&quot;: null,
+  &quot;BestBeforeDate&quot;: null,
+  &quot;WarrantyCode&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Inventory.Commands.ProductRecords.SetPropertiesProductRecord.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

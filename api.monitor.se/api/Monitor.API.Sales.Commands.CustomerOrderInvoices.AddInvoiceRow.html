@@ -1,0 +1,385 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>AddRow | Monitor ERP API </title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="AddRow | Monitor ERP API ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    <meta property="docfx:newtab" content="true">
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+                <img id="logo" class="svg" src="../images/logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.CustomerOrderInvoices.AddInvoiceRow.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="Monitor.API.Sales.Commands.CustomerOrderInvoices.AddInvoiceRow">
+<h1 id="addrow">AddRow</h1>
+
+<p><em>Command, Introduced in version 2.36</em></p>
+<pre><code class="lang-text">POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/AddRow
+</code></pre>
+<p>Creates an invoice row.</p>
+<p>Returns <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a></p>
+<p>The root entity id of the response is the business key identifier of the
+customer order invoice that the row was added to. References <a class="xref" href="Monitor.API.Sales.CustomerOrderInvoice.html">CustomerOrderInvoices</a></p>
+<p>The entity id of the response is the business key identifier of the
+added delivery row. References CustomerOrderDeliveryRow.</p>
+<h2 id="required-permission">Required permission</h2>
+<pre><code class="lang-text">Modify customer invoice basis
+</code></pre>
+<h2 id="properties">Properties</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Summary</th>
+<th>Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ActualDeliveryDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The actual delivery date of the row.<br><br><ul><li>Same as the delivery date by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>CustomerOrderInvoiceId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
+<td>The business key identifier of the customer order invoice to add a row to.<br>            <br>References CustomerOrderInvoice<br><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the part to set for the row.<br>            <br>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a><br></td>
+<td></td>
+</tr>
+<tr>
+<td>PartConfigurationSessionId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.guid">Guid</a>?</td>
+<td>The session id of the part configuration to apply for the invoice row.<br>            <br>This is currently not supported.<br></td>
+<td>Introduced in version 2.33</td>
+</tr>
+<tr>
+<td>AdditionalPartCode</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The additional part code to set for the row.<br><br><ul><li>Max length is 20</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>PartDescription</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The part description to set for the row.<br><br><ul><li>Max length is 80</li><li>The part description by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>TextRowData</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The text row data to set for the row.<br><br><ul><li>Max length is 0</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderedQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The quantity to set for the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Price</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The unit price to set for the row.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SetupPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The setup price to set for the row.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>WarehouseId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the warehouse to set for the row.<br>            <br>References <a class="xref" href="Monitor.API.Common.Warehouse.html">Warehouses</a><br><br><ul><li>Same warehouse as the customer order by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>OrderRowType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The order row type to set for the row.<br><br><ul><li>Part: 1</li><li>Additional: 2</li><li>Sum: 3</li><li>FreeText: 4</li></ul><br><ul><li>Mandatory</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>DeliveryDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The delivery date to set for the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>DesiredDeliveryDate</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The desired delivery date to set for the row.<br></td>
+<td></td>
+</tr>
+<tr>
+<td>Discount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The discount to set for the row.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>SubRowContent</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>Creates a free text row as a child of this row with the specified content if set.<br><br><ul><li>Max length is 0</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>InsertRowBeforeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The Id of the order row you want to insert before.<br>            <br>References <a class="xref" href="Monitor.API.Sales.CustomerOrderRow.html">CustomerOrderRows</a>.<br><br><ul><li>Added last by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>InsertRowAfterId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The Id of the order row you want to insert after.<br>            <br>References <a class="xref" href="Monitor.API.Sales.CustomerOrderRow.html">CustomerOrderRows</a>.<br><br><ul><li>Added last by default</li></ul></td>
+<td></td>
+</tr>
+<tr>
+<td>Dock</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The dock to set for the row.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 2.31</td>
+</tr>
+<tr>
+<td>DockName</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The dock name to set for the row.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 2.31</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The storage to set for the row.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 2.31</td>
+</tr>
+<tr>
+<td>KanbanNumber</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The kanban number to set for the row.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 2.31</td>
+</tr>
+<tr>
+<td>WeightPerUnit</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The weight per unit of the row.<br></td>
+<td>Introduced in version 2.36</td>
+</tr>
+<tr>
+<td>ShowFreeTextIn</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The text type to set for the row.<br><br><ul><li>None: 0</li><li>Quote: 1</li><li>Acknowledgement: 2</li><li>DeliveryNote: 4</li><li>Invoice: 8</li><li>ProFormaInvoice: 16</li></ul><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td>Introduced in version 2.35.3</td>
+</tr>
+<tr>
+<td>AffectStockBalance</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>If the stock balance should be affected by the row.<br><br><ul><li>Mandatory (If the row contains a part with stock update)</li></ul></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>DeliveryReportingLocations</td>
+<td><a class="xref" href="Monitor.API.Sales.Commands.DeliveryReporting.DeliveryReportingLocation.html">DeliveryReportingLocation</a>[]</td>
+<td>The locations to report from when the row affects balance.<br><br><ul><li>Mandatory (If the row affect balance)</li><li>References <a class="xref" href="Monitor.API.Sales.Commands.DeliveryReporting.DeliveryReportingLocation.html">DeliveryReportingLocation</a></li></ul></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>RowsGoodsLabel</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The goods label to set for row.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 2.46</td>
+</tr>
+<tr>
+<td>CodingRows</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.SetProductGroupCodingRow.html">SetProductGroupCodingRow</a>[]</td>
+<td>Set coding rows on the customer order row's coding.<br><br><ul><li>Calculated by MONITOR by default</li><li>References <a class="xref" href="Monitor.API.Common.Commands.Shared.SetProductGroupCodingRow.html">SetProductGroupCodingRow</a></li></ul></td>
+<td>Introduced in version 2.51</td>
+</tr>
+<tr>
+<td>VatRateId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the row's VAT rate.<br><br><ul><li>Calculated by MONITOR by default</li><li>References <a class="xref" href="Monitor.API.Common.VatRate.html">VatRates</a></li></ul></td>
+<td>Introduced in version 2.51</td>
+</tr>
+<tr>
+<td>UnitId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the unit to associate the customer order invoice row with.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Unit.html">Units</a></li></ul></td>
+<td>Introduced in version 23.1</td>
+</tr>
+<tr>
+<td>CustomerOrderNumber</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The customer's order number of the order invoice.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 23.8</td>
+</tr>
+<tr>
+<td>PriceLockedFromAutomaticChanges</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>If the rows price is locked from automatic changes.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td>Introduced in version 24.2</td>
+</tr>
+<tr>
+<td>RevisionId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the revision to set for the row.<br><br><ul><li>The active revision on the part by default</li></ul></td>
+<td>Introduced in version 24.6</td>
+</tr>
+<tr>
+<td>StatisticalGoodsCodeId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td><br></td>
+<td>Introduced in version 25.1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre><code>{
+  &quot;ActualDeliveryDate&quot;: null,
+  &quot;CustomerOrderInvoiceId&quot;: 0,
+  &quot;PartId&quot;: null,
+  &quot;PartConfigurationSessionId&quot;: null,
+  &quot;AdditionalPartCode&quot;: null,
+  &quot;PartDescription&quot;: null,
+  &quot;TextRowData&quot;: null,
+  &quot;OrderedQuantity&quot;: 0.0,
+  &quot;Price&quot;: null,
+  &quot;SetupPrice&quot;: null,
+  &quot;WarehouseId&quot;: null,
+  &quot;OrderRowType&quot;: 0,
+  &quot;DeliveryDate&quot;: null,
+  &quot;DesiredDeliveryDate&quot;: null,
+  &quot;Discount&quot;: null,
+  &quot;SubRowContent&quot;: null,
+  &quot;InsertRowBeforeId&quot;: null,
+  &quot;InsertRowAfterId&quot;: null,
+  &quot;Dock&quot;: null,
+  &quot;DockName&quot;: null,
+  &quot;Storage&quot;: null,
+  &quot;KanbanNumber&quot;: null,
+  &quot;WeightPerUnit&quot;: null,
+  &quot;ShowFreeTextIn&quot;: null,
+  &quot;AffectStockBalance&quot;: false,
+  &quot;DeliveryReportingLocations&quot;: null,
+  &quot;RowsGoodsLabel&quot;: null,
+  &quot;CodingRows&quot;: null,
+  &quot;VatRateId&quot;: null,
+  &quot;UnitId&quot;: null,
+  &quot;CustomerOrderNumber&quot;: null,
+  &quot;PriceLockedFromAutomaticChanges&quot;: null,
+  &quot;RevisionId&quot;: null,
+  &quot;StatisticalGoodsCodeId&quot;: null
+}
+</code></pre>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="Monitor.API.Sales.Commands.CustomerOrderInvoices.AddInvoiceRow.html#top">Back to top</a>
+            </span>
+            <span>Copyright © 2023 Monitor ERP System AB</span>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

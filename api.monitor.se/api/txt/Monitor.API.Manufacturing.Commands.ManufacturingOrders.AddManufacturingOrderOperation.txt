@@ -1,0 +1,69 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddOperation
+
+   Command, Introduced in version 2.32
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingOrderOper
+ations/AddOperation
+
+   Create and adds an manufacturing order operation to a manufacturing
+   order node.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key of the
+   manufacturing order that the added operation belongs to. References
+   ManufacturingOrders
+
+   The entity id of the response is the business key identifier of the
+   added manufacturing order operation row. References
+   ManufacturingOrderOperations
+
+Required permission
+
+Modify manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingOrderNodeId Int64 The business key identifier of the
+   manufacturing order node to add the operation to.
+   References ManufacturingOrderNodes
+     * Mandatory
+
+   WorkCenterId Int64 The business key identifier of the work center.
+   References WorkCenters
+     * Mandatory
+
+   PlannedQuantity Decimal The planned quantity to set on the
+   manufacturing order operation.
+     * Mandatory
+
+   OperationNumber Int32? The manufacturing order operation operation
+   number.
+     * Calculated by MONITOR from existing operations and the position you
+       choose to add the operation by default
+
+   InsertBeforeManufacturingOrderOperationId Int64? The manufacturing
+   order operation id you want to insert the operation before.
+     * Added last by default
+
+Example
+
+{
+  "ManufacturingOrderNodeId": 0,
+  "WorkCenterId": 0,
+  "PlannedQuantity": 0.0,
+  "OperationNumber": null,
+  "InsertBeforeManufacturingOrderOperationId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

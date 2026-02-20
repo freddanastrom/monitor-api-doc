@@ -1,0 +1,49 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+WithdrawalInformationRow
+
+   Type, Introduced in version 2.53
+
+   Used to provide the suggested withdrawal information of a customer
+   order row.
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderRowId Int64 The business key identifier of the customer
+   order row that the withdrawal information is for.
+     * References CustomerOrderRows
+
+   PickingListId Int64 The business key identifier of the picking list
+   that the withdrawal information is for.
+     * References SalesPickingLists
+
+   Locations WithdrawalInformationLocation[] The location withdrawal
+   information.
+   SuggestedQuantity Decimal The suggested quantity to withdraw.
+   Introduced in version 22.2
+   ParentCustomerOrderRowId Int64? The business key identifier of the
+   customer order row's parent row that the withdrawal information is for.
+     * References CustomerOrderRows
+
+   Introduced in version 22.2
+
+Example
+
+{
+  "CustomerOrderRowId": 0,
+  "PickingListId": 0,
+  "Locations": null,
+  "SuggestedQuantity": 0.0,
+  "ParentCustomerOrderRowId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

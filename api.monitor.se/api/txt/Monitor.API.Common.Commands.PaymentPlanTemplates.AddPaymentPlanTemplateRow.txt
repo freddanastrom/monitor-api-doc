@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddPaymentPlanTemplateRow
+
+   Type, Introduced in version 2.50
+
+   Used to add a new payment plan template row to a payment plan template.
+
+Properties
+
+   Name Type Summary Introduced in
+   PartialInvoiceType Int32 The partial invoice type of the payment plan
+   template row.
+     * NotInitialized: 0
+     * InAdvance: 1
+     * Delivery: 2
+     * InArrears: 3
+     * Text: 4
+
+     * Mandatory
+
+   PartId Int64? The business key identifier of the part of the payment
+   plan template row.
+     * Mandatory (if PartialInvoiceType is InArrears or InAdvance)
+     * References Parts
+
+   OverrideDescription String The override description of the payment plan
+   template row.
+     * Max length is 400
+
+   FractionOfTotal Decimal The fraction of total of the payment plan
+   template row.
+     * Mandatory
+
+   PaymentTermId Int64? The business key identifier of the payment term of
+   the payment plan template row.
+     * Mandatory (if PartialInvoiceType is InArrears or InAdvance)
+     * References PaymentTerms
+
+   UnpaidAdvanceWarningType Int32? The unpaid advance warning type of the
+   payment plan template row.
+     * NoAlert: 0
+     * Warning: 1
+     * PreventDelivery: 2
+
+     * Mandatory (if PartialInvoiceType is Delivery)
+
+Example
+
+{
+  "PartialInvoiceType": 0,
+  "PartId": null,
+  "OverrideDescription": null,
+  "FractionOfTotal": 0.0,
+  "PaymentTermId": null,
+  "UnpaidAdvanceWarningType": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

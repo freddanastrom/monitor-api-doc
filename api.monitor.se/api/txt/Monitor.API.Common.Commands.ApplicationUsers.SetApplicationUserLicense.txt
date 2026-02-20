@@ -1,0 +1,77 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetLicense
+
+   Command, Introduced in version 22.3
+POST https://localhost:8001/sv/001.1/api/v1/Common/ApplicationUsers/SetLicense
+
+   Sets the license of an application user.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the application user that the license was bound for.
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify user
+
+Properties
+
+   Name Type Summary Introduced in
+   ApplicationUserId Int64 The business key identifier of the application
+   user to set license for.
+     * Mandatory
+     * References ApplicationUsers
+
+   Scope Int32 The scope of the license to set.
+     * Disabled: 0
+     * Company: 1
+     * System: 2
+
+     * Mandatory
+
+   Kind Int32 The kind of license to set.
+     * Full: 0
+     * AttendanceRecording: 1
+     * ExternalAuthorization: 2
+     * ReadOnly: 3
+     * MachineIntegration: 4
+     * MachineTerminal: 5
+     * Api: 6
+     * PersonalAttendanceRecording: 7
+     * Line: 8
+     * DailyManagement: 9
+     * Portal: 10
+     * Service: 11
+     * PortalPurchase: 12
+     * StockReporting: 13
+
+     * Mandatory
+
+   Binding Int32 The binding of the license to set.
+     * UserBound: 0
+     * Floating: 1
+
+     * Mandatory
+
+Example
+
+{
+  "ApplicationUserId": 0,
+  "Scope": 0,
+  "Kind": 0,
+  "Binding": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

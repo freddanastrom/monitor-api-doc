@@ -1,0 +1,216 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AddRow
+
+   Command, Introduced in version 2.36
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrderInvoices/AddRow
+
+   Creates an invoice row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order invoice that the row was added to. References
+   CustomerOrderInvoices
+
+   The entity id of the response is the business key identifier of the
+   added delivery row. References CustomerOrderDeliveryRow.
+
+Required permission
+
+Modify customer invoice basis
+
+Properties
+
+   Name Type Summary Introduced in
+   ActualDeliveryDate DateTimeOffset? The actual delivery date of the row.
+     * Same as the delivery date by default
+
+   CustomerOrderInvoiceId Int64 The business key identifier of the
+   customer order invoice to add a row to.
+   References CustomerOrderInvoice
+     * Mandatory
+
+   PartId Int64? The business key identifier of the part to set for the
+   row.
+   References Parts
+   PartConfigurationSessionId Guid? The session id of the part
+   configuration to apply for the invoice row.
+   This is currently not supported.
+   Introduced in version 2.33
+   AdditionalPartCode String The additional part code to set for the row.
+     * Max length is 20
+
+   PartDescription String The part description to set for the row.
+     * Max length is 80
+     * The part description by default
+
+   TextRowData String The text row data to set for the row.
+     * Max length is 0
+
+   OrderedQuantity Decimal The quantity to set for the row.
+   Price Decimal? The unit price to set for the row.
+     * Calculated by MONITOR by default
+
+   SetupPrice Decimal? The setup price to set for the row.
+     * Calculated by MONITOR by default
+
+   WarehouseId Int64? The business key identifier of the warehouse to set
+   for the row.
+   References Warehouses
+     * Same warehouse as the customer order by default
+
+   OrderRowType Int32 The order row type to set for the row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+     * Mandatory
+
+   DeliveryDate DateTimeOffset? The delivery date to set for the row.
+   DesiredDeliveryDate DateTimeOffset? The desired delivery date to set
+   for the row.
+   Discount Decimal? The discount to set for the row.
+     * Calculated by MONITOR by default
+
+   SubRowContent String Creates a free text row as a child of this row
+   with the specified content if set.
+     * Max length is 0
+
+   InsertRowBeforeId Int64? The Id of the order row you want to insert
+   before.
+   References CustomerOrderRows.
+     * Added last by default
+
+   InsertRowAfterId Int64? The Id of the order row you want to insert
+   after.
+   References CustomerOrderRows.
+     * Added last by default
+
+   Dock String The dock to set for the row.
+     * Max length is 35
+
+   Introduced in version 2.31
+   DockName String The dock name to set for the row.
+     * Max length is 80
+
+   Introduced in version 2.31
+   Storage String The storage to set for the row.
+     * Max length is 35
+
+   Introduced in version 2.31
+   KanbanNumber String The kanban number to set for the row.
+     * Max length is 80
+
+   Introduced in version 2.31
+   WeightPerUnit Decimal? The weight per unit of the row.
+   Introduced in version 2.36
+   ShowFreeTextIn Int32? The text type to set for the row.
+     * None: 0
+     * Quote: 1
+     * Acknowledgement: 2
+     * DeliveryNote: 4
+     * Invoice: 8
+     * ProFormaInvoice: 16
+
+     * Calculated by MONITOR by default
+
+   Introduced in version 2.35.3
+   AffectStockBalance Boolean If the stock balance should be affected by
+   the row.
+     * Mandatory (If the row contains a part with stock update)
+
+   Introduced in version 2.46
+   DeliveryReportingLocations DeliveryReportingLocation[] The locations to
+   report from when the row affects balance.
+     * Mandatory (If the row affect balance)
+     * References DeliveryReportingLocation
+
+   Introduced in version 2.46
+   RowsGoodsLabel String The goods label to set for row.
+     * Max length is 80
+
+   Introduced in version 2.46
+   CodingRows SetProductGroupCodingRow[] Set coding rows on the customer
+   order row's coding.
+     * Calculated by MONITOR by default
+     * References SetProductGroupCodingRow
+
+   Introduced in version 2.51
+   VatRateId Int64? The business key identifier of the row's VAT rate.
+     * Calculated by MONITOR by default
+     * References VatRates
+
+   Introduced in version 2.51
+   UnitId Int64? The business key identifier of the unit to associate the
+   customer order invoice row with.
+     * References Units
+
+   Introduced in version 23.1
+   CustomerOrderNumber String The customer's order number of the order
+   invoice.
+     * Max length is 35
+
+   Introduced in version 23.8
+   PriceLockedFromAutomaticChanges Boolean? If the rows price is locked
+   from automatic changes.
+     * Calculated by MONITOR by default
+
+   Introduced in version 24.2
+   RevisionId Int64? The business key identifier of the revision to set
+   for the row.
+     * The active revision on the part by default
+
+   Introduced in version 24.6
+   StatisticalGoodsCodeId Int64?
+   Introduced in version 25.1
+
+Example
+
+{
+  "ActualDeliveryDate": null,
+  "CustomerOrderInvoiceId": 0,
+  "PartId": null,
+  "PartConfigurationSessionId": null,
+  "AdditionalPartCode": null,
+  "PartDescription": null,
+  "TextRowData": null,
+  "OrderedQuantity": 0.0,
+  "Price": null,
+  "SetupPrice": null,
+  "WarehouseId": null,
+  "OrderRowType": 0,
+  "DeliveryDate": null,
+  "DesiredDeliveryDate": null,
+  "Discount": null,
+  "SubRowContent": null,
+  "InsertRowBeforeId": null,
+  "InsertRowAfterId": null,
+  "Dock": null,
+  "DockName": null,
+  "Storage": null,
+  "KanbanNumber": null,
+  "WeightPerUnit": null,
+  "ShowFreeTextIn": null,
+  "AffectStockBalance": false,
+  "DeliveryReportingLocations": null,
+  "RowsGoodsLabel": null,
+  "CodingRows": null,
+  "VatRateId": null,
+  "UnitId": null,
+  "CustomerOrderNumber": null,
+  "PriceLockedFromAutomaticChanges": null,
+  "RevisionId": null,
+  "StatisticalGoodsCodeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

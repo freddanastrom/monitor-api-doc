@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SelectionGroupRowUpdate
+
+   Type, Introduced in version 2.33
+
+   Represents a part configuration selection group row update.
+
+Properties
+
+   Name Type Summary Introduced in
+   SelectionGroupRowId Int64 The business key identifier of the selection
+   group row to update.
+   References ISelectionGroupRowSnapshot
+     * Mandatory
+
+   CloneId Int32 The clone identifier of the selection group row to
+   update.
+     * The original (0) by default
+
+   SelectionLocking Int32 Specifies which locking method to apply with the
+   update.
+     * None: 0
+     * Lock: 1
+     * Unlock: 2
+
+     * None by default
+
+   PartId Int64? The business key identifier of the part to set with the
+   update.
+   References Parts
+   Selected Boolean? Specifies if the selection state to apply with the
+   update.
+   Quantity Decimal? Specifies the quantity to apply with the update.
+   ConfigurationCommentUpdate ConfigurationCommentUpdate Specifies the
+   comment data to apply with the update.
+   Introduced in version 23.8
+
+Example
+
+{
+  "SelectionGroupRowId": 0,
+  "CloneId": 0,
+  "SelectionLocking": 0,
+  "PartId": null,
+  "Selected": null,
+  "Quantity": null,
+  "ConfigurationCommentUpdate": null,
+  "Position": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

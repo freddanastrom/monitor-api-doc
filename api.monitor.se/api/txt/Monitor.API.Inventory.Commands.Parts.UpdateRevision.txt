@@ -1,0 +1,53 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRevision
+
+   Command, Introduced in version 2.18
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/UpdateRevision
+
+   Updates a revision.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the revision belongs to. References Parts
+
+   The entity id of the response is the business key identifier of the
+   revision that was updated. References Revisions
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   RevisionId Int64 The business key identifier of the revision to update.
+   References Revisions
+     * Mandatory
+
+   Number StringInput The revision number.
+   Max length25NullableNoUniqueYes (per Part)
+     * Not nullable
+     * Max length is 25
+     * Unique (per Part)
+
+   ValidFrom DateTimeInput The valid from date of the revision.
+
+Example
+
+{
+  "RevisionId": 0,
+  "Number": null,
+  "ValidFrom": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -1,0 +1,55 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateDeliveryRow
+
+   Command, Introduced in version 2.30
+POST https://localhost:8001/sv/001.1/api/v1/Accounting/AccountsPayables/UpdateDe
+liveryRow
+
+   Updates a delivery row linked to an accounts payable.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated accounts payable. References AccountsPayables
+
+   The entity id of the response is the same as the root entity id.
+
+Required permission
+
+Modify supplier invoice
+
+Properties
+
+   Name Type Summary Introduced in
+   PurchaseOrderDeliveryRowId Int64 The business key identifier of the
+   delivery row.
+   References PurchaseOrderDeliveryRows
+     * Mandatory
+
+   Price DecimalInput The price to set on the updated row.
+   SetupPrice DecimalInput The setup price to set on the updated row.
+   VatRateId LongInput The business key identifier of the VAT rate to set
+   on the updated row.
+   References VatRates
+   Amount DecimalInput The row amount to set on the updated row.
+
+Example
+
+{
+  "PurchaseOrderDeliveryRowId": 0,
+  "Price": null,
+  "SetupPrice": null,
+  "VatRateId": null,
+  "Amount": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB
