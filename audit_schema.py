@@ -66,7 +66,7 @@ _NON_FIELD_STARTS = frozenset([
 # Known primitive type patterns (nullable variants end with ?)
 _PRIM_TYPE_RE = re.compile(
     r'^(Int64|Int32|Int16|String|Boolean|Decimal|DateTimeOffset|Guid'
-    r'|Double|Float|Byte|Char)\??(\[\])?$'
+    r'|Double|Float|Byte|Char|TimeSpan)\??(\[\])?$'
 )
 
 
@@ -227,7 +227,16 @@ def audit_entity(
 
     # Parse Properties section to find expandable fields
     field_infos = parse_properties_section(content)
-    expandable_fields = {n for n, info in field_infos.items() if info.is_expandable}
+    # A field is expandable if it has the * Expandable marker, OR if its type
+    # is a non-primitive entity reference (CamelCase entity name not in _PRIM_BASE).
+    # This handles navigation properties where the TXT omits the * Expandable marker.
+    _prim_base = {'Int64', 'Int32', 'Int16', 'String', 'Boolean', 'Decimal',
+                  'DateTimeOffset', 'Guid', 'Double', 'Float', 'Byte', 'Char', 'TimeSpan'}
+    expandable_fields: set = set()
+    for name, info in field_infos.items():
+        base_type = info.type_str.rstrip('?').rstrip('[]')
+        if info.is_expandable or base_type not in _prim_base:
+            expandable_fields.add(name)
 
     # Classify gaps
     missing = json_keys - yaml_props
