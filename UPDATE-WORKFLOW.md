@@ -128,6 +128,13 @@ vacuum lint openapi.yaml
 
 Zero errors expected. Fix any reported issues before proceeding.
 
+**Audit after update (always run after any openapi.yaml change):**
+```bash
+python3 audit_schema.py --out audit_report.json
+```
+
+Review the output for newly introduced or pre-existing gaps. Any field that appears in the JSON example of a changed/added entity but is missing from the schema is an actionable bug — add it before committing. Run `--schema <Name>` to focus on a single entity.
+
 ---
 
 ## Step 3b: Update /monitor-api skill (when articles changes exist)
