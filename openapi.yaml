@@ -64940,6 +64940,10 @@ components:
           type: boolean
         CreatePurchaseOrder:
           type: boolean
+        LinkedManufacturingOrderId:
+          type: string
+          nullable: true
+          description: References ManufacturingOrders.
         BacklogAmount:
           type: number
         StatisticalGoodsCodeId:
