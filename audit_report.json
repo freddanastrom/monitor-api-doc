@@ -1,0 +1,627 @@
+{
+  "generated_at": "2026-02-26T07:57:10.099620+00:00",
+  "summary": {
+    "total_entities": 336,
+    "entities_with_missing_scalar": 3,
+    "total_missing_scalar": 3,
+    "skipped_count": 4
+  },
+  "skipped": [
+    "Monitor.API.Purchase.PurchaseOrderDelivery.txt",
+    "Monitor.API.Sales.BusinessOpportunity.txt",
+    "Monitor.API.Sales.BusinessOpportunityActivity.txt",
+    "Monitor.API.TimeRecording.Schedule_Obsolete.txt"
+  ],
+  "results": [
+    {
+      "schema_name": "Suppliers",
+      "txt_file": "Monitor.API.Purchase.Supplier.txt",
+      "missing_scalar": [
+        "References"
+      ],
+      "missing_expandable": [
+        "AccrualAccountingReverseAccount",
+        "AllBusinessContactBankAccountOfSupplier",
+        "ArrivalReportingInstruction",
+        "AuthorizedSignerPerson",
+        "BlockMessage",
+        "BlockedBy",
+        "CaseEntries",
+        "Comment",
+        "CommunicationAddresses",
+        "Currency",
+        "DefaultBusinessContactBankAccount",
+        "DefaultReference",
+        "DeliveryAddress",
+        "DeliveryAddresses",
+        "DiscountCategory",
+        "District",
+        "ExtraFields",
+        "Language",
+        "MailingAddress",
+        "OtherSupplierNumbers",
+        "OutgoingPaymentsAccount",
+        "PackingTerm",
+        "PaymentMethod",
+        "PaymentTerm",
+        "PurchaseAccount",
+        "PurchaseManager",
+        "ResponseTime",
+        "RootId",
+        "Status",
+        "SupplierAccounts",
+        "SupplierPartLinks",
+        "Type",
+        "VisitingAddress"
+      ]
+    },
+    {
+      "schema_name": "BusinessOpportunityTypes",
+      "txt_file": "Monitor.API.Sales.BusinessOpportunityType.txt",
+      "missing_scalar": [
+        "BusinessOpportunityActivityTemplate"
+      ],
+      "missing_expandable": [
+        "BusinessOpportunityGroup",
+        "Comment",
+        "ResponsibleSeller",
+        "SalesProcessTemplate"
+      ]
+    },
+    {
+      "schema_name": "Customer",
+      "txt_file": "Monitor.API.Sales.Customer.txt",
+      "missing_scalar": [
+        "References"
+      ],
+      "missing_expandable": [
+        "AccountManager",
+        "ActiveDeliveryAddress",
+        "ActiveDeliveryAddressAccountGroup",
+        "ActualCustomerProbability",
+        "BlockMessage",
+        "BlockedBy",
+        "CaseEntries",
+        "Comment",
+        "CommunicationAddresses",
+        "Currency",
+        "CustomerPartLinks",
+        "DefaultReference",
+        "DeliveryAddresses",
+        "DiscountCategory",
+        "District",
+        "EmployeeSpan",
+        "ExtraFields",
+        "InvoiceAddress",
+        "Language",
+        "MailingAddress",
+        "OtherCustomerNumbers",
+        "PaymentPlanTemplate",
+        "PaymentTerm",
+        "PickingListComment",
+        "Reseller",
+        "Seller",
+        "Status",
+        "Type",
+        "ValidityTime",
+        "VatRate",
+        "VisitingAddress"
+      ]
+    },
+    {
+      "schema_name": "Person",
+      "txt_file": "Monitor.API.Common.Person.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AttendanceRecordingAuthorizers",
+        "AvailableWorkCenters",
+        "AvailableWorkshopSchedules",
+        "EmploymentPeriods",
+        "ExtraFields",
+        "ManufacturingPrintSettings",
+        "PersonScheduleCycles",
+        "PlannedAbsences",
+        "Relatives",
+        "Signature",
+        "TimeBanks"
+      ]
+    },
+    {
+      "schema_name": "PurchaseOrders",
+      "txt_file": "Monitor.API.Purchase.PurchaseOrder.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AccountGroup",
+        "BusinessContactReference",
+        "CommunicationAddresses",
+        "Currency",
+        "DeliveryAddress",
+        "DeliveryMethod",
+        "DeliveryTerm",
+        "ExternalComment",
+        "InternalComment",
+        "MailingAddress",
+        "OrderType",
+        "OurReference",
+        "PackingTerm",
+        "PaymentTerm",
+        "VatGroup",
+        "Warehouse"
+      ]
+    },
+    {
+      "schema_name": "PurchaseOrderDeliveryRows",
+      "txt_file": "Monitor.API.Purchase.PurchaseOrderDeliveryRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "PurchaseOrderRow"
+      ]
+    },
+    {
+      "schema_name": "PurchaseOrderInvoices",
+      "txt_file": "Monitor.API.Purchase.PurchaseOrderInvoice.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "PaymentTerm"
+      ]
+    },
+    {
+      "schema_name": "PurchaseOrderInvoiceRows",
+      "txt_file": "Monitor.API.Purchase.PurchaseOrderInvoiceRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Coding",
+        "Comment"
+      ]
+    },
+    {
+      "schema_name": "PurchaseOrderRows",
+      "txt_file": "Monitor.API.Purchase.PurchaseOrderRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Coding",
+        "DelayComment",
+        "DelayReason",
+        "IntrastatTransactionType",
+        "OrderQuantity",
+        "Part",
+        "PriceCurrency",
+        "ReceivingInspectionInstruction",
+        "ReceivingMessage",
+        "Revision",
+        "SetupPriceCurrency",
+        "StandardPriceCurrency",
+        "StatisticalGoodsCode",
+        "TariffAndServiceCode",
+        "Unit",
+        "VatRate",
+        "Warehouse"
+      ]
+    },
+    {
+      "schema_name": "SupplierAccounts",
+      "txt_file": "Monitor.API.Purchase.SupplierAccount.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "StandardAccount"
+      ]
+    },
+    {
+      "schema_name": "SupplierPartLinks",
+      "txt_file": "Monitor.API.Purchase.SupplierPartLink.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "OverridePurchaseComment",
+        "PriceComment",
+        "PriceCurrency",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "BlanketOrderSales",
+      "txt_file": "Monitor.API.Sales.BlanketOrderSales.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "BusinessContact",
+        "BusinessContactReference",
+        "Currency",
+        "CurrencyExchangeType",
+        "ExternalComment",
+        "InternalComment",
+        "MailingAddress",
+        "OrderType",
+        "OurReference",
+        "Rows",
+        "Seller"
+      ]
+    },
+    {
+      "schema_name": "BlanketOrderSalesRows",
+      "txt_file": "Monitor.API.Sales.BlanketOrderSalesRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Part",
+        "PriceCurrency",
+        "PriceInCompanyCurrencyCurrency",
+        "Revision",
+        "SetupPriceCurrency",
+        "Unit",
+        "VatRate"
+      ]
+    },
+    {
+      "schema_name": "BusinessOpportunityActivityTemplates",
+      "txt_file": "Monitor.API.Sales.BusinessOpportunityActivityTemplate.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Rows"
+      ]
+    },
+    {
+      "schema_name": "BusinessOpportunityActivityTemplateRows",
+      "txt_file": "Monitor.API.Sales.BusinessOpportunityActivityTemplateRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Comment"
+      ]
+    },
+    {
+      "schema_name": "BusinessOpportunityReferences",
+      "txt_file": "Monitor.API.Sales.BusinessOpportunityReference.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Comment",
+        "CommunicationAddresses"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrder",
+      "txt_file": "Monitor.API.Sales.CustomerOrder.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AccountGroup",
+        "CommunicationAddresses",
+        "ConsigneeReference",
+        "DeliveryAddress",
+        "ExternalComment",
+        "InternalComment",
+        "InvoiceAddress",
+        "MailingAddress",
+        "OrderType",
+        "PaymentMethod",
+        "PaymentPlanTemplate",
+        "PaymentTerm",
+        "PurchaseOrder",
+        "ReasonCodeDebitNote",
+        "ResetPaymentPlanDifferenceAmountCurrency",
+        "Rows",
+        "ShippingInformationRows"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderDeliveryRow",
+      "txt_file": "Monitor.API.Sales.CustomerOrderDeliveryRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "InvoiceRow"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderInvoice",
+      "txt_file": "Monitor.API.Sales.CustomerOrderInvoice.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AccountGroup",
+        "ConsigneeReference",
+        "DeliveryAddress",
+        "DeliveryRows",
+        "InvoiceAddress",
+        "PaymentTerm"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderInvoiceRow",
+      "txt_file": "Monitor.API.Sales.CustomerOrderInvoiceRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "DiscountRows"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderRow",
+      "txt_file": "Monitor.API.Sales.CustomerOrderRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Coding",
+        "DiscountRows",
+        "IntrastatTransactionType",
+        "LinkedStockOrderRow",
+        "OrderQuantity",
+        "Part",
+        "Revision",
+        "SerialNumberInformation",
+        "TariffAndServiceCode",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderRowInflow",
+      "txt_file": "Monitor.API.Sales.CustomerOrderRowInflow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "OrderRow",
+        "Part",
+        "PriceChangeCurrency",
+        "SetupPriceChangeCurrency",
+        "TotalValueChangeCurrency",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "CustomerOrderShippingInformationRow",
+      "txt_file": "Monitor.API.Sales.CustomerOrderShippingInformationRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "GoodsType",
+        "PackageType",
+        "PackagingPart"
+      ]
+    },
+    {
+      "schema_name": "CustomerPartLink",
+      "txt_file": "Monitor.API.Sales.CustomerPartLink.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "OverrideSalesComment",
+        "PickingComment",
+        "PriceComment",
+        "PriceCurrency",
+        "StaggeredPrices",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "CustomerRelationshipManagementActivity",
+      "txt_file": "Monitor.API.Sales.CustomerRelationshipManagementActivity.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "ActivityType",
+        "BusinessContactReference",
+        "Comment"
+      ]
+    },
+    {
+      "schema_name": "OrderQuantityCustomerOrder",
+      "txt_file": "Monitor.API.Sales.OrderQuantityCustomerOrder.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "PartialQuantities"
+      ]
+    },
+    {
+      "schema_name": "PackageRow",
+      "txt_file": "Monitor.API.Sales.PackageRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "ExternalComment",
+        "InternalComment"
+      ]
+    },
+    {
+      "schema_name": "Quote",
+      "txt_file": "Monitor.API.Sales.Quote.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AccountGroup",
+        "BusinessOpportunity",
+        "CommunicationAddresses",
+        "DeliveryAddress",
+        "DeliveryTime",
+        "ExternalComment",
+        "InternalComment",
+        "MailingAddress",
+        "OrderType",
+        "PaymentTerm",
+        "Probability",
+        "ReasonCodeLostQuote",
+        "ReasonLostComment",
+        "Rows",
+        "ValidityTime"
+      ]
+    },
+    {
+      "schema_name": "QuoteActivity",
+      "txt_file": "Monitor.API.Sales.QuoteActivity.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Comment"
+      ]
+    },
+    {
+      "schema_name": "QuoteRow",
+      "txt_file": "Monitor.API.Sales.QuoteRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Coding",
+        "DiscountRows",
+        "Revision",
+        "RowsGoodsLabel",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "QuoteType",
+      "txt_file": "Monitor.API.Sales.QuoteType.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "CustomerOrderType"
+      ]
+    },
+    {
+      "schema_name": "SalesAgreement",
+      "txt_file": "Monitor.API.Sales.SalesAgreement.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "DeliveryAddress",
+        "ExternalComment",
+        "InternalComment",
+        "MailingAddress",
+        "Rows"
+      ]
+    },
+    {
+      "schema_name": "SalesAgreementRow",
+      "txt_file": "Monitor.API.Sales.SalesAgreementRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Coding",
+        "Revision",
+        "Unit"
+      ]
+    },
+    {
+      "schema_name": "SalesPickingList",
+      "txt_file": "Monitor.API.Sales.SalesPickingList.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "CustomerOrderInvoices"
+      ]
+    },
+    {
+      "schema_name": "SalesPrice",
+      "txt_file": "Monitor.API.Sales.SalesPrice.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Comment",
+        "FuturePriceCurrency",
+        "FutureSetupPriceCurrency",
+        "PriceCurrency",
+        "SetupPriceCurrency",
+        "StaggeredPrices"
+      ]
+    },
+    {
+      "schema_name": "SalesProcessTemplate",
+      "txt_file": "Monitor.API.Sales.SalesProcessTemplate.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Rows"
+      ]
+    },
+    {
+      "schema_name": "SalesProcessTemplateRow",
+      "txt_file": "Monitor.API.Sales.SalesProcessTemplateRow.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "ResponsibleSeller",
+        "ResponsibleSellerGroup",
+        "SalesProcessStep"
+      ]
+    },
+    {
+      "schema_name": "Shipment",
+      "txt_file": "Monitor.API.Sales.Shipment.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "ActiveDeliveryAddressDeliveryAddress",
+        "ActiveFallbackDeliveryAddressDeliveryAddress",
+        "CalculatedFreightPriceCurrency",
+        "FreightPayerAddress",
+        "OurInvoiceAddress",
+        "OurPickUpAddress",
+        "RecipientAdress",
+        "RecipientInvoiceAddress",
+        "ShippingService"
+      ]
+    },
+    {
+      "schema_name": "ShipmentPackageInformation",
+      "txt_file": "Monitor.API.Sales.ShipmentPackageInformation.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "ShippingAgentsPackageNumbers"
+      ]
+    },
+    {
+      "schema_name": "AdditionRecording",
+      "txt_file": "Monitor.API.TimeRecording.AdditionRecording.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AttendanceAddition",
+        "Comment",
+        "TimeBank"
+      ]
+    },
+    {
+      "schema_name": "AttendanceAddition",
+      "txt_file": "Monitor.API.TimeRecording.AttendanceAddition.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "CostType",
+        "SalaryTypes",
+        "TimeBank"
+      ]
+    },
+    {
+      "schema_name": "AttendanceGroupSettings",
+      "txt_file": "Monitor.API.TimeRecording.AttendanceGroupSettings.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "OvertimeTypes",
+        "UnavailableAbsenceCodes"
+      ]
+    },
+    {
+      "schema_name": "RecordingDay",
+      "txt_file": "Monitor.API.TimeRecording.RecordingDay.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Additions",
+        "AttendanceIntervals",
+        "WorkIntervals"
+      ]
+    },
+    {
+      "schema_name": "Schedule",
+      "txt_file": "Monitor.API.TimeRecording.Schedule.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "BlockMessage"
+      ]
+    },
+    {
+      "schema_name": "StandbyWork",
+      "txt_file": "Monitor.API.TimeRecording.StandbyWork.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "IndirectWorkCode",
+        "Operation"
+      ]
+    },
+    {
+      "schema_name": "WorkInterval",
+      "txt_file": "Monitor.API.TimeRecording.WorkInterval.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "Comment"
+      ]
+    },
+    {
+      "schema_name": "WorkshopScheduleSalaryType",
+      "txt_file": "Monitor.API.TimeRecording.WorkshopScheduleSalaryType.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "SalaryTypes"
+      ]
+    },
+    {
+      "schema_name": "VoucherNumberSeries",
+      "txt_file": "Monitor.API.VoucherNumberSeries.txt",
+      "missing_scalar": [],
+      "missing_expandable": [
+        "AccountingYear",
+        "VoucherSeries"
+      ]
+    }
+  ]
+}
