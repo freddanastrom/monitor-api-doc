@@ -77,6 +77,17 @@ def declared_url(content: str) -> Tuple[Optional[str], Optional[str]]:
     return None, None
 
 
+def request_body_schema(spec: dict, url: str) -> Optional[dict]:
+    """Return the inline JSON request schema for a POST path, if it has one."""
+    op = (spec['paths'].get(url) or {}).get('post')
+    if not op:
+        return None
+    try:
+        return op['requestBody']['content']['application/json']['schema']
+    except (KeyError, TypeError):
+        return None
+
+
 def schema_for_url(spec: dict, verb: str, url: str) -> Optional[str]:
     op = (spec['paths'].get(url) or {}).get(verb.lower())
     if not op:
@@ -95,8 +106,41 @@ def schema_for_url(spec: dict, verb: str, url: str) -> Optional[str]:
     return ref.split('/')[-1] if ref else None
 
 
+# Helper types whose schema name follows neither the bare stem nor <parent><Type>.
+NAME_OVERRIDES = {
+    'Monitor.API.Purchase.Commands.BlanketOrderPurchases.BlanketOrderPurchaseRow':
+        'CreateBlanketOrderPurchaseRowInput',
+}
+
+
+def type_schema_name(txt: Path, schemas: Set[str], claims: Dict[str, List[str]]) -> Optional[str]:
+    """Resolve a URL-less helper type to its schema.
+
+    Where a helper's name collides with an unrelated entity the spec qualifies it
+    with its parent segment — Reporting.AddMaterialRow is ReportingAddMaterialRow,
+    MonitorConfigurationInfo.Company is MonitorConfigurationInfoCompany. Try that
+    before the bare stem, so those types get checked instead of skipped, and never
+    fall back to a bare name another doc also claims.
+    """
+    if txt.stem in NAME_OVERRIDES:
+        return NAME_OVERRIDES[txt.stem]
+
+    parts = txt.stem.split('.')
+    if len(parts) >= 2:
+        qualified = parts[-2] + parts[-1]
+        if qualified in schemas:
+            return qualified
+
+    stem = parts[-1]
+    name = stem if stem in schemas else next(
+        (stem + s for s in ('s', 'es') if stem + s in schemas), None)
+    if name and len(claims.get(name, [])) > 1:
+        return None
+    return name
+
+
 def build_name_ambiguity(txt_dir: Path, schemas: Set[str]) -> Dict[str, List[str]]:
-    """Return {schema_name: [txt files claiming it]} for name-resolved docs."""
+    """Return {schema_name: [txt files claiming it]} for docs resolved by bare stem."""
     claims: Dict[str, List[str]] = defaultdict(list)
     for f in txt_dir.glob('*.txt'):
         stem = f.stem.split('.')[-1]
@@ -127,6 +171,7 @@ def main() -> None:
     unresolved: List[Tuple[str, str]] = []
     ambiguous: List[Tuple[str, str]] = []
     no_example: List[str] = []
+    empty_body: List[str] = []
 
     for f in sorted(args.txt_dir.glob('*.txt')):
         if f.name == 'toc.txt':
@@ -140,16 +185,29 @@ def main() -> None:
         elif verb == 'POST':
             kind, ref = 'command', f'POST {url}'
             name = schema_for_url(spec, 'POST', url)
+            if name is None:
+                # A command taking no input has an inline `{type: object}` body
+                # rather than a $ref. That is correct — verify it really is empty
+                # rather than reporting it as unresolvable.
+                body = request_body_schema(spec, url)
+                if body is not None and not body.get('properties'):
+                    ex = extract_json_example(content) or {}
+                    if not {k for k in ex if not k.startswith('$')}:
+                        empty_body.append(f.name)
+                        continue
         else:
             kind, ref = 'type', 'by name'
-            stem = f.stem.split('.')[-1]
-            name = stem if stem in names else next(
-                (stem + s for s in ('s', 'es') if stem + s in names), None)
-            # A name claimed by several docs cannot be resolved safely — the command
-            # and entity BlanketOrderPurchaseRow are different types sharing a name.
-            if name and len(claims.get(name, [])) > 1:
-                ambiguous.append((f.name, name))
-                continue
+            name = type_schema_name(f, names, claims)
+            # A bare name claimed by several docs cannot be resolved safely — the
+            # command and entity BlanketOrderPurchaseRow are different types that
+            # share a name, and guessing writes one type's facts onto the other.
+            if name is None:
+                stem = f.stem.split('.')[-1]
+                clash = stem if stem in names else next(
+                    (stem + s for s in ('s', 'es') if stem + s in names), None)
+                if clash:
+                    ambiguous.append((f.name, clash))
+                    continue
 
         if args.kind and kind != args.kind:
             continue
@@ -215,7 +273,7 @@ def main() -> None:
           f'{sum(1 for r in results if r.missing):>9} {sum(1 for r in results if r.extra):>7}')
     print()
     print(f'unresolved: {len(unresolved)} | ambiguous name: {len(ambiguous)} '
-          f'| no example: {len(no_example)}')
+          f'| no example: {len(no_example)} | verified empty body: {len(empty_body)}')
     print()
 
     bad = [r for r in results if r.missing]

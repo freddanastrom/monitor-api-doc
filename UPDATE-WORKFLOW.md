@@ -92,6 +92,16 @@ And when writing back into `openapi.yaml`:
   facts onto the other. The fixers refuse rather than guess.
 - **Descriptions are not unique.** Every `RecipientOf` shares one string; edit inside the
   target schema's block, never by whole-file string replace.
+- **Colliding helper types are qualified with their parent segment.** Where a helper
+  shares a name with an unrelated entity the spec names it `<parent><Type>` —
+  `Reporting.AddMaterialRow` is `ReportingAddMaterialRow`, `MonitorConfigurationInfo
+  .Company` is `MonitorConfigurationInfoCompany`. Resolve that before the bare stem;
+  `verify_spec.NAME_OVERRIDES` carries the one exception that follows neither rule.
+- **`yaml.safe_load` does not catch duplicate keys** — it silently keeps the last, so a
+  schema appended twice parses clean and only fails in vacuum. `verify_spec.py` checks
+  for duplicate schema/path keys and dangling `$ref`s.
+- **A bare `References` with no target** appears in 33 docs (the cross-reference is empty
+  in Monitor's HTML too) — drop it rather than letting it trail into the summary.
 - **Descriptions may be folded blocks** (`description: >` plus indented prose, 35 of them).
   Rewriting only the first line orphans the rest and corrupts the YAML.
 - **Enums appear in three styles**: `Name(0)`, `Name: 0` and `0=Name`. An unquoted YAML

@@ -56014,6 +56014,14 @@ components:
           type: string
           maxLength: 80
           nullable: true
+        AdditionalRowDescription:
+          type: string
+          description: The additional row description of the row. Max length 100000. Introduced in version 26.6.
+        ShowFreeTextIn:
+          type: integer
+          format: int32
+          nullable: true
+          description: "Specifies where the row's free text should be visible. Values: Internal(0), Inquiry(1), Order(2), DeliverySchedule(4). Calculated by MONITOR by default. Introduced in version 26.6."
         TextRowData:
           type: string
           nullable: true
@@ -59407,7 +59415,7 @@ components:
         PackingTermId:
           type: string
           nullable: true
-          description: "The business key identifier of the purchase order's packing term. References."
+          description: "The business key identifier of the purchase order's packing term."
         PaymentTermDescription:
           type: string
           description: The payment term description of the purchase order.
@@ -59454,7 +59462,7 @@ components:
           description: Specifies if forward rate should apply for the purchase order.
         VatGroupId:
           type: string
-          description: The business key identifier of the VAT group that applies for the purchase order. References.
+          description: The business key identifier of the VAT group that applies for the purchase order.
         Version:
           type: integer
           format: int32
@@ -60033,7 +60041,7 @@ components:
         StatisticalGoodsCodeId:
           type: string
           nullable: true
-          description: "The business key identifier of the row's statistical goods code. References."
+          description: "The business key identifier of the row's statistical goods code."
         SubPartParentRowId:
           type: string
           nullable: true
@@ -60057,7 +60065,7 @@ components:
         TariffAndServiceCodeId:
           type: string
           nullable: true
-          description: "The business key identifier of the row's tariff and service code. References."
+          description: "The business key identifier of the row's tariff and service code."
         ToolId:
           type: string
           nullable: true
@@ -60208,7 +60216,7 @@ components:
         ArrivalReportingInstructionId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier arrival reporting instruction. References.
+          description: The business key identifier of the supplier arrival reporting instruction.
         AttachDatafileWithCase:
           type: boolean
           description: Specifies if the supplier have attached datafile with case.
@@ -60283,14 +60291,14 @@ components:
           description: The business key identifier of the default reference of the supplier.
         DeliveryAddressId:
           type: string
-          description: The business key identifier of the supplier delivery address. References.
+          description: The business key identifier of the supplier delivery address.
         DeliveryInstruction:
           type: string
           description: The delivery instruction of the supplier.
         DiscountCategoryId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier discount category. References.
+          description: The business key identifier of the supplier discount category.
         DistrictId:
           type: string
           nullable: true
@@ -60348,7 +60356,7 @@ components:
         PackingTermId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier packing term. References.
+          description: The business key identifier of the supplier packing term.
         PayViaId:
           type: string
           nullable: true
@@ -60388,7 +60396,7 @@ components:
         ResponseTimeId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier response time. References.
+          description: The business key identifier of the supplier response time.
         ReturnLabel:
           type: boolean
           description: The return label of the supplier.
@@ -65919,7 +65927,7 @@ components:
           type: array
           nullable: true
           items:
-            $ref: '#/components/schemas/StaggeredPrice'
+            $ref: '#/components/schemas/CustomerOrdersStaggeredPrice'
     AddStaggeredPrice:
       type: object
       description: Introduced in version 2.34.
@@ -66018,7 +66026,7 @@ components:
           type: array
           description: The resulting staggered prices of the calculation.
           items:
-            $ref: '#/components/schemas/StaggeredPrice'
+            $ref: '#/components/schemas/CustomerOrdersStaggeredPrice'
         PriceListId:
           type: string
           nullable: true
@@ -66873,7 +66881,7 @@ components:
         PaymentPlanTemplateId:
           type: string
           nullable: true
-          description: "The business key identifier of the customer's payment plan template. References."
+          description: "The business key identifier of the customer's payment plan template."
         PickingListCommentId:
           type: string
           nullable: true
@@ -67355,11 +67363,11 @@ components:
         PaymentMethodId:
           type: string
           nullable: true
-          description: "The business key identifier of the customer order's payment method. References."
+          description: "The business key identifier of the customer order's payment method."
         PaymentPlanTemplateId:
           type: string
           nullable: true
-          description: "The business key identifier of the customer order's payment plan template. References."
+          description: "The business key identifier of the customer order's payment plan template."
         PaymentTermDescription:
           type: string
           description: The payment term description of the customer order.
@@ -68331,7 +68339,7 @@ components:
         TariffAndServiceCodeId:
           type: string
           nullable: true
-          description: "The business key identifier of the row's tariff and service code. References."
+          description: "The business key identifier of the row's tariff and service code."
         ToolId:
           type: string
           nullable: true
@@ -72390,21 +72398,6 @@ components:
           nullable: true
           allOf:
             - $ref: '#/components/schemas/DateTimeInput'
-    AddMaterialRow:
-      type: object
-      description: Adds a new material row to an entity. Used by ReportManufacturingOrderMaterial.
-      required: [PartLocationId]
-      properties:
-        PartLocationId:
-          type: string
-          description: Int64
-        BalanceChange:
-          type: number
-        Rejections:
-          type: array
-          nullable: true
-          items:
-            $ref: '#/components/schemas/AddRejectionRow'
     AddActivityCaseEntry:
       type: object
       description: Creates an activity under a case entry phase.
@@ -74201,3 +74194,25 @@ components:
         BalanceChange:
           type: number
           description: The balance change of the package row location. Mandatory.
+
+    CustomerOrdersStaggeredPrice:
+      type: object
+      nullable: true
+      description: Introduced in version 2.18.
+      properties:
+        Id:
+          type: string
+          description: Int64. The business key identifier of the staggered price.
+        PartId:
+          type: string
+          description: Int64. The business key identifier of the part that the staggered price belongs to.
+        Price:
+          type: number
+          description: The price value of the staggered price.
+        LowerBoundaryQuantity:
+          type: number
+          description: The lower quantity boundary of the staggered price.
+        FuturePrice:
+          type: number
+          nullable: true
+          description: The coming future price of the staggered price.

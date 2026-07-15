@@ -50,6 +50,11 @@ _MAX_PROP_INDENT = 4
 # always carries a summary, so token count discriminates the two.
 _REF_PROSE_RE = re.compile(r'^References\s+(\S+)$')
 
+# 33 docs carry a dangling "References" with no target — the cross-reference is
+# empty in Monitor's HTML too, not lost by lynx. Drop it rather than letting it
+# trail into the summary as "... belongs to. References."
+_REF_DANGLING_RE = re.compile(r'^References$')
+
 _TYPE_RE = re.compile(r'^[A-Z][A-Za-z0-9_]*\??(\[\])?$')
 _ENUM_RE = re.compile(r'^\*\s+([A-Za-z][A-Za-z0-9_]*)\s*:\s*(-?\d+)')
 _MAXLEN_RE = re.compile(r'^\*\s+Max length is (\d+)')
@@ -198,6 +203,9 @@ def parse_properties(content: str) -> List[Property]:
         if m:
             if current is not None and current.references is None:
                 current.references = m.group(1)
+            continue
+
+        if _REF_DANGLING_RE.match(stripped):
             continue
 
         start = _is_property_start(stripped)
