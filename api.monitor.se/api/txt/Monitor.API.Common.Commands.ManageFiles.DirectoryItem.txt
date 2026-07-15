@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+DirectoryItem
+
+   Type, Introduced in version 25.9
+
+   Represents an item in a directory (file or folder).
+
+   Used by the GetItemInFolder command.
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The identifier of the directory item.
+   Type Int32 The type of the directory item.
+     * NotInitialized: 0
+     * Previous: 1
+     * Directory: 2
+     * File: 3
+
+   Name String The name of the item.
+   Size Int64? The size of the item in bytes, if applicable.
+   SizeString String The size of the item as a formatted string, if
+   applicable.
+   LastChangedUtc DateTime The date and time when the item was last
+   changed (UTC).
+     * Obsolete since version 26.2 (Use LastChanged instead. LastChanged
+       returns a DateTimeOffset adjusted to the authenticated user's
+       configured timezone, replacing this raw UTC DateTime.)
+
+   LastChanged DateTimeOffset The date and time when the item was last
+   changed.
+   The offset reflects the authenticated user's configured timezone.
+   Introduced in version 26.2
+   Linked Boolean Indicates whether the item is linked to an entity in
+   Monitor.
+   FullName String The full path of the item.
+   FilePathId Int64 The business key identifier of the file path.
+     * References FilePaths
+
+   RelativePath String The relative path of the item within the file path.
+
+Example
+
+{
+  "Id": 0,
+  "Type": 0,
+  "Name": null,
+  "Size": null,
+  "SizeString": null,
+  "LastChangedUtc": "0001-01-01T00:00:00",
+  "LastChanged": "0001-01-01T00:00:00+00:00",
+  "Linked": false,
+  "FullName": null,
+  "FilePathId": 0,
+  "RelativePath": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

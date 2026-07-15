@@ -21,7 +21,7 @@ Example
 
 {
   "TypeId": "Monitor.API.Infrastructure.ApiMultipartFormCommandAttribute, Monito
-r.API, Version=26.3.0.181, Culture=neutral, PublicKeyToken=null"
+r.API, Version=26.6.0.5190, Culture=neutral, PublicKeyToken=null"
 }
 
 In This Article

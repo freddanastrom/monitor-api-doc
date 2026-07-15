@@ -15,6 +15,13 @@ AllowAIAssistantDataSharingWithAzure
 
    Type: Boolean
 
+AiDrawingSearchSources
+
+   Type: Int32
+     * Drawings: 1
+     * Revisions: 2
+     * PartComments: 4
+
 Id
 
    Type: Int64
@@ -121,6 +128,13 @@ DefaultSalesOrderRowDeliveryDate
      * Today: 0
      * TodayPlusLeadtime: 1
 
+PhaseoutDialogBehavior
+
+   Type: Int32
+     * Never: 0
+     * Conditional: 1
+     * Always: 2
+
 SalesDeliveryHorizon
 
    Type: TimeSpan
@@ -132,11 +146,40 @@ ManageStaggeredDiscountRatesInDiscountCategories
 StockLogWipBalanceDuringStandardPriceChange
 
    Type: Int32
+     * None: 0
      * Started: 1
-     * Finished: 2
-     * PostCalculated: 4
+     * StartedAndFinished: 2
+     * StartedAndFinishedAndPostCalculated: 4
 
 LogDeliveredBalanceNotInvoicedDuringPriceChange
+
+   Type: Boolean
+
+StockLogWipBalanceDuringPriceChangeForPurchasedParts
+
+   Type: Int32
+     * None: 0
+     * Started: 1
+     * StartedAndFinished: 2
+     * StartedAndFinishedAndPostCalculated: 4
+
+StockLogWipBalanceDuringPriceChangeForManufacturedParts
+
+   Type: Int32
+     * None: 0
+     * Started: 1
+     * StartedAndFinished: 2
+     * StartedAndFinishedAndPostCalculated: 4
+
+LogDeliveredBalanceNotInvoicedDuringPriceChangeForPurchasedParts
+
+   Type: Boolean
+
+LogDeliveredBalanceNotInvoicedDuringPriceChangeForManufacturedParts
+
+   Type: Boolean
+
+LogBalanceBetweenWarehousesDuringPriceChange
 
    Type: Boolean
 
@@ -160,6 +203,16 @@ StockApplyReasonOrCodingOnUnplannedStockMovements
      * ReasonAndCoding: 2
 
 StockDirectReportingCopyProjectFromRowAbove
+
+   Type: Boolean
+
+LogisticsManufacturingOrderDemandTrigger
+
+   Type: Int32
+     * OnOrderSave: 0
+     * OnMaterialClearance: 1
+
+LogisticsShowUngroupedDemandsInUnassigned
 
    Type: Boolean
 
@@ -571,6 +624,10 @@ PurchaseAutomaticLinkBlanketOrder
 
    Type: Boolean
 
+PurchaseValidateEmissionInRegisterPurchaseOrder
+
+   Type: Boolean
+
 PurchaseOrderRowSplitDialogStrategy
 
    Type: Int32
@@ -973,6 +1030,13 @@ PurchaseSuggestSameVoucherDateAsInvoiceDate
 
    Type: Boolean
 
+PurchaseMoveInvoiceVoucherDateToOpenPeriod
+
+   Type: Int32
+     * No: 0
+     * YesFirstOpenPeriod: 1
+     * YesToday: 2
+
 PurchaseSuggestedExchangeRateAccountsPayable
 
    Type: Int32
@@ -1173,6 +1237,10 @@ UseVoucherDocuments
    Type: Boolean
 
 KeepDeletedForecasts
+
+   Type: Boolean
+
+AllowAutomaticMarkingOfReceivablesAsPaidDueToZeroInvoiceCorrection
 
    Type: Boolean
 
@@ -1457,6 +1525,10 @@ PurchaseReasonabilityCheckForDeleteFutureRestPercentage
    Type: Decimal
 
 PurchaseOrderAutoTransferFuturePrice
+
+   Type: Boolean
+
+SalesOrderAutoTransferFuturePrice
 
    Type: Boolean
 
@@ -1779,6 +1851,12 @@ SalesDefaultNumberOfPackagesInShippingInfo
 
    Type: Boolean
 
+SalesShippingPurchaserReferenceSourceOnShipment
+
+   Type: Int32
+     * RecipientReferencePersonOnShipment: 0
+     * DefaultReferenceInCustomerRegister: 1
+
 SystemUseSsl
 
    Type: Boolean
@@ -1814,12 +1892,6 @@ WorkshopHeadingForAbsence2
 
    Type: String
 
-WorkshopTimeFormat
-
-   Type: Int32
-     * ClockTime: 0
-     * DecimalHours: 1
-
 WorkshopAllowOnlyRecoringWithCard
 
    Type: Boolean
@@ -1848,6 +1920,10 @@ WebSalesAllowManualInput
      * Location: 1
      * Identity: 2
      * Quantity: 4
+
+WebSalesUseQuantityAsPartScanTrigger
+
+   Type: Boolean
 
 WebSalesShowPickingInstructions
 
@@ -1897,6 +1973,21 @@ WorkshopEnableAttendanceLocation
 BlockOverlappingAttendanceAndAbsence
 
    Type: Boolean
+
+WorkshopOnlyShowAttendanceDataToAuthorizer
+
+   Type: Boolean
+
+RestrictEmployeeDataToAuthorizer
+
+   Type: Boolean
+
+ShowAbsenceCodeInAttendanceList
+
+   Type: Int32
+     * YesForAll: 0
+     * YesForEmployee: 1
+     * No: 2
 
 PurchaseWarningWhenPartInActiveInquiry
 
@@ -2211,6 +2302,14 @@ SubcontractPrintTransportLabelWhenPrintingDeliveryNote
 
    Type: Boolean
 
+SupplierAgreementDefaultSuspendedVatRateId
+
+   Type: Int64?
+
+SupplierAgreementManageSuspendedVatOnAdvanceInvoice
+
+   Type: Boolean
+
 PurchasePaymentDateForOverdueElectronicHolidayOption
 
    Type: Int32
@@ -2338,6 +2437,10 @@ WebManufacturingAllowManualInput
      * Identity: 2
      * Quantity: 4
 
+WebManufacturingUseQuantityAsPartScanTrigger
+
+   Type: Boolean
+
 WebManufacturingShowPickingInstructions
 
    Type: Int32
@@ -2346,6 +2449,10 @@ WebManufacturingShowPickingInstructions
      * Material: 4
 
 WebManufacturingExpandPickingInstructions
+
+   Type: Boolean
+
+WebManufacturingShowPickListLockedByOtherUsers
 
    Type: Boolean
 
@@ -2387,6 +2494,10 @@ PurchasePostWithholdTax
    Type: Int32
      * OutgoingPayments: 0
      * InvoiceRegistration: 1
+
+PurchaseUseAlloyCostOnSupplierLink
+
+   Type: Boolean
 
 GroupCustomerOrderRowsInPlanningView
 
@@ -2523,6 +2634,10 @@ ZeroBalancingCashPool
 
    Type: Boolean
 
+PostTransactionsWithZeroValuesOnSalesInvoice
+
+   Type: Boolean
+
 AccountingStandard
 
    Type: Int32
@@ -2530,11 +2645,34 @@ AccountingStandard
      * National: 1
      * International: 2
 
+UseLockedStatusForVouchers
+
+   Type: Boolean
+
 MobileClientDomainWithProtocol
 
    Type: String
 
+UseCodingProfiles
+
+   Type: Boolean
+
+PermissionLevelForUsersNotIncludedInAnyCodingProfile
+
+   Type: Int32
+     * None: 0
+     * Read: 1
+     * ReadWrite: 2
+
+RestrictViewingOfProjectsBasedOnCodingProfiles
+
+   Type: Boolean
+
 UseAdditionalIds
+
+   Type: Boolean
+
+SystemUseGraphSdkForExchangeOnline
 
    Type: Boolean
 
@@ -2636,6 +2774,24 @@ SalesOrderInflowChangedOrderInflowDate
      * DeliveryDate: 0
      * OrderDate: 1
      * LogDate: 2
+
+ValidateUniqueReferenceNumber
+
+   Type: Int32
+     * Inactive: 0
+     * Warn: 1
+     * Error: 2
+
+ValidateReferenceAndMaterialQuantities
+
+   Type: Int32
+     * Inactive: 0
+     * Warn: 1
+     * Error: 2
+
+EnableReferenceNumber
+
+   Type: Boolean
 
 WebDeliveryReportingParameters.WebDeliveryReportingPickingListFilter
 
@@ -2889,10 +3045,6 @@ SystemCheckDeliveryTimeParameters.LoadingConsiderAvailabilityFactor
 
    Type: Boolean
 
-SystemCheckDeliveryTimeParameters.ReactionTime
-
-   Type: TimeSpan
-
 SystemCheckDeliveryTimeParameters.CheckMaterial
 
    Type: Boolean
@@ -2926,6 +3078,13 @@ SystemCheckDeliveryTimeParameters.CheckDeliveryTimeAnalyseOrderAlternative
      * None: 0
      * MainPart: 1
      * AllParts: 2
+
+SystemCheckDeliveryTimeParameters.AllowSuggestionsBeforeExistingOrder
+
+   Type: Int32
+     * None: 0
+     * Manufactured: 1
+     * Purchased: 2
 
 SystemCheckDeliveryTimeParameters.UseSafetyTime
 

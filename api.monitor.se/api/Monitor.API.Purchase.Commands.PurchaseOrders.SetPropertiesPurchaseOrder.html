@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.Commands.PurchaseOrders.SetPropertiesPurchaseOrder.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -239,6 +239,30 @@ updated purchase order. References <a class="xref" href="Monitor.API.Purchase.Pu
 <td>The transport time of the purchase order in workdays.<br></td>
 <td>Introduced in version 24.2</td>
 </tr>
+<tr>
+<td>ShipmentPayer</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>Specifies who is responsible for the shipment payment for the purchase order.<br><br><ul><li>BuyerPays: 1</li><li>SellerPays: 2</li><li>OtherPayer: 3</li><li>Incoterms: 4</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
+<tr>
+<td>GoodsAddressNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The goods address number of the purchase order.<br>            <br>Can only be set when the shipment payer is <see cref="F:Monitor.API.Common.ShipmentPayer.OtherPayer"></see>,<br>otherwise the command is rejected.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
+<tr>
+<td>DestinationForDeliveryTerm</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The destination for the delivery term.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
+<tr>
+<td>TransportDistance</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.IntegerInput.html">IntegerInput</a></td>
+<td>The transport distance of the purchase order in kilometres.<br></td>
+<td>Introduced in version 26.6</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -265,7 +289,11 @@ updated purchase order. References <a class="xref" href="Monitor.API.Purchase.Pu
   &quot;Priority&quot;: null,
   &quot;InvoiceBusinessContactId&quot;: null,
   &quot;CategoryString&quot;: null,
-  &quot;TransportTime&quot;: null
+  &quot;TransportTime&quot;: null,
+  &quot;ShipmentPayer&quot;: null,
+  &quot;GoodsAddressNumber&quot;: null,
+  &quot;DestinationForDeliveryTerm&quot;: null,
+  &quot;TransportDistance&quot;: null
 }
 </code></pre>
 </article>
@@ -291,7 +319,7 @@ updated purchase order. References <a class="xref" href="Monitor.API.Purchase.Pu
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Purchase.Commands.PurchaseOrders.SetPropertiesPurchaseOrder.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

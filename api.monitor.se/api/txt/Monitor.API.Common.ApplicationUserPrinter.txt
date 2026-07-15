@@ -228,6 +228,13 @@ Properties
      * SubcontractProformaInvoice: 279
      * LocationLabel: 280
      * LocationMultiLabel: 281
+     * FilesExternal1: 282
+     * FilesExternal2: 283
+     * FilesExternal3: 284
+     * RemittanceAdvice: 285
+     * SupplierAgreement: 286
+     * ModifiedSupplierAgreement: 287
+     * SelfBilledInvoice: 288
      * PurchaseTransportLabelA5: 310
      * RefillPickingLocationStandard: 500
      * PurchaseTransportLabelA5ForRejection: 1020

@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.Commands.Suppliers.SetPropertiesSupplier.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -278,7 +278,7 @@ References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</
 <tr>
 <td>OurCodeByYou</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The human readable identifier that the the supplier uses to identify the current company.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>The human readable identifier that the the supplier uses to identify the current company.<br><br><ul><li>Max length is 50</li></ul></td>
 <td>Introduced in version 23.9</td>
 </tr>
 <tr>
@@ -323,6 +323,18 @@ References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</
 <td>The supplier’s income tax reference number<br></td>
 <td>Introduced in version 25.9</td>
 </tr>
+<tr>
+<td>Alias</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The alias of the supplier.<br><br><ul><li>Max length is 10</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>SupplierType</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.LongInput.html">LongInput</a></td>
+<td>The business key identifier of the supplier type.<br><br>References <a class="xref" href="Monitor.API.Purchase.SupplierType.html">SupplierTypes</a><br><br><ul><li>References <a class="xref" href="Monitor.API.Purchase.SupplierType.html">SupplierTypes</a></li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -363,7 +375,9 @@ References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</
   &quot;EORINumber&quot;: null,
   &quot;DefaultReferenceId&quot;: null,
   &quot;MinimumOrderValue&quot;: null,
-  &quot;TinNumber&quot;: null
+  &quot;TinNumber&quot;: null,
+  &quot;Alias&quot;: null,
+  &quot;SupplierType&quot;: null
 }
 </code></pre>
 </article>
@@ -389,7 +403,7 @@ References <a class="xref" href="Monitor.API.Purchase.Supplier.html">Suppliers</
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Purchase.Commands.Suppliers.SetPropertiesSupplier.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

@@ -97,6 +97,16 @@ Properties
    IsRemoteConfigured Boolean Specifies if the part is remote configured
    via the transfer profile connected to the supplier.
    Introduced in version 23.2
+   PartPurchaseExpenseValuesId Int64? The business key identitier of the
+   supplier part link purchase expense values.
+     * References PartPurchaseExpenseValues
+
+   Introduced in version 26.6
+   PartPurchaseExpenseValues PartPurchaseExpenseValues The supplier part
+   link purchase expense values.
+     * Expandable
+
+   Introduced in version 26.6
 
 Example
 
@@ -127,7 +137,9 @@ Example
   "Brand": null,
   "Storage": null,
   "Dock": null,
-  "IsRemoteConfigured": false
+  "IsRemoteConfigured": false,
+  "PartPurchaseExpenseValuesId": null,
+  "PartPurchaseExpenseValues": null
 }
 
 In This Article

@@ -49,6 +49,7 @@ Properties
      * A5: 2
      * Custom: 3
      * PrinterDefault: 4
+     * Letter: 5
 
    Width Int32 The paper width in millimeters to use if the paper size is
    "custom".
@@ -57,6 +58,24 @@ Properties
    ColorMode Int32 The color mode to apply to the server printer.
      * BlackAndWhite: 0
      * FullColor: 1
+
+   FilePathId Int64? The business key identifier of the file path used as
+   output path of a Microsoft Print To PDF Printer
+   References FilePaths.
+     * References FilePaths
+
+   Introduced in version 26.4
+   FilePath FilePaths The file path used as output path of a Microsoft
+   Print To PDF Printer
+   References FilePaths.
+     * Expandable
+
+   Introduced in version 26.4
+   SubPath String The sub path applied to used as output path of a
+   Microsoft Print To PDF Printer
+     * Max length is 300
+
+   Introduced in version 26.4
 
 Example
 
@@ -70,7 +89,10 @@ Example
   "PaperSize": 0,
   "Width": 0,
   "Height": 0,
-  "ColorMode": 0
+  "ColorMode": 0,
+  "FilePathId": null,
+  "FilePath": null,
+  "SubPath": null
 }
 
 In This Article

@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.SupplierPartLink.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -262,6 +262,18 @@
 <td>Specifies if the part is remote configured via the transfer profile connected to the supplier.<br></td>
 <td>Introduced in version 23.2</td>
 </tr>
+<tr>
+<td>PartPurchaseExpenseValuesId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identitier of the supplier part link purchase expense values.<br><br><ul><li>References <a class="xref" href="Monitor.API.Inventory.PartPurchaseExpenseValues.html">PartPurchaseExpenseValues</a></li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
+<tr>
+<td>PartPurchaseExpenseValues</td>
+<td><a class="xref" href="Monitor.API.Inventory.PartPurchaseExpenseValues.html">PartPurchaseExpenseValues</a></td>
+<td>The supplier part link purchase expense values.<br><br><ul><li>Expandable</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -292,7 +304,9 @@
   &quot;Brand&quot;: null,
   &quot;Storage&quot;: null,
   &quot;Dock&quot;: null,
-  &quot;IsRemoteConfigured&quot;: false
+  &quot;IsRemoteConfigured&quot;: false,
+  &quot;PartPurchaseExpenseValuesId&quot;: null,
+  &quot;PartPurchaseExpenseValues&quot;: null
 }
 </code></pre>
 </article>
@@ -318,7 +332,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Purchase.SupplierPartLink.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

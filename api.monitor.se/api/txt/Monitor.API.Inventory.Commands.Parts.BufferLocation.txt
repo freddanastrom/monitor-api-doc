@@ -1,0 +1,48 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+BufferLocation
+
+   Type, Introduced in version 26.5
+
+   Used by the ReportRefillPickLocation command.
+
+Properties
+
+   Name Type Summary Introduced in
+   PartLocationId Int64 The business key identifier of the part location
+   to withdraw.
+   References PartLocations
+     * Mandatory
+
+   ProductRecordId Int64? The business key identifier of the product
+   record that belongs to the part location
+   if the part is traceable.
+   References ProductRecords
+   If not provided, the product record will be default by MONITOR.
+     * References ProductRecords
+
+   Quantity Decimal? The quantity to withdraw.
+   If not provided, the quantity will be calculated by MONITOR.
+   This property is ignored when MoveAllQuantity set to true.
+   MoveAllQuantity Boolean? Specifies whether to withdraw all quantity
+   from this part location.
+     * false by default
+
+Example
+
+{
+  "PartLocationId": 0,
+  "ProductRecordId": null,
+  "Quantity": null,
+  "MoveAllQuantity": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

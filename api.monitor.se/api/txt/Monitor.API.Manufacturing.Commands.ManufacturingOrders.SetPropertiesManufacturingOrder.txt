@@ -21,6 +21,10 @@ tProperties
 
    The entity id of the response is the same as the root entity id.
 
+Required permission
+
+Modify manufacturing order
+
 Properties
 
    Name Type Summary Introduced in

@@ -1,0 +1,60 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetPickedQuantity
+
+   Command, Introduced in version 26.6
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ManufacturingPickingLi
+sts/SetPickedQuantity
+
+   Sets picked quantity for a material included in a manufacturing picking
+   list.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the manufacturing picking list.
+
+   The entity id of the response is the business key identifier of the
+   manufacturing picking list material.
+
+Required permission
+
+Report manufacturing order
+
+Properties
+
+   Name Type Summary Introduced in
+   ManufacturingPickingListMaterialId Int64 The business key identifier of
+   the manufacturing picking list material for which to set picked
+   quantity.
+     * Mandatory
+     * References ManufacturingPickingListMaterials
+
+   PartLocationId Int64? The business key identifier of the part location
+   related to the picked material.
+     * References PartLocations
+
+   ProductRecordId Int64? The business key identifier of the product
+   record related to the picked material.
+     * References ProductRecords
+
+   Quantity Decimal The picked quantity of the material.
+
+Example
+
+{
+  "ManufacturingPickingListMaterialId": 0,
+  "PartLocationId": null,
+  "ProductRecordId": null,
+  "Quantity": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

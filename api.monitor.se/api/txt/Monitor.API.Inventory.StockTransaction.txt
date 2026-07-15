@@ -107,6 +107,7 @@ Properties
      * CreationOfPartLocation: 32
      * ArrivalsCorrection: 33
      * ArrivalRejection: 34
+     * UndoReturnPurchaseOrder: 35
 
    Introduced in version 23.4
    StandardPrice Decimal The standard price of the stock transaction.

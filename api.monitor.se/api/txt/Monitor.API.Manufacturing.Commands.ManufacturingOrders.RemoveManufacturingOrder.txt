@@ -16,6 +16,10 @@ move
 
    Returns an empty EntityCommandResponse
 
+Required permission
+
+Create new manufacturing order
+
 Properties
 
            Name         Type               Summary              Introduced in

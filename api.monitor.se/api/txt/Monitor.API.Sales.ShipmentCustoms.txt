@@ -1,0 +1,263 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ShipmentCustoms
+
+   Queryable, Introduced in version 26.4
+GET https://localhost:8001/sv/001.1/api/v1/Sales/ShipmentCustoms
+
+   Represents a shipments customs information.
+
+GUID
+
+628442CA-0EE8-4507-A749-96FE34D46B99
+
+Required permission
+
+Show shipment
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the shipments customs
+   information.
+   ParentId Int64 The business key identifier of the customs informations
+   shipment.
+     * References Shipments
+
+   Dutiable Boolean Indicates if the shipment is dutiable.
+   InvoiceNumber String The invoice number on the customs information.
+     * Max length is 20
+
+   InvoiceDate DateTimeOffset? The invoice date on the customs
+   information.
+   CurrencyId Int64 The business key identifier of the customs
+   informations currency.
+     * References Currencies
+
+   Currency Currencies The customs informations currency.
+     * Expandable
+
+   CurrencyExchangeTypeId Int64 The business key identifier of the customs
+   informations currency exchange type.
+     * References CurrencyExchangeTypes
+
+   CurrencyExchangeType CurrencyExchangeTypes The customs informations
+   currency exchange type.
+     * Expandable
+
+   DeliveryMethodId Int64? The business key identifier of the customs
+   informations delivery method.
+     * References DeliveryMethods
+
+   DeliveryMethod DeliveryMethods The customs informations delivery
+   method.
+     * Expandable
+
+   ForeignDeliveryMethodId Int64? The business key identifier of the
+   customs informations foreign delivery method.
+     * References DeliveryMethods
+
+   ForeignDeliveryMethod DeliveryMethods The customs informations foreign
+   delivery method.
+     * Expandable
+
+   DeclarantId Int64? The business key identifier of the customs
+   informations declarant person.
+     * References Persons
+
+   Declarant Persons The customs informations declarant person.
+     * Expandable
+
+   DeclarantName String The customs informations declarant name.
+     * Max length is 71
+
+   NumberOfPackages Int32 The number of packages on the customs
+   information.
+   Comment1 String The comment row 1 on the customs information.
+     * Max length is 80
+
+   Comment2 String The comment row 2 on the customs information.
+     * Max length is 80
+
+   Comment3 String The comment row 3 on the customs information.
+     * Max length is 80
+
+   Comment4 String The comment row 4 on the customs information.
+     * Max length is 80
+
+   TransactionType String The customs informations transaction type.
+     * Max length is 50
+
+   PointOfExport String The customs informations point of export.
+     * Max length is 50
+
+   City String The customs informations city.
+     * Max length is 50
+
+   Date DateTimeOffset The customs informations date.
+   DeclarantCorporationIdentificationNumber String The customs
+   informations declarant corporation identification number.
+     * Max length is 30
+
+   ReferenceNumber String The customs informations reference number.
+     * Max length is 80
+
+   InvoiceType Int32? The customs informations invoice type.
+     * Proforma: 1
+     * Commercial: 2
+
+   ImportExportType Int32? The customs informations import export type.
+     * Permanent: 1
+     * Temporary: 2
+     * Reexport: 3
+
+   ImportExportTypeName String Free-text override of the import/export
+   type. When set, it takes precedence over when the shipment is exported
+   to forwarders (for example for forwarder-specific codes like "GIFT" or
+   "sample").
+     * Max length is 80
+
+   Introduced in version 26.5
+   ReasonForExport String The customs informations reason for export.
+     * Max length is 70
+
+   StatisticalGoodsCodeType Int32 The customs informations statistical
+   goods code type.
+     * CN: 0
+     * HS: 1
+     * Taric: 2
+     * HTS: 3
+     * NCM: 4
+     * ECCN: 5
+     * SITC: 6
+
+   EoriSeller String The Economic Operator Registration and Identification
+   number of the customs informations seller.
+     * Max length is 35
+
+   VatNumberSeller String The VAT number of the customs informations
+   seller.
+     * Max length is 30
+
+   CorporationIdentificationNumberSeller String The corporation
+   identification number of the customs informations seller.
+     * Max length is 30
+
+   EoriPickup String The customs informations Economic Operator
+   Registration and Identification pickup number.
+     * Max length is 35
+
+   EoriPurchaser String The Economic Operator Registration and
+   Identification number of the customs informations purchaser.
+     * Max length is 35
+
+   VatNumberPurchaser String The VAT number of the customs informations
+   purchaser.
+     * Max length is 30
+
+   CorporationIdentificationNumberPurchaser String The corporation
+   identification number of the customs informations purchaser.
+     * Max length is 30
+
+   EoriDelivery String The Economic Operator Registration and
+   Identification number of the customs informations delivery.
+     * Max length is 35
+
+   VatNumberDelivery String The VAT number of the customs informations
+   delivery.
+     * Max length is 30
+
+   CorporationIdentificationNumberDelivery String The corporation
+   identification number of the customs informations delivery.
+     * Max length is 30
+
+   CustomsPayingParty Int32 Specifies who pay the cusoms fee.
+     * BuyerPays: 1
+     * SellerPays: 2
+     * OtherPayer: 3
+     * Incoterms: 4
+
+   EoriCustomsPayer String The Economic Operator Registration and
+   Identification number of the customs payer.
+     * Max length is 35
+
+   CorporationIdentificationNumberCustomsPayer String The corporation
+   identification number of the customs payer.
+     * Max length is 30
+
+   VatNumberCustomsPayer String The VAT number of the customs payer.
+     * Max length is 30
+
+   CustomsPayer String The customs informations customs payer.
+     * Max length is 50
+
+   Rows ShipmentCustomsRows[] The rows of the customs information.
+     * Expandable
+
+   Documents ShipmentCustomsDocuments[] The documents of the customs
+   information.
+     * Expandable
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": 0,
+  "Dutiable": false,
+  "InvoiceNumber": null,
+  "InvoiceDate": null,
+  "CurrencyId": 0,
+  "Currency": null,
+  "CurrencyExchangeTypeId": 0,
+  "CurrencyExchangeType": null,
+  "DeliveryMethodId": null,
+  "DeliveryMethod": null,
+  "ForeignDeliveryMethodId": null,
+  "ForeignDeliveryMethod": null,
+  "DeclarantId": null,
+  "Declarant": null,
+  "DeclarantName": null,
+  "NumberOfPackages": 0,
+  "Comment1": null,
+  "Comment2": null,
+  "Comment3": null,
+  "Comment4": null,
+  "TransactionType": null,
+  "PointOfExport": null,
+  "City": null,
+  "Date": "0001-01-01T00:00:00+00:00",
+  "DeclarantCorporationIdentificationNumber": null,
+  "ReferenceNumber": null,
+  "InvoiceType": null,
+  "ImportExportType": null,
+  "ImportExportTypeName": null,
+  "ReasonForExport": null,
+  "StatisticalGoodsCodeType": 0,
+  "EoriSeller": null,
+  "VatNumberSeller": null,
+  "CorporationIdentificationNumberSeller": null,
+  "EoriPickup": null,
+  "EoriPurchaser": null,
+  "VatNumberPurchaser": null,
+  "CorporationIdentificationNumberPurchaser": null,
+  "EoriDelivery": null,
+  "VatNumberDelivery": null,
+  "CorporationIdentificationNumberDelivery": null,
+  "CustomsPayingParty": 0,
+  "EoriCustomsPayer": null,
+  "CorporationIdentificationNumberCustomsPayer": null,
+  "VatNumberCustomsPayer": null,
+  "CustomsPayer": null,
+  "Rows": null,
+  "Documents": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -76,6 +76,13 @@ Properties
    Introduced in version 24.6
    StatisticalGoodsCodeId LongInput
    Introduced in version 25.1
+   UpdateShippingInformation NotNullBooleanInput Specifies if the
+   invoice's shipping information should be updated.
+   This is only relevant in the case when the system setting to update
+   shipping information is set to ask.
+     * Calculated by MONITOR by default
+
+   Introduced in version 26.3
 
 Example
 
@@ -94,7 +101,8 @@ Example
   "PriceLockedFromAutomaticChanges": null,
   "RevisionId": null,
   "ShowFreeTextIn": null,
-  "StatisticalGoodsCodeId": null
+  "StatisticalGoodsCodeId": null,
+  "UpdateShippingInformation": null
 }
 
 In This Article

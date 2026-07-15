@@ -1,0 +1,83 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetProperties
+
+   Command, Introduced in version 26.5
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/BlanketOrderPurchases/SetPr
+operties
+
+   Updates a blanket order for purchase.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the updated blanket order for purchase. References
+   BlanketOrderPurchases
+
+   The entity id of the response is the same as the root entity id
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderPurchaseId Int64 The business key identifier of the blanket
+   order for purchase to update.
+   References BlanketOrderPurchases
+     * Mandatory
+
+   Status NotNullIntegerInput The status of the blanket order purchase
+   For blanket order purchase with existing deductions, status such as
+   Registered (1) or Printed (2) may later be recalculated to
+   PartiallyCalledOf (7) or
+   FullyCalledOf (8) by the system when deduction-related events are
+   handled.
+   History is treated as terminal status and is not recalculated by that
+   flow.
+     * Registered: 1
+     * Printed: 2
+     * PartiallyCalledOf: 7
+     * FullyCalledOf: 8
+     * History: 9
+
+   ValidFrom NotNullDateTimeInput The valid from date of the blanket
+   order.
+   Introduced in version 26.6
+   ValidThrough NotNullDateTimeInput The valid through date of the blanket
+   order.
+   Introduced in version 26.6
+   OrderDate NotNullDateTimeInput The order date of the blanket order.
+   Introduced in version 26.6
+   SuppliersOrderNumber StringInput The supplier's order number of the
+   blanket order.
+     * Max length is 30
+
+   Introduced in version 26.6
+   CategoryString StringInput The category string of the blanket order.
+     * Max length is 20
+
+   Introduced in version 26.6
+
+Example
+
+{
+  "BlanketOrderPurchaseId": 0,
+  "Status": null,
+  "ValidFrom": null,
+  "ValidThrough": null,
+  "OrderDate": null,
+  "SuppliersOrderNumber": null,
+  "CategoryString": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -23,6 +23,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/SetPrimaryRelatedQuote
    related quote entry that was set to primary. References
    RelatedQuoteEntries
 
+Required permission
+
+Modify quote
+
 Properties
 
    Name Type Summary Introduced in

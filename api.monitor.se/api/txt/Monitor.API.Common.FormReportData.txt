@@ -21,6 +21,9 @@ FormReportData
      * CreateAcknowledgement
      * CreateManufacturingTraveler
      * CreateSalesAgreement
+     * CreateSalesPackageList
+     * CreateSalesPackageTransportLabel
+     * CreateSalesTransportLabelA4
 
 Properties
 

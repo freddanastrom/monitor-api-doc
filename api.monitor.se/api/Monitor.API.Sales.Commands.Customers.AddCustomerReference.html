@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.Customers.AddCustomerReference.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -111,62 +111,68 @@ customer reference. References <a class="xref" href="Monitor.API.Common.Business
 <tr>
 <td>Name</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The name of the business contact reference.<br></td>
+<td>The name of the business contact reference.<br><br><ul><li>Max length is 40</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>ExtraInformation1</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The first extra information field of the business contact reference.<br></td>
+<td>The first extra information field of the business contact reference.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>ExtraInformation2</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The second extra information field of the business contact reference.<br></td>
+<td>The second extra information field of the business contact reference.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>ExtraInformation3</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The third extra information field of the business contact reference.<br></td>
+<td>The third extra information field of the business contact reference.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>Category</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The category of the business contact reference.<br></td>
+<td>The category of the business contact reference.<br><br><ul><li>Max length is 20</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>Note</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>Any extra notes regarding the business contact reference.<br></td>
+<td>Any extra notes regarding the business contact reference.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>CellPhoneNumber</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The value of the communication address.<br></td>
+<td>The value of the communication address.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>PhoneNumber</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The value of the communication address.<br></td>
+<td>The value of the communication address.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>EmailAddress</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The value of the communication address.<br></td>
+<td>The value of the communication address.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>FaxNumber</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
-<td>The value of the communication address.<br></td>
+<td>The value of the communication address.<br><br><ul><li>Max length is 80</li></ul></td>
 <td></td>
+</tr>
+<tr>
+<td>Code</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The code / number of the business contact reference.<br><br><ul><li>Max length is 40</li></ul></td>
+<td>Introduced in version 26.6</td>
 </tr>
 </tbody>
 </table>
@@ -182,7 +188,8 @@ customer reference. References <a class="xref" href="Monitor.API.Common.Business
   &quot;CellPhoneNumber&quot;: null,
   &quot;PhoneNumber&quot;: null,
   &quot;EmailAddress&quot;: null,
-  &quot;FaxNumber&quot;: null
+  &quot;FaxNumber&quot;: null,
+  &quot;Code&quot;: null
 }
 </code></pre>
 </article>
@@ -208,7 +215,7 @@ customer reference. References <a class="xref" href="Monitor.API.Common.Business
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Sales.Commands.Customers.AddCustomerReference.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

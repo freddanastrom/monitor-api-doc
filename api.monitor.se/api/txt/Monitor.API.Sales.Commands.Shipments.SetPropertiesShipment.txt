@@ -70,6 +70,115 @@ Properties
      * Max length is 25
 
    Introduced in version 24.7
+   TransportDate NotNullDateTimeInput The transport date of the shipment.
+   Introduced in version 26.5
+   BookTransport NotNullBooleanInput Indicates if the shipment has booked
+   transport.
+   Introduced in version 26.5
+   PickupDate DateTimeInput The pickup date of the shipment.
+   Introduced in version 26.5
+   PickupTimeFrom DateTimeInput The pickup time from of the shipment.
+   Introduced in version 26.5
+   PickupTimeTo DateTimeInput The pickup time to of the shipment.
+   Introduced in version 26.5
+   DeliveryDate DateTimeInput The delivery date of the shipment.
+   Introduced in version 26.5
+   DeliveryTime DateTimeInput The delivery time of the shipment.
+   Introduced in version 26.5
+   PickupText1 StringInput The first pickup text of the shipment.
+     * Max length is 50
+
+   Introduced in version 26.5
+   PickupMisc StringInput The pickup misc. text of the shipment.
+     * Max length is 50
+
+   Introduced in version 26.5
+   DeliveryInstruction StringInput The delivery instruction of the
+   shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   TotalEurPallets NotNullIntegerInput The total number of euro pallets on
+   the shipment.
+   Introduced in version 26.5
+   ShipmentPrintSetting NotNullIntegerInput The print setting of the
+   shipment.
+     * WaybillAndParcel: 0
+     * Waybill: 1
+     * Parcel: 2
+
+   Introduced in version 26.5
+   SenderReference StringInput The sender reference of the shipment.
+     * Max length is 35
+
+   Introduced in version 26.5
+   RecipientReference StringInput The recipient reference of the shipment.
+     * Max length is 35
+
+   Introduced in version 26.5
+   DeliveryTermLocation StringInput The delivery term location of the
+   shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   OurReferenceName StringInput Our reference name of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   OurReferencePhoneNumber StringInput Our reference phone number of the
+   shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   OurReferenceMobilePhoneNumber StringInput Our reference mobile phone
+   number of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   OurReferenceMail StringInput Our reference mail of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   BusinessContactReferenceName StringInput The business contact reference
+   name of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   BusinessContactReferencePhoneNumber StringInput The business contact
+   reference phone number of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   BusinessContactReferenceMobilePhoneNumber StringInput The business
+   contact reference mobile phone number of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   BusinessContactReferenceMail StringInput The business contact reference
+   mail of the shipment.
+     * Max length is 80
+
+   Introduced in version 26.5
+   PalletRegistrationNo StringInput The pallet registration number of the
+   shipment.
+     * Max length is 35
+
+   Introduced in version 26.5
+   OurPalletRegistrationNo StringInput Our pallet registration number of
+   the shipment.
+     * Max length is 35
+
+   Introduced in version 26.5
+   WarehouseShippingAgentCode StringInput The warehouse shipping agent
+   code of the shipment.
+     * Max length is 20
+
+   Introduced in version 26.5
+   CustomerShippingAgentCode StringInput The customer shipping agent code
+   of the shipment.
+     * Max length is 20
+
+   Introduced in version 26.5
 
 Example
 
@@ -82,7 +191,34 @@ Example
   "CalculatedFreightPriceCurrencyId": null,
   "GoodsTrackingUrl": null,
   "ConsignmentId": null,
-  "ConsignmentIdForReturn": null
+  "ConsignmentIdForReturn": null,
+  "TransportDate": null,
+  "BookTransport": null,
+  "PickupDate": null,
+  "PickupTimeFrom": null,
+  "PickupTimeTo": null,
+  "DeliveryDate": null,
+  "DeliveryTime": null,
+  "PickupText1": null,
+  "PickupMisc": null,
+  "DeliveryInstruction": null,
+  "TotalEurPallets": null,
+  "ShipmentPrintSetting": null,
+  "SenderReference": null,
+  "RecipientReference": null,
+  "DeliveryTermLocation": null,
+  "OurReferenceName": null,
+  "OurReferencePhoneNumber": null,
+  "OurReferenceMobilePhoneNumber": null,
+  "OurReferenceMail": null,
+  "BusinessContactReferenceName": null,
+  "BusinessContactReferencePhoneNumber": null,
+  "BusinessContactReferenceMobilePhoneNumber": null,
+  "BusinessContactReferenceMail": null,
+  "PalletRegistrationNo": null,
+  "OurPalletRegistrationNo": null,
+  "WarehouseShippingAgentCode": null,
+  "CustomerShippingAgentCode": null
 }
 
 In This Article

@@ -19,6 +19,12 @@ Required permission
 
 Delete
 
+Remarks
+
+   Prerequisites: The specified file path must be configured as available
+   and accessible for the current user. Requests will fail if this
+   prerequisite is not met.
+
 Properties
 
    Name Type Summary Introduced in

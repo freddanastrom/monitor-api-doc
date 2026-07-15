@@ -25,6 +25,10 @@ rderFromRow
    The entity id of the response is the business key identifier of the
    purchase order row that was created. References PurchaseOrderRows
 
+Required permission
+
+Modify customer order
+
 Properties
 
    Name Type Summary Introduced in

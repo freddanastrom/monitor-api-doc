@@ -52,13 +52,20 @@ Properties
 
      * Mandatory
 
+   Identifier String The alphanumeric identifier of the extra field
+   template.
+     * Max length is 12
+
+   Introduced in version 26.4
+
 Example
 
 {
   "ExtraFieldGroupId": 0,
   "Name": null,
   "Description": null,
-  "Type": 0
+  "Type": 0,
+  "Identifier": null
 }
 
 In This Article

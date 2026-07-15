@@ -13,11 +13,17 @@ POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/DownloadFile
 
    Download a file from a file path.
 
-   Returns stream of the file content
+   Returns stream of the file content.
 
 Required permission
 
 Download file
+
+Remarks
+
+   Prerequisites: The specified file path must be configured as available
+   and accessible for the current user. Requests will fail if this
+   prerequisite is not met.
 
 Properties
 

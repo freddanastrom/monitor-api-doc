@@ -203,8 +203,9 @@ Properties
    current supplier payments
    should go through.
    References Suppliers
-   DateForTransitionToActualContact DateTimeOffset The date for transition
-   to actual contact of the supplier.
+   DateForTransitionToActualContact DateTimeOffset? The date for
+   transition to actual contact of the supplier.
+   Changed from DateTimeOffset to DateTimeOffset? in 26.3
    Introduced in version 2.28
    PaymentTermId Int64 The business key identifier of the supplier payment
    term
@@ -235,7 +236,7 @@ Properties
    Introduced in version 2.28
    OurCodeByYou String The human readable identifier that the the supplier
    uses to identify the current company.
-     * Max length is 20
+     * Max length is 50
 
    Introduced in version 2.28
    DiscountCategoryId Int64? The business key identifier of the supplier
@@ -500,7 +501,7 @@ Example
   "DistrictId": null,
   "District": null,
   "PayViaId": null,
-  "DateForTransitionToActualContact": "0001-01-01T00:00:00+00:00",
+  "DateForTransitionToActualContact": null,
   "PaymentTermId": 0,
   "PaymentTerm": null,
   "BankGiroNo": null,

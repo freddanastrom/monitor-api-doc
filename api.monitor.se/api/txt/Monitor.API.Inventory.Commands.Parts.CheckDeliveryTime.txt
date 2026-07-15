@@ -16,6 +16,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/CheckDeliveryTime
 
    Returns CheckDeliveryTimeResponse
 
+Required permission
+
+Show part
+
 Remarks
 
    Sending many commands in a batch also means that the analysis is done

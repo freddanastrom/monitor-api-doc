@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../../../../index.html">
                 <img id="logo" class="svg" src="../../../../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="index.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -79,18 +79,18 @@
             <article class="content wrap" id="_content" data-uid="Articles.V1.Queries.QueryOptions">
 <h1 id="query-options">Query options</h1>
 
-<p>This articles goes over the various query options implemented by the queryable API.</p>
+<p>This article goes over the various query options implemented by the queryable API.
+The query option syntax is inspired by <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html">OData 4</a>, but the implementation deviates in several areas. Refer to the sections below for details on each supported option.</p>
 <h2 id="filter">$filter</h2>
 <p>The <code>$filter</code> query option allows API consumers to filter the result set of a query.</p>
-<p>It implements the syntax and basic functionality of the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionfilter">OData specification</a>.</p>
 <h3 id="example">Example</h3>
 <pre><code class="lang-text">/api/v1/Inventory/Parts?$filter=PartNumber eq 'TEST' AND StandardPrice gt 200
 </code></pre>
 <p>Filters parts where the part number is exactly <code>TEST</code> and the standard price of the part is
 greater than <code>200</code>.</p>
-<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<p>See <a class="xref" href="../../../../api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
 <h3 id="supported-operations">Supported operations</h3>
-<p>The supported query operations from the <strong>OData</strong> standard are as follows.</p>
+<p>The supported query operations are as follows.</p>
 <ul>
 <li>Eq</li>
 <li>Neq</li>
@@ -105,40 +105,46 @@ greater than <code>200</code>.</p>
 <p>See <a class="xref" href="filter-functions.html">Filter functions</a> for a full list of supported filter functions.</p>
 <h2 id="select">$select</h2>
 <p>The <code>$select</code> query option allows API consumers to request only a subset of fields for a
-queryable entity.</p>
-<p>It implements the comma-separated syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionselect">OData specification</a>.</p>
+queryable entity. Fields are specified as a comma-separated list.</p>
 <h3 id="example-1">Example</h3>
 <pre><code class="lang-text">/api/v1/Inventory/Parts?$select=Id,PartNumber,Description
 </code></pre>
 <p>Selects only the business key identifier, part number and description of all parts.</p>
-<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<p>See <a class="xref" href="../../../../api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<h3 id="deep-select">Deep select</h3>
+<p>When using <code>$expand</code> to include related entities, you can select specific fields from the expanded
+entity by using the <code>Expandable.PropertyName</code> syntax directly in the <code>$select</code> option.</p>
+<h4 id="example-2">Example</h4>
+<pre><code class="lang-text">/api/v1/Inventory/Parts?$select=Id,PartNumber,PartPlanningInformations.WarehouseId,PartPlanningInformations.Eoq&amp;$expand=PartPlanningInformations
+</code></pre>
+<p>Selects the part identifier and part number, along with only the warehouse ID and EOQ from the
+expanded part planning information.</p>
+<p>See <a class="xref" href="../../../../api/Monitor.API.Inventory.Part.html">Parts</a> and <a class="xref" href="../../../../api/Monitor.API.Inventory.PartPlanningInformation.html">PartPlanningInformation</a> for more information.</p>
 <h2 id="expand">$expand</h2>
 <p>The <code>$expand</code> query option allows API consumers to request inner entities of a queryable entity. A
 property may be expanded if it has the <code>Expandable</code> attribute in the API Reference.</p>
-<p>The implementation is partially based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionexpand">OData specification</a>.</p>
-<h3 id="example-2">Example</h3>
+<h3 id="example-3">Example</h3>
 <pre><code class="lang-text">/api/v1/Sales/CustomerOrders?$expand=Rows,MailingAddress
 </code></pre>
 <p>Queries all customer orders along with its customer order rows and mailing address.</p>
-<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a> for more information about the customer order queryable.</p>
+<p>See <a class="xref" href="../../../../api/Monitor.API.Sales.CustomerOrder.html">CustomerOrders</a> for more information about the customer order queryable.</p>
 <h2 id="orderby">$orderby</h2>
 <p>The <code>$orderby</code> query option allows API consumers to order the result of a query.</p>
-<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionorderby">OData specification</a>.</p>
-<h3 id="example-3">Example</h3>
+<h3 id="example-4">Example</h3>
 <pre><code>/api/v1/Inventory/Parts?$orderby=PartNumber desc
 </code></pre>
 <p>Queries all parts ordered by part number in descending order.</p>
-<p>See <a class="xref" href="https://api.monitor.se/api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
+<p>See <a class="xref" href="../../../../api/Monitor.API.Inventory.Part.html">Parts</a> for more information about the part queryable.</p>
 <h2 id="top">$top</h2>
 <p>The <code>$top</code> query option allows API consumers to limit the result of a query.</p>
-<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptiontop">OData specification</a>.</p>
-<h3 id="example-4">Example</h3>
+<p>For deterministic results, use <code>$top</code> together with <code>$orderby</code>.</p>
+<h3 id="example-5">Example</h3>
 <pre><code class="lang-text">/api/v1/Inventory/Parts?$top=5
 </code></pre>
 <p>Queries the first five parts.</p>
 <h2 id="skip">$skip</h2>
 <p>The <code>$skip</code> query option allows API consumers to skip a specified amount of results in a query.</p>
-<p>The implementation is based on the syntax defined in the <a href="http://docs.oasis-open.org/odata/odata/v4.01/cs01/part1-protocol/odata-v4.01-cs01-part1-protocol.html#sec_SystemQueryOptionskip">OData specification</a>.</p>
+<p>For deterministic results, use <code>$skip</code> together with <code>$orderby</code>.</p>
 <pre><code class="lang-text">/api/v1/Inventory/Parts?$skip=5
 </code></pre>
 <p>Queries all but the first five parts.</p>
@@ -165,7 +171,7 @@ property may be expanded if it has the <code>Expandable</code> attribute in the 
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="index.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

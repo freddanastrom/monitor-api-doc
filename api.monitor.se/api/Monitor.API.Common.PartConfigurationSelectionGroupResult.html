@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Common.PartConfigurationSelectionGroupResult.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -109,7 +109,7 @@
 <tr>
 <td>PartId</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
-<td>The business key identifier of the part.<br></td>
+<td>The business key identifier of the part.<br><br><ul><li>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></li></ul></td>
 <td></td>
 </tr>
 <tr>
@@ -127,13 +127,13 @@
 <tr>
 <td>SelectionGroupTemplateId</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
-<td>The business key identifier of the selection group snapshot.<br></td>
+<td>The business key identifier of the selection group snapshot.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PartConfigurationComponentSnapshot.html">PartConfigurationComponentSnapshots</a></li></ul></td>
 <td></td>
 </tr>
 <tr>
 <td>PartConfigurationResultId</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a></td>
-<td>The business key identifier of the part configuration result id.<br></td>
+<td>The business key identifier of the part configuration result.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.PartConfigurationResult.html">PartConfigurationResults</a></li></ul></td>
 <td></td>
 </tr>
 <tr>
@@ -141,6 +141,96 @@
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
 <td>The quantity of the result row.<br></td>
 <td>Introduced in version 25.9</td>
+</tr>
+<tr>
+<td>SetupQuantity</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The setup quantity of the result row.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>UnitPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The unit price amount.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>UnitPriceCurrencyId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the currency for the unit price.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>UnitPriceInCompanyCurrency</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a>?</td>
+<td>The unit price amount in company currency.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>UnitPriceInCompanyCurrencyCurrencyId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the currency for the unit price in company currency.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Currency.html">Currencies</a></li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>DiscountPercentage</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The discount percentage.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>PriceFormulaFactor</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.decimal">Decimal</a></td>
+<td>The price formula factor.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>LockedUnitPrice</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Whether the unit price is locked.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>LockedDiscount</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Whether the discount is locked.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>SelectedByType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The type indicating how the row was selected.<br><br><ul><li>User: 0</li><li>Preset: 1</li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>SelectedByName</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The name indicating who or what selected the row.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>SelectionType</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
+<td>The selection type.<br><br><ul><li>None: 0</li><li>Initialization: 5</li><li>RuleUnselect: 10</li><li>Manual: 20</li><li>GroupRule: 30</li><li>SelectionRuleSelect: 40</li><li>Locked: 50</li><li>TemporaryLockedByManualSelection: 60</li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>ToOperation</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>The target operation number.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>MainPartId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the main part.<br><br><ul><li>References <a class="xref" href="Monitor.API.Inventory.Part.html">Parts</a></li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>Position</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The position string.<br></td>
+<td>Introduced in version 26.3</td>
 </tr>
 </tbody>
 </table>
@@ -152,7 +242,22 @@
   &quot;RowIndex&quot;: 0,
   &quot;SelectionGroupTemplateId&quot;: 0,
   &quot;PartConfigurationResultId&quot;: 0,
-  &quot;Quantity&quot;: 0.0
+  &quot;Quantity&quot;: 0.0,
+  &quot;SetupQuantity&quot;: 0.0,
+  &quot;UnitPrice&quot;: null,
+  &quot;UnitPriceCurrencyId&quot;: null,
+  &quot;UnitPriceInCompanyCurrency&quot;: null,
+  &quot;UnitPriceInCompanyCurrencyCurrencyId&quot;: null,
+  &quot;DiscountPercentage&quot;: 0.0,
+  &quot;PriceFormulaFactor&quot;: 0.0,
+  &quot;LockedUnitPrice&quot;: false,
+  &quot;LockedDiscount&quot;: false,
+  &quot;SelectedByType&quot;: 0,
+  &quot;SelectedByName&quot;: null,
+  &quot;SelectionType&quot;: 0,
+  &quot;ToOperation&quot;: null,
+  &quot;MainPartId&quot;: null,
+  &quot;Position&quot;: null
 }
 </code></pre>
 </article>
@@ -178,7 +283,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Common.PartConfigurationSelectionGroupResult.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

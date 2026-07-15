@@ -238,6 +238,14 @@ Properties
      * References Currencies
 
    Introduced in version 25.6
+   InputVatDate DateTimeOffset? The date used to assign the invoice's
+   input VAT to the correct VAT period.
+   Only used in the Polish and Hungarian country packages.
+   Introduced in version 26.5
+   OutputVatDate DateTimeOffset? The date used to assign the invoice's
+   output VAT to the correct VAT period.
+   Only used in the Polish and Hungarian country packages.
+   Introduced in version 26.5
 
 Example
 
@@ -309,7 +317,9 @@ Example
   "WithholdTaxAmount": null,
   "WithholdTaxAmountCurrencyId": null,
   "WithholdTaxAmountInCompanyCurrency": null,
-  "WithholdTaxAmountInCompanyCurrencyCurrencyId": null
+  "WithholdTaxAmountInCompanyCurrencyCurrencyId": null,
+  "InputVatDate": null,
+  "OutputVatDate": null
 }
 
 In This Article

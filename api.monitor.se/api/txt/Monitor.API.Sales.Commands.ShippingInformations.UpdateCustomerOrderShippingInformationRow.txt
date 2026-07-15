@@ -1,0 +1,83 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateCustomerOrderShippingInformationRow
+
+   Command, Introduced in version 26.3
+POST https://localhost:8001/sv/001.1/api/v1/Sales/ShippingInformations/UpdateCus
+tomerOrderShippingInformationRow
+
+   Updates a shipping information row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the entity that the updated row belongs to. References Quotes or
+   CustomerOrders or CustomerOrderInvoices
+
+   The entity id of the response is the business key identifier of the
+   updated shipping information row. References
+   CustomerOrderShippingInformationRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   CustomerOrderShippingInformationRowId Int64 The business key identifier
+   of the shipping information row.
+     * Mandatory
+     * References CustomerOrderShippingInformationRows
+
+   Quantity NotNullDecimalInput The quantity of the customer order
+   shipping information row.
+   NetWeight NotNullDecimalInput The net weight of the customer order
+   shipping information row.
+   Weight NotNullDecimalInput The weight of the customer order shipping
+   information row.
+   Volume NotNullDecimalInput The volume of the customer order shipping
+   information row.
+   LoadingMeters NotNullDecimalInput The loading meters of the customer
+   order shipping information row.
+   Length NotNullDecimalInput The length of the customer order shipping
+   information row.
+   Width NotNullDecimalInput The width of the customer order shipping
+   information row.
+   Height NotNullDecimalInput The height of the customer order shipping
+   information row.
+   PackageTypeId NotNullLongInput The business key identifier of the
+   customer order shipping information row's package type.
+   References
+     * References PackageTypes
+
+   GoodsTypeId NotNullLongInput The business key identifier of the
+   customer order shipping information row's goods type.
+   References
+     * References GoodsTypes
+
+Example
+
+{
+  "CustomerOrderShippingInformationRowId": 0,
+  "Quantity": null,
+  "NetWeight": null,
+  "Weight": null,
+  "Volume": null,
+  "LoadingMeters": null,
+  "Length": null,
+  "Width": null,
+  "Height": null,
+  "PackageTypeId": null,
+  "GoodsTypeId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

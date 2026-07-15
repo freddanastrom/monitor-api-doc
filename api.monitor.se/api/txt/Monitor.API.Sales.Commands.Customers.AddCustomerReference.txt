@@ -35,19 +35,43 @@ Properties
      * Mandatory
 
    Name StringInput The name of the business contact reference.
+     * Max length is 40
+
    ExtraInformation1 StringInput The first extra information field of the
    business contact reference.
+     * Max length is 80
+
    ExtraInformation2 StringInput The second extra information field of the
    business contact reference.
+     * Max length is 80
+
    ExtraInformation3 StringInput The third extra information field of the
    business contact reference.
+     * Max length is 80
+
    Category StringInput The category of the business contact reference.
+     * Max length is 20
+
    Note StringInput Any extra notes regarding the business contact
    reference.
+     * Max length is 80
+
    CellPhoneNumber StringInput The value of the communication address.
+     * Max length is 80
+
    PhoneNumber StringInput The value of the communication address.
+     * Max length is 80
+
    EmailAddress StringInput The value of the communication address.
+     * Max length is 80
+
    FaxNumber StringInput The value of the communication address.
+     * Max length is 80
+
+   Code StringInput The code / number of the business contact reference.
+     * Max length is 40
+
+   Introduced in version 26.6
 
 Example
 
@@ -62,7 +86,8 @@ Example
   "CellPhoneNumber": null,
   "PhoneNumber": null,
   "EmailAddress": null,
-  "FaxNumber": null
+  "FaxNumber": null,
+  "Code": null
 }
 
 In This Article

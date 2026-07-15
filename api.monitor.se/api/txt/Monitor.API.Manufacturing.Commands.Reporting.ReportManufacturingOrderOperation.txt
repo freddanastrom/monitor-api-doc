@@ -91,6 +91,13 @@ Properties
      * false by default
 
    Introduced in version 24.2
+   IsIncludingHidden Boolean When this setting is true the deleted
+   operation(s) will be included.
+     * false by default
+
+   Introduced in version 26.4
+   Comment SetComment The comment for the operation reporting.
+   Introduced in version 26.5
 
 Example
 
@@ -109,7 +116,9 @@ Example
   "ReportingWorkCenterId": null,
   "TraceabilityData": null,
   "AutomaticMaterialWithdrawal": null,
-  "ExcludeTransportLabelInformation": null
+  "ExcludeTransportLabelInformation": null,
+  "IsIncludingHidden": false,
+  "Comment": null
 }
 
 In This Article

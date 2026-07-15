@@ -86,6 +86,7 @@ Properties
    References CustomerDistricts
    DateForTransitionToActualContact DateTimeInput The date/time when
    transition to actual contact was made for the customer.
+   Changed from DateTimeOffset to DateTimeOffset? in 26.3
    Discount DecimalInput The general discount of the customer.
    DiscountCategoryId LongInput The business key identifier of the
    discount category that applies for the

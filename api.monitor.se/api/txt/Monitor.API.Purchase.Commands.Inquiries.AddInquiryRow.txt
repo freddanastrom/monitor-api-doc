@@ -114,6 +114,13 @@ Properties
    statistical goods code.
    References
    Introduced in version 25.1
+   UnitId Int64? The business key identifier of the unit to set for the
+   row.
+   References Units
+     * References Units
+     * Default unit on the part when the row type is part(1) by default
+
+   Introduced in version 26.3
 
 Example
 
@@ -138,7 +145,8 @@ Example
   "RowsGoodsLabel": null,
   "PriceLockedFromAutomaticChanges": null,
   "RevisionId": null,
-  "StatisticalGoodsCodeId": null
+  "StatisticalGoodsCodeId": null,
+  "UnitId": null
 }
 
 In This Article

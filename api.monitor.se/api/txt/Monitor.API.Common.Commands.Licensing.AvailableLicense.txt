@@ -30,10 +30,12 @@ Properties
      * Service: 11
      * PortalPurchase: 12
      * StockReporting: 13
+     * CrmUser: 14
 
    Binding          Int32 The binding type of the license.
      * UserBound: 0
      * Floating: 1
+     * External: 2
 
    Scope            Int32 The scope of the license.
      * Disabled: 0

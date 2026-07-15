@@ -63,7 +63,7 @@ Properties
    SharePointFileVersion String Specifies the SharePoint file version if
    file type is SharePoint.
    Introduced in version 25.8
-   UseLatestPublishedVersion String Specifies if need to use latest
+   UseLatestPublishedVersion Boolean Specifies if need to use latest
    published SharePoint file when file type is SharePoint.
    Introduced in version 25.8
 
@@ -83,7 +83,7 @@ Example
   "AllowExternalEditing": false,
   "PrinterType": 0,
   "SharePointFileVersion": null,
-  "UseLatestPublishedVersion": null
+  "UseLatestPublishedVersion": false
 }
 
 In This Article

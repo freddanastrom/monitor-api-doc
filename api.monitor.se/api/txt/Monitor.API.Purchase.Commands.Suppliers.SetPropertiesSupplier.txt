@@ -156,7 +156,7 @@ Properties
    Introduced in version 23.9
    OurCodeByYou StringInput The human readable identifier that the the
    supplier uses to identify the current company.
-     * Max length is 20
+     * Max length is 50
 
    Introduced in version 23.9
    InvoiceSupplierId NotNullLongInput The business key identifier of the
@@ -187,6 +187,16 @@ Properties
    Introduced in version 24.5
    TinNumber StringInput The supplier’s income tax reference number
    Introduced in version 25.9
+   Alias StringInput The alias of the supplier.
+     * Max length is 10
+
+   Introduced in version 26.5
+   SupplierType LongInput The business key identifier of the supplier
+   type.
+   References SupplierTypes
+     * References SupplierTypes
+
+   Introduced in version 26.5
 
 Example
 
@@ -227,7 +237,9 @@ Example
   "EORINumber": null,
   "DefaultReferenceId": null,
   "MinimumOrderValue": null,
-  "TinNumber": null
+  "TinNumber": null,
+  "Alias": null,
+  "SupplierType": null
 }
 
 In This Article

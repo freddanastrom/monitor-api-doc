@@ -29,6 +29,9 @@ Properties
    information row.
    Quantity Decimal The quantity of the customer order shipping
    information row.
+   NetWeight Decimal The net weight of the customer order shipping
+   information row.
+   Introduced in version 26.3
    Weight Decimal The weight of the customer order shipping information
    row.
    Volume Decimal The volume of the customer order shipping information
@@ -69,6 +72,7 @@ Example
 {
   "Id": 0,
   "Quantity": 0.0,
+  "NetWeight": 0.0,
   "Weight": 0.0,
   "Volume": 0.0,
   "LoadingMeters": 0.0,

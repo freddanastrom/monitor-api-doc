@@ -65,6 +65,17 @@ Properties
    ShowSITC Boolean? Specifies if this setting should show SITC.
    AmountExcludedDiscount Boolean? Specifies if this setting should show
    amount excluded discount.
+   TotalByCombCode Int32? Overrides the for this customer when set. Null
+   means the country-level setting is used. Only meaningful when is .
+     * CN: 0
+     * HS: 1
+     * Taric: 2
+     * HTS: 3
+     * NCM: 4
+     * ECCN: 5
+     * SITC: 6
+
+   Introduced in version 26.6
 
 Example
 
@@ -84,7 +95,8 @@ Example
   "ShowNCM": null,
   "ShowECCN": null,
   "ShowSITC": null,
-  "AmountExcludedDiscount": null
+  "AmountExcludedDiscount": null,
+  "TotalByCombCode": null
 }
 
 In This Article

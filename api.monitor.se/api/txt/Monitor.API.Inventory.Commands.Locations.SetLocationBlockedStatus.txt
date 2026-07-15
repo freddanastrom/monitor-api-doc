@@ -20,6 +20,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Inventory/Locations/SetBlockedStatus
 
    The entity id of the response is the same as the root entity id.
 
+Required permission
+
+Modify locations
+
 Properties
 
    Name Type Summary Introduced in

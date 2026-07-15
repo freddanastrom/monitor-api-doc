@@ -1,0 +1,61 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ClearPackageRow
+
+   Command, Introduced in version 26.3
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/ClearPackage
+Row
+
+   Updates a package row with clearing information.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the package row's picking list. References SalesPickingLists.
+
+   The entity id of the response is the business key identifier of the
+   updated package row. References PackageRows.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PackageRowId Int64 The business key identifier of the package row to
+   update.
+     * References PackageRows
+     * Mandatory
+
+   Cleared Boolean Specifies if the row is cleared.
+     * Mandatory
+
+   BalanceChange NotNullDecimalInput The balance change of the row.
+   Not used if Cleared is false.
+     * Mandatory (If Cleared is true and the balance change have changed)
+
+   Locations PackageRowPartLocationInfo[] The location information for the
+   row's packaging part or delivery row.
+   Not used if Cleared is false.
+   Repaces existing locations if this is not null or empty.
+     * Mandatory (If Cleared is true and location information is required)
+
+Example
+
+{
+  "PackageRowId": 0,
+  "Cleared": false,
+  "BalanceChange": null,
+  "Locations": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

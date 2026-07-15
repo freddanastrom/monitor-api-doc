@@ -1,0 +1,39 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+PrintSalesPackageList
+
+   Command, Introduced in version 26.6
+POST https://localhost:8001/sv/001.1/api/v1/Sales/FormReports/PrintSalesPackageL
+ist
+
+   Prints a package list document to the current user's pre-configured
+   server printer.
+
+   Returns Boolean.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   Command CreateSalesPackageList The create command that will generate
+   the package list document.
+     * Mandatory
+
+Example
+
+{
+  "Command": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

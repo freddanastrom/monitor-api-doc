@@ -53,6 +53,9 @@ Properties
      * References AccountsPayables
 
    Introduced in version 22.5
+   PurchaseOrderDeliveryRowQuantities PurchaseOrderDeliveryRowQuantities[]
+   The quantities of the order delivery row.
+   Introduced in version 26.4
 
 Example
 
@@ -67,7 +70,8 @@ Example
   "GoodsMessage": null,
   "ArrivedQuantity": 0.0,
   "ApprovedQuantity": 0.0,
-  "AccountsPayableId": null
+  "AccountsPayableId": null,
+  "PurchaseOrderDeliveryRowQuantities": null
 }
 
 In This Article

@@ -125,6 +125,7 @@ Properties
      * AccountsPayableNumberCorrectionInvoice: 77
      * BusinessOpportunity: 78
      * DeliveryNoteSubcontract: 79
+     * SupplierAgreement: 80
 
    ExternalPackageId String The external package id of the row.
      * Max length is 80

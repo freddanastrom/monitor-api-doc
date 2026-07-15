@@ -45,6 +45,12 @@ Properties
    CategoryString StringInput The category string of the blanket order.
      * Max length is 15
 
+   SellerId LongInput The business key identifier of the blanket order's
+   seller.
+     * References Persons
+
+   Introduced in version 26.6
+
 Example
 
 {
@@ -53,7 +59,8 @@ Example
   "ValidThrough": null,
   "CustomersOrderNumber": null,
   "OrderDate": null,
-  "CategoryString": null
+  "CategoryString": null,
+  "SellerId": null
 }
 
 In This Article

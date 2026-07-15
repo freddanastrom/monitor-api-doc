@@ -1,0 +1,67 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+AdjustFifoPrices
+
+   Command, Requires OP195, Introduced in version 26.6
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/AdjustFifoPrices
+
+   Adjusts existing FIFO price for a stock transaction.
+
+   Returns EntityCommandResponse.
+
+   The root entity id of the response is the business key identifier of
+   the part. References Parts.
+
+   The entity id of the response is the business key identifier of the
+   stock transaction. References StockTransactions.
+
+Required permission
+
+Modify part
+
+Remarks
+
+   When several adjustments are sent in one request (the /Many variant),
+   each QuantityChanges may only be adjusted once. The request is rejected
+   if more than one stock transaction refers to the same QuantityChanges.
+
+Properties
+
+   Name Type Summary Introduced in
+   StockTransactionId Int64 The business key identifier of the stock
+   transaction whose FIFO price is adjusted.
+     * Mandatory
+     * References StockTransactions
+
+   NewPrice Decimal The new price excluding expenses, per unit.
+     * Mandatory
+
+   NewPriceCurrencyId Int64? The currency of .
+     * References Currencies
+
+   NewExpenseAmount Decimal? The new total expense amount for the stock
+   transaction. It is divided by the
+   balance of the stock transaction to derive the per-unit expense that is
+   added to .
+   NewExpenseAmountCurrencyId Int64? The currency of .
+     * References Currencies
+
+Example
+
+{
+  "StockTransactionId": 0,
+  "NewPrice": 0.0,
+  "NewPriceCurrencyId": null,
+  "NewExpenseAmount": null,
+  "NewExpenseAmountCurrencyId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

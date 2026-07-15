@@ -1,0 +1,100 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateRow
+
+   Command, Introduced in version 26.3
+POST https://localhost:8001/sv/001.1/api/v1/Purchase/BlanketOrderPurchases/Updat
+eRow
+
+   Updates a blanket order row for purchase.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the blanket order that the updated row belongs to. References
+   BlanketOrderPurchases
+
+   The entity id of the response is the business key identifier of the
+   updated blanket order purchases row. References
+   BlanketOrderPurchaseRows
+
+Required permission
+
+Modify blanket order
+
+Properties
+
+   Name Type Summary Introduced in
+   BlanketOrderRowId Int64 The business key identifier of the blanket
+   order row to update.
+     * Mandatory
+     * References BlanketOrderPurchaseRows
+
+   VatRateId LongInput The business key identifier of the VAT rate for the
+   row.
+     * References VatRates
+
+   TextRowData StringInput The text row data for order row type
+   FreeText(4) to set for the row.
+     * Max length is 100000
+
+   Introduced in version 26.6
+   PartId NotNullLongInput The business key identifier of the part to set
+   for the row.
+     * References Parts
+
+   Introduced in version 26.6
+   Quantity NotNullDecimalInput The quantity to set for the row either in
+   the unit specified by UnitId or the part's purchase order unit.
+   Introduced in version 26.6
+   UnitId NotNullLongInput The business key identifier of the row's unit.
+     * References Units
+
+   Introduced in version 26.6
+   Price NotNullDecimalInput The unit price to set for the row.
+   Introduced in version 26.6
+   SetupPrice NotNullDecimalInput The setup price to set for the row.
+   Introduced in version 26.6
+   ValidThrough NotNullDateTimeInput The valid through date for the row.
+   Introduced in version 26.6
+   Discount NotNullDecimalInput The discount to set for the row.
+   Introduced in version 26.6
+   ShowFreeTextIn NotNullIntegerInput Specifies where the row's free text
+   should be visible.
+   Introduced in version 26.6
+   SubRows BlanketOrderPurchaseSubRow[] Specifies the sub rows of type
+   free text to add to this row replacing existing free text rows.
+   Introduced in version 26.6
+   AdditionalRowDescription StringInput The additional row description of
+   the row.
+     * Max length is 100000
+
+   Introduced in version 26.6
+
+Example
+
+{
+  "BlanketOrderRowId": 0,
+  "VatRateId": null,
+  "TextRowData": null,
+  "PartId": null,
+  "Quantity": null,
+  "UnitId": null,
+  "Price": null,
+  "SetupPrice": null,
+  "ValidThrough": null,
+  "Discount": null,
+  "ShowFreeTextIn": null,
+  "SubRows": null,
+  "AdditionalRowDescription": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

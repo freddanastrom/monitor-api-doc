@@ -15,6 +15,8 @@ from typing import Dict, List, Optional, Set, Tuple
 
 import yaml
 
+import monitor_txt
+
 
 # ---------------------------------------------------------------------------
 # Data types
@@ -225,18 +227,25 @@ def audit_entity(
 
     json_keys = set(example.keys())
 
-    # Parse Properties section to find expandable fields
-    field_infos = parse_properties_section(content)
-    # A field is expandable if it has the * Expandable marker, OR if its type
-    # is a non-primitive entity reference (CamelCase entity name not in _PRIM_BASE).
-    # This handles navigation properties where the TXT omits the * Expandable marker.
-    _prim_base = {'Int64', 'Int32', 'Int16', 'String', 'Boolean', 'Decimal',
-                  'DateTimeOffset', 'Guid', 'Double', 'Float', 'Byte', 'Char', 'TimeSpan'}
-    expandable_fields: set = set()
-    for name, info in field_infos.items():
-        base_type = info.type_str.rstrip('?').rstrip('[]')
-        if info.is_expandable or base_type not in _prim_base:
-            expandable_fields.add(name)
+    # A field is expandable if it has the * Expandable marker, OR if its type is a
+    # non-primitive entity reference — navigation properties are omitted from
+    # schemas by convention, so they must not be reported as missing scalars.
+    #
+    # monitor_txt's parser is used rather than the local parse_properties_section:
+    # the latter cannot see fields named `Name` or `References`, nor properties
+    # whose table row lynx indented differently, and misreports them as scalars.
+    parsed = {p.name: p for p in monitor_txt.parse_properties(content)}
+    expandable_fields = {name for name, p in parsed.items() if p.is_navigation}
+
+    # Fallback for fields the parser cannot see at all — lynx wraps a long name
+    # onto its own line, splitting it from its type (BusinessOpportunityType.txt).
+    # Monitor pairs a navigation property `Foo` with a scalar FK `FooId`, so an
+    # unparsed field whose `<name>Id` sibling exists is navigation. This must not
+    # override the parser: real scalars like Address.PostalCode sit beside a
+    # PostalCodeId and would be hidden by the `FooId` rule alone.
+    expandable_fields |= {
+        k for k in json_keys if k not in parsed and f'{k}Id' in json_keys
+    }
 
     # Classify gaps
     missing = json_keys - yaml_props

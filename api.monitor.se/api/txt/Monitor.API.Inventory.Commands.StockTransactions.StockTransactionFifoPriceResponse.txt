@@ -1,0 +1,37 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+StockTransactionFifoPriceResponse
+
+   Type, Introduced in version 26.6
+
+   The current FIFO price for a stock transaction.
+
+   Returned by the GetStockTransactionFifoPrice command.
+
+Properties
+
+   Name Type Summary Introduced in
+   CommandName String The name of the command that was invoked.
+   EntityId Int64 The business key identifier of the stock transaction.
+   References StockTransactions
+   FifoPrice Decimal? The current FIFO price of the stock transaction, in
+   the company currency.
+   Null when no FIFO price could be determined for the stock transaction.
+
+Example
+
+{
+  "CommandName": null,
+  "EntityId": 0,
+  "FifoPrice": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

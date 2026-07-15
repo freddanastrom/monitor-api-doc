@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.CustomerOrders.CreateCustomerOrder.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -143,6 +143,12 @@ created customer order. References <a class="xref" href="Monitor.API.Sales.Custo
 <td>Specifies if the customer order is a stock order.<br></td>
 <td>Introduced in version 2.41</td>
 </tr>
+<tr>
+<td>Preliminary</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a>?</td>
+<td>Specifies if the customer order is to be considered preliminary.<br><br><ul><li>From the order type by default</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -153,7 +159,8 @@ created customer order. References <a class="xref" href="Monitor.API.Sales.Custo
   &quot;WarehouseId&quot;: null,
   &quot;ProjectId&quot;: null,
   &quot;Rows&quot;: null,
-  &quot;IsStockOrder&quot;: false
+  &quot;IsStockOrder&quot;: false,
+  &quot;Preliminary&quot;: null
 }
 </code></pre>
 </article>
@@ -179,7 +186,7 @@ created customer order. References <a class="xref" href="Monitor.API.Sales.Custo
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Sales.Commands.CustomerOrders.CreateCustomerOrder.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

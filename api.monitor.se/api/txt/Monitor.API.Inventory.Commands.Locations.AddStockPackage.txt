@@ -24,6 +24,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Inventory/Locations/AddStockPackage
    The root entity id of the response is the business key identifier of
    the parent location or package location. References Locations
 
+Required permission
+
+Modify locations
+
 Properties
 
    Name Type Summary Introduced in

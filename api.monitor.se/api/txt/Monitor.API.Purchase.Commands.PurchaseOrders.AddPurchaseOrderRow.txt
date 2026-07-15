@@ -130,6 +130,18 @@ Properties
    SupplierOrderRowPosition String The supplier order row position of the
    purchase order row.
    Introduced in version 26.2
+   UnitId Int64? The business key identifier of the unit to set for the
+   row.
+   References Units
+     * References Units
+     * Default unit on the part when the row type is part(1) by default
+
+   Introduced in version 26.3
+   SupplierPartNumber String The supplier's part number of the purchase
+   order row.
+     * Max length is 50
+
+   Introduced in version 26.4
 
 Example
 
@@ -159,7 +171,9 @@ Example
   "RowNotes": null,
   "StatisticalGoodsCodeId": null,
   "SupplierOrderNumber": null,
-  "SupplierOrderRowPosition": null
+  "SupplierOrderRowPosition": null,
+  "UnitId": null,
+  "SupplierPartNumber": null
 }
 
 In This Article

@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.CustomerOrderInvoices.UpdateInvoiceRow.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -192,6 +192,12 @@ updated delivery row. References CustomerOrderDeliveryRow.</p>
 <td><br></td>
 <td>Introduced in version 25.1</td>
 </tr>
+<tr>
+<td>UpdateShippingInformation</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Specifies if the invoice's shipping information should be updated.<br>This is only relevant in the case when the system setting to update shipping information is set to ask.<br><br><ul><li>Calculated by MONITOR by default</li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -210,7 +216,8 @@ updated delivery row. References CustomerOrderDeliveryRow.</p>
   &quot;PriceLockedFromAutomaticChanges&quot;: null,
   &quot;RevisionId&quot;: null,
   &quot;ShowFreeTextIn&quot;: null,
-  &quot;StatisticalGoodsCodeId&quot;: null
+  &quot;StatisticalGoodsCodeId&quot;: null,
+  &quot;UpdateShippingInformation&quot;: null
 }
 </code></pre>
 </article>
@@ -236,7 +243,7 @@ updated delivery row. References CustomerOrderDeliveryRow.</p>
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Sales.Commands.CustomerOrderInvoices.UpdateInvoiceRow.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

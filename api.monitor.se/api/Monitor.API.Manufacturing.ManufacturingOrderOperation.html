@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Manufacturing.ManufacturingOrderOperation.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -346,6 +346,12 @@
 <td>The setup staffing factor of the manufacturing order operation.<br></td>
 <td>Introduced in version 25.8</td>
 </tr>
+<tr>
+<td>IsPlannedTimeCalculated</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>Indicates that the planned time of the operation was calculated at order creation<br>(from a part-configurator formula or aggregated from fictitious sub-parts) and must<br>not be overwritten when the work center is changed.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -390,7 +396,8 @@
   &quot;Materials&quot;: null,
   &quot;FixedLeadTime&quot;: null,
   &quot;UnitStaffingFactor&quot;: null,
-  &quot;SetupStaffingFactor&quot;: null
+  &quot;SetupStaffingFactor&quot;: null,
+  &quot;IsPlannedTimeCalculated&quot;: false
 }
 </code></pre>
 </article>
@@ -416,7 +423,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Manufacturing.ManufacturingOrderOperation.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

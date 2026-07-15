@@ -19,6 +19,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/RemoveRelatedQuote
    the quote that was removed from related qotes. References Quotes The
    entity id of the response is the same as the root entity id.
 
+Required permission
+
+Modify quote
+
 Properties
 
    Name Type Summary Introduced in

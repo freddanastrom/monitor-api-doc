@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -194,6 +194,18 @@ generation data (<a class="xref" href="Monitor.API.Manufacturing.Commands.Report
 <td>Specifies if the <a class="xref" href="Monitor.API.Infrastructure.EntityCommandResponse.html">EntityCommandResponse</a> should contain <a class="xref" href="Monitor.API.Manufacturing.Commands.Reporting.CreateManufacturingTransportLabel.html">CreateManufacturingTransportLabel</a>[] data<br><br><ul><li>false by default</li></ul></td>
 <td>Introduced in version 24.2</td>
 </tr>
+<tr>
+<td>IsIncludingHidden</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.boolean">Boolean</a></td>
+<td>When this setting is true the deleted operation(s) will be included.<br><br><ul><li>false by default</li></ul></td>
+<td>Introduced in version 26.4</td>
+</tr>
+<tr>
+<td>Comment</td>
+<td><a class="xref" href="Monitor.API.Common.Commands.Shared.SetComment.html">SetComment</a></td>
+<td>The comment for the operation reporting.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -212,7 +224,9 @@ generation data (<a class="xref" href="Monitor.API.Manufacturing.Commands.Report
   &quot;ReportingWorkCenterId&quot;: null,
   &quot;TraceabilityData&quot;: null,
   &quot;AutomaticMaterialWithdrawal&quot;: null,
-  &quot;ExcludeTransportLabelInformation&quot;: null
+  &quot;ExcludeTransportLabelInformation&quot;: null,
+  &quot;IsIncludingHidden&quot;: false,
+  &quot;Comment&quot;: null
 }
 </code></pre>
 </article>
@@ -238,7 +252,7 @@ generation data (<a class="xref" href="Monitor.API.Manufacturing.Commands.Report
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Manufacturing.Commands.Reporting.ReportManufacturingOrderOperation.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

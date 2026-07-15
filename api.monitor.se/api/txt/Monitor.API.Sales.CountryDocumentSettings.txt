@@ -58,6 +58,18 @@ Properties
    ShowSITC Boolean Specifies if this setting should show SITC.
    AmountExcludedDiscount Boolean Specifies if this setting should show
    amount excluded discount.
+   TotalByCombCode Int32 Specifies which classification code system drives
+   the "Total by Comb. n. code" summary section on Pro forma and
+   Comprehensive proforma invoices. Only meaningful when is .
+     * CN: 0
+     * HS: 1
+     * Taric: 2
+     * HTS: 3
+     * NCM: 4
+     * ECCN: 5
+     * SITC: 6
+
+   Introduced in version 26.6
 
 Example
 
@@ -76,7 +88,8 @@ Example
   "ShowNCM": false,
   "ShowECCN": false,
   "ShowSITC": false,
-  "AmountExcludedDiscount": false
+  "AmountExcludedDiscount": false,
+  "TotalByCombCode": 0
 }
 
 In This Article

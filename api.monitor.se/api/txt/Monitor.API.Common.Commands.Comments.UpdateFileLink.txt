@@ -44,13 +44,25 @@ Properties
      * External2: 2
      * External3: 3
 
+   SharePointFileVersion StringInput Specifies the SharePoint file version
+   if file type is SharePoint.
+     * Max length is 50
+
+   Introduced in version 26.3
+   UseLatestPublishedVersion BooleanInput Specifies whether to use the
+   latest published SharePoint file version. Applies only when the file
+   type is SharePoint.
+   Introduced in version 26.3
+
 Example
 
 {
   "FileLinkId": 0,
   "AutomaticPrintOut": null,
   "Orientation": null,
-  "PrinterType": null
+  "PrinterType": null,
+  "SharePointFileVersion": null,
+  "UseLatestPublishedVersion": null
 }
 
 In This Article

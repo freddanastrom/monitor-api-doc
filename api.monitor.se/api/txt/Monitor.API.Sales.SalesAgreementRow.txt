@@ -86,14 +86,24 @@ Properties
      * PackagingRow: 6
 
    SetupPrice Decimal? The setup price of the row.
+     * Obsolete since version 22.7 (Setup price has never been used in
+       sales agreements. One time cost rows are used instead.)
+
    SetupPriceCurrencyId Int64? The business key identifier of the rows
    setup price currency.
+     * Obsolete since version 22.7 (Setup price has never been used in
+       sales agreements. One time cost rows are used instead.)
      * References Currencies
 
    SetupPriceInCompanyCurrency Decimal? The setup price in company
    currency of the row.
+     * Obsolete since version 22.7 (Setup price has never been used in
+       sales agreements. One time cost rows are used instead.)
+
    SetupPriceInCompanyCurrencyCurrencyId Int64? The business key
    identifier of the company currency.
+     * Obsolete since version 22.7 (Setup price has never been used in
+       sales agreements. One time cost rows are used instead.)
      * References Currencies
 
    ShowFreeTextIn Int32 Specifies which documents the free text data of

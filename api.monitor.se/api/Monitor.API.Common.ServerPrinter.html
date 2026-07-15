@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Common.ServerPrinter.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -136,7 +136,7 @@
 <tr>
 <td>PaperSize</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a></td>
-<td>The paper size to apply to the server printer.<br><br><ul><li>A4: 0</li><li>A3: 1</li><li>A5: 2</li><li>Custom: 3</li><li>PrinterDefault: 4</li></ul></td>
+<td>The paper size to apply to the server printer.<br><br><ul><li>A4: 0</li><li>A3: 1</li><li>A5: 2</li><li>Custom: 3</li><li>PrinterDefault: 4</li><li>Letter: 5</li></ul></td>
 <td></td>
 </tr>
 <tr>
@@ -157,6 +157,24 @@
 <td>The color mode to apply to the server printer.<br><br><ul><li>BlackAndWhite: 0</li><li>FullColor: 1</li></ul></td>
 <td></td>
 </tr>
+<tr>
+<td>FilePathId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the file path used as output path of a Microsoft Print To PDF Printer<br><br>References <a class="xref" href="Monitor.API.Common.FilePath.html">FilePaths</a>.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.FilePath.html">FilePaths</a></li></ul></td>
+<td>Introduced in version 26.4</td>
+</tr>
+<tr>
+<td>FilePath</td>
+<td><a class="xref" href="Monitor.API.Common.FilePath.html">FilePaths</a></td>
+<td>The file path used as output path of a Microsoft Print To PDF Printer<br><br>References <a class="xref" href="Monitor.API.Common.FilePath.html">FilePaths</a>.<br><br><ul><li>Expandable</li></ul></td>
+<td>Introduced in version 26.4</td>
+</tr>
+<tr>
+<td>SubPath</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The sub path applied to <see cref="P:Monitor.API.Common.ServerPrinter.FilePath"></see> used as output path of a Microsoft Print To PDF Printer<br><br><ul><li>Max length is 300</li></ul></td>
+<td>Introduced in version 26.4</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -170,7 +188,10 @@
   &quot;PaperSize&quot;: 0,
   &quot;Width&quot;: 0,
   &quot;Height&quot;: 0,
-  &quot;ColorMode&quot;: 0
+  &quot;ColorMode&quot;: 0,
+  &quot;FilePathId&quot;: null,
+  &quot;FilePath&quot;: null,
+  &quot;SubPath&quot;: null
 }
 </code></pre>
 </article>
@@ -196,7 +217,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Common.ServerPrinter.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

@@ -54,6 +54,11 @@ Properties
    PreparationTermToValue String PreparationTermToValue of the Material
    Row.
    Introduced in version 24.4
+   ReferenceNumbers MaterialRowReferenceNumbers[] The reference numbers
+   configured for this material row.
+     * Expandable
+
+   Introduced in version 26.6
 
 Example
 
@@ -72,7 +77,8 @@ Example
   "RowIndex": 0,
   "PreparationTermType": null,
   "PreparationTermFromValue": null,
-  "PreparationTermToValue": null
+  "PreparationTermToValue": null,
+  "ReferenceNumbers": null
 }
 
 In This Article

@@ -38,6 +38,10 @@ Properties
    material belongs to.
    Position StringInput Sets the position of the material.
    Quantity NotNullDecimalInput Sets the quantity of the material.
+   The command is rejected when the material row has reference numbers,
+   the new quantity does not
+   match their total quantity, and the company is configured to block such
+   mismatches.
    SetupQuantity NotNullDecimalInput Sets the setup quantity of the
    material.
    ExtraPercent NotNullDecimalInput Sets the extra quantity percentage of

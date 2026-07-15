@@ -36,6 +36,9 @@ Properties
      * ExportAgent: 3
      * ExportFactoring: 4
      * ExportServerPrinter: 5
+     * ImportAccounting: 6
+     * ImportSerialNumbers: 7
+     * ImportAdditionalIds: 8
 
      * File viewer by default
 

@@ -90,6 +90,7 @@ Properties
      * AccountsPayableNumberCorrectionInvoice: 77
      * BusinessOpportunity: 78
      * DeliveryNoteSubcontract: 79
+     * SupplierAgreement: 80
 
    Number String The number of the number series.
 

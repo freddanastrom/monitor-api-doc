@@ -76,9 +76,17 @@ Properties
    BatchChargeNumber String The batch charge number for the part in the
    stock movement.
    Introduced in version 2.51
+   Comment SetComment The comment for the stock movement.
+   Introduced in version 26.5
    ActualReportingDate DateTimeOffset? The actual reporting date to set
    for the stock movement.
    Introduced in version 23.3
+   ProjectId Int64? The business key identifier of the project to use when
+   performing the stock movement.
+   References Projects
+     * The project that is used for stock balance by default
+
+   Introduced in version 26.5
 
 Example
 
@@ -94,7 +102,9 @@ Example
   "SerialNumberPrefix": null,
   "BatchNumber": null,
   "BatchChargeNumber": null,
-  "ActualReportingDate": null
+  "Comment": null,
+  "ActualReportingDate": null,
+  "ProjectId": null
 }
 
 In This Article

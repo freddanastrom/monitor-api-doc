@@ -21,6 +21,10 @@ s
 
    The entity id of the response is the same as the root entity id.
 
+Required permission
+
+Modify user
+
 Properties
 
    Name Type Summary Introduced in
@@ -78,6 +82,9 @@ Properties
      * Max length is 35
 
    Introduced in version 25.7
+   AllowBIAccess NotNullBooleanInput Sets whether or not the application
+   user is allowed to log in via Monitor BI.
+   Introduced in version 26.6
 
 Example
 
@@ -96,7 +103,8 @@ Example
   "SynchronizeActivitiesWithCalendar": null,
   "DefaultVoucherSeriesId": null,
   "UserAuthenticationMethod": null,
-  "Culture": null
+  "Culture": null,
+  "AllowBIAccess": null
 }
 
 In This Article

@@ -36,6 +36,11 @@ Properties
      * References Bookings
 
    CancelDate DateTimeOffset? The date the payment was cancelled.
+     * Obsolete since version 26.5 (Replaced by CancelTimeStamp)
+
+   CancelTimeStamp DateTimeOffset? The timestamp when the payment was
+   cancelled.
+   Introduced in version 26.5
    CancelledByUserId Int64? The business key identifier of the user that
    cancelled the payment.
      * References ApplicationUsers
@@ -116,6 +121,7 @@ Example
   "BankChargeAmountCurrencyId": null,
   "BookingId": null,
   "CancelDate": null,
+  "CancelTimeStamp": null,
   "CancelledByUserId": null,
   "CancelPaymentDate": "0001-01-01T00:00:00+00:00",
   "CreationDate": "0001-01-01T00:00:00+00:00",

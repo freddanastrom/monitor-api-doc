@@ -72,7 +72,7 @@ Properties
    receivable.
    Introduced in version 22.7
    DueDate DateTimeOffset? The due date of the accounts receivable.
-     * Calculated by Monitor by default
+     * Calculated by MONITOR by default
 
    Introduced in version 22.9
 

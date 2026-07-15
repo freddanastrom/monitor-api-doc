@@ -1,0 +1,54 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdatePackagePart
+
+   Command, Introduced in version 26.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesPickingLists/UpdatePackag
+ePart
+
+   Update the packaging part on a package row on a picking list. Only
+   applicable on package rows that do not have a delivery row (packaging
+   rows).
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the picking list. References SalesPickingLists.
+
+   The entity id of the response is the business key identifier of the
+   package row. References PackageRows.
+
+Required permission
+
+Show customer orders
+
+Properties
+
+   Name Type Summary Introduced in
+   PackageRowId Int64 The business key identifier of the package row to
+   update.
+     * References PackageRows
+     * Mandatory
+
+   PackagingPartId Int64 The business key identifier of the new packaging
+   part.
+   The part must be a valid packaging part.
+     * References Parts
+     * Mandatory
+
+Example
+
+{
+  "PackageRowId": 0,
+  "PackagingPartId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

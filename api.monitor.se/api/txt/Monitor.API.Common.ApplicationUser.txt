@@ -73,14 +73,26 @@ Properties
    DefaultPrinter String The name of the default printer that have been
    assigned to the user.
    Introduced in version 2.52
-   External1Printer String The name of the external 1 printer that have
+   External1Printer String The name of the external 1 printer that has
    been assigned to the user.
+     * Obsolete since version 26.3 (Use the Printers collection with
+       FormReportType = FilesExternal1 instead)
+     * Max length is 300
+
    Introduced in version 2.52
-   External2Printer String The name of the external 2 printer that have
+   External2Printer String The name of the external 2 printer that has
    been assigned to the user.
+     * Obsolete since version 26.3 (Use the Printers collection with
+       FormReportType = FilesExternal2 instead)
+     * Max length is 300
+
    Introduced in version 2.52
-   External3Printer String The name of the external 3 printer that have
+   External3Printer String The name of the external 3 printer that has
    been assigned to the user.
+     * Obsolete since version 26.3 (Use the Printers collection with
+       FormReportType = FilesExternal3 instead)
+     * Max length is 300
+
    Introduced in version 2.52
    PrintoutFormatForParcel Int32 The printout document format type that
    have been assigned to the user.

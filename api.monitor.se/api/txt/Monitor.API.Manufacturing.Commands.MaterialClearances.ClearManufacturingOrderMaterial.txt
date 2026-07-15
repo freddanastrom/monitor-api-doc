@@ -16,6 +16,10 @@ arManufacturingOrderMaterial
 
    Returns ClearManufacturingOrderResponse
 
+Required permission
+
+Modify manufacturing order
+
 Properties
 
    Name Type Summary Introduced in

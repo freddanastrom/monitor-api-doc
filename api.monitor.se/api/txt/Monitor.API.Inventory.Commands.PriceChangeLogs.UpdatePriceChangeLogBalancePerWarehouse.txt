@@ -22,6 +22,10 @@ eChangeLogBalancePerWarehouse
    change log balance per warehouse. References
    PriceChangeLogBalancePerWarehouse.
 
+Required permission
+
+Modify part
+
 Properties
 
    Name Type Summary Introduced in

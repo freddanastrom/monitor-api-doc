@@ -1,0 +1,88 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+UpdateAlternativeWorkCenter
+
+   Command, Introduced in version 26.5
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/OperationRows/UpdateAl
+ternativeWorkCenter
+
+   Updates an alternative work center on an operation row.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the preparation that the operation row belongs to. References
+   Preparations
+
+   The entity id of the response is the business key identifier of the
+   updated alternative operation row. References AlternativeOperationRows
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   AlternativeOperationRowId Int64 The business key identifier of the
+   alternative operation row to update.
+   References AlternativeOperationRows
+     * Mandatory
+     * References AlternativeOperationRows
+
+   WorkCenterId NotNullLongInput The business key identifier of the work
+   center to set on the alternative operation row.
+   References WorkCenters
+     * References WorkCenters
+
+   UnitStaffingFactor DecimalInput Sets the unit staffing factor of the
+   alternative operation row.
+   SetupStaffingFactor DecimalInput Sets the setup staffing factor of the
+   alternative operation row.
+   QueueTime LongInput Sets the queue time of the alternative operation
+   row in C# ticks.
+   See Types for more information about C# ticks.
+   SetupTime LongInput Sets the setup time of the alternative operation
+   row in C# ticks.
+   See Types for more information about C# ticks.
+   UnitTime LongInput Sets the unit time of the alternative operation row
+   in C# ticks.
+   See Types for more information about C# ticks.
+   CycleTime LongInput Sets the cycle time of the alternative operation
+   row in C# ticks.
+   See Types for more information about C# ticks.
+   SetupPrice DecimalInput Sets the setup price amount of the alternative
+   operation row. Only valid when the
+   alternative work center is a subcontractor. The currency is resolved
+   automatically
+   based on the system parameter for subcontractor currency.
+   UnitPrice DecimalInput Sets the unit price amount of the alternative
+   operation row. Only valid when the
+   alternative work center is a subcontractor. The currency is resolved
+   automatically
+   based on the system parameter for subcontractor currency.
+
+Example
+
+{
+  "AlternativeOperationRowId": 0,
+  "WorkCenterId": null,
+  "UnitStaffingFactor": null,
+  "SetupStaffingFactor": null,
+  "QueueTime": null,
+  "SetupTime": null,
+  "UnitTime": null,
+  "CycleTime": null,
+  "SetupPrice": null,
+  "UnitPrice": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

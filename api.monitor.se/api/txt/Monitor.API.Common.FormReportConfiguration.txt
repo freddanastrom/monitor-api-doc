@@ -613,6 +613,27 @@ Properties
    Location label (grouped):
    bd9d08e7-c979-4e51-87e8-12dd5c5363a6
    (LocationMultiLabel:281)
+   Files – External 1:
+   fa315dd4-d7be-4cd8-aae0-4764e4c645a2
+   (FilesExternal1:282)
+   Files – External 2:
+   d3d834d7-fa0a-4ed4-9990-17c0ee955562
+   (FilesExternal2:283)
+   Files – External 3:
+   6350e944-e659-4d27-a6fb-918dde12cc1d
+   (FilesExternal3:284)
+   Remittance advice:
+   631d1e42-725e-451f-aa88-d3736d0b6524
+   (RemittanceAdvice:285)
+   Supplier agreement:
+   c84c5776-76df-4eea-9eec-2938825d56c6
+   (SupplierAgreement:286)
+   Modified supplier agreement:
+   ec227dfa-ace8-4669-aedb-83e0fcdd056c
+   (ModifiedSupplierAgreement:287)
+   Self-billed invoice:
+   a1c7e3f5-6b2d-4a8e-9f01-3d5e7c9b2a4f
+   (SelfBilledInvoice:288)
    Transport label, purchase – A5:
    9f000a32-f873-4766-96fe-ce96d93febe0
    (PurchaseTransportLabelA5:310)

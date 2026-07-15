@@ -16,6 +16,10 @@ ecords
 
    Returns ProductRecordInfo[]
 
+Required permission
+
+Show serial number
+
 Properties
 
    Name Type Summary Introduced in

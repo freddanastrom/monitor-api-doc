@@ -18,6 +18,9 @@ SetComment
      * ExtraFieldValue
      * ReportStockCount
      * SetBlockedStatus
+     * UnplannedArrivalStockMovement
+     * UnplannedWithdrawalStockMovement
+     * ReportManufacturingOrderOperation
 
 Properties
 

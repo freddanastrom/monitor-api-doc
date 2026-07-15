@@ -24,6 +24,10 @@ Remarks
 
    Uses multipart/form-data for the request body.
 
+   Prerequisites: The specified file path must be configured as available
+   and accessible for the current user. Requests will fail if this
+   prerequisite is not met.
+
 Properties
 
    Name Type Summary Introduced in
@@ -58,12 +62,11 @@ Properties
 
 Example
 
-{
-  "FilePathId": 0,
-  "FilePath": null,
-  "Data": null,
-  "ConflictResolution": 0
-}
+curl \
+  --form 'FilePathId="0"' \
+  --form 'FilePath="null"' \
+  --form 'Data="null"' \
+  --form 'ConflictResolution="Overwrite"'
 
 In This Article
 

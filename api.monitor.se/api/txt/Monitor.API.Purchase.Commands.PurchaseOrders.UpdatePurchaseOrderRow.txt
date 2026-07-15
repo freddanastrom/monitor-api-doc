@@ -108,6 +108,11 @@ Properties
    SupplierOrderRowPosition StringInput The supplier order row position of
    the purchase order row.
    Introduced in version 26.2
+   SupplierPartNumber StringInput The supplier's part number of the
+   purchase order row.
+     * Max length is 50
+
+   Introduced in version 26.4
 
 Example
 
@@ -140,7 +145,8 @@ Example
   "StatisticalGoodsCodeId": null,
   "Position": null,
   "SupplierOrderNumber": null,
-  "SupplierOrderRowPosition": null
+  "SupplierOrderRowPosition": null,
+  "SupplierPartNumber": null
 }
 
 In This Article

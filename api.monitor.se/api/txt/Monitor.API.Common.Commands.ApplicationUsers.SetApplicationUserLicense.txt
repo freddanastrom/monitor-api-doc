@@ -54,12 +54,14 @@ Properties
      * Service: 11
      * PortalPurchase: 12
      * StockReporting: 13
+     * CrmUser: 14
 
      * Mandatory
 
    Binding Int32 The binding of the license to set.
      * UserBound: 0
      * Floating: 1
+     * External: 2
 
      * Mandatory
 

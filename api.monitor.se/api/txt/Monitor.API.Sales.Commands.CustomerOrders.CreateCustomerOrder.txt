@@ -56,6 +56,11 @@ Properties
 
    IsStockOrder Boolean Specifies if the customer order is a stock order.
    Introduced in version 2.41
+   Preliminary Boolean? Specifies if the customer order is to be
+   considered preliminary.
+     * From the order type by default
+
+   Introduced in version 26.5
 
 Example
 
@@ -66,7 +71,8 @@ Example
   "WarehouseId": null,
   "ProjectId": null,
   "Rows": null,
-  "IsStockOrder": false
+  "IsStockOrder": false,
+  "Preliminary": null
 }
 
 In This Article

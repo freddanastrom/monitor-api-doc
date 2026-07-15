@@ -37,13 +37,19 @@ Properties
    Name StringInput The translated name of the extra field template.
    Description StringInput The translated description of the extra field
    template.
+   Identifier StringInput The alphanumeric identifier of the extra field
+   template.
+     * Max length is 12
+
+   Introduced in version 26.4
 
 Example
 
 {
   "Id": 0,
   "Name": null,
-  "Description": null
+  "Description": null,
+  "Identifier": null
 }
 
 In This Article

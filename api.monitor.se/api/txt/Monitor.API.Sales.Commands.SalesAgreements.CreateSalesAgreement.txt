@@ -60,7 +60,7 @@ Properties
      * From the sales agreement type by default
 
    PriceDefinition Int32? The price definition of the agreement.
-     * No: 0
+     * AccordingToInvoicingInterval: 0
      * Day: 1
      * Week: 2
      * Month: 3

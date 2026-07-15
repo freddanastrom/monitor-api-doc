@@ -169,6 +169,12 @@ Properties
    SetupStaffingFactor Decimal? The setup staffing factor of the
    manufacturing order operation.
    Introduced in version 25.8
+   IsPlannedTimeCalculated Boolean Indicates that the planned time of the
+   operation was calculated at order creation
+   (from a part-configurator formula or aggregated from fictitious
+   sub-parts) and must
+   not be overwritten when the work center is changed.
+   Introduced in version 26.5
 
 Example
 
@@ -213,7 +219,8 @@ Example
   "Materials": null,
   "FixedLeadTime": null,
   "UnitStaffingFactor": null,
-  "SetupStaffingFactor": null
+  "SetupStaffingFactor": null,
+  "IsPlannedTimeCalculated": false
 }
 
 In This Article

@@ -60,6 +60,7 @@ Properties
      * Inquiry: 4096
      * CaseClaimReport: 8192
      * BlanketOrderPurchase: 4194304
+     * SupplierAgreement: 1073741824
 
    ContactName String The contact name of the communication address.
      * Max length is 80

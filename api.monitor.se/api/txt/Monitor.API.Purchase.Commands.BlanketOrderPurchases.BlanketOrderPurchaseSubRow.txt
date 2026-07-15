@@ -1,0 +1,42 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+BlanketOrderPurchaseSubRow
+
+   Type, Introduced in version 26.6
+
+   Specifies a free text sub row to add under a blanket order purchase
+   row.
+
+   Used by UpdateRow.
+
+Properties
+
+     Name       Type                     Summary                   Introduced in
+TextRowData    String The text row data to set for the row.
+     * Max length is 100000
+
+ShowFreeTextIn Int32? Specifies where the row's free text should be
+   visible.
+     * Internal: 0
+     * Inquiry: 1
+     * Order: 2
+     * DeliverySchedule: 4
+
+     * Calculated by MONITOR by default
+
+Example
+
+{
+  "TextRowData": null,
+  "ShowFreeTextIn": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

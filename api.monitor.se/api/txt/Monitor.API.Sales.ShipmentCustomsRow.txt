@@ -1,0 +1,112 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+ShipmentCustomsRows
+
+   Queryable, Introduced in version 26.4
+GET https://localhost:8001/sv/001.1/api/v1/Sales/ShipmentCustomsRows
+
+   Represents a shipments customs information row.
+
+GUID
+
+B32F90BF-08A8-4376-BC30-7BE139646611
+
+Required permission
+
+Show shipment
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the shipments customs
+   information row.
+   ParentId Int64 The business key identifier of the rows customs
+   information.
+     * References ShipmentCustoms
+
+   RowIndex Int32? The rows index number.
+   CountryOfOriginId Int64? The business key identifier of the rows
+   country of origin.
+     * References Countries
+
+   CountryOfOrigin Countries The rows country of origin.
+     * Expandable
+
+   StatisticalGoodsCodeId Int64? The business key identifier of the rows
+   statistical goods code.
+     * References StatisticalGoodsCodes
+
+   StatisticalGoodsCode StatisticalGoodsCodes The rows statistical goods
+   code.
+     * Expandable
+
+   UnitId Int64? The business key identifier of the rows unit.
+     * References Units
+
+   Unit Units The rows unit.
+     * Expandable
+
+   AdditionalCode String The rows additional code.
+     * Max length is 50
+
+   Amount Decimal The rows amount.
+   AmountInCompanyCurrency Decimal The rows amount in company currency.
+   Content String The rows content.
+     * Max length is 80
+
+   GrossWeight Decimal? The rows gross weight.
+   NetWeight Decimal? The rows net weight.
+   GoodsLabel String The rows goods label.
+     * Max length is 50
+
+   OtherQuantity Decimal? The rows other quantity.
+   OtherUnitId Int64? The business key identifier of the rows other unit.
+     * References Units
+
+   OtherUnit Units The rows other unit.
+     * Expandable
+
+   OtherUnitCode String The rows other unit code.
+     * Max length is 10
+
+   Procedure String The rows procedure.
+     * Max length is 80
+
+   Quantity Int32 The rows quantity.
+
+Example
+
+{
+  "Id": 0,
+  "ParentId": 0,
+  "RowIndex": null,
+  "CountryOfOriginId": null,
+  "CountryOfOrigin": null,
+  "StatisticalGoodsCodeId": null,
+  "StatisticalGoodsCode": null,
+  "UnitId": null,
+  "Unit": null,
+  "AdditionalCode": null,
+  "Amount": 0.0,
+  "AmountInCompanyCurrency": 0.0,
+  "Content": null,
+  "GrossWeight": null,
+  "NetWeight": null,
+  "GoodsLabel": null,
+  "OtherQuantity": null,
+  "OtherUnitId": null,
+  "OtherUnit": null,
+  "OtherUnitCode": null,
+  "Procedure": null,
+  "Quantity": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

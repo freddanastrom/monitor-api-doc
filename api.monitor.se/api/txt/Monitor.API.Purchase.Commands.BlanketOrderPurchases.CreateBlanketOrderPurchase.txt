@@ -44,6 +44,30 @@ Properties
    SuppliersOrderNumber String The supplier's order number for the new
    blanket order.
    OrderDate DateTimeOffset? The order date new blanket order.
+   OurReferenceId Int64? The business key identifier of the blanket
+   order's our reference.
+     * References Persons
+
+   Introduced in version 26.5
+   OurReferenceName String Our reference name of the blanket order.
+     * Max length is 80
+
+   Introduced in version 26.5
+   BusinessContactReferenceId Int64? The business key identifier of the
+   blanket order's business contact reference.
+     * References BusinessContactReferences
+
+   Introduced in version 26.5
+   BusinessContactReferenceName String The business contact reference name
+   of the blanket order.
+     * Max length is 80
+
+   Introduced in version 26.5
+   ValidFrom DateTimeOffset? The valid from date of the blanket order.
+   Introduced in version 26.5
+   ValidThrough DateTimeOffset? The valid through date of the blanket
+   order.
+   Introduced in version 26.5
    Rows BlanketOrderPurchaseRow[] Specifies the blanket order rows to add
    to the new blanket order.
      * None by default
@@ -56,6 +80,12 @@ Example
   "OrderTypeId": null,
   "SuppliersOrderNumber": null,
   "OrderDate": null,
+  "OurReferenceId": null,
+  "OurReferenceName": null,
+  "BusinessContactReferenceId": null,
+  "BusinessContactReferenceName": null,
+  "ValidFrom": null,
+  "ValidThrough": null,
   "Rows": null
 }
 

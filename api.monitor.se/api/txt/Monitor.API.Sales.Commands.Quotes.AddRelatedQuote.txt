@@ -22,6 +22,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Sales/Quotes/AddRelatedQuote
    The entity id of the response is the business key identifier of the
    related quote entry of the quote. References RelatedQuoteEntries
 
+Required permission
+
+Modify quote
+
 Properties
 
    Name Type Summary Introduced in

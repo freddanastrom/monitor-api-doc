@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Common.Commands.Comments.UpdateFileLink.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -122,6 +122,18 @@ file link belongs to.</p>
 <td>Specifies the preferred printer type of the file.<br><br><ul><li>Automatic: 0</li><li>External1: 1</li><li>External2: 2</li><li>External3: 3</li></ul></td>
 <td></td>
 </tr>
+<tr>
+<td>SharePointFileVersion</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Specifies the SharePoint file version if file type is SharePoint.<br><br><ul><li>Max length is 50</li></ul></td>
+<td>Introduced in version 26.3</td>
+</tr>
+<tr>
+<td>UseLatestPublishedVersion</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.BooleanInput.html">BooleanInput</a></td>
+<td>Specifies whether to use the latest published SharePoint file version. Applies only when the file type is SharePoint.<br></td>
+<td>Introduced in version 26.3</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -129,7 +141,9 @@ file link belongs to.</p>
   &quot;FileLinkId&quot;: 0,
   &quot;AutomaticPrintOut&quot;: null,
   &quot;Orientation&quot;: null,
-  &quot;PrinterType&quot;: null
+  &quot;PrinterType&quot;: null,
+  &quot;SharePointFileVersion&quot;: null,
+  &quot;UseLatestPublishedVersion&quot;: null
 }
 </code></pre>
 </article>
@@ -155,7 +169,7 @@ file link belongs to.</p>
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Common.Commands.Comments.UpdateFileLink.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

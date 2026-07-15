@@ -57,6 +57,7 @@ Properties
      * ExposureTime: 16
      * BusinessOpportunityActivity: 17
      * ProductRecordActivity: 18
+     * SupplierAgreementActivity: 19
 
    Status            Int32
      * Active: 0

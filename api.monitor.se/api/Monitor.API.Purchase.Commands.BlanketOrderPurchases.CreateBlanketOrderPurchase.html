@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.Commands.BlanketOrderPurchases.CreateBlanketOrderPurchase.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -132,6 +132,42 @@ created blanket order for purchase. References <a class="xref" href="Monitor.API
 <td></td>
 </tr>
 <tr>
+<td>OurReferenceId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the blanket order's our reference.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a></li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurReferenceName</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>Our reference name of the blanket order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferenceId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the blanket order's business contact reference.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.BusinessContactReference.html">BusinessContactReferences</a></li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferenceName</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The business contact reference name of the blanket order.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>ValidFrom</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The valid from date of the blanket order.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>ValidThrough</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The valid through date of the blanket order.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
 <td>Rows</td>
 <td><a class="xref" href="Monitor.API.Purchase.Commands.BlanketOrderPurchases.BlanketOrderPurchaseRow.html">BlanketOrderPurchaseRow</a>[]</td>
 <td>Specifies the blanket order rows to add to the new blanket order.<br><br><ul><li>None by default</li></ul></td>
@@ -146,6 +182,12 @@ created blanket order for purchase. References <a class="xref" href="Monitor.API
   &quot;OrderTypeId&quot;: null,
   &quot;SuppliersOrderNumber&quot;: null,
   &quot;OrderDate&quot;: null,
+  &quot;OurReferenceId&quot;: null,
+  &quot;OurReferenceName&quot;: null,
+  &quot;BusinessContactReferenceId&quot;: null,
+  &quot;BusinessContactReferenceName&quot;: null,
+  &quot;ValidFrom&quot;: null,
+  &quot;ValidThrough&quot;: null,
   &quot;Rows&quot;: null
 }
 </code></pre>
@@ -172,7 +214,7 @@ created blanket order for purchase. References <a class="xref" href="Monitor.API
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Purchase.Commands.BlanketOrderPurchases.CreateBlanketOrderPurchase.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

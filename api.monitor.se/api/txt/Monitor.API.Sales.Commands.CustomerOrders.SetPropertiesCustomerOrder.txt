@@ -185,6 +185,11 @@ Properties
    Factoring BooleanInput Specifies if factoring is activated for the
    customer order.
    Introduced in version 25.7
+   ReferenceCode StringInput The customer's reference code on the customer
+   order.
+     * Max length is 100
+
+   Introduced in version 26.5
 
 Example
 
@@ -225,7 +230,8 @@ Example
   "DeliveryInstruction": null,
   "ConsigneeReferenceName": null,
   "DestinationForDeliveryTerm": null,
-  "Factoring": null
+  "Factoring": null,
+  "ReferenceCode": null
 }
 
 In This Article

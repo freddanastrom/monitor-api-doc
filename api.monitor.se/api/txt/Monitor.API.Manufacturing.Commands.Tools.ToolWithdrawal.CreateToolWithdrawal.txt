@@ -16,6 +16,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/ToolWithdrawals/Create
    Returns a boolean, indicating true whether one or more requests were
    created (true) or not (false).
 
+Required permission
+
+Report stock count
+
 Properties
 
    Name Type Summary Introduced in

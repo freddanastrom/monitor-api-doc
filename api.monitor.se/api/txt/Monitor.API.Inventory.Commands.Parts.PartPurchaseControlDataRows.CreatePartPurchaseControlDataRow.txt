@@ -1,0 +1,71 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 26.6
+POST https://localhost:8001/sv/001.1/api/v1/Inventory/PartPurchaseControlDataRow
+s/Create
+
+   Creates a purchase measuring plan for a part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the part that the created measuring plan belongs to.
+
+   The entity id of the response is the business key identifier of the
+   created measuring plan.
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   PartId Int64 The business key identifier of the part that the row
+   relates to.
+     * Mandatory
+     * References Parts
+
+   MeasuringTemplateId Int64 The business key identifier of the measuring
+   template that the row relates to.
+     * Mandatory
+     * References MeasuringTemplates
+
+   OverriddenFormTemplateId Int64? The business key identifier of the form
+   template specified for this row.
+     * References FormTemplates
+
+   OverriddenFrequencyText String The frequency text specified for this
+   row.
+     * Max length is 80
+
+   OverriddenIntervalAmount Int32? The quantity value specified for this
+   row.
+   OverriddenInterval Int32? The interval value specified for this row.
+   SupplierId Int64? The business key identifier of the supplier that the
+   row relates to.
+     * References Suppliers
+
+Example
+
+{
+  "PartId": 0,
+  "MeasuringTemplateId": 0,
+  "OverriddenFormTemplateId": null,
+  "OverriddenFrequencyText": null,
+  "OverriddenIntervalAmount": null,
+  "OverriddenInterval": null,
+  "SupplierId": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

@@ -20,6 +20,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Inventory/Parts/Reactivate
 
    The entity id of the response is the same as the root entity id.
 
+Required permission
+
+Modify part
+
 Properties
 
  Name  Type                         Summary                        Introduced in

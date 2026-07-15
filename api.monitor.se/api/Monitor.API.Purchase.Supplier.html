@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Purchase.Supplier.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -414,8 +414,8 @@
 </tr>
 <tr>
 <td>DateForTransitionToActualContact</td>
-<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
-<td>The date for transition to actual contact of the supplier.<br></td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The date for transition to actual contact of the supplier.<br><br>Changed from DateTimeOffset to DateTimeOffset? in 26.3<br></td>
 <td>Introduced in version 2.28</td>
 </tr>
 <tr>
@@ -457,7 +457,7 @@
 <tr>
 <td>OurCodeByYou</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
-<td>The human readable identifier that the the supplier uses to identify the current company.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>The human readable identifier that the the supplier uses to identify the current company.<br><br><ul><li>Max length is 50</li></ul></td>
 <td>Introduced in version 2.28</td>
 </tr>
 <tr>
@@ -852,7 +852,7 @@
   &quot;DistrictId&quot;: null,
   &quot;District&quot;: null,
   &quot;PayViaId&quot;: null,
-  &quot;DateForTransitionToActualContact&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;DateForTransitionToActualContact&quot;: null,
   &quot;PaymentTermId&quot;: 0,
   &quot;PaymentTerm&quot;: null,
   &quot;BankGiroNo&quot;: null,
@@ -941,7 +941,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Purchase.Supplier.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

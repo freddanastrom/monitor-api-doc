@@ -13,11 +13,17 @@ POST https://localhost:8001/sv/001.1/api/v1/Common/ManageFiles/GetItemInFolder
 
    Retrieves the items available within a file path folder.
 
-   Returns JSON with the items located in the specified folder.
+   Returns DirectoryItem[].
 
 Required permission
 
 Show files
+
+Remarks
+
+   Prerequisites: The specified file path must be configured as available
+   and accessible for the current user. Requests will fail if this
+   prerequisite is not met.
 
 Properties
 

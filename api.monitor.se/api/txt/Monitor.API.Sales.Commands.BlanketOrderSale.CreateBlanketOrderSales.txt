@@ -53,6 +53,12 @@ Properties
      * Same warehouse as the logged in user by default
 
    Introduced in version 26.2
+   SellerId Int64? The business key identifier of the blanket order's
+   seller.
+     * References Persons
+     * Seller of the customer by default
+
+   Introduced in version 26.6
    Rows AddRow[] Specifies the blanket order sales rows to add to the new
    blanket order.
 
@@ -65,6 +71,7 @@ Example
   "OrderTypeId": null,
   "OrderNumber": null,
   "WarehouseId": null,
+  "SellerId": null,
   "Rows": null
 }
 

@@ -1,0 +1,80 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SetRowPart
+
+   Command, Introduced in version 26.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/CustomerOrders/SetRowPart
+
+   Set new part on customer order row. Requires that the row have
+   OrderRowType Part.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the customer order. References CustomerOrders
+
+   The entity id of the response is the business key identifier of the
+   updated customer order row. References CustomerOrderRows
+
+Required permission
+
+Modify customer order
+
+Properties
+
+   Name Type Summary Introduced in
+   RowId Int64 The business key identifier of the customer order row to
+   update.
+     * Mandatory
+     * References CustomerOrderRows
+
+   PartId Int64 The business key identifier of the part to set for the
+   row.
+   References Parts
+     * Mandatory
+
+   PartConfigurationSessionId Guid? The session id of the part
+   configuration to apply for the customer order row.
+     * Mandatory (If the part requires configuration)
+
+   OrderedQuantity NotNullDecimalInput The quantity to set for the row
+   either in the unit specified by UnitId or the part's customer order
+   unit.
+   UnitId NotNullLongInput The business key identifier of the unit to set
+   for the row.
+   References Units
+     * The part's standard unit for customer order by default
+
+   CodingRows SetProductGroupCodingRow[] Set coding rows on the customer
+   order row's coding.
+   Price NotNullDecimalInput The unit price to set for the row.
+     * Calculated by MONITOR by default
+
+   UpdateShippingInformation NotNullBooleanInput Specifies if the customer
+   order's shipping information should be updated.
+   This is only relevant in the case when the system setting to update
+   shipping information is set to ask.
+     * Calculated by MONITOR by default
+
+Example
+
+{
+  "RowId": 0,
+  "PartId": 0,
+  "PartConfigurationSessionId": null,
+  "OrderedQuantity": null,
+  "UnitId": null,
+  "CodingRows": null,
+  "Price": null,
+  "UpdateShippingInformation": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

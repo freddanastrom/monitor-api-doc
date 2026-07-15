@@ -104,6 +104,29 @@ Properties
    TransportTime IntegerInput The transport time of the purchase order in
    workdays.
    Introduced in version 24.2
+   ShipmentPayer NotNullIntegerInput Specifies who is responsible for the
+   shipment payment for the purchase order.
+     * BuyerPays: 1
+     * SellerPays: 2
+     * OtherPayer: 3
+     * Incoterms: 4
+
+   Introduced in version 26.6
+   GoodsAddressNumber StringInput The goods address number of the purchase
+   order.
+   Can only be set when the shipment payer is ,
+   otherwise the command is rejected.
+     * Max length is 80
+
+   Introduced in version 26.6
+   DestinationForDeliveryTerm StringInput The destination for the delivery
+   term.
+     * Max length is 80
+
+   Introduced in version 26.6
+   TransportDistance IntegerInput The transport distance of the purchase
+   order in kilometres.
+   Introduced in version 26.6
 
 Example
 
@@ -130,7 +153,11 @@ Example
   "Priority": null,
   "InvoiceBusinessContactId": null,
   "CategoryString": null,
-  "TransportTime": null
+  "TransportTime": null,
+  "ShipmentPayer": null,
+  "GoodsAddressNumber": null,
+  "DestinationForDeliveryTerm": null,
+  "TransportDistance": null
 }
 
 In This Article

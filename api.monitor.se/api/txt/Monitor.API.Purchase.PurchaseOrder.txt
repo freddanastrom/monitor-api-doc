@@ -302,6 +302,9 @@ Properties
      * Max length is 35
 
    Introduced in version 23.9
+   TransportDistance Int32? The transport distance of the purchase order
+   in kilometres.
+   Introduced in version 26.6
    CommunicationAddresses CommunicationAddresses[] The communication
    addresses of the purchase order.
      * Expandable
@@ -388,6 +391,7 @@ Example
   "CategoryString": null,
   "CurrencyExchangeTypeId": 0,
   "DestinationForDeliveryTerm": null,
+  "TransportDistance": null,
   "CommunicationAddresses": null
 }
 

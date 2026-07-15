@@ -331,6 +331,13 @@ Properties
      * Max length is 4000
 
    Introduced in version 24.7
+   CustomsId Int64? The business key identifier of the customs information
+   of the shipment.
+   Introduced in version 26.4
+   Customs ShipmentCustoms The customs information of the shipment.
+     * Expandable
+
+   Introduced in version 26.4
 
 Example
 
@@ -421,7 +428,9 @@ Example
   "CalculatedFreightPriceCurrencyId": null,
   "CalculatedFreightPriceCurrency": null,
   "MobilePhoneNotificationNumber": null,
-  "GoodsTrackingUrl": null
+  "GoodsTrackingUrl": null,
+  "CustomsId": null,
+  "Customs": null
 }
 
 In This Article

@@ -507,6 +507,11 @@ Properties
    Emissions Decimal? The emission factor registered for the material type
    of the part.
    Introduced in version 25.7
+   ControlDataRows PartPurchaseControlDataRows[] A collection of purchase
+   control data rows for the part.
+     * Expandable
+
+   Introduced in version 26.6
 
 Example
 
@@ -647,7 +652,8 @@ Example
   "AutomaticReportingMode": 0,
   "EmissionFactorId": null,
   "EmissionFactor": null,
-  "Emissions": null
+  "Emissions": null,
+  "ControlDataRows": null
 }
 
 In This Article

@@ -1,0 +1,217 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+SalesAgreementRowInflows
+
+   Queryable, Introduced in version 26.4
+GET https://localhost:8001/sv/001.1/api/v1/Sales/SalesAgreementRowInflows
+
+   Represents a sales agreement inflow row.
+
+GUID
+
+530d3209-85ab-498d-8b73-7d21ecb03f1d
+
+Required permission
+
+Show agreement
+
+Properties
+
+   Name Type Summary Introduced in
+   Id Int64 The business key identifier of the inflow row.
+   CreationTime DateTimeOffset? The creation time of the inflow row.
+   LoggingTimeStamp DateTimeOffset The logging timestamp of the inflow
+   row.
+   OrderRowType Int32 The order row type of the inflow row.
+     * Part: 1
+     * Additional: 2
+     * Sum: 3
+     * FreeText: 4
+
+   PartId Int64? The business key identifier of the inflow rows part.
+     * References Parts
+
+   AdditionalRowDescription String The additional row description of the
+   inflow row.
+     * Max length is 80
+
+   SalesAgreementId Int64? The business key identifier of the inflow rows
+   sales agreement.
+     * References SalesAgreements
+
+   SalesAgreementRowId Int64? The business key identifier of the inflow
+   rows sales agreement row.
+     * References SalesAgreementRows
+
+   OrderedQuantityChange Decimal? The ordered quantity change of the
+   inflow row.
+   PriceChange Decimal? The price change of the inflow row.
+   PriceChangeCurrencyId Int64? The business key identifier of the price
+   change currency.
+     * References Currencies
+
+   PriceChangeCurrency Currencies The price change currency.
+     * Expandable
+
+   PriceChangeInCompanyCurrency Decimal? The price change in company
+   currency of the inflow row.
+   PriceChangeInCompanyCurrencyCurrencyId Int64? The business key
+   identifier of the price change in company currency.
+     * References Currencies
+
+   PriceChangeInCompanyCurrencyCurrency Currencies The price change in
+   company currency.
+     * Expandable
+
+   DiscountChange Decimal? The discount change of the inflow row.
+   TotalValueChange Decimal The total value change of the inflow row.
+   TotalValueChangeCurrencyId Int64? The business key identifier of the
+   total value change currency.
+     * References Currencies
+
+   TotalValueChangeCurrency Currencies The total value change currency.
+     * Expandable
+
+   TotalValueChangeInCompanyCurrency Decimal The total value change in
+   company currency of the inflow row.
+   TotalValueChangeInCompanyCurrencyCurrencyId Int64? The business key
+   identifier of the total value change in company currency.
+     * References Currencies
+
+   TotalValueChangeInCompanyCurrencyCurrency Currencies The total value
+   change in company currency.
+     * Expandable
+
+   RowTotalValue Decimal The row total value of the inflow row.
+   RowTotalValueCurrencyId Int64? The business key identifier of the row
+   total value currency.
+     * References Currencies
+
+   RowTotalValueCurrency Currencies The row total value currency.
+     * Expandable
+
+   RowTotalValueInCompanyCurrency Decimal The row total value in company
+   currency of the inflow row.
+   RowTotalValueInCompanyCurrencyCurrencyId Int64? The business key
+   identifier of the row total value in company currency.
+     * References Currencies
+
+   RowTotalValueInCompanyCurrencyCurrency Currencies The row total value
+   in company currency.
+     * Expandable
+
+   RowTotalQuantity Decimal The row total quantity of the inflow row.
+   IsOneTimeCost Boolean Whether the inflow row is a one-time cost.
+   SalesAgreementInvoicingInterval Int32 The invoicing interval of the
+   inflow row.
+     * Monthly: 1
+     * EveryOtherMonth: 2
+     * Quarterly: 3
+     * FourMonthly: 4
+     * SemiAnnually: 5
+     * Annually: 6
+
+   TypeOfChange Int32 The type of change of the inflow row.
+     * NewRow: 0
+     * Upgrade: 1
+     * Downgrade: 2
+     * Churn: 3
+     * PriceChange: 4
+
+   PriceDefinition Int32 The price definition of the inflow row.
+     * AccordingToInvoicingInterval: 0
+     * Day: 1
+     * Week: 2
+     * Month: 3
+     * TwoMonths: 4
+     * Quarter: 5
+     * FourMonths: 6
+     * SixMonths: 7
+     * Annual: 8
+
+   PriceChangePerInterval Decimal? The price change per interval of the
+   inflow row.
+   PriceChangePerIntervalCurrencyId Int64? The business key identifier of
+   the price change per interval currency.
+     * References Currencies
+
+   PriceChangePerIntervalCurrency Currencies The price change per interval
+   currency.
+     * Expandable
+
+   PriceChangePerIntervalInCompanyCurrency Decimal? The price change per
+   interval in company currency of the inflow row.
+   PriceChangePerIntervalInCompanyCurrencyCurrencyId Int64? The business
+   key identifier of the price change per interval in company currency.
+     * References Currencies
+
+   PriceChangePerIntervalInCompanyCurrencyCurrency Currencies The price
+   change per interval in company currency.
+     * Expandable
+
+   TotalValueChangePerInterval Decimal The total value change per interval
+   of the inflow row.
+   TotalValueChangePerIntervalInCompanyCurrency Decimal The total value
+   change per interval in company currency of the inflow row.
+   RowTotalValuePerInterval Decimal The row total value per interval of
+   the inflow row.
+   RowTotalValuePerIntervalInCompanyCurrency Decimal The row total value
+   per interval in company currency of the inflow row.
+
+Example
+
+{
+  "Id": 0,
+  "CreationTime": null,
+  "LoggingTimeStamp": "0001-01-01T00:00:00+00:00",
+  "OrderRowType": 0,
+  "PartId": null,
+  "AdditionalRowDescription": null,
+  "SalesAgreementId": null,
+  "SalesAgreementRowId": null,
+  "OrderedQuantityChange": null,
+  "PriceChange": null,
+  "PriceChangeCurrencyId": null,
+  "PriceChangeCurrency": null,
+  "PriceChangeInCompanyCurrency": null,
+  "PriceChangeInCompanyCurrencyCurrencyId": null,
+  "PriceChangeInCompanyCurrencyCurrency": null,
+  "DiscountChange": null,
+  "TotalValueChange": 0.0,
+  "TotalValueChangeCurrencyId": null,
+  "TotalValueChangeCurrency": null,
+  "TotalValueChangeInCompanyCurrency": 0.0,
+  "TotalValueChangeInCompanyCurrencyCurrencyId": null,
+  "TotalValueChangeInCompanyCurrencyCurrency": null,
+  "RowTotalValue": 0.0,
+  "RowTotalValueCurrencyId": null,
+  "RowTotalValueCurrency": null,
+  "RowTotalValueInCompanyCurrency": 0.0,
+  "RowTotalValueInCompanyCurrencyCurrencyId": null,
+  "RowTotalValueInCompanyCurrencyCurrency": null,
+  "RowTotalQuantity": 0.0,
+  "IsOneTimeCost": false,
+  "SalesAgreementInvoicingInterval": 0,
+  "TypeOfChange": 0,
+  "PriceDefinition": 0,
+  "PriceChangePerInterval": null,
+  "PriceChangePerIntervalCurrencyId": null,
+  "PriceChangePerIntervalCurrency": null,
+  "PriceChangePerIntervalInCompanyCurrency": null,
+  "PriceChangePerIntervalInCompanyCurrencyCurrencyId": null,
+  "PriceChangePerIntervalInCompanyCurrencyCurrency": null,
+  "TotalValueChangePerInterval": 0.0,
+  "TotalValueChangePerIntervalInCompanyCurrency": 0.0,
+  "RowTotalValuePerInterval": 0.0,
+  "RowTotalValuePerIntervalInCompanyCurrency": 0.0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

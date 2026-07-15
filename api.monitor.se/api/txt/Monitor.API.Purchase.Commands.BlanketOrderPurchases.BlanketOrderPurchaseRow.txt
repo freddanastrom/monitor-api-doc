@@ -56,6 +56,22 @@ Properties
    ValidThrough DateTimeOffset? The valid through date for the row.
      * ValidThrough from the blanket order by default
 
+   AdditionalRowDescription String The additional row description of the
+   row.
+     * Max length is 100000
+
+   Introduced in version 26.6
+   ShowFreeTextIn Int32? Specifies where the row's free text should be
+   visible.
+     * Internal: 0
+     * Inquiry: 1
+     * Order: 2
+     * DeliverySchedule: 4
+
+     * Calculated by MONITOR by default
+
+   Introduced in version 26.6
+
 Example
 
 {
@@ -68,7 +84,9 @@ Example
   "OrderRowType": 0,
   "Discount": null,
   "SubRowContent": null,
-  "ValidThrough": null
+  "ValidThrough": null,
+  "AdditionalRowDescription": null,
+  "ShowFreeTextIn": null
 }
 
 In This Article

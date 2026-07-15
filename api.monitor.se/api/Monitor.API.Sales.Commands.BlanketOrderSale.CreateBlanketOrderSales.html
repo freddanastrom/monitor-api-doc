@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.BlanketOrderSale.CreateBlanketOrderSales.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -138,6 +138,12 @@ created blanket order sales. References <a class="xref" href="Monitor.API.Sales.
 <td>Introduced in version 26.2</td>
 </tr>
 <tr>
+<td>SellerId</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int64">Int64</a>?</td>
+<td>The business key identifier of the blanket order's seller.<br><br><ul><li>References <a class="xref" href="Monitor.API.Common.Person.html">Persons</a></li><li>Seller of the customer by default</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
+<tr>
 <td>Rows</td>
 <td><a class="xref" href="Monitor.API.Sales.Commands.BlanketOrderSale.AddBlanketOrderSalesRow.html">AddRow</a>[]</td>
 <td>Specifies the blanket order sales rows to add to the new blanket order.<br></td>
@@ -153,6 +159,7 @@ created blanket order sales. References <a class="xref" href="Monitor.API.Sales.
   &quot;OrderTypeId&quot;: null,
   &quot;OrderNumber&quot;: null,
   &quot;WarehouseId&quot;: null,
+  &quot;SellerId&quot;: null,
   &quot;Rows&quot;: null
 }
 </code></pre>
@@ -179,7 +186,7 @@ created blanket order sales. References <a class="xref" href="Monitor.API.Sales.
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Sales.Commands.BlanketOrderSale.CreateBlanketOrderSales.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

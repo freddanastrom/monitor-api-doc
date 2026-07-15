@@ -1,0 +1,45 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+CreateUpwardAdjustment
+
+   Command, Introduced in version 26.5
+POST https://localhost:8001/sv/001.1/api/v1/Sales/SalesAgreements/CreateUpwardAd
+justment
+
+   Creates upward adjustment row's on a sales agreement.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the sales agreement that the updated row belongs to. References
+   SalesAgreements
+
+   The entity id of the response is the same as root entity id.
+
+Required permission
+
+Modify agreement
+
+Properties
+
+         Name       Type                  Summary                 Introduced in
+   SalesAgreementId Int64 The business key identifier of the sales
+   agreement.
+     * Mandatory
+     * References SalesAgreements
+
+Example
+
+{
+  "SalesAgreementId": 0
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

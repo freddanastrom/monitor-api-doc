@@ -22,6 +22,10 @@ POST https://localhost:8001/sv/001.1/api/v1/Inventory/Locations/MoveStockPackage
    the new parent location/package location of the entity that was moved.
    References Locations
 
+Required permission
+
+Modify locations
+
 Properties
 
    Name Type Summary Introduced in

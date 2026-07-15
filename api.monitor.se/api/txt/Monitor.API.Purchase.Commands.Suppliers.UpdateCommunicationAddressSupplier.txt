@@ -67,6 +67,7 @@ Properties
      * AccountStatement: 67108864
      * EInvoiceInvitation: 134217728
      * ReturnOrder: 268435456
+     * SupplierAgreement: 1073741824
 
    ContactName StringInput The contact name of the communication address.
      * Max length is 80

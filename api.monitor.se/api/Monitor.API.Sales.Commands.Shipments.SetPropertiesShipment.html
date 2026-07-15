@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Sales.Commands.Shipments.SetPropertiesShipment.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -155,6 +155,168 @@ updated shipment. References <a class="xref" href="Monitor.API.Sales.Shipment.ht
 <td>The consignment id for return of the shipment.<br><br><ul><li>Max length is 25</li></ul></td>
 <td>Introduced in version 24.7</td>
 </tr>
+<tr>
+<td>TransportDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullDateTimeInput.html">NotNullDateTimeInput</a></td>
+<td>The transport date of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BookTransport</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullBooleanInput.html">NotNullBooleanInput</a></td>
+<td>Indicates if the shipment has booked transport.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PickupDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The pickup date of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PickupTimeFrom</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The pickup time from of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PickupTimeTo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The pickup time to of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>DeliveryDate</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The delivery date of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>DeliveryTime</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.DateTimeInput.html">DateTimeInput</a></td>
+<td>The delivery time of the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PickupText1</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The first pickup text of the shipment.<br><br><ul><li>Max length is 50</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PickupMisc</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The pickup misc. text of the shipment.<br><br><ul><li>Max length is 50</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>DeliveryInstruction</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The delivery instruction of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>TotalEurPallets</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The total number of euro pallets on the shipment.<br></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>ShipmentPrintSetting</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.NotNullIntegerInput.html">NotNullIntegerInput</a></td>
+<td>The print setting of the shipment.<br><br><ul><li>WaybillAndParcel: 0</li><li>Waybill: 1</li><li>Parcel: 2</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>SenderReference</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The sender reference of the shipment.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>RecipientReference</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The recipient reference of the shipment.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>DeliveryTermLocation</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The delivery term location of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurReferenceName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Our reference name of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurReferencePhoneNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Our reference phone number of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurReferenceMobilePhoneNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Our reference mobile phone number of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurReferenceMail</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Our reference mail of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferenceName</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The business contact reference name of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferencePhoneNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The business contact reference phone number of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferenceMobilePhoneNumber</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The business contact reference mobile phone number of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>BusinessContactReferenceMail</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The business contact reference mail of the shipment.<br><br><ul><li>Max length is 80</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>PalletRegistrationNo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The pallet registration number of the shipment.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>OurPalletRegistrationNo</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>Our pallet registration number of the shipment.<br><br><ul><li>Max length is 35</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>WarehouseShippingAgentCode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The warehouse shipping agent code of the shipment.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
+<tr>
+<td>CustomerShippingAgentCode</td>
+<td><a class="xref" href="Monitor.API.Infrastructure.StringInput.html">StringInput</a></td>
+<td>The customer shipping agent code of the shipment.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>Introduced in version 26.5</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -167,7 +329,34 @@ updated shipment. References <a class="xref" href="Monitor.API.Sales.Shipment.ht
   &quot;CalculatedFreightPriceCurrencyId&quot;: null,
   &quot;GoodsTrackingUrl&quot;: null,
   &quot;ConsignmentId&quot;: null,
-  &quot;ConsignmentIdForReturn&quot;: null
+  &quot;ConsignmentIdForReturn&quot;: null,
+  &quot;TransportDate&quot;: null,
+  &quot;BookTransport&quot;: null,
+  &quot;PickupDate&quot;: null,
+  &quot;PickupTimeFrom&quot;: null,
+  &quot;PickupTimeTo&quot;: null,
+  &quot;DeliveryDate&quot;: null,
+  &quot;DeliveryTime&quot;: null,
+  &quot;PickupText1&quot;: null,
+  &quot;PickupMisc&quot;: null,
+  &quot;DeliveryInstruction&quot;: null,
+  &quot;TotalEurPallets&quot;: null,
+  &quot;ShipmentPrintSetting&quot;: null,
+  &quot;SenderReference&quot;: null,
+  &quot;RecipientReference&quot;: null,
+  &quot;DeliveryTermLocation&quot;: null,
+  &quot;OurReferenceName&quot;: null,
+  &quot;OurReferencePhoneNumber&quot;: null,
+  &quot;OurReferenceMobilePhoneNumber&quot;: null,
+  &quot;OurReferenceMail&quot;: null,
+  &quot;BusinessContactReferenceName&quot;: null,
+  &quot;BusinessContactReferencePhoneNumber&quot;: null,
+  &quot;BusinessContactReferenceMobilePhoneNumber&quot;: null,
+  &quot;BusinessContactReferenceMail&quot;: null,
+  &quot;PalletRegistrationNo&quot;: null,
+  &quot;OurPalletRegistrationNo&quot;: null,
+  &quot;WarehouseShippingAgentCode&quot;: null,
+  &quot;CustomerShippingAgentCode&quot;: null
 }
 </code></pre>
 </article>
@@ -193,7 +382,7 @@ updated shipment. References <a class="xref" href="Monitor.API.Sales.Shipment.ht
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Sales.Commands.Shipments.SetPropertiesShipment.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

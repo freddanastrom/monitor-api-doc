@@ -426,8 +426,8 @@
 </tr>
 <tr>
 <td>DateForTransitionToActualContact</td>
-<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a></td>
-<td>The date/time when transition to actual contact was made for the customer.<br></td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.datetimeoffset">DateTimeOffset</a>?</td>
+<td>The date/time when transition to actual contact was made for the customer.<br><br>Changed from DateTimeOffset to DateTimeOffset? in 26.3<br></td>
 <td></td>
 </tr>
 <tr>
@@ -625,7 +625,7 @@
 <tr>
 <td>OurCodeByYou</td>
 <td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
-<td>The supplier code assigned to us by the customer.<br><br><ul><li>Max length is 20</li></ul></td>
+<td>The supplier code assigned to us by the customer.<br><br><ul><li>Max length is 50</li></ul></td>
 <td></td>
 </tr>
 <tr>
@@ -1040,7 +1040,7 @@
   &quot;DeliveryNoteNumberWhenDeliveryPlanning&quot;: false,
   &quot;DistrictId&quot;: null,
   &quot;District&quot;: null,
-  &quot;DateForTransitionToActualContact&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+  &quot;DateForTransitionToActualContact&quot;: null,
   &quot;Discount&quot;: null,
   &quot;DiscountCategoryId&quot;: null,
   &quot;DiscountCategory&quot;: null,

@@ -197,7 +197,7 @@ Properties
      * Max length is 35
 
    PriceDefinition Int32 The price definition of the agreement.
-     * No: 0
+     * AccordingToInvoicingInterval: 0
      * Day: 1
      * Week: 2
      * Month: 3
@@ -229,6 +229,10 @@ Properties
    Factoring Boolean Specifies if factoring is activated for the
    agreement.
    Introduced in version 25.7
+   Bases SalesAgreementBases[] The agreement bases of the agreement.
+     * Expandable
+
+   Introduced in version 26.4
 
 Example
 
@@ -295,7 +299,8 @@ Example
   "CreateAgreementBasis": false,
   "Rows": null,
   "LifeCycleState": 0,
-  "Factoring": false
+  "Factoring": false,
+  "Bases": null
 }
 
 In This Article

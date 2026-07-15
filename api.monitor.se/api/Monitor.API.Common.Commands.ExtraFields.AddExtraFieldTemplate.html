@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Common.Commands.ExtraFields.AddExtraFieldTemplate.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -126,6 +126,12 @@ References <a class="xref" href="Monitor.API.Common.ExtraFieldTemplate.html">Ext
 <td>The extra field template type.<br><br><ul><li>String: 0</li><li>Integer: 1</li><li>Decimal: 2</li><li>Date: 3</li><li>DateTime: 4</li><li>Comment: 5</li><li>Options: 6</li><li>MultiOptions: 7</li></ul><br><ul><li>Mandatory</li></ul></td>
 <td></td>
 </tr>
+<tr>
+<td>Identifier</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.string">String</a></td>
+<td>The alphanumeric identifier of the extra field template.<br><br><ul><li>Max length is 12</li></ul></td>
+<td>Introduced in version 26.4</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -133,7 +139,8 @@ References <a class="xref" href="Monitor.API.Common.ExtraFieldTemplate.html">Ext
   &quot;ExtraFieldGroupId&quot;: 0,
   &quot;Name&quot;: null,
   &quot;Description&quot;: null,
-  &quot;Type&quot;: 0
+  &quot;Type&quot;: 0,
+  &quot;Identifier&quot;: null
 }
 </code></pre>
 </article>
@@ -159,7 +166,7 @@ References <a class="xref" href="Monitor.API.Common.ExtraFieldTemplate.html">Ext
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Common.Commands.ExtraFields.AddExtraFieldTemplate.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

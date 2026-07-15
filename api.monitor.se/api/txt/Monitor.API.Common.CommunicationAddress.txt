@@ -70,6 +70,7 @@ Properties
      * EInvoiceInvitation: 134217728
      * ReturnOrder: 268435456
      * SubcontractProformaInvoice: 536870912
+     * SupplierAgreement: 1073741824
 
      * Bitmask
 

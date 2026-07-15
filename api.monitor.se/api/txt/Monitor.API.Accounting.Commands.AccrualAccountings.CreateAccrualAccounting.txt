@@ -39,6 +39,7 @@ Properties
      * ReverseVoucher: 3
      * FreeBooking: 4
      * SalesAgreement: 5
+     * SupplierAgreement: 6
 
      * Mandatory
 

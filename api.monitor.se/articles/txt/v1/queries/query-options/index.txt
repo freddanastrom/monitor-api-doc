@@ -8,16 +8,15 @@
 
 Query options
 
-   This articles goes over the various query options implemented by the
-   queryable API.
+   This article goes over the various query options implemented by the
+   queryable API. The query option syntax is inspired by OData 4, but the
+   implementation deviates in several areas. Refer to the sections below
+   for details on each supported option.
 
 $filter
 
    The $filter query option allows API consumers to filter the result set
    of a query.
-
-   It implements the syntax and basic functionality of the OData
-   specification.
 
 Example
 
@@ -30,7 +29,7 @@ Example
 
 Supported operations
 
-   The supported query operations from the OData standard are as follows.
+   The supported query operations are as follows.
      * Eq
      * Neq
      * Lt
@@ -47,10 +46,8 @@ Supported functions
 $select
 
    The $select query option allows API consumers to request only a subset
-   of fields for a queryable entity.
-
-   It implements the comma-separated syntax defined in the OData
-   specification.
+   of fields for a queryable entity. Fields are specified as a
+   comma-separated list.
 
 Example
 
@@ -61,14 +58,27 @@ Example
 
    See Parts for more information about the part queryable.
 
+Deep select
+
+   When using $expand to include related entities, you can select specific
+   fields from the expanded entity by using the Expandable.PropertyName
+   syntax directly in the $select option.
+
+Example
+
+/api/v1/Inventory/Parts?$select=Id,PartNumber,PartPlanningInformations.Warehouse
+Id,PartPlanningInformations.Eoq&$expand=PartPlanningInformations
+
+   Selects the part identifier and part number, along with only the
+   warehouse ID and EOQ from the expanded part planning information.
+
+   See Parts and PartPlanningInformation for more information.
+
 $expand
 
    The $expand query option allows API consumers to request inner entities
    of a queryable entity. A property may be expanded if it has the
    Expandable attribute in the API Reference.
-
-   The implementation is partially based on the syntax defined in the
-   OData specification.
 
 Example
 
@@ -85,9 +95,6 @@ $orderby
    The $orderby query option allows API consumers to order the result of a
    query.
 
-   The implementation is based on the syntax defined in the OData
-   specification.
-
 Example
 
 /api/v1/Inventory/Parts?$orderby=PartNumber desc
@@ -101,8 +108,7 @@ $top
    The $top query option allows API consumers to limit the result of a
    query.
 
-   The implementation is based on the syntax defined in the OData
-   specification.
+   For deterministic results, use $top together with $orderby.
 
 Example
 
@@ -115,8 +121,7 @@ $skip
    The $skip query option allows API consumers to skip a specified amount
    of results in a query.
 
-   The implementation is based on the syntax defined in the OData
-   specification.
+   For deterministic results, use $skip together with $orderby.
 /api/v1/Inventory/Parts?$skip=5
 
    Queries all but the first five parts.

@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Inventory.Part.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -922,6 +922,12 @@
 <td>The emission factor registered for the material type of the part.<br></td>
 <td>Introduced in version 25.7</td>
 </tr>
+<tr>
+<td>ControlDataRows</td>
+<td><a class="xref" href="Monitor.API.Inventory.PartPurchaseControlDataRow.html">PartPurchaseControlDataRows</a>[]</td>
+<td>A collection of purchase control data rows for the part.<br><br><ul><li>Expandable</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -1062,7 +1068,8 @@
   &quot;AutomaticReportingMode&quot;: 0,
   &quot;EmissionFactorId&quot;: null,
   &quot;EmissionFactor&quot;: null,
-  &quot;Emissions&quot;: null
+  &quot;Emissions&quot;: null,
+  &quot;ControlDataRows&quot;: null
 }
 </code></pre>
 </article>
@@ -1088,7 +1095,7 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Inventory.Part.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             

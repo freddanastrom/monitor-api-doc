@@ -19,6 +19,10 @@ eate
    The root entity id of the response is the business key identifier of
    the created manufacturing order. References ManufacturingOrders
 
+Required permission
+
+Create new manufacturing order
+
 Properties
 
    Name Type Summary Introduced in

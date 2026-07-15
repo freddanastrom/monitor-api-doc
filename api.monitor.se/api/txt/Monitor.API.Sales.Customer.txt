@@ -212,8 +212,9 @@ Properties
    District CustomerDistricts The district that the customer belongs to.
      * Expandable
 
-   DateForTransitionToActualContact DateTimeOffset The date/time when
+   DateForTransitionToActualContact DateTimeOffset? The date/time when
    transition to actual contact was made for the customer.
+   Changed from DateTimeOffset to DateTimeOffset? in 26.3
    Discount Decimal? The general discount of the customer.
    DiscountCategoryId Int64? The business key identifier of the discount
    category that applies for the
@@ -334,7 +335,7 @@ Properties
    NumberOfInvoiceCopies Int32? The number of invoice copies that should
    be produced for the customer.
    OurCodeByYou String The supplier code assigned to us by the customer.
-     * Max length is 20
+     * Max length is 50
 
    PalletRegistrationNo String The customer's pallet registration number.
      * Max length is 35
@@ -635,7 +636,7 @@ Example
   "DeliveryNoteNumberWhenDeliveryPlanning": false,
   "DistrictId": null,
   "District": null,
-  "DateForTransitionToActualContact": "0001-01-01T00:00:00+00:00",
+  "DateForTransitionToActualContact": null,
   "Discount": null,
   "DiscountCategoryId": null,
   "DiscountCategory": null,

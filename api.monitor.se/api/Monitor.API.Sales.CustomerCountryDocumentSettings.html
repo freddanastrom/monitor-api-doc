@@ -198,6 +198,12 @@ the corresponding entity in <a class="xref" href="Monitor.API.Sales.CountryDocum
 <td>Specifies if this setting should show amount excluded discount.<br></td>
 <td></td>
 </tr>
+<tr>
+<td>TotalByCombCode</td>
+<td><a class="xref" href="https://docs.microsoft.com/dotnet/api/system.int32">Int32</a>?</td>
+<td>Overrides the <see cref="P:Monitor.API.Sales.CountryDocumentSettings.TotalByCombCode"></see> for this customer when set. Null means the country-level setting is used. Only meaningful when <see cref="P:Monitor.API.Sales.CustomerCountryDocumentSettings.ShowInSalesForm"></see> is <see cref="F:Monitor.API.Sales.ShowInSalesForm.ProFormaInvoice"></see>.<br><br><ul><li>CN: 0</li><li>HS: 1</li><li>Taric: 2</li><li>HTS: 3</li><li>NCM: 4</li><li>ECCN: 5</li><li>SITC: 6</li></ul></td>
+<td>Introduced in version 26.6</td>
+</tr>
 </tbody>
 </table>
 <h2 id="example">Example</h2>
@@ -217,7 +223,8 @@ the corresponding entity in <a class="xref" href="Monitor.API.Sales.CountryDocum
   &quot;ShowNCM&quot;: null,
   &quot;ShowECCN&quot;: null,
   &quot;ShowSITC&quot;: null,
-  &quot;AmountExcludedDiscount&quot;: null
+  &quot;AmountExcludedDiscount&quot;: null,
+  &quot;TotalByCombCode&quot;: null
 }
 </code></pre>
 </article>

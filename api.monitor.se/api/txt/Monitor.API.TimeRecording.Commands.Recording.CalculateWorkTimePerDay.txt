@@ -17,6 +17,10 @@ CalculateWorkTimePerDay
 
    Returns WorkTimePerDayResponse[]
 
+Required permission
+
+Record
+
 Properties
 
    Name Type Summary Introduced in

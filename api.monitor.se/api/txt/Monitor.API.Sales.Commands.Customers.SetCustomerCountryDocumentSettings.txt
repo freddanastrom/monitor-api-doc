@@ -23,6 +23,10 @@ cumentSettings
    customer country document settings that was updated. References
    CustomerCountryDocumentSettings
 
+Required permission
+
+Modify customer
+
 Properties
 
    Name Type Summary Introduced in

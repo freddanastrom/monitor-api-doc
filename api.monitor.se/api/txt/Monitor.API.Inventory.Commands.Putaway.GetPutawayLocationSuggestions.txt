@@ -15,6 +15,10 @@ nSuggestions
    Get location suggestions for stock putaway Returns
    EntityCommandResponse
 
+Required permission
+
+Modify locations
+
 Properties
 
    Name Type Summary Introduced in

@@ -49,7 +49,58 @@ monitor-api-doc/
   update.sh                    ← Main update script
   compare_update.py            ← Python helper (comparison + conversion)
   UPDATE-WORKFLOW.md           ← This file
+
+  monitor_txt.py               ← Shared TXT parser + OpenAPI YAML renderer
+  audit_schema.py              ← Entity schemas vs TXT JSON examples
+  audit_commands.py            ← Command request schemas vs TXT (joins on POST URL)
+  audit_descriptions.py        ← Types / enums / obsolete markers vs TXT
+  verify_spec.py               ← Whole-spec check: entities + commands + types
+  fix_missing_fields.py        ← Insert missing entity scalar fields
+  fix_missing_command_fields.py ← Insert missing command input fields
+  fix_new_enums.py             ← Append/rename enum values a diff introduced
+  fix_obsolete_markers.py      ← Record TXT obsolete markers in descriptions
+  regen_property_descriptions.py ← Re-render properties from TXT
+  generate_new_entries.py      ← Render schema/path fragments for new TXT files
+  insert_entries.py            ← Splice fragments into openapi.yaml
 ```
+
+### Tooling notes
+
+All parsing goes through `monitor_txt.py`. The TXT files are `lynx -dump` output, which
+makes them awkward in ways worth knowing before touching the parser:
+
+- **Column widths vary.** A property row may start at any indent from 0 to 4 — the table
+  is sized to its content. Indent alone separates properties (≤4) from bullets (5+).
+- **80-column wrapping.** Only URLs wrap mid-token; prose breaks at spaces. `unwrap()` is
+  therefore safe for URLs only — an exactly-80-char prose line (the table header is one)
+  has no continuation, and joining it swallows the next line.
+- **`Name`, `References` and `Command` are real field names.** Excluding them as keywords
+  silently drops fields *and* misattributes their bullets to the preceding property.
+- **Int64 renders as `type: string`**; `*Input` wrapper types render as `$ref` (inside
+  `allOf` when a description is present, since `$ref` siblings are ignored in OAS 3.0).
+- **Expandable navigation properties are omitted from schemas** by convention.
+- **`String` is never marked `String?`** — it is a .NET reference type, so the TXT carries
+  no nullability signal for strings. Only value types can be checked.
+
+And when writing back into `openapi.yaml`:
+
+- **A TXT name does not identify a schema.** Commands must resolve through their POST URL;
+  command schema names do not follow their filenames. A `Commands.*` helper type may share
+  its name with an unrelated entity (`Purchase.BlanketOrderPurchaseRow` is a 38-field
+  queryable entity, `Commands.BlanketOrderPurchases.BlanketOrderPurchaseRow` a 12-field
+  input type with different nullability) — resolve those by name and you write one type's
+  facts onto the other. The fixers refuse rather than guess.
+- **Descriptions are not unique.** Every `RecipientOf` shares one string; edit inside the
+  target schema's block, never by whole-file string replace.
+- **Descriptions may be folded blocks** (`description: >` plus indented prose, 35 of them).
+  Rewriting only the first line orphans the rest and corrupts the YAML.
+- **Enums appear in three styles**: `Name(0)`, `Name: 0` and `0=Name`. An unquoted YAML
+  description can only carry `Name:0` (no space), and a leading label like `Bitmask: 0=X`
+  is not an enum value. Match the style already in the description.
+- **A removed + re-added value under the same number is a rename**, not an addition
+  (26.x renamed `PriceDefinition` 0 from `No` to `AccordingToInvoicingInterval`).
+- Every fixer re-parses the whole document and only then writes, so a malformed edit
+  fails loudly instead of landing on disk. Keep that ordering.
 
 ---
 
@@ -130,10 +181,39 @@ Zero errors expected. Fix any reported issues before proceeding.
 
 **Audit after update (always run after any openapi.yaml change):**
 ```bash
-python3 audit_schema.py --out audit_report.json
+python3 audit_schema.py --out audit_report.json        # entity fields
+python3 audit_commands.py --only-changed               # command input fields + new commands
+python3 audit_descriptions.py --only-changed           # types, enums, obsolete markers
+python3 verify_spec.py                                 # everything, both directions
 ```
 
-Review the output for newly introduced or pre-existing gaps. Any field that appears in the JSON example of a changed/added entity but is missing from the schema is an actionable bug — add it before committing. Run `--schema <Name>` to focus on a single entity.
+`verify_spec.py` is the strongest check and the one to trust: it resolves each doc the
+way a consumer does (GET/POST URL -> path -> `$ref`) instead of by filename, covers all
+three kinds — entities, commands **and** the URL-less helper types the other audits skip
+entirely — and reports both directions (a field the schema lacks, and a schema property
+documented nowhere). Name-based resolution has blind spots that hide real bugs:
+`PurchaseOrderDelivery` -> `PurchaseOrderDeliveries` is an irregular plural
+`audit_schema.py` cannot form, and it masked two missing fields.
+
+Expect `0 missing` from the first two. Any field in a JSON example but absent from the
+schema is an actionable bug — add it before committing. Run `audit_schema.py --schema <Name>`
+to focus on a single entity.
+
+`audit_descriptions.py` reports two long-standing gaps that are **not** caused by an update
+and are out of scope for a sync — roughly 120 properties whose descriptions never listed
+their enum values, and ~21 missing obsolete markers. To act only on what an update actually
+changed, use the fixers, which read the git diff rather than the whole corpus:
+
+```bash
+python3 fix_missing_fields.py                                  # uses audit_report.json
+python3 fix_missing_command_fields.py --report <cmd_audit.json>
+python3 fix_new_enums.py --dry-run                             # enum values added by the diff
+python3 regen_property_descriptions.py --dry-run               # full descriptions from TXT
+```
+
+`fix_missing_fields.py` writes only a property's first summary line; run
+`regen_property_descriptions.py` afterwards to fill in enums, max length, References and
+"Introduced in".
 
 ---
 

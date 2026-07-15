@@ -1,0 +1,79 @@
+   (BUTTON) Toggle navigation
+   ____________________
+     *
+
+   Search Results for
+
+   Show / Hide Table of Contents
+
+Create
+
+   Command, Introduced in version 26.6
+POST https://localhost:8001/sv/001.1/api/v1/Manufacturing/MaterialRowReferenceNu
+mbers/Create
+
+   Creates a reference number on a material row.
+
+   After the reference number is added, the parent material row's is
+   recalculated to the sum of all reference number quantities on the row.
+   Callers that manage independently should be aware that any previously
+   set value will be overwritten on every call.
+
+   The command is rejected when the total reference number quantity on the
+   row would exceed the maximum allowed, and, on companies configured to
+   block duplicate reference numbers, when the reference number is not
+   unique.
+
+   Returns EntityCommandResponse
+
+   The root entity id of the response is the business key identifier of
+   the material row that the reference number was added to. References
+   MaterialRows
+
+   The entity id of the response is the business key identifier of the new
+   reference number. References MaterialRowReferenceNumbers
+
+Required permission
+
+Modify part
+
+Properties
+
+   Name Type Summary Introduced in
+   MaterialRowId Int64 The business key identifier of the material row to
+   add the reference number to.
+   References MaterialRows
+     * Mandatory
+
+   Prefix String The prefix part of the reference number.
+     * Max length is 4
+
+   From String The starting value of the reference number range.
+     * Mandatory
+     * Max length is 15
+
+   To String The ending value of the reference number range. Only
+   persisted when
+   is numeric.
+     * Max length is 15
+
+   Suffix String The suffix part of the reference number.
+     * Max length is 1
+
+   Remark String A free-text remark associated with the reference number.
+     * Max length is 40
+
+Example
+
+{
+  "MaterialRowId": 0,
+  "Prefix": null,
+  "From": null,
+  "To": null,
+  "Suffix": null,
+  "Remark": null
+}
+
+In This Article
+
+   Back to top Copyright © 2023 Monitor ERP System AB

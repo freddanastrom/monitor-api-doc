@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="https://api.monitor.se/index.html">
+              <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../images/logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="Monitor.API.Manufacturing.Commands.MaterialRows.UpdateMaterialRow.html#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -123,7 +123,7 @@ material row. References <a class="xref" href="Monitor.API.Manufacturing.Materia
 <tr>
 <td>Quantity</td>
 <td><a class="xref" href="Monitor.API.Infrastructure.NotNullDecimalInput.html">NotNullDecimalInput</a></td>
-<td>Sets the quantity of the material.<br></td>
+<td>Sets the quantity of the material.<br>            <br>The command is rejected when the material row has reference numbers, the new quantity does not<br>match their total quantity, and the company is configured to block such mismatches.<br></td>
 <td></td>
 </tr>
 <tr>
@@ -187,7 +187,7 @@ material row. References <a class="xref" href="Monitor.API.Manufacturing.Materia
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="Monitor.API.Manufacturing.Commands.MaterialRows.UpdateMaterialRow.html#top">Back to top</a>
+              <a href="#top">Back to top</a>
             </span>
             <span>Copyright © 2023 Monitor ERP System AB</span>
             
