@@ -310,7 +310,14 @@ def _scalar_type_lines(prop: Property, indent: str) -> List[str]:
 
 
 def yaml_quote(text: str) -> str:
-    """Quote a description for YAML if it contains structural characters."""
+    """Render a description as a single-line YAML scalar, quoting when needed.
+
+    Whitespace is collapsed first: a value read back from a folded block
+    (`description: >`) carries newlines, and emitting those verbatim puts the
+    closing quote on its own line. That still parses, but it breaks every
+    subsequent line-based edit of that property.
+    """
+    text = re.sub(r'\s+', ' ', text).strip()
     if any(c in text for c in (':', '#', '{', '}', '[', ']', ',', '"', "'", '*', '&')):
         return '"' + text.replace('\\', '\\\\').replace('"', '\\"') + '"'
     return text

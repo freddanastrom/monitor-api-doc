@@ -59,6 +59,9 @@ monitor-api-doc/
   fix_missing_command_fields.py ← Insert missing command input fields
   fix_new_enums.py             ← Append/rename enum values a diff introduced
   fix_obsolete_markers.py      ← Record TXT obsolete markers in descriptions
+  fix_enum_lists.py            ← Rebuild a property's enum listing from the docs
+  fix_truncated_descriptions.py ← Repair descriptions cut at lynx's line wrap
+  fix_array_items.py           ← Move array item $refs from a sibling allOf into items
   regen_property_descriptions.py ← Re-render properties from TXT
   generate_new_entries.py      ← Render schema/path fragments for new TXT files
   insert_entries.py            ← Splice fragments into openapi.yaml
@@ -106,7 +109,13 @@ And when writing back into `openapi.yaml`:
   Rewriting only the first line orphans the rest and corrupts the YAML.
 - **Enums appear in three styles**: `Name(0)`, `Name: 0` and `0=Name`. An unquoted YAML
   description can only carry `Name:0` (no space), and a leading label like `Bitmask: 0=X`
-  is not an enum value. Match the style already in the description.
+  is not an enum value. Match the style already in the description. A tool that reads only
+  two of the three styles reports every property using the third as undocumented — that
+  alone inflated the enum gap from 149 to ~300.
+- **Never emit a value containing a newline.** A description read back from a folded block
+  carries one; quoting it verbatim puts the closing `"` on its own line. That still parses,
+  so nothing catches it until the next line-based edit of that property fails.
+  `monitor_txt.yaml_quote` collapses whitespace — go through it.
 - **A removed + re-added value under the same number is a rename**, not an addition
   (26.x renamed `PriceDefinition` 0 from `No` to `AccordingToInvoicingInterval`).
 - Every fixer re-parses the whole document and only then writes, so a malformed edit

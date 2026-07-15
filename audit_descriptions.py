@@ -23,16 +23,18 @@ from typing import Dict, List, Optional, Set
 import yaml
 
 from audit_commands import build_path_schema_index, extract_post_path
+from fix_new_enums import enum_names_in
+from verify_spec import build_name_ambiguity, type_schema_name
 from monitor_txt import parse_properties, Property
 
-# Descriptions spell enums two ways — "Name(0), Other(1)" and "Name: 0, Other: 1".
-# Both are in use across the spec, so accept either.
-_YAML_ENUM_RE = re.compile(
-    r'([A-Za-z][A-Za-z0-9_]*)\(-?\d+\)|([A-Za-z][A-Za-z0-9_]*):\s*-?\d+')
-
-
 def _enum_names_in(desc: str) -> Set[str]:
-    return {a or b for a, b in _YAML_ENUM_RE.findall(desc)}
+    """Names of every enum value the description lists, in any of the three styles.
+
+    fix_new_enums owns the parsing: descriptions spell enums as `Name(0)`,
+    `Name: 0` *and* `0=Name`, and missing the last style reports every
+    equals-style property as undocumented.
+    """
+    return set(enum_names_in(desc).values())
 
 
 @dataclass
@@ -123,6 +125,7 @@ def main() -> None:
     spec = yaml.safe_load(args.yaml.read_text(encoding='utf-8'))
     schemas = spec['components']['schemas']
     path_index, _ = build_path_schema_index(spec)
+    claims = build_name_ambiguity(args.txt_dir, set(schemas))
 
     txt_files = sorted(p for p in args.txt_dir.glob('*.txt') if p.name != 'toc.txt')
     if args.only_changed:
@@ -136,14 +139,15 @@ def main() -> None:
     for txt in txt_files:
         content = txt.read_text(encoding='utf-8', errors='replace')
 
-        # Resolve this TXT to a schema: commands via their POST path, entities by name.
+        # Resolve the way a consumer would: commands via their POST path, helper
+        # types via the spec's <parent><Type> convention, entities by name. Never
+        # by bare name alone — a Commands.* helper can share its name with an
+        # unrelated entity, and guessing writes one type's facts onto the other.
         post_path = extract_post_path(content)
         if post_path:
             schema_name = path_index.get(post_path)
         else:
-            stem = txt.stem.split('.')[-1]
-            schema_name = stem if stem in schemas else next(
-                (stem + s for s in ('s', 'es') if stem + s in schemas), None)
+            schema_name = type_schema_name(txt, set(schemas), claims)
 
         if not schema_name or schema_name not in schemas:
             unresolved.append(txt.name)
