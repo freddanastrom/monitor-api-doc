@@ -44425,10 +44425,10 @@ components:
           description: Expandable. The coding entry for the banking fee.
         SendPaymentDirectoryPath:
           type: string
-          description: The send payment directory path of the
+          description: The send payment directory path of the payment method.
         SendPaymentFilePath:
           type: string
-          description: The send payment file path of the payment
+          description: The send payment file path of the payment method.
     PaymentPlanTemplate:
       type: object
       description: Represents a payment plan template.
@@ -44677,15 +44677,15 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The date that the person starts being
+          description: The date that the person starts being blocked from.
         BlockedToDate:
           type: string
           format: date-time
           nullable: true
-          description: The date that the person stops being
+          description: The date that the person stops being blocked.
         CanAuthorize:
           type: boolean
-          description: Specifies if the person can authorize invoices
+          description: Specifies if the person can authorize invoices provided that EIM is not enabled for this MONITOR system.
         Category:
           type: string
           description: The category of the person.
@@ -44697,7 +44697,7 @@ components:
           description: The name of the person's contact.
         ContactCellPhoneNumber:
           type: string
-          description: The cell phone number of the person's
+          description: "The cell phone number of the person's contact."
         ContactEmailAddress:
           type: string
           description: The email address of the person's contact.
@@ -44707,7 +44707,7 @@ components:
         DistrictId:
           type: string
           nullable: true
-          description: The business key identifier of the district that the
+          description: The business key identifier of the district that the person belongs to.
         EmailAddress:
           type: string
           description: The email address of the person.
@@ -44721,7 +44721,7 @@ components:
         GroupSettingsId:
           type: string
           nullable: true
-          description: The business key identifier of the person's
+          description: "The business key identifier of the person's attendance group settings."
         IdentityNumber:
           type: string
           description: The identity number of the person.
@@ -44745,7 +44745,7 @@ components:
           description: Specifies if the person is a project manager.
         IsPurchaseManager:
           type: boolean
-          description: Specifies if the person is a purchase
+          description: Specifies if the person is a purchase manager.
         IsReference:
           type: boolean
           description: Specifies if the person is a reference.
@@ -44755,7 +44755,7 @@ components:
         PersonBlockedById:
           type: string
           nullable: true
-          description: Specifies the application user that blocked
+          description: Specifies the application user that blocked the person.
         PersonBlockedDate:
           type: string
           format: date-time
@@ -44766,7 +44766,7 @@ components:
           description: The position of the person.
         PrivateCellPhoneNumber:
           type: string
-          description: The private cell phone number of the
+          description: The private cell phone number of the person.
         PrivateEmailAddress:
           type: string
           description: The private email address of the person.
@@ -44776,13 +44776,13 @@ components:
         ScheduleManagementType:
           type: integer
           format: int32
-          description: The schedule management type of the
+          description: The schedule management type of the person.
         SkypeId:
           type: string
           description: The Skype identifier of the person.
         UseWorkCenterManufacturingPrintSettings:
           type: boolean
-          description: Specifies if
+          description: "Specifies if manufacturing order document settings should come from the work center's settings or the person's settings."
         WorkMethod:
           type: integer
           format: int32
@@ -48197,7 +48197,7 @@ components:
           description: Business key identifier of the warehouse
         Quantity:
           type: number
-          description: Quantity to check delivery time for
+          description: Quantity to check delivery time for.
         DesiredDeliveryDate:
           type: string
           format: date-time
@@ -48236,7 +48236,7 @@ components:
         DeliveryTime:
           type: string
           format: date-time
-          description: Best possible delivery time according to MONITOR check delivery time analysis
+          description: Best possible delivery time according to MONITOR check delivery time analysis.
         DesiredDeliveryDate:
           type: string
           format: date-time
@@ -48246,7 +48246,7 @@ components:
           description: Number of working days you have to wait for delivery. Negative means earlier than desired.
         NeededQuantity:
           type: number
-          description: Quantity that needs to be manufactured or purchased to fulfill the request
+          description: Quantity that needs to be manufactured or purchased to fulfill the request.
 
     CreateHyperLinkCommand:
       type: object
@@ -59379,81 +59379,81 @@ components:
           description: Expandable
         AccountGroupId:
           type: string
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's account group."
         ActiveDeliveryAddressCompanyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company source of the active delivery address.
         ActiveDeliveryAddressCustomerId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the customer source of the active delivery address.
         ActiveDeliveryAddressSupplierId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the supplier source of the active delivery address.
         AgentSupplierId:
           type: string
           nullable: true
-          description: The business key identifier of the agent that
+          description: The business key identifier of the agent that the purchase order belongs to.
         BusinessContactOrderNumber:
           type: string
-          description: The supplier's order number for the
+          description: "The supplier's order number for the purchase order."
         BusinessContactReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the supplier's reference for the purchase order."
         BusinessContactReferenceName:
           type: string
-          description: The name of the supplier's
+          description: "The name of the supplier's reference for the purchase order."
         CategoryString:
           type: string
           description: The category string of the purchase order.
         CausingCreditPurchaseOrderId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the purchase order which caused this credit purchase order to be created.
         CurrencyExchangeTypeId:
           type: string
-          description: The business key identifier of the
+          description: "The business key identifier of the purchase order's currency exchange type."
         CustomerOrderId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: The business key identifier of the customer order.
         DeliveryAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's delivery address."
         DeliveryMethodDescription:
           type: string
-          description: The delivery method description of the
+          description: The delivery method description of the purchase order.
         DeliveryMethodId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's delivery method."
         DeliveryTermDescription:
           type: string
-          description: The delivery term description of the
+          description: The delivery term description of the purchase order.
         DeliveryTermId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's delivery term."
         DestinationForDeliveryTerm:
           type: string
-          description: The destination for the delivery
+          description: The destination for the delivery term.
         ExchangeRate:
           type: number
-          description: Specifies the exchange rate to use for the
+          description: Specifies the exchange rate to use for the purchase order.
         ExternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's external comment."
         FromInquiryNumber:
           type: string
-          description: The human readable identifier of the inquiry
+          description: The human readable identifier of the inquiry that resulted in the purchase order.
         GoodsAddressNumber:
           type: string
-          description: The goods address number of the purchase
+          description: The goods address number of the purchase order.
         GoodsLabel:
           type: string
           description: The goods label of the purchase order.
@@ -59465,18 +59465,18 @@ components:
         InquiryId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase order's
+          description: "The business key identifier of the purchase order's inquiry."
         InternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's internal comment."
         InvoiceBusinessContactId:
           type: string
-          description: The business key identifier of the
+          description: "The business key identifier of the purchase order's supplier sending the invoice."
         InvoicePrintoutMethod:
           type: integer
           format: int32
-          description: Specifies the printout method that should
+          description: Specifies the printout method that should be used for invoices.
         IsConfirmed:
           type: boolean
           description: Specifies if the order is Confirmed.
@@ -59489,34 +59489,34 @@ components:
         MailingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's mailing address."
         OrderAmount:
           type: number
-          description: This property is obsolete and no longer carries a
+          description: This property is obsolete and no longer carries a value.
         OrderAmountInCompanyCurrency:
           type: number
-          description: This property is obsolete and no
+          description: This property is obsolete and no longer carries a value.
         OurReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of our reference for
+          description: The business key identifier of our reference for the purchase order.
         OurReferenceName:
           type: string
-          description: The name of our reference for the purchase
+          description: The name of our reference for the purchase order.
         PackingTermDescription:
           type: string
-          description: The packing term description of the
+          description: The packing term description of the purchase order.
         PackingTermId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: "The business key identifier of the purchase order's packing term. References."
         PaymentTermDescription:
           type: string
-          description: The payment term description of the
+          description: The payment term description of the purchase order.
         PaymentTermId:
           type: string
           nullable: true
-          description: The business key identifier of the payment term of
+          description: The business key identifier of the payment term of the purchase order.
         Priority:
           type: integer
           format: int32
@@ -59524,7 +59524,7 @@ components:
         ProjectId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase order's
+          description: "The business key identifier of the purchase order's project."
         SendMethod:
           type: integer
           format: int32
@@ -59532,17 +59532,17 @@ components:
         ShipmentPayer:
           type: integer
           format: int32
-          description: Specifies who is responsible for the shipment
+          description: Specifies who is responsible for the shipment payment for the purchase order.
         ShowPriceInFormReport:
           type: boolean
-          description: Specifies if the purchase order shows
+          description: Specifies if the purchase order shows price in form report.
         ShowTotalInFormReport:
           type: boolean
-          description: Specifies if the purchase order shows
+          description: Specifies if the purchase order shows total in form report.
         SourceOfAlternativeDeliveryAddresses:
           type: integer
           format: int32
-          description: Specifies the source of the
+          description: Specifies the source of the purchase order delivery address.
         SuppliersQuoteNumber:
           type: string
           description: The readable supplier's quote number.
@@ -59550,13 +59550,13 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The transport time of the purchase order in
+          description: The transport time of the purchase order in workdays.
         UseForwardRate:
           type: boolean
-          description: Specifies if forward rate should apply for the
+          description: Specifies if forward rate should apply for the purchase order.
         VatGroupId:
           type: string
-          description: The business key identifier of the VAT group that
+          description: The business key identifier of the VAT group that applies for the purchase order. References.
         Version:
           type: integer
           format: int32
@@ -59785,26 +59785,26 @@ components:
           description: Expandable
         DeliveryMethodDescription:
           type: string
-          description: The delivery method description of the
+          description: The delivery method description of the purchase order invoice.
         DeliveryMethodId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase
+          description: The business key identifier of the purchase order invoice delivery method.
         DeliveryTermDescription:
           type: string
-          description: The delivery term description of the
+          description: The delivery term description of the purchase order invoice.
         DeliveryTermId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase order
+          description: The business key identifier of the purchase order invoice delivery term.
         GracePeriodInDays:
           type: integer
           format: int32
           nullable: true
-          description: The purchase order invoice grace period in
+          description: The purchase order invoice grace period in days.
         PaymentTermDescription:
           type: string
-          description: The payment term description of the
+          description: The payment term description of the purchase order invoice.
     PurchaseOrderInvoiceRows:
       type: object
       properties:
@@ -59850,27 +59850,27 @@ components:
         CommentId:
           type: string
           nullable: true
-          description: The business key identifier of the purchase order's
+          description: "The business key identifier of the purchase order's invoice row comment."
         PriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the currency for the row price in the company currency.
         SetupPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the currency
+          description: The business key identifier of the currency for the row setup price.
         SetupPriceInCompanyCurrency:
           type: number
           nullable: true
-          description: The setup price of the row in
+          description: The setup price of the row in company currency.
         SetupPriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key
+          description: The business key identifier of the currency for row setup price in company currency.
         StandardPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the currency for the row standard price.
     PurchaseOrderRows:
       type: object
       properties:
@@ -59929,18 +59929,18 @@ components:
           type: number
         AdditionalRowDescription:
           type: string
-          description: The additional row description of the
+          description: The additional row description of the row.
         ArrivalReporting:
           type: boolean
           description: Specifies if the row uses arrival reporting.
         BlanketOrderPurchaseRowId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's blanket order purchase row."
         CausingOrderRowId:
           type: string
           nullable: true
-          description: The business key identifier of the order row
+          description: The business key identifier of the order row that was the cause of this row. References depends on CausingTransType.
         CausingTransType:
           type: integer
           format: int32
@@ -59962,25 +59962,25 @@ components:
         DelayCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the row's delay
+          description: "The business key identifier of the row's delay comment."
         DelayReasonId:
           type: string
           nullable: true
-          description: The business key identifier of the row's delay
+          description: "The business key identifier of the row's delay reason."
         DeliveredQuantityInOrderUnit:
           type: number
-          description: The delivered quantity in the
+          description: The delivered quantity in the order unit.
         DesiredDeliveryDate:
           type: string
           format: date-time
           nullable: true
-          description: The desired delivery date of the
+          description: The desired delivery date of the row.
         DiscountIsLockedFromAutomaticChanges:
           type: boolean
-          description: Specifies if the row's
+          description: "Specifies if the row's discount is locked from automatic changes."
         EntityIdentityString:
           type: string
-          description: The human readable identifier of the entity
+          description: The human readable identifier of the entity subject of the row.
         FreeText:
           type: string
           description: The free text row's raw text.
@@ -59991,19 +59991,19 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The initial delivery date of the
+          description: The initial delivery date of the row.
         IntrastatTransactionTypeId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's intrastat transaction type."
         LinkedStockOrderRowId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's linked stock order row."
         LinkedSubcontractingManufacturingOrderOperation:
           type: string
           nullable: true
-          description: The business key
+          description: "The business key identifier of the row's linked subcontracting manufacturing order operation."
         OrderDate:
           type: string
           format: date-time
@@ -60014,19 +60014,19 @@ components:
           description: The business key identifier of order quantity.
         OrderedQuantityInOrderUnit:
           type: number
-          description: The ordered quantity in the order
+          description: The ordered quantity in the order unit.
         OriginatingPurchaseOrderDeliveryRowId:
           type: string
           nullable: true
-          description: The business key
+          description: "The business key identifier of the row's originating purchase order delivery row."
         ParentRowId:
           type: string
           nullable: true
-          description: The business key identifier of the current row's
+          description: "The business key identifier of the current row's parent."
         PartConfigurationId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's part configuration."
         PartRowType:
           type: integer
           format: int32
@@ -60035,20 +60035,20 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The part status of the part at the time of row
+          description: The part status of the part at the time of row creation.
         PreviousDeliveryDate:
           type: string
           format: date-time
           nullable: true
-          description: The previous delivery date of the
+          description: The previous delivery date of the row.
         PreviousOrderedQuantity:
           type: number
           nullable: true
-          description: The previous ordered quantity of the
+          description: The previous ordered quantity of the row.
         PriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row price
+          description: The business key identifier of the row price currency.
         PriceInCompanyCurrency:
           type: number
           nullable: true
@@ -60056,7 +60056,7 @@ components:
         PriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company currency.
         PriceOrigin:
           type: integer
           format: int32
@@ -60068,7 +60068,7 @@ components:
         ReceivingInspectionInstructionId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: "The business key identifier of the row's receiving inspection instruction."
         ReceivingInspectionType:
           type: integer
           format: int32
@@ -60076,11 +60076,11 @@ components:
         ReceivingMessageId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's receiving message."
         RequiredForManufacturingOrderNode:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the manufacturing order node that requires this row.
         RequirementDate:
           type: string
           format: date-time
@@ -60110,19 +60110,19 @@ components:
         SetupPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's setup price currency."
         SetupPriceInCompanyCurrency:
           type: number
           nullable: true
-          description: The setup price of the row in the
+          description: The setup price of the row in the company currency.
         SetupPriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key
+          description: The business key identifier of the company currency.
         ShowFreeTextIn:
           type: integer
           format: int32
-          description: Specifies which documents the free text row data
+          description: Specifies which documents the free text row data will appear on.
         ShowPrice:
           type: boolean
           description: Specifies if price should be shown for the row.
@@ -60133,35 +60133,35 @@ components:
         StandardPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's standard price currency."
         StatisticalGoodsCodeId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's statistical goods code. References."
         SubPartParentRowId:
           type: string
           nullable: true
-          description: The business key identifier of the row's sub
+          description: "The business key identifier of the row's sub part parent row."
         SumRowId:
           type: string
           nullable: true
           description: The business key identifier of the row's sum row.
         SupplierDrawingNumber:
           type: string
-          description: The supplier drawing number of the
+          description: The supplier drawing number of the purchase order row.
         SupplierOrderNumber:
           type: string
-          description: The supplier order number of the purchase
+          description: The supplier order number of the purchase order row.
         SupplierOrderRowPosition:
           type: string
-          description: The supplier order row position of the
+          description: The supplier order row position of the purchase order row.
         SupplierRevisionNumber:
           type: string
-          description: The supplier revision number of the
+          description: The supplier revision number of the purchase order row.
         TariffAndServiceCodeId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's tariff and service code. References."
         ToolId:
           type: string
           nullable: true
@@ -60216,7 +60216,7 @@ components:
         CurrencyExchangeTypeId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the purchase order type's currency exchange type."
         RateTypeSetting:
           type: integer
           format: int32
@@ -60302,7 +60302,7 @@ components:
         AccrualAccountingReverseAccountId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the coding entry with supplier offset account for accruals.
         Alias:
           type: string
           description: The alias of the supplier.
@@ -60312,20 +60312,20 @@ components:
         ArrivalReportingInstructionId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the supplier arrival reporting instruction. References.
         AttachDatafileWithCase:
           type: boolean
-          description: Specifies if the supplier have attached
+          description: Specifies if the supplier have attached datafile with case.
         AttachDatafileWithDeliverySchedule:
           type: boolean
-          description: Specifies if the supplier
+          description: Specifies if the supplier have attached datafile with delivery schedule.
         AttachDatafileWithOrder:
           type: boolean
-          description: Specifies if the supplier have attached
+          description: Specifies if the supplier have attached datafile with order.
         AuthorizedSignerPersonId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the supplier authorized signer person.
         BankGiroNo:
           type: string
           description: The bank giro no of the supplier.
@@ -60335,21 +60335,21 @@ components:
         BlockMessageId:
           type: string
           nullable: true
-          description: The business key identifier of the entity block
+          description: The business key identifier of the entity block message comment.
         BlockedById:
           type: string
           nullable: true
-          description: The business key identifier of the application user
+          description: The business key identifier of the application user that blocked the entity.
         BlockedFromDate:
           type: string
           format: date-time
           nullable: true
-          description: The date when the entity starts being
+          description: The date when the entity starts being blocked.
         BlockedToDate:
           type: string
           format: date-time
           nullable: true
-          description: The date when the entity stops being
+          description: The date when the entity stops being blocked.
         BookTransport:
           type: boolean
           description: The book transport of the supplier.
@@ -60365,10 +60365,10 @@ components:
           description: The business key identifier of the supplier comment.
         CorporationIdentificationNumber:
           type: string
-          description: The corporation identification
+          description: The corporation identification number of the supplier.
         CurrencyExchangeTypeId:
           type: string
-          description: The business key identifier of the
+          description: "The business key identifier of the supplier's currency exchange type."
         RootId:
           type: string
           description: Int64. The business key identifier of the supplier root id. References SupplierRoot. Introduced in version 23.9.
@@ -60376,25 +60376,25 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The date for transition
+          description: The date for transition to actual contact of the supplier. Changed from DateTimeOffset to DateTimeOffset? in 26.3.
         DefaultBusinessContactBankAccountId:
           type: string
           nullable: true
-          description: The business key identifier
+          description: The business key identifier of the supplier default business contact bank account.
         DefaultReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the default
+          description: The business key identifier of the default reference of the supplier.
         DeliveryAddressId:
           type: string
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier delivery address. References.
         DeliveryInstruction:
           type: string
           description: The delivery instruction of the supplier.
         DiscountCategoryId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier discount category. References.
         DistrictId:
           type: string
           nullable: true
@@ -60404,7 +60404,7 @@ components:
           description: The e-invoice id of the supplier.
         EORINumber:
           type: string
-          description: The eori of supplier. mainly used for validation to
+          description: The eori of supplier. mainly used for validation to retrieve business address.
         EdiCode:
           type: string
           description: The EDI code of the supplier. Obsolete since version 2.32 (Replaced by OtherSupplierNumbers).
@@ -60420,13 +60420,13 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The grace period order confirmation
+          description: The grace period order confirmation of the supplier.
         InvoiceBasisException:
           type: boolean
-          description: The invoice basis exception of the
+          description: The invoice basis exception of the supplier.
         IsCasualSupplier:
           type: boolean
-          description: Specifies if the supplier is a casual
+          description: Specifies if the supplier is a casual supplier.
         IsInternal:
           type: boolean
           description: Specifies if the supplier is internal.
@@ -60441,25 +60441,25 @@ components:
         MailingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier mailing address.
         OurCodeByYou:
           type: string
-          description: The human readable identifier that the the supplier
+          description: The human readable identifier that the the supplier uses to identify the current company.
         OutgoingPaymentsAccountId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the coding entry with supplier account for outgoing payments.
         PackingTermId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier packing term. References.
         PayViaId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier that the
+          description: The business key identifier of the supplier that the current supplier payments should go through.
         PersonalNumber:
           type: string
-          description: The name of private person if is private supplier
+          description: The name of private person if is private supplier enabled.
         PlusGiroNo:
           type: string
           description: The plus giro number of the supplier.
@@ -60470,29 +60470,29 @@ components:
         PurchaseAccountId:
           type: string
           nullable: true
-          description: The business key identifier of the coding
+          description: The business key identifier of the coding entry with supplier purchase account.
         PurchaseManagerId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier purchase manager.
         ReceivingInspecionEndDate:
           type: string
           format: date-time
           nullable: true
-          description: The receiving inspection end
+          description: The receiving inspection end date for supplier.
         ReceivingInspecionFromDate:
           type: string
           format: date-time
           nullable: true
-          description: The receiving inspection
+          description: The receiving inspection from date for supplier.
         ReceivingInspectionType:
           type: integer
           format: int32
-          description: The receiving inspection type of the
+          description: The receiving inspection type of the supplier.
         ResponseTimeId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier response time. References.
         ReturnLabel:
           type: boolean
           description: The return label of the supplier.
@@ -60529,14 +60529,14 @@ components:
           description: Specifies if the supplier use OCR number.
         UseReferenceNumber:
           type: boolean
-          description: Specifies if the supplier use reference
+          description: Specifies if the supplier use reference number.
         VatNumber:
           type: string
           description: The VAT number of the supplier.
         VisitingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier
+          description: The business key identifier of the supplier visiting address.
     SupplierAccounts:
       type: object
       properties:
@@ -60647,23 +60647,23 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The valid through date of the
+          description: The valid through date of the supplier part link future price.
         FutureSetupPrice:
           type: number
           nullable: true
-          description: The future setup price of the supplier part
+          description: The future setup price of the supplier part link.
         OverridePurchaseCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the supplier part link override purchase comment.
         PriceCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the supplier part
+          description: The business key identifier of the supplier part link price comment.
         QuantityPerPackage:
           type: number
           nullable: true
-          description: The quantity per package of the supplier
+          description: The quantity per package of the supplier part link.
         Storage:
           type: string
           description: The storage of the supplier part link.
@@ -63255,7 +63255,7 @@ components:
         CommunicationAddressValue:
           type: string
           maxLength: 80
-          description: The value of the communication address
+          description: The value of the communication address.
         Type:
           type: integer
           format: int32
@@ -66084,23 +66084,23 @@ components:
         FuturePrice:
           type: number
           nullable: true
-          description: The future price on the staggered price in the
+          description: "The future price on the staggered price in the parent's currency."
         LowerBoundaryQuantity:
           type: number
-          description: The lower boundary quantity on the
+          description: The lower boundary quantity on the staggered price.
         ParentClass:
           type: string
           format: uuid
           description: The GUID of the staggered price's parent type.
         ParentId:
           type: string
-          description: The business key identifier of the staggered price's
+          description: "The business key identifier of the staggered price's parent."
         PartId:
           type: string
-          description: The business key identifier of the part the staggered
+          description: The business key identifier of the part the staggered price belongs to.
         ShippingPrice:
           type: number
-          description: The shipping price on the staggered price in the
+          description: "The shipping price on the staggered price in the parent's currency."
     SetComment:
       type: object
       nullable: true
@@ -66811,11 +66811,11 @@ components:
         ActiveDeliveryAddressAccountGroupId:
           type: string
           nullable: true
-          description: The business key identifier
+          description: "The business key identifier of the customer's active delivery address account group."
         ActualCustomerProbabilityId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's actualization probability."
         Alias:
           type: string
           description: The alias code of the customer.
@@ -66825,28 +66825,28 @@ components:
           description: The alloy cost associated with the customer.
         ApplyBankCharge:
           type: boolean
-          description: Specifies if bank charge should be applied for
+          description: Specifies if bank charge should be applied for the customer.
         ApplyInvoicingCharge:
           type: boolean
-          description: Specifies if invoicing charge should be
+          description: Specifies if invoicing charge should be applied for the customer.
         ApplyReminderCharge:
           type: boolean
-          description: Specifies if reminder charge should be
+          description: Specifies if reminder charge should be applied for the customer.
         AttachDatafileWithCase:
           type: boolean
-          description: Specifies if data file should be
+          description: Specifies if data file should be attached with cases for the customer.
         AttachDatafileWithDispatchAdvice:
           type: boolean
-          description: Specifies if data file should
+          description: Specifies if data file should be attached with dispatch advice for the customer.
         AttachDatafileWithInvoice:
           type: boolean
-          description: Specifies if data file should be
+          description: Specifies if data file should be attached with invoices for the customer.
         AttachDatafileWithOrder:
           type: boolean
-          description: Specifies if data file should be
+          description: Specifies if data file should be attached with orders for the customer.
         AttachDatafileWithPart:
           type: boolean
-          description: Specifies if data file should be
+          description: Specifies if data file should be attached with parts for the customer.
         BankChargeAmount:
           type: number
           description: The bank charge amount of the customer.
@@ -66856,21 +66856,21 @@ components:
         BlockMessageId:
           type: string
           nullable: true
-          description: The business key identifier of the entity block
+          description: The business key identifier of the entity block message comment.
         BlockedById:
           type: string
           nullable: true
-          description: The business key identifier of the application user
+          description: The business key identifier of the application user that blocked the entity.
         BlockedFromDate:
           type: string
           format: date-time
           nullable: true
-          description: The date when the entity starts being
+          description: The date when the entity starts being blocked.
         BlockedToDate:
           type: string
           format: date-time
           nullable: true
-          description: The date when the entity stops being
+          description: The date when the entity stops being blocked.
         CategoryString:
           type: string
           description: The category string of the customer.
@@ -66880,18 +66880,18 @@ components:
           description: The business key identifier of the customer's comment.
         CompanyId:
           type: string
-          description: The business key identifier of the company that the
+          description: The business key identifier of the company that the customer belongs to.
         ComprehensiveInvoiceGroupingMode:
           type: integer
           format: int32
-          description: Specifies if comprehensive
+          description: "Specifies if comprehensive invoices should be used for the customer and if so, what they should be grouped on."
         ConfigurationPriceListId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the configuration price list that the customer belongs to.
         CurrencyExchangeTypeId:
           type: string
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's currency exchange type."
         DateDisplayFormat:
           type: integer
           format: int32
@@ -66900,17 +66900,17 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The date/time when
+          description: The date/time when transition to actual contact was made for the customer. Changed from DateTimeOffset to DateTimeOffset? in 26.3.
         DecimalSymbol:
           type: string
           description: The decimal symbol of the customer.
         DefaultInvoiceStatusPending:
           type: boolean
-          description: Specifies if invoices should be
+          description: Specifies if invoices should be pending by default for the customer.
         DefaultOrderPrintoutVia:
           type: integer
           format: int32
-          description: The preferred order printout method of
+          description: The preferred order printout method of the customer.
         DeliveryHorizon:
           type: string
           nullable: true
@@ -66920,20 +66920,20 @@ components:
           description: The delivery instruction of the customer.
         DeliveryNoteNumberWhenDeliveryPlanning:
           type: boolean
-          description: The delivery note number
+          description: The delivery note number when delivery planning of the customer.
         DiscountCategoryId:
           type: string
           nullable: true
-          description: The business key identifier of the discount
+          description: The business key identifier of the discount category that applies for the customer.
         EInvoiceElectronicAddressIdentifier:
           type: string
-          description: The e-invoice electronic
+          description: The e-invoice electronic address identifier of the customer.
         EInvoiceId:
           type: string
           description: The e-invoice id of the customer.
         EInvoiceOperatorCode:
           type: string
-          description: The e-invoice operator code of the
+          description: The e-invoice operator code of the customer.
         EdiCode:
           type: string
           description: The EDI code of the customer. Obsolete since version 2.32 (Replaced by OtherCustomerNumbers).
@@ -66946,7 +66946,7 @@ components:
         IncludeInDeliveryAnalysis:
           type: boolean
           nullable: true
-          description: Specifies if the customer is
+          description: Specifies if the customer is included in delivery analysis.
         InsuranceCost:
           type: number
           description: The insurance cost specified for the customer.
@@ -66954,7 +66954,7 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: Specifies the interest invoice days for the
+          description: Specifies the interest invoice days for the customer.
         InterestType:
           type: integer
           format: int32
@@ -66962,15 +66962,15 @@ components:
         InvoiceAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's invoice address. If there is no value here use MailingAddressId."
         InvoiceCustomerId:
           type: string
           nullable: true
-          description: The business key identifier of the invoice
+          description: The business key identifier of the invoice customer of the customer.
         InvoicePrintoutOccasion:
           type: integer
           format: int32
-          description: Specifies when invoices should be printed
+          description: Specifies when invoices should be printed for the customer.
         IsCasualCustomer:
           type: boolean
           description: Specifies if the customer is a stray customer.
@@ -66983,12 +66983,12 @@ components:
           description: The late payment fee of the customer.
         MailingAddressId:
           type: string
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's mailing address. If InvoiceAddressId does not have a value this is also used as invoice adress."
         NumberOfInvoiceCopies:
           type: integer
           format: int32
           nullable: true
-          description: The number of invoice copies that should
+          description: The number of invoice copies that should be produced for the customer.
         OurCodeByYou:
           type: string
           description: The supplier code assigned to us by the customer.
@@ -66998,25 +66998,25 @@ components:
         PaymentPlanTemplateId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's payment plan template. References."
         PickingListCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's picking list comment."
         PlusGiroNo:
           type: string
           description: The PlusGiro number of the customer.
         PreliminaryPickingList:
           type: boolean
-          description: Specifies if the customer should apply
+          description: Specifies if the customer should apply preliminary picking list.
         PrintPaymentReminderVia:
           type: integer
           format: int32
-          description: The preferred payment reminder printout
+          description: The preferred payment reminder printout method of the customer.
         PrintProformaInvoiceVia:
           type: integer
           format: int32
-          description: The preferred Proforma printout method of
+          description: The preferred Proforma printout method of the customer.
         Priority:
           type: integer
           format: int32
@@ -67024,11 +67024,11 @@ components:
         ProformaInvoicePrintoutOccasion:
           type: integer
           format: int32
-          description: Specifies when proforma invoices
+          description: Specifies when proforma invoices should be printed for the customer.
         ResellerId:
           type: string
           nullable: true
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's reseller."
         RoundOff:
           type: boolean
           description: Specifies if round off applies for the customer.
@@ -67039,7 +67039,7 @@ components:
         ServiceAgreementId:
           type: string
           nullable: true
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's service agreement."
         ServiceTaxNumber:
           type: string
           description: The service tax number of the customer.
@@ -67061,7 +67061,7 @@ components:
           description: Specifies which documents should show part. Obsolete since version 26.3 (Replaced by CustomerCountryDocumentSettings).
         TimeZone:
           type: string
-          description: The time zone of the customer. Specified as a time zone
+          description: "The time zone of the customer. Specified as a time zone identifier (e.g. \"W. Europe Standard Time\")."
         TimeZoneOffset:
           type: number
           description: The time zone offset of the customer. Obsolete since version 2.29 (Replaced by TimeZone).
@@ -67081,26 +67081,26 @@ components:
           description: Specifies if comprehensive invoices. Obsolete since version 2.41 (Replaced by ComprehensiveInvoiceGroupingMode).
         UseDeliveryNoteCollectionFormReport:
           type: boolean
-          description: Specifies if comprehensive
+          description: Specifies if comprehensive delivery notes should be used for the customer.
         UseEInvoicing:
           type: boolean
           description: Specifies if the customer uses e-invoicing.
         UseForwardRate:
           type: boolean
-          description: Specifies if forward rate should be used for the
+          description: Specifies if forward rate should be used for the customer.
         UseInvoiceCustomersVatNumber:
           type: boolean
-          description: Specifies if VAT number should be
+          description: Specifies if VAT number should be taken via the invoice customer.
         UsePackageSpecification:
           type: boolean
           nullable: true
-          description: Specifies if the customer uses package
+          description: Specifies if the customer uses package specification.
         UseReminder:
           type: boolean
-          description: Specifies if reminders should be enabled for the
+          description: Specifies if reminders should be enabled for the customer.
         ValidityTimeId:
           type: string
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's validity time."
         VatRateId:
           type: string
           nullable: true
@@ -67108,7 +67108,7 @@ components:
         VisitingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the customer's
+          description: "The business key identifier of the customer's visiting address."
         GracePeriod:
           type: string
           nullable: true
@@ -67116,11 +67116,11 @@ components:
         ToleranceForEarlyDelivery:
           type: string
           nullable: true
-          description: The customer's tolerance for early
+          description: "The customer's tolerance for early delivery."
         ToleranceForLateDelivery:
           type: string
           nullable: true
-          description: The customer's tolerance for late
+          description: "The customer's tolerance for late delivery."
     CustomerAccountGroup:
       type: object
       properties:
@@ -67322,47 +67322,47 @@ components:
         ActiveDeliveryAddressCompanyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company source of the active delivery address.
         ActiveDeliveryAddressCustomerId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the customer source of the active delivery address.
         ActiveDeliveryAddressSupplierId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the supplier source of the active delivery address.
         AftermarketProductRecordId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order's aftermarket product record."
         BusinessContactOrderNumber:
           type: string
-          description: The end-customer's order number for
+          description: "The end-customer's order number for the customer order."
         BusinessContactReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's reference for the customer order."
         BusinessContactReferenceName:
           type: string
-          description: The name of the customer's
+          description: "The name of the customer's reference for the customer order."
         CategoryString:
           type: string
           description: The category string on the customer order.
         ConsigneeReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's consignee reference."
         ConsigneeReferenceName:
           type: string
-          description: The consignee reference name of the
+          description: The consignee reference name of the customer order.
         CreatedInCompanyWithRole:
           type: integer
           format: int32
           nullable: true
-          description: The role of the company who created the
+          description: The role of the company who created the customer order.
         CurrencyExchangeTypeId:
           type: string
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order's currency exchange type."
         CustomerAccountGroupId:
           type: string
           nullable: true
@@ -67370,56 +67370,56 @@ components:
         DeliveryAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's delivery address."
         DeliveryInstruction:
           type: string
-          description: The delivery instruction of the customer
+          description: The delivery instruction of the customer order.
         DeliveryMethodDescription:
           type: string
-          description: The delivery method description of the
+          description: The delivery method description of the customer order.
         DeliveryNoteNumberWhenDeliveryPlanning:
           type: boolean
-          description: Specifies if using
+          description: Specifies if using delivery note number when delivery planning on the customer order.
         DeliveryTermDescription:
           type: string
-          description: The delivery term description of the
+          description: The delivery term description of the customer order.
         DestinationForDeliveryTerm:
           type: string
-          description: The destination for the delivery
+          description: The destination for the delivery term.
         Dock:
           type: string
           description: The dock of the customer order.
         EditedOrderAmountDiscount:
           type: number
           nullable: true
-          description: The edited order amount discount in
+          description: The edited order amount discount in percent for the customer order.
         EditedOrderAmountExcludingVat:
           type: number
           nullable: true
-          description: The edited order amount
+          description: The edited order amount excluding VAT for the customer order.
         EditedOrderAmountExcludingVatCurrencyId:
           type: string
           nullable: true
-          description: The currency of the
+          description: The currency of the edited order amount excluding VAT for the customer order.
         ExchangeRate:
           type: number
-          description: Specifies the exchange rate to use for the
+          description: Specifies the exchange rate to use for the customer order.
         ExcludeFromEdi:
           type: boolean
-          description: Specifies if the customer order will be excluded
+          description: Specifies if the customer order will be excluded from EDI.
         ExcludeFromPaymentPlanReconciliation:
           type: boolean
-          description: Specifies if the customer
+          description: Specifies if the customer order is excluded from payment plan reconciliation.
         ExternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's external comment."
         FromQuoteNumber:
           type: string
-          description: The human readable identifier of the quote that
+          description: The human readable identifier of the quote that resulted in the customer order.
         GoodsAddressNumber:
           type: string
-          description: The goods address number of the customer
+          description: The goods address number of the customer order.
         GoodsLabel:
           type: string
           description: The goods label of the customer order.
@@ -67430,26 +67430,26 @@ components:
           description: The customer order's grace period in days.
         HasInvoicingCharge:
           type: boolean
-          description: Specifies if the customer order involves an
+          description: Specifies if the customer order involves an invoicing charge.
         IncludeInDeliveryAnalysis:
           type: boolean
           nullable: true
-          description: Specifies if the customer order will
+          description: Specifies if the customer order will be included in delivery analysis.
         InternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's internal comment."
         InvoiceAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's invoice address."
         InvoicePrintoutMethod:
           type: integer
           format: int32
-          description: Specifies the printout method that should
+          description: Specifies the printout method that should be used for invoices.
         InvoiceStatusPending:
           type: boolean
-          description: Specifies if the invoice created for the
+          description: Specifies if the invoice created for the customer order should start out as pending.
         IsPartOfComprehensiveInvoice:
           type: boolean
           description: Specifies if the customer order is. Obsolete since version 2.41 (Replaced by ComprehensiveInvoiceGroupingMode).
@@ -67459,40 +67459,40 @@ components:
         MailingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's mailing address."
         OrderAmount:
           type: number
-          description: This property is obsolete and no longer carries a
+          description: This property is obsolete and no longer carries a value.
         OrderAmountInCompanyCurrency:
           type: number
-          description: This property is obsolete and no
+          description: This property is obsolete and no longer carries a value.
         OrderTypeId:
           type: string
           nullable: true
-          description: The business key identifier of the customer order's
+          description: "The business key identifier of the customer order's order type."
         OurReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of our reference for
+          description: The business key identifier of our reference for the customer order.
         OurReferenceName:
           type: string
-          description: The name of our reference for the customer
+          description: The name of our reference for the customer order.
         PaymentMethodId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's payment method. References."
         PaymentPlanTemplateId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order's payment plan template. References."
         PaymentTermDescription:
           type: string
-          description: The payment term description of the
+          description: The payment term description of the customer order.
         PrintProformaInvoiceVia:
           type: integer
           format: int32
           nullable: true
-          description: The preferred Proforma printout method
+          description: The preferred Proforma printout method of the customer.
         PrintoutBy:
           type: string
           description: The user name of the ApplicationUsers that printed. Obsolete since version 2.35 (Printout user is not stored on the order).
@@ -67503,23 +67503,23 @@ components:
         ProjectId:
           type: string
           nullable: true
-          description: The business key identifier of the customer order's
+          description: "The business key identifier of the customer order's project."
         PurchaseOrderId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: "The business key identifier of the customer order's purchase order."
         ReasonCodeDebitNoteId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order's reason code debit note."
         ResetPaymentPlanDifferenceAmount:
           type: number
           nullable: true
-          description: The reset payment plan
+          description: The reset payment plan difference amount on the customer order.
         ResetPaymentPlanDifferenceAmountCurrencyId:
           type: string
           nullable: true
-          description: The business key
+          description: "The business key identifier of the customer order's reset payment plan difference amount currency."
         SendMethod:
           type: integer
           format: int32
@@ -67527,24 +67527,24 @@ components:
         ShippingInformationId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order's shipping information."
         ShowPriceInAcknowledgement:
           type: boolean
-          description: Specifies if price should be shown
+          description: Specifies if price should be shown in the acknowledgement of the customer order.
         ShowTotalInAcknowledgement:
           type: boolean
-          description: Specifies if the price total should
+          description: Specifies if the price total should be shown in the acknowledgement of the customer order.
         SourceOfAlternativeDeliveryAddresses:
           type: integer
           format: int32
-          description: Specifies the source of the
+          description: Specifies the source of the customer order delivery address.
         SupplierAccountGroupId:
           type: string
           nullable: true
           description: The business key identifier of the. Obsolete since version 24.3 (Refer to DeliveryAddress).
         ThirdPartyTrading:
           type: boolean
-          description: Specifies if the customer order falls under
+          description: Specifies if the customer order falls under third party trading.
         TransferStatus:
           type: integer
           format: int32
@@ -67553,19 +67553,19 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The transport time of the customer order in
+          description: The transport time of the customer order in workdays.
         TypeOfOrderAmountEntered:
           type: integer
           format: int32
           nullable: true
-          description: The type of edited order value entered
+          description: The type of edited order value entered on the customer order.
         UnpaidAdvanceWarningType:
           type: integer
           format: int32
-          description: The unpaid advance warning type on the
+          description: The unpaid advance warning type on the customer order.
         UseForwardRate:
           type: boolean
-          description: Specifies if forward rate should apply for the
+          description: Specifies if forward rate should apply for the customer order.
         VatNumber:
           type: string
           description: The VAT number of the customer order.
@@ -67737,79 +67737,79 @@ components:
         ActiveDeliveryAddressCompanyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company source of the active delivery address.
         ActiveDeliveryAddressCustomerId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the customer source of the active delivery address.
         ActiveDeliveryAddressSupplierId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the supplier source of the active delivery address.
         BusinessContactReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer's reference for the customer order invoice."
         BusinessContactReferenceName:
           type: string
-          description: The name of the customer's
+          description: "The name of the customer's reference for the customer order invoice."
         CandidateDebitInvoiceId:
           type: string
           nullable: true
-          description: The business key identifier to the
+          description: The business key identifier to the accounts receivable linked to the debit invoice candidate for this customer order invoice.
         ConsigneeReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the consignee reference of the customer order invoice.
         ConsigneeReferenceName:
           type: string
-          description: The consignee reference name of the
+          description: The consignee reference name of the customer order invoice.
         DeliveryAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the delivery
+          description: The business key identifier of the delivery address of the customer order invoice.
         DeliveryInstruction:
           type: string
-          description: The delivery instruction of the customer
+          description: The delivery instruction of the customer order invoice.
         DeliveryMethodDescription:
           type: string
-          description: The delivery method description of the
+          description: The delivery method description of the customer order invoice.
         DeliveryNoteCreationDate:
           type: string
           format: date-time
           nullable: true
-          description: The delivery note creation
+          description: The delivery note creation date on the customer order invoice.
         DeliveryTermDescription:
           type: string
-          description: The delivery term description of the
+          description: The delivery term description of the customer order invoice.
         DestinationForDeliveryTerm:
           type: string
-          description: The destination for delivery term for
+          description: The destination for delivery term for the customer order invoice.
         Dock:
           type: string
           description: The dock of the customer order invoice.
         EditedOrderAmountDiscount:
           type: number
           nullable: true
-          description: The edited order amount discount in
+          description: The edited order amount discount in percent for the customer order invoice.
         EditedOrderAmountExcludingVat:
           type: number
           nullable: true
-          description: The edited order amount
+          description: The edited order amount excluding VAT for the customer order invoice.
         EditedOrderAmountExcludingVatCurrencyId:
           type: string
           nullable: true
-          description: The currency of the
+          description: The currency of the edited order amount excluding VAT for the customer order invoice.
         ExcludeFromEdi:
           type: boolean
-          description: Specifies if the customer order invoice will be
+          description: Specifies if the customer order invoice will be excluded from EDI.
         FormReportConfigurationId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the customer order invoice's form report configuration."
         GoodsAddressNumber:
           type: string
-          description: The goods address number of the customer
+          description: The goods address number of the customer order invoice.
         GoodsLabel:
           type: string
           description: The goods label of the customer order invoice.
@@ -67817,46 +67817,46 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The grace period in days of the customer order
+          description: The grace period in days of the customer order invoice.
         HasInvoicingCharge:
           type: boolean
-          description: Specifies if the customer order invoice
+          description: Specifies if the customer order invoice involves an invoicing charge.
         InvoiceAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the invoice
+          description: The business key identifier of the invoice address of the customer order invoice.
         InvoiceStatusPending:
           type: boolean
-          description: Specifies if the invoice status is pending
+          description: Specifies if the invoice status is pending on the customer order invoice.
         IsFreeDeliveryMonth:
           type: boolean
-          description: Specifies if the customer order invoice
+          description: Specifies if the customer order invoice have a free delivery month.
         IsPartOfComprehensiveInvoice:
           type: boolean
           description: Specifies if the customer order. Obsolete since version 2.41 (Replaced by ComprehensiveInvoiceGroupingMode).
         LedgerId:
           type: string
           nullable: true
-          description: The business key identifier to the ledger's accounts
+          description: "The business key identifier to the ledger's accounts receivable of the customer order invoice."
         OurReferenceId:
           type: string
           nullable: true
-          description: The business key identifier of our reference for
+          description: The business key identifier of our reference for the customer order invoice.
         OurReferenceName:
           type: string
-          description: The name of our reference for the customer
+          description: The name of our reference for the customer order invoice.
         PaymentTermDescription:
           type: string
-          description: The payment term description of the
+          description: The payment term description of the customer order invoice.
         PickingListId:
           type: string
           nullable: true
-          description: The business key identifier of the picking list of
+          description: The business key identifier of the picking list of the customer order invoice.
         PrintProformaInvoiceVia:
           type: integer
           format: int32
           nullable: true
-          description: The preferred Proforma printout method
+          description: The preferred Proforma printout method of the customer order invoice.
         Priority:
           type: integer
           format: int32
@@ -67865,32 +67865,32 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: The proforma date of the customer order
+          description: The proforma date of the customer order invoice.
         ProformaNumber:
           type: string
           nullable: true
-          description: The proforma number of the customer order
+          description: The proforma number of the customer order invoice.
         ProjectId:
           type: string
           nullable: true
-          description: The business key identifier of project of the customer
+          description: The business key identifier of project of the customer order invoice.
         SellerId:
           type: string
           nullable: true
-          description: The business key identifier of the seller on the
+          description: The business key identifier of the seller on the customer order invoice.
         ShippingInformationId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the shipping information on the customer order invoice.
         SourceOfAlternativeDeliveryAddresses:
           type: integer
           format: int32
-          description: Specifies the source of the
+          description: Specifies the source of the customer order invoice delivery address.
         TypeOfOrderAmountEntered:
           type: integer
           format: int32
           nullable: true
-          description: The type of edited order value entered
+          description: The type of edited order value entered on the customer order invoice.
         VatNumber:
           type: string
           description: The VAT number of the customer order invoice.
@@ -68310,7 +68310,7 @@ components:
         BlanketOrderSalesRowId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's blanket order sales row."
         ComparativePrice:
           type: number
           nullable: true
@@ -68318,22 +68318,22 @@ components:
         ComparativePriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's manually edited comparative price currency."
         CreatedFrom:
           type: integer
           format: int32
           description: Specifies what the row was created from.
         CustomerOrderRowPosition:
           type: string
-          description: The customer's order row position for
+          description: "The customer's order row position for the row."
         CustomerOrderTransferRowIdentifier:
           type: string
           format: uuid
           nullable: true
-          description: The customer order transfer
+          description: The customer order transfer row identifier.
         DiscountIsLockedFromAutomaticChanges:
           type: boolean
-          description: Specifies if the row's
+          description: "Specifies if the row's discount is locked from automatic changes."
         Dock:
           type: string
           description: The dock for the row (EDI).
@@ -68343,32 +68343,32 @@ components:
         FixedAssetId:
           type: string
           nullable: true
-          description: The business key identifier of the rows fixed
+          description: The business key identifier of the rows fixed asset.
         IntrastatTransactionTypeId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's intrastat transaction type."
         IsCreditedPaymentPlanRow:
           type: boolean
-          description: Specifies if the row is a credited
+          description: Specifies if the row is a credited payment plan row.
         IsIncludedInPaymentPlan:
           type: boolean
-          description: Specifies if the row is included in
+          description: Specifies if the row is included in payment plan.
         KanbanNumber:
           type: string
           description: The kanban number for the row (EDI).
         LinkedPurchaseOrderRowId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's linked purchase order row."
         LinkedStockOrderRowId:
           type: string
           nullable: true
-          description: The business key identifier of the rows
+          description: The business key identifier of the rows linked stock order row.
         LinkedWithdrawalReservationId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: "The business key identifier of the row's linked withdrawal reservation."
         NewFinishDate:
           type: string
           format: date-time
@@ -68376,7 +68376,7 @@ components:
           description: The new finish date for the row.
         OrderNumberInRemoteCompany:
           type: string
-          description: The order number in remote company
+          description: The order number in remote company for the row.
         OrderQuantityId:
           type: string
           nullable: true
@@ -68384,11 +68384,11 @@ components:
         PartConfigurationIdInRemoteCompany:
           type: string
           nullable: true
-          description: The business key identifier
+          description: "The business key identifier of the row's part configuration in the remote company."
         PaymentPlanRowId:
           type: string
           nullable: true
-          description: The business key identifier of the rows
+          description: The business key identifier of the rows customer order payment plan row.
         PlannedDateOfArrival:
           type: string
           format: date-time
@@ -68397,15 +68397,15 @@ components:
         PositionInRemoteCompany:
           type: string
           nullable: true
-          description: The position in remote company for the
+          description: The position in remote company for the row.
         PriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company currency.
         PriceOriginPriceListId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's original pricelist."
         ProformaNumber:
           type: string
           nullable: true
@@ -68420,35 +68420,35 @@ components:
           description: The quantity ratio of the row.
         ReferenceNumberDelivery:
           type: string
-          description: The reference number for delivery for
+          description: The reference number for delivery for the row.
         ReferenceNumberManufacturing:
           type: string
-          description: The reference number for
+          description: The reference number for manufacturing for the row.
         RowsGoodsLabel:
           type: string
           description: The rows goods label specified by the row.
         SetupPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's setup price currency."
         SetupPriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key
+          description: The business key identifier of the company currency.
         ShowDeliveryDate:
           type: boolean
-          description: Specifies if the delivery date is shown on the
+          description: Specifies if the delivery date is shown on the row.
         StandardPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's standard price currency."
         Storage:
           type: string
           description: The storage specified by the row.
         SubPartParentRowId:
           type: string
           nullable: true
-          description: The business key identifier of the sub part
+          description: "The business key identifier of the sub part row's parent row."
         SumRowId:
           type: string
           nullable: true
@@ -68456,7 +68456,7 @@ components:
         TariffAndServiceCodeId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's tariff and service code. References."
         ToolId:
           type: string
           nullable: true
@@ -68464,7 +68464,7 @@ components:
         TransferProfileId:
           type: string
           nullable: true
-          description: The business key identifier of the rows
+          description: The business key identifier of the rows transfer profile.
         TransferStatus:
           type: integer
           format: int32
@@ -68625,7 +68625,7 @@ components:
         PurchaseOrderAddressStrategy:
           type: integer
           format: int32
-          description: The purchase order from customer
+          description: The purchase order from customer order address strategy to use for customer orders of this type.
     CustomerPartLink:
       type: object
       properties:
@@ -68693,15 +68693,15 @@ components:
         OverrideSalesCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the customer part link override sales comment.
         PickingCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the customer
+          description: The business key identifier of the customer part link picking comment.
         PriceCommentId:
           type: string
           nullable: true
-          description: The business key identifer of the customer part
+          description: The business key identifer of the customer part link price comment.
     CustomerRelationshipActivityType:
       type: object
       properties:
@@ -68781,17 +68781,17 @@ components:
           description: The business key identifier of the activity's comment.
         IsAdministratorResponsibleUser:
           type: boolean
-          description: Specify if the activity's
+          description: "Specify if the activity's responsible user is synced with the customer's account manager."
         IsAdministratorResponsibleUserRestorable:
           type: boolean
-          description: Specify if the
+          description: "Specify if the activity's responsible user should be changed when changing customer's account manager."
         IsDueDatePlannedCompletionDateRestorable:
           type: boolean
-          description: Specify if the
+          description: "Specify if the activity's planned completion date can be changed from the customer orders delivery date."
         ReminderId:
           type: string
           nullable: true
-          description: The business key identifier of the activity's
+          description: "The business key identifier of the activity's reminder."
     CustomerStatus:
       type: object
       properties:
@@ -68934,20 +68934,20 @@ components:
           maxLength: 10
         BusinessContactOrderNumber:
           type: string
-          description: The business contact order number of
+          description: The business contact order number of the log entry.
         ConversionFactor:
           type: number
           description: The conversion factor of the log entry.
         CustomerGroup:
           type: string
           nullable: true
-          description: The customer account group number of the log
+          description: The customer account group number of the log entry.
         CustomerOrderCategory:
           type: string
-          description: The customer order category of the log
+          description: The customer order category of the log entry.
         DeliveryAddressAddressee:
           type: string
-          description: The delivery address addressee of the
+          description: The delivery address addressee of the log entry.
         FifoPrice:
           type: number
           nullable: true
@@ -68955,10 +68955,10 @@ components:
         IntrastatTransactionType:
           type: string
           nullable: true
-          description: The intrastat transaction type number
+          description: The intrastat transaction type number of the log entry.
         IsExportedToManagementAccounting:
           type: boolean
-          description: If the log entry is exported
+          description: If the log entry is exported to management accounting.
         ProductGroupNumber:
           type: string
           description: The product group number of the log entry.
@@ -68972,10 +68972,10 @@ components:
           description: The service type of the log entry.
         StatisticalGoodsCode:
           type: string
-          description: The statistical goods code of the log
+          description: The statistical goods code of the log entry.
         TariffAndServiceCode:
           type: string
-          description: The tariff and service code of the log
+          description: The tariff and service code of the log entry.
         UserName:
           type: string
           description: The user name of the log entry.
@@ -69075,16 +69075,16 @@ components:
         ExternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's external comment."
         InternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's internal comment."
         OtherPackageNumberNumberSeriesType:
           type: integer
           format: int32
           nullable: true
-          description: The other package number
+          description: The other package number series type of the row.
     PackageRowPartLocation:
       type: object
       properties:
@@ -69190,28 +69190,28 @@ components:
           format: int32
         BusinessContactReferenceName:
           type: string
-          description: The name of the customer's
+          description: "The name of the customer's reference on the quote."
         BusinessOpportunityId:
           type: string
           nullable: true
-          description: The business key identifier of the
+          description: The business key identifier of the business opportunity of the quote.
         CurrencyExchangeTypeId:
           type: string
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's currency exchange type."
         DeliveryAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's delivery address."
         DeliveryMethodDescription:
           type: string
-          description: The delivery method description of the
+          description: The delivery method description of the quote.
         DeliveryTermDescription:
           type: string
-          description: The delivery term description of the
+          description: The delivery term description of the quote.
         DeliveryTimeId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's delivery time."
         DeliveryTimeInDays:
           type: integer
           format: int32
@@ -69220,22 +69220,22 @@ components:
         EditedOrderAmountDiscount:
           type: number
           nullable: true
-          description: The edited order amount discount in
+          description: The edited order amount discount in percent for the quote.
         EditedOrderAmountExcludingVat:
           type: number
           nullable: true
-          description: The edited order amount
+          description: The edited order amount excluding VAT for the quote.
         EditedOrderAmountExcludingVatCurrencyId:
           type: string
           nullable: true
-          description: The currency of the
+          description: The currency of the edited order amount excluding VAT for the quote.
         ExchangeRate:
           type: number
           description: The exchange rate to use for the quote.
         ExternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's external comment."
         GoodsLabel:
           type: string
           description: The goods label of the quote.
@@ -69247,11 +69247,11 @@ components:
         InternalCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's internal comment."
         InvoicePrintoutMethod:
           type: integer
           format: int32
-          description: Specifies the method of future invoice
+          description: Specifies the method of future invoice printouts resulted from the quote.
         LatestContactDate:
           type: string
           format: date-time
@@ -69260,35 +69260,35 @@ components:
         MailingAddressId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's mailing address."
         OrderAmount:
           type: number
-          description: This property is obsolete and no longer carries a
+          description: This property is obsolete and no longer carries a value.
         OrderAmountInCompanyCurrency:
           type: number
-          description: This property is obsolete and no
+          description: This property is obsolete and no longer carries a value.
         OrderDate:
           type: string
           format: date-time
           nullable: true
-          description: The date/time when the quote was made into an
+          description: The date/time when the quote was made into an order.
         OurReferenceName:
           type: string
           description: The name of our reference on the quote.
         PaymentTermDescription:
           type: string
-          description: The payment term description of the
+          description: The payment term description of the quote.
         QuoteDescription:
           type: string
           description: The description of the quote.
         ReasonLostCommentId:
           type: string
           nullable: true
-          description: The business key identifier of the quote's
+          description: "The business key identifier of the quote's reason of loss comment."
         RelatedQuotesId:
           type: string
           nullable: true
-          description: The business key identifier of the related
+          description: The business key identifier of the related quotes placeholder.
         RequestForQuoteDate:
           type: string
           format: date-time
@@ -69310,17 +69310,17 @@ components:
           type: integer
           format: int32
           nullable: true
-          description: The type of edited order value entered
+          description: The type of edited order value entered on the quote.
         UseForwardRate:
           type: boolean
           description: Specifies if forward rate should be used.
         ValidityTimeDescription:
           type: string
-          description: The validity time description of the
+          description: The validity time description of the quote.
         ValidityTimeId:
           type: string
           nullable: true
-          description: The business key identifier of the validity time
+          description: The business key identifier of the validity time of the quote.
         ValidityTimeInDays:
           type: integer
           format: int32
@@ -69384,19 +69384,19 @@ components:
           description: The business key identifier of the activity's comment.
         IsAdministratorResponsibleUser:
           type: boolean
-          description: Specifies if the administrator
+          description: Specifies if the administrator is the responsible user of the activity.
         IsDueDatePlannedCompletionDate:
           type: boolean
-          description: Specifies if due date id planned
+          description: Specifies if due date id planned completion date on the activity.
         NumberDaysFromDueDate:
           type: integer
           format: int32
           nullable: true
-          description: Specifies number of days from due date on
+          description: Specifies number of days from due date on this activity.
         ReminderId:
           type: string
           nullable: true
-          description: The business key identifier of the activity's
+          description: "The business key identifier of the activity's reminder."
     QuoteOrderRowDiscount:
       type: object
       properties:
@@ -69572,23 +69572,23 @@ components:
         PartConfigurationIdInRemoteCompany:
           type: string
           nullable: true
-          description: The business key identifier
+          description: "The business key identifier of the row's part configuration in the remote company."
         PriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of
+          description: The business key identifier of the company currency.
         SetupPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's setup price currency."
         SetupPriceInCompanyCurrencyCurrencyId:
           type: string
           nullable: true
-          description: The business key
+          description: The business key identifier of the company currency.
         StandardPriceCurrencyId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's standard price currency."
         ToolId:
           type: string
           nullable: true
@@ -69596,7 +69596,7 @@ components:
         TransferProfileId:
           type: string
           nullable: true
-          description: The business key identifier of the row's
+          description: "The business key identifier of the row's transfer profile."
     QuoteType:
       type: object
       properties:
@@ -70645,22 +70645,22 @@ components:
           nullable: true
         BusinessContactReferenceMail:
           type: string
-          description: The business contact reference mail
+          description: The business contact reference mail of the shipment.
         BusinessContactReferenceMobilePhoneNumber:
           type: string
-          description: The business contact
+          description: The business contact reference mobile phone number of the shipment.
         BusinessContactReferencePhoneNumber:
           type: string
-          description: The business contact
+          description: The business contact reference phone number of the shipment.
         OurReferenceMail:
           type: string
           description: Our reference mail of the shipment.
         OurReferenceMobilePhoneNumber:
           type: string
-          description: Our reference mobile phone number
+          description: Our reference mobile phone number of the shipment.
         OurReferencePhoneNumber:
           type: string
-          description: Our reference phone number of the
+          description: Our reference phone number of the shipment.
         CustomsId:
           type: string
           nullable: true
@@ -71388,7 +71388,7 @@ components:
           description: Int64, ref AbsenceCodes
         Initiated:
           type: boolean
-          description: Indicates if the absence represents an already initiated absence
+          description: Indicates if the absence represents an already initiated absence (is currently absent).
         RequirementType:
           type: integer
           format: int32
