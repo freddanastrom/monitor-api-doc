@@ -32993,10 +32993,9 @@ components:
             References PickingList.
         Rows:
           type: array
+          description: The customer order rows to report.
           items:
-            description: The customer order rows to report.
-          allOf:
-            - $ref: '#/components/schemas/DeliveryRow'
+            $ref: '#/components/schemas/DeliveryRow'
         ExternalDeliveryNoteNumber:
           type: string
           maxLength: 80
@@ -33295,10 +33294,9 @@ components:
           description: Credit amount in company currency.
         CodingEntryElements:
           type: array
+          description: Coding entry elements to set on the booking row.
           items:
-            description: Coding entry elements to set on the booking row.
-          allOf:
-            - $ref: '#/components/schemas/AddCodingEntryElement'
+            $ref: '#/components/schemas/AddCodingEntryElement'
         Specification:
           type: string
           maxLength: 100
@@ -33323,10 +33321,9 @@ components:
           description: Credit amount in company currency.
         CodingEntryElements:
           type: array
+          description: Coding entry elements to set on the booking row.
           items:
-            description: Coding entry elements to set on the booking row.
-          allOf:
-            - $ref: '#/components/schemas/AddCodingEntryElement'
+            $ref: '#/components/schemas/AddCodingEntryElement'
         CodingEntryDescription:
           type: string
           description: Description of the coding entry.
@@ -33373,10 +33370,9 @@ components:
           description: Credit amount in company currency.
         CodingEntryElements:
           type: array
+          description: Coding entry elements to set on the booking row.
           items:
-            description: Coding entry elements to set on the booking row.
-          allOf:
-            - $ref: '#/components/schemas/AddCodingEntryElement'
+            $ref: '#/components/schemas/AddCodingEntryElement'
         CodingEntryDescription:
           type: string
           description: Description of the coding entry.
@@ -33495,10 +33491,9 @@ components:
         BookingRows:
           type: array
           nullable: true
+          description: Booking rows to add.
           items:
-            description: Booking rows to add.
-          allOf:
-            - $ref: '#/components/schemas/AddBookingRow'
+            $ref: '#/components/schemas/AddBookingRow'
 
     AccountsPayablesAddDeliveryRowsRequest:
       type: object
@@ -33581,10 +33576,9 @@ components:
         FinalBookingRows:
           type: array
           nullable: true
+          description: Final booking rows to set for the accounts payable.
           items:
-            description: Final booking rows to set for the accounts payable.
-          allOf:
-            - $ref: '#/components/schemas/AddFinalBookingRow'
+            $ref: '#/components/schemas/AddFinalBookingRow'
 
     AccountsPayablesReplaceEimDocumentRequest:
       type: object
@@ -33656,10 +33650,9 @@ components:
         CodingEntryElements:
           type: array
           nullable: true
+          description: Coding entry elements to set.
           items:
-            description: Coding entry elements to set.
-          allOf:
-            - $ref: '#/components/schemas/UpdateCodingEntryElement'
+            $ref: '#/components/schemas/UpdateCodingEntryElement'
 
     AccountsPayablesSetDueDateRequest:
       type: object
@@ -33773,10 +33766,9 @@ components:
           description: Business key of the accounts payable (Int64 as string). References AccountsPayables.
         BookingRows:
           type: array
+          description: Booking rows to update.
           items:
-            description: Booking rows to update.
-          allOf:
-            - $ref: '#/components/schemas/UpdateBookingRow'
+            $ref: '#/components/schemas/UpdateBookingRow'
 
     AccountsPayablesUpdateDeliveryRowRequest:
       type: object
@@ -33803,10 +33795,9 @@ components:
           description: Business key of the accounts payable (Int64 as string). References AccountsPayables.
         BookingRows:
           type: array
+          description: Booking rows to update in the final booking.
           items:
-            description: Booking rows to update in the final booking.
-          allOf:
-            - $ref: '#/components/schemas/UpdateBookingRow'
+            $ref: '#/components/schemas/UpdateBookingRow'
 
     AccountsPayablesUpdateVatAmountRequest:
       type: object
@@ -33864,10 +33855,9 @@ components:
         BookingRows:
           type: array
           nullable: true
+          description: Booking rows to set.
           items:
-            description: Booking rows to set.
-          allOf:
-            - $ref: '#/components/schemas/AddBookingRow'
+            $ref: '#/components/schemas/AddBookingRow'
         DueDate:
           type: string
           format: date-time
@@ -33936,10 +33926,9 @@ components:
           description: Voucher text. Generated by Monitor by default.
         IncomingPayments:
           type: array
+          description: Incoming payments to create.
           items:
-            description: Incoming payments to create.
-          allOf:
-            - $ref: '#/components/schemas/AddIncomingPaymentRow'
+            $ref: '#/components/schemas/AddIncomingPaymentRow'
 
     AccountsReceivablesCreateSetOffPaymentRequest:
       type: object
@@ -33966,10 +33955,9 @@ components:
         SetOffDestinations:
           type: array
           nullable: true
+          description: Invoices to set-off against.
           items:
-            description: Invoices to set-off against.
-          allOf:
-            - $ref: '#/components/schemas/SetOffDestination'
+            $ref: '#/components/schemas/SetOffDestination'
 
     AccountsReceivablesSetPropertiesRequest:
       type: object
@@ -34026,16 +34014,14 @@ components:
           description: Start date of the accrual accounting.
         Periods:
           type: array
+          description: Accrual accounting periods. Total must balance with total booking amount.
           items:
-            description: Accrual accounting periods. Total must balance with total booking amount.
-          allOf:
-            - $ref: '#/components/schemas/AddAccrualAccountingRow'
+            $ref: '#/components/schemas/AddAccrualAccountingRow'
         BookingRows:
           type: array
+          description: Booking rows to set.
           items:
-            description: Booking rows to set.
-          allOf:
-            - $ref: '#/components/schemas/AddBookingRow'
+            $ref: '#/components/schemas/AddBookingRow'
 
     AddAllocationKeyResultRow:
       type: object
@@ -34044,10 +34030,9 @@ components:
         Dimensions:
           type: array
           nullable: true
+          description: The dimensions to set for the result row.
           items:
-            description: The dimensions to set for the result row.
-          allOf:
-            - $ref: '#/components/schemas/SetCodingDimension'
+            $ref: '#/components/schemas/SetCodingDimension'
         Percentage:
           type: number
           description: The percentage value of the result row. Mandatory. Total of all rows must equal 100.
@@ -34163,10 +34148,9 @@ components:
         CodingEntryElements:
           type: array
           nullable: true
+          description: The coding entry elements to add to the coding entry.
           items:
-            description: The coding entry elements to add to the coding entry.
-          allOf:
-            - $ref: '#/components/schemas/AddCodingEntryElement'
+            $ref: '#/components/schemas/AddCodingEntryElement'
 
     AddVoucherRow:
       type: object
@@ -34368,10 +34352,9 @@ components:
           description: The name of the allocation key. Mandatory.
         ResultRows:
           type: array
+          description: Result rows to add. Total percentage must equal 100. Mandatory.
           items:
-            description: Result rows to add. Total percentage must equal 100. Mandatory.
-          allOf:
-            - $ref: '#/components/schemas/AddAllocationKeyResultRow'
+            $ref: '#/components/schemas/AddAllocationKeyResultRow'
 
     AllocationKeysRemoveRequest:
       type: object
@@ -34396,10 +34379,9 @@ components:
         ResultRows:
           type: array
           nullable: true
+          description: New allocation for the allocation key. Total percentage must equal 100.
           items:
-            description: New allocation for the allocation key. Total percentage must equal 100.
-          allOf:
-            - $ref: '#/components/schemas/AddAllocationKeyResultRow'
+            $ref: '#/components/schemas/AddAllocationKeyResultRow'
         UpdateAutoAllocations:
           type: boolean
           nullable: true
@@ -34619,10 +34601,9 @@ components:
           description: The comment to set on the voucher.
         VoucherRows:
           type: array
+          description: The voucher rows to add to the voucher. Mandatory.
           items:
-            description: The voucher rows to add to the voucher. Mandatory.
-          allOf:
-            - $ref: '#/components/schemas/AddVoucherRow'
+            $ref: '#/components/schemas/AddVoucherRow'
         CNSeries:
           type: string
           nullable: true
@@ -34777,10 +34758,9 @@ components:
         Warehouses:
           type: array
           nullable: true
+          description: Warehouse information updates. DeliveryAddressId is ignored for these.
           items:
-            description: Warehouse information updates. DeliveryAddressId is ignored for these.
-          allOf:
-            - $ref: '#/components/schemas/AddressesUpdateDeliveryAddressWarehouseInformationRequest'
+            $ref: '#/components/schemas/AddressesUpdateDeliveryAddressWarehouseInformationRequest'
 
     AddressesUpdateDeliveryAddressWarehouseInformationRequest:
       type: object
@@ -35079,10 +35059,9 @@ components:
         CategoryValue:
           type: array
           nullable: true
+          description: The category values of the category to be created.
           items:
-            description: The category values of the category to be created.
-          allOf:
-            - $ref: '#/components/schemas/AddCategoryComponentValue'
+            $ref: '#/components/schemas/AddCategoryComponentValue'
 
     UpdateCategoryComponentValue:
       type: object
@@ -35148,10 +35127,9 @@ components:
         Companies:
           type: array
           nullable: true
+          description: The companies contained within the database.
           items:
-            description: The companies contained within the database.
-          allOf:
-            - $ref: '#/components/schemas/MonitorConfigurationInfoCompany'
+            $ref: '#/components/schemas/MonitorConfigurationInfoCompany'
         DatabaseType:
           type: integer
           format: int32
@@ -35164,10 +35142,9 @@ components:
         Databases:
           type: array
           nullable: true
+          description: The databases the MONITOR system is configured to manage.
           items:
-            description: The databases the MONITOR system is configured to manage.
-          allOf:
-            - $ref: '#/components/schemas/MonitorConfigurationInfoDatabase'
+            $ref: '#/components/schemas/MonitorConfigurationInfoDatabase'
 
     AddCustomReportParameter:
       type: object
@@ -35341,10 +35318,9 @@ components:
         Attachments:
           type: array
           nullable: true
+          description: The attachments of the mail.
           items:
-            description: The attachments of the mail.
-          allOf:
-            - $ref: '#/components/schemas/EmailAttachmentInformation'
+            $ref: '#/components/schemas/EmailAttachmentInformation'
 
     EmailItem:
       type: object
@@ -35410,10 +35386,9 @@ components:
         Attachments:
           type: array
           nullable: true
+          description: The attachments of the mail.
           items:
-            description: The attachments of the mail.
-          allOf:
-            - $ref: '#/components/schemas/EmailAttachment'
+            $ref: '#/components/schemas/EmailAttachment'
 
     EmailListItem:
       type: object
@@ -35478,10 +35453,9 @@ components:
         Emails:
           type: array
           nullable: true
+          description: The list of emails on the entity.
           items:
-            description: The list of emails on the entity.
-          allOf:
-            - $ref: '#/components/schemas/EmailListItem'
+            $ref: '#/components/schemas/EmailListItem'
 
     SetEmailContents:
       type: object
@@ -35516,10 +35490,9 @@ components:
         Attachments:
           type: array
           nullable: true
+          description: The attachments of the email message.
           items:
-            description: The attachments of the email message.
-          allOf:
-            - $ref: '#/components/schemas/AddEmailAttachment'
+            $ref: '#/components/schemas/AddEmailAttachment'
 
     CategoryComponentsRemoveRequest:
       type: object
@@ -35559,10 +35532,9 @@ components:
         CategoryValue:
           type: array
           nullable: true
+          description: The category values to update.
           items:
-            description: The category values to update.
-          allOf:
-            - $ref: '#/components/schemas/UpdateCategoryComponentValue'
+            $ref: '#/components/schemas/UpdateCategoryComponentValue'
 
     CommentsAddFileToCommentRequest:
       type: object
@@ -35781,17 +35753,15 @@ components:
         Restrictions:
           type: array
           nullable: true
+          description: Restrictions to apply to the custom report.
           items:
-            description: Restrictions to apply to the custom report.
-          allOf:
-            - $ref: '#/components/schemas/AddCustomReportRestriction'
+            $ref: '#/components/schemas/AddCustomReportRestriction'
         Parameters:
           type: array
           nullable: true
+          description: Parameters to apply to the custom report. Introduced in version 2.49.
           items:
-            description: Parameters to apply to the custom report. Introduced in version 2.49.
-          allOf:
-            - $ref: '#/components/schemas/AddCustomReportParameter'
+            $ref: '#/components/schemas/AddCustomReportParameter'
 
     CustomReportsGetCustomReportByDisplayIdRequest:
       type: object
@@ -35808,17 +35778,15 @@ components:
         Restrictions:
           type: array
           nullable: true
+          description: Restrictions to apply to the custom report.
           items:
-            description: Restrictions to apply to the custom report.
-          allOf:
-            - $ref: '#/components/schemas/AddCustomReportRestriction'
+            $ref: '#/components/schemas/AddCustomReportRestriction'
         Parameters:
           type: array
           nullable: true
+          description: Parameters to apply to the custom report. Introduced in version 2.49.
           items:
-            description: Parameters to apply to the custom report. Introduced in version 2.49.
-          allOf:
-            - $ref: '#/components/schemas/AddCustomReportParameter'
+            $ref: '#/components/schemas/AddCustomReportParameter'
 
     CustomReportsPrintCustomReportByDisplayIdRequest:
       type: object
@@ -36432,10 +36400,9 @@ components:
         Values:
           type: array
           nullable: true
+          description: The extra field values to set for the entity.
           items:
-            description: The extra field values to set for the entity.
-          allOf:
-            - $ref: '#/components/schemas/ExtraFieldValue'
+            $ref: '#/components/schemas/ExtraFieldValue'
 
     ExtraFieldsUpdateExtraFieldGroupRequest:
       type: object
@@ -37330,10 +37297,9 @@ components:
         AccountCodingDimensions:
           type: array
           nullable: true
+          description: Account coding dimensions. Expandable via $expand=AccountCodingDimensions.
           items:
-            description: Account coding dimensions. Expandable via $expand=AccountCodingDimensions.
-          allOf:
-            - $ref: '#/components/schemas/AccountYearSettingCodingDimensionAvailability'
+            $ref: '#/components/schemas/AccountYearSettingCodingDimensionAvailability'
 
     AccountYearSettingCodingDimensionAvailability:
       type: object
@@ -37389,10 +37355,9 @@ components:
         Periods:
           type: array
           nullable: true
+          description: The periods of the accounting budget. Expandable via $expand=Periods.
           items:
-            description: The periods of the accounting budget. Expandable via $expand=Periods.
-          allOf:
-            - $ref: '#/components/schemas/AccountingBudgetPeriod'
+            $ref: '#/components/schemas/AccountingBudgetPeriod'
 
     AccountingBudgetPeriod:
       type: object
@@ -38132,10 +38097,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Accrual accounting rows. Expandable via $expand=Rows.
           items:
-            description: Accrual accounting rows. Expandable via $expand=Rows.
-          allOf:
-            - $ref: '#/components/schemas/AccrualAccountingRow'
+            $ref: '#/components/schemas/AccrualAccountingRow'
         BookingRows:
           type: array
           nullable: true
@@ -38229,10 +38193,9 @@ components:
         AllocationKeyResultRow:
           type: array
           nullable: true
+          description: Result rows of the allocation key. Expandable via $expand=AllocationKeyResultRow.
           items:
-            description: Result rows of the allocation key. Expandable via $expand=AllocationKeyResultRow.
-          allOf:
-            - $ref: '#/components/schemas/AllocationKeyResultRow'
+            $ref: '#/components/schemas/AllocationKeyResultRow'
 
     AllocationKeyResultRow:
       type: object
@@ -38430,10 +38393,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Rows belonging to the booking. Expandable via $expand=Rows.
           items:
-            description: Rows belonging to the booking. Expandable via $expand=Rows.
-          allOf:
-            - $ref: '#/components/schemas/BookingRow'
+            $ref: '#/components/schemas/BookingRow'
 
     BookingRow:
       type: object
@@ -38537,10 +38499,9 @@ components:
         CodingRows:
           type: array
           nullable: true
+          description: Coding rows belonging to the coding. Expandable via $expand=CodingRows.
           items:
-            description: Coding rows belonging to the coding. Expandable via $expand=CodingRows.
-          allOf:
-            - $ref: '#/components/schemas/CodingRow'
+            $ref: '#/components/schemas/CodingRow'
 
     CodingDimension:
       type: object
@@ -38568,10 +38529,9 @@ components:
         CodingElements:
           type: array
           nullable: true
+          description: Coding elements of the coding dimension. Expandable via $expand=CodingElements.
           items:
-            description: Coding elements of the coding dimension. Expandable via $expand=CodingElements.
-          allOf:
-            - $ref: '#/components/schemas/CodingElement'
+            $ref: '#/components/schemas/CodingElement'
 
     CodingElement:
       type: object
@@ -38620,10 +38580,9 @@ components:
         CodingEntryElements:
           type: array
           nullable: true
+          description: Coding entry elements. Expandable via $expand=CodingEntryElements.
           items:
-            description: Coding entry elements. Expandable via $expand=CodingEntryElements.
-          allOf:
-            - $ref: '#/components/schemas/CodingEntryElement'
+            $ref: '#/components/schemas/CodingEntryElement'
 
     CodingEntryElement:
       type: object
@@ -38761,10 +38720,9 @@ components:
         Sales:
           type: array
           nullable: true
+          description: Registered sales/retirements. Expandable via $expand=Sales. (Introduced in v23.8)
           items:
-            description: Registered sales/retirements. Expandable via $expand=Sales. (Introduced in v23.8)
-          allOf:
-            - $ref: '#/components/schemas/FixedAssetSale'
+            $ref: '#/components/schemas/FixedAssetSale'
 
     FixedAssetDepreciation:
       type: object
@@ -39272,10 +39230,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Rows belonging to the voucher. Expandable.
           items:
-            description: Rows belonging to the voucher. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/VoucherRow'
+            $ref: '#/components/schemas/VoucherRow'
         AccountsReceivableLedgerId:
           type: string
           nullable: true
@@ -39600,10 +39557,9 @@ components:
         Printers:
           type: array
           nullable: true
+          description: Printers assigned to the user. Expandable.
           items:
-            description: Printers assigned to the user. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/ApplicationUserPrinter'
+            $ref: '#/components/schemas/ApplicationUserPrinter'
         DefaultPrinter:
           type: string
           nullable: true
@@ -40113,24 +40069,21 @@ components:
         Sections:
           type: array
           nullable: true
+          description: Child sections.
           items:
-            description: Child sections.
-          allOf:
-            - $ref: '#/components/schemas/SectionState'
+            $ref: '#/components/schemas/SectionState'
         Variables:
           type: array
           nullable: true
+          description: Variables belonging to the section.
           items:
-            description: Variables belonging to the section.
-          allOf:
-            - $ref: '#/components/schemas/VariableState'
+            $ref: '#/components/schemas/VariableState'
         SelectionGroups:
           type: array
           nullable: true
+          description: Selection groups belonging to the section.
           items:
-            description: Selection groups belonging to the section.
-          allOf:
-            - $ref: '#/components/schemas/SelectionGroupState'
+            $ref: '#/components/schemas/SelectionGroupState'
         RowIndex:
           type: integer
           format: int32
@@ -40364,17 +40317,15 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Rows of the selection group.
           items:
-            description: Rows of the selection group.
-          allOf:
-            - $ref: '#/components/schemas/SelectionGroupRowState'
+            $ref: '#/components/schemas/SelectionGroupRowState'
         SelectionGroups:
           type: array
           nullable: true
+          description: Child selection groups.
           items:
-            description: Child selection groups.
-          allOf:
-            - $ref: '#/components/schemas/SelectionGroupState'
+            $ref: '#/components/schemas/SelectionGroupState'
         SourceVersion:
           type: integer
           format: int32
@@ -40637,10 +40588,9 @@ components:
         PriceInfoDataRows:
           type: array
           nullable: true
+          description: Remote configuration result price information rows.
           items:
-            description: Remote configuration result price information rows.
-          allOf:
-            - $ref: '#/components/schemas/RemotePartConfigurationPriceCommentDataRow'
+            $ref: '#/components/schemas/RemotePartConfigurationPriceCommentDataRow'
 
     UpdatePartConfigurationCommand:
       type: object
@@ -40657,10 +40607,9 @@ components:
         Instructions:
           type: array
           nullable: true
+          description: Update instructions to apply.
           items:
-            description: Update instructions to apply.
-          allOf:
-            - $ref: '#/components/schemas/UpdatePartConfigurationInstruction'
+            $ref: '#/components/schemas/UpdatePartConfigurationInstruction'
 
     AddPaymentPlanTemplateRow:
       type: object
@@ -40720,10 +40669,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Payment plan template rows to add. Mandatory.
           items:
-            description: Payment plan template rows to add. Mandatory.
-          allOf:
-            - $ref: '#/components/schemas/AddPaymentPlanTemplateRow'
+            $ref: '#/components/schemas/AddPaymentPlanTemplateRow'
 
     PermissionGroupNode:
       type: object
@@ -40747,10 +40695,9 @@ components:
         Modules:
           type: array
           nullable: true
+          description: Top level nodes representing modules.
           items:
-            description: Top level nodes representing modules.
-          allOf:
-            - $ref: '#/components/schemas/PermissionModuleNode'
+            $ref: '#/components/schemas/PermissionModuleNode'
 
     PermissionModuleNode:
       type: object
@@ -40763,10 +40710,9 @@ components:
         Groups:
           type: array
           nullable: true
+          description: Groups belonging to this module.
           items:
-            description: Groups belonging to this module.
-          allOf:
-            - $ref: '#/components/schemas/PermissionGroupNode'
+            $ref: '#/components/schemas/PermissionGroupNode'
 
     PermissionNode:
       type: object
@@ -41315,10 +41261,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Coding requirement rows.
           items:
-            description: Coding requirement rows.
-          allOf:
-            - $ref: '#/components/schemas/ProductGroupCodingRequirementResultRow'
+            $ref: '#/components/schemas/ProductGroupCodingRequirementResultRow'
 
     ProductGroupCodingRequirementResultRow:
       type: object
@@ -41335,10 +41280,9 @@ components:
         Dimensions:
           type: array
           nullable: true
+          description: Dimensions filled by default for the given coding type.
           items:
-            description: Dimensions filled by default for the given coding type.
-          allOf:
-            - $ref: '#/components/schemas/ProductGroupCodingRequirementResultRowDimension'
+            $ref: '#/components/schemas/ProductGroupCodingRequirementResultRowDimension'
 
     ProductGroupCodingRequirementResultRowDimension:
       type: object
@@ -41485,10 +41429,9 @@ components:
         Activities:
           type: array
           nullable: true
+          description: Activities to add to the phase.
           items:
-            description: Activities to add to the phase.
-          allOf:
-            - $ref: '#/components/schemas/AddActivityProject'
+            $ref: '#/components/schemas/AddActivityProject'
 
     CreateProjectCommand:
       type: object
@@ -41915,10 +41858,9 @@ components:
         Participants:
           type: array
           nullable: true
+          description: "Appointment participants. Array of StringInput objects. Each item uses {\"Value\": \"...\"} pattern."
           items:
-            description: "Appointment participants. Array of StringInput objects. Each item uses {\"Value\": \"...\"} pattern."
-          allOf:
-            - $ref: '#/components/schemas/StringInput'
+            $ref: '#/components/schemas/StringInput'
 
     UpdateProjectCostBudgetCommand:
       type: object
@@ -42085,10 +42027,9 @@ components:
         Materials:
           type: array
           nullable: true
+          description: "Traceability data for the operation's materials. Mandatory if operation has materials requiring traceability."
           items:
-            description: Traceability data for the operation's materials. Mandatory if operation has materials requiring traceability.
-          allOf:
-            - $ref: '#/components/schemas/SetManufacturingOrderMaterialReportingTraceabilityData'
+            $ref: '#/components/schemas/SetManufacturingOrderMaterialReportingTraceabilityData'
 
     SerialNumberOrderRowInformation:
       type: object
@@ -42143,10 +42084,9 @@ components:
         Dimensions:
           type: array
           nullable: true
+          description: The dimensions to set for the coding row.
           items:
-            description: The dimensions to set for the coding row.
-          allOf:
-            - $ref: '#/components/schemas/SetCodingDimension'
+            $ref: '#/components/schemas/SetCodingDimension'
 
     RemoveTagCommand:
       type: object
@@ -42650,17 +42590,15 @@ components:
         ExchangeRates:
           type: array
           nullable: true
+          description: All available exchange rates for the currency. Expandable.
           items:
-            description: All available exchange rates for the currency. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/CurrencyExchangeRate'
+            $ref: '#/components/schemas/CurrencyExchangeRate'
         ExchangeRatesChangeLog:
           type: array
           nullable: true
+          description: All previous exchange rates for the currency. Expandable.
           items:
-            description: All previous exchange rates for the currency. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/CurrencyExchangeRateChangeLog'
+            $ref: '#/components/schemas/CurrencyExchangeRateChangeLog'
 
     CurrencyExchangeRate:
       type: object
@@ -42730,10 +42668,9 @@ components:
         DisplayDefinitions:
           type: array
           nullable: true
+          description: Display definitions belonging to the custom report. Expandable.
           items:
-            description: Display definitions belonging to the custom report. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/CustomReportDisplayDefinition'
+            $ref: '#/components/schemas/CustomReportDisplayDefinition'
 
     CustomReportDisplayDefinition:
       type: object
@@ -42899,10 +42836,9 @@ components:
         Warehouses:
           type: array
           nullable: true
+          description: Warehouse information for the delivery address. Expandable.
           items:
-            description: Warehouse information for the delivery address. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/DeliveryAddressWarehouseInformation'
+            $ref: '#/components/schemas/DeliveryAddressWarehouseInformation'
 
     DeliveryAddressWarehouseInformation:
       type: object
@@ -43123,10 +43059,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: The rows for the discount category. Expandable.
           items:
-            description: The rows for the discount category. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/DiscountCategoryRow'
+            $ref: '#/components/schemas/DiscountCategoryRow'
 
     DiscountCategoryRow:
       type: object
@@ -43233,10 +43168,9 @@ components:
         EdiChannelConfigurations:
           type: array
           nullable: true
+          description: EDI channel configurations. Expandable.
           items:
-            description: EDI channel configurations. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/EdiChannelConfiguration'
+            $ref: '#/components/schemas/EdiChannelConfiguration'
         Customers:
           type: array
           nullable: true
@@ -43351,10 +43285,9 @@ components:
         Changes:
           type: array
           nullable: true
+          description: The property changes for this entity.
           items:
-            description: The property changes for this entity.
-          allOf:
-            - $ref: '#/components/schemas/EntityPropertyChange'
+            $ref: '#/components/schemas/EntityPropertyChange'
         Remark:
           type: string
           nullable: true
@@ -43540,10 +43473,9 @@ components:
         OptionTemplates:
           type: array
           nullable: true
+          description: Extra field option templates. Expandable.
           items:
-            description: Extra field option templates. Expandable.
-          allOf:
-            - $ref: '#/components/schemas/ExtraFieldOptionTemplate'
+            $ref: '#/components/schemas/ExtraFieldOptionTemplate'
 
     FileLink:
       type: object
@@ -43708,10 +43640,9 @@ components:
         Translations:
           type: array
           nullable: true
+          description: The translations belonging to the group.
           items:
-            description: The translations belonging to the group.
-          allOf:
-            - $ref: '#/components/schemas/FormReportTranslation'
+            $ref: '#/components/schemas/FormReportTranslation'
 
     FormTemplate:
       type: object
@@ -44201,10 +44132,9 @@ components:
         PartConfigurationSelectionGroupResults:
           type: array
           nullable: true
+          description: Expandable. The list of part configuration selection group results.
           items:
-            description: Expandable. The list of part configuration selection group results.
-          allOf:
-            - $ref: '#/components/schemas/PartConfigurationSelectionGroupResult'
+            $ref: '#/components/schemas/PartConfigurationSelectionGroupResult'
     PartConfigurationSelectionGroupResult:
       type: object
       description: Represents a part configuration selection group result.
@@ -44458,10 +44388,9 @@ components:
         PaymentPlanTemplateRows:
           type: array
           nullable: true
+          description: Expandable. The rows of the payment plan template.
           items:
-            description: Expandable. The rows of the payment plan template.
-          allOf:
-            - $ref: '#/components/schemas/PaymentPlanTemplateRow'
+            $ref: '#/components/schemas/PaymentPlanTemplateRow'
     PaymentPlanTemplateRow:
       type: object
       description: Represents a row in a payment plan template.
@@ -44596,10 +44525,9 @@ components:
         Permissions:
           type: array
           nullable: true
+          description: Expandable. The permissions in this group.
           items:
-            description: Expandable. The permissions in this group.
-          allOf:
-            - $ref: '#/components/schemas/Permission'
+            $ref: '#/components/schemas/Permission'
     Person:
       type: object
       description: Represents a person in the system.
@@ -44669,10 +44597,9 @@ components:
         Relatives:
           type: array
           nullable: true
+          description: Expandable. The relatives of the person.
           items:
-            description: Expandable. The relatives of the person.
-          allOf:
-            - $ref: '#/components/schemas/PersonRelative'
+            $ref: '#/components/schemas/PersonRelative'
         BlockedFromDate:
           type: string
           format: date-time
@@ -45461,10 +45388,9 @@ components:
         Activities:
           type: array
           nullable: true
+          description: Expandable. The activities of the project phase.
           items:
-            description: Expandable. The activities of the project phase.
-          allOf:
-            - $ref: '#/components/schemas/ProjectActivity'
+            $ref: '#/components/schemas/ProjectActivity'
     ProjectPhaseType:
       type: object
       description: Represents a project phase type.
@@ -45579,10 +45505,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Expandable. The rows of the remote configuration.
           items:
-            description: Expandable. The rows of the remote configuration.
-          allOf:
-            - $ref: '#/components/schemas/RemotePartConfigurationRow'
+            $ref: '#/components/schemas/RemotePartConfigurationRow'
     RemotePartConfigurationRow:
       type: object
       description: Represents a remote part configuration row.
@@ -45993,10 +45918,9 @@ components:
         DeliveryAddresses:
           type: array
           nullable: true
+          description: Expandable. All available delivery addresses of the warehouse.
           items:
-            description: Expandable. All available delivery addresses of the warehouse.
-          allOf:
-            - $ref: '#/components/schemas/DeliveryAddress'
+            $ref: '#/components/schemas/DeliveryAddress'
     WarehousePermission:
       type: object
       description: Represents an application user warehouse permission.
@@ -46013,24 +45937,21 @@ components:
         PermissionGroups:
           type: array
           nullable: true
+          description: Expandable. The permission groups that apply to this warehouse permission.
           items:
-            description: Expandable. The permission groups that apply to this warehouse permission.
-          allOf:
-            - $ref: '#/components/schemas/PermissionGroup'
+            $ref: '#/components/schemas/PermissionGroup'
         Roles:
           type: array
           nullable: true
+          description: Expandable. The roles that apply to this warehouse permission.
           items:
-            description: Expandable. The roles that apply to this warehouse permission.
-          allOf:
-            - $ref: '#/components/schemas/Role'
+            $ref: '#/components/schemas/Role'
         Permissions:
           type: array
           nullable: true
+          description: Expandable. The individual permissions that apply to this warehouse permission.
           items:
-            description: Expandable. The individual permissions that apply to this warehouse permission.
-          allOf:
-            - $ref: '#/components/schemas/Permission'
+            $ref: '#/components/schemas/Permission'
     WriteOffCode:
       type: object
       description: Represents a write off code.
@@ -46376,10 +46297,9 @@ components:
         Costs:
           type: array
           nullable: true
+          description: Expandable. Additional cost values for the case.
           items:
-            description: Expandable. Additional cost values for the case.
-          allOf:
-            - $ref: '#/components/schemas/CaseEntryAdditionalCost'
+            $ref: '#/components/schemas/CaseEntryAdditionalCost'
         OurReferenceId:
           type: string
           nullable: true
@@ -46391,10 +46311,9 @@ components:
         Phases:
           type: array
           nullable: true
+          description: Expandable. The phases belonging to the case entry.
           items:
-            description: Expandable. The phases belonging to the case entry.
-          allOf:
-            - $ref: '#/components/schemas/CaseEntryPhase'
+            $ref: '#/components/schemas/CaseEntryPhase'
         RejectionDescription:
           type: string
           nullable: true
@@ -46626,10 +46545,9 @@ components:
         Activities:
           type: array
           nullable: true
+          description: Expandable. The activities linked to the phase.
           items:
-            description: Expandable. The activities linked to the phase.
-          allOf:
-            - $ref: '#/components/schemas/CaseEntryActivity'
+            $ref: '#/components/schemas/CaseEntryActivity'
     CaseManagementActivity:
       type: object
       description: Represents a case management activity template.
@@ -46721,17 +46639,15 @@ components:
         CaseManagementTemplateNode:
           type: array
           nullable: true
+          description: Expandable. The case management template nodes.
           items:
-            description: Expandable. The case management template nodes.
-          allOf:
-            - $ref: '#/components/schemas/CaseManagementTemplateNode'
+            $ref: '#/components/schemas/CaseManagementTemplateNode'
         CaseManagementTemplateCost:
           type: array
           nullable: true
+          description: Expandable. The case management template costs.
           items:
-            description: Expandable. The case management template costs.
-          allOf:
-            - $ref: '#/components/schemas/CaseManagementTemplateCost'
+            $ref: '#/components/schemas/CaseManagementTemplateCost'
     CaseManagementTemplateCost:
       type: object
       description: Represents a case management template cost.
@@ -47284,10 +47200,9 @@ components:
         Activities:
           type: array
           nullable: true
+          description: The activities to create under the new phase. Mandatory.
           items:
-            description: The activities to create under the new phase. Mandatory.
-          allOf:
-            - $ref: '#/components/schemas/AddActivityCaseEntryInput'
+            $ref: '#/components/schemas/AddActivityCaseEntryInput'
     RemoveActivityCaseEntryCommand:
       type: object
       description: Input for removing an activity from a case entry phase.
@@ -52677,12 +52592,11 @@ components:
             - $ref: '#/components/schemas/NotNullIntegerInput'
           description: Status for the product record.
         Rows:
-          nullable: true
           type: array
+          nullable: true
+          description: Information about maintenance reporting rows.
           items:
-            description: Information about maintenance reporting rows.
-          allOf:
-            - $ref: '#/components/schemas/MaintenanceReportingRowToReport'
+            $ref: '#/components/schemas/MaintenanceReportingRowToReport'
       required: [Id]
     ConnectMOMaterialPurchaseOrderRowCommand:
       type: object
@@ -53187,10 +53101,9 @@ components:
       properties:
         Rows:
           type: array
+          description: Manufacturing order materials to clear.
           items:
-            description: "Manufacturing order materials to clear."
-          allOf:
-            - $ref: '#/components/schemas/ClearManufacturingOrderMaterialRow'
+            $ref: '#/components/schemas/ClearManufacturingOrderMaterialRow'
         Level:
           type: integer
           format: int32
@@ -53250,10 +53163,9 @@ components:
         Locations:
           type: array
           nullable: true
+          description: "Locations to clear from. If empty, system calculates locations."
           items:
-            description: "Locations to clear from. If empty, system calculates locations."
-          allOf:
-            - $ref: '#/components/schemas/ClearManufacturingOrderMaterialLocation'
+            $ref: '#/components/schemas/ClearManufacturingOrderMaterialLocation'
     ClearManufacturingOrderResponse:
       type: object
       properties:
@@ -53911,10 +53823,9 @@ components:
           description: "Whether to print a transport label."
         PrintSettings:
           type: array
+          description: Documents to print.
           items:
-            description: "Documents to print."
-          allOf:
-            - $ref: '#/components/schemas/ShopPacketPrintSettings'
+            $ref: '#/components/schemas/ShopPacketPrintSettings'
         ManualForcedPrintout:
           type: boolean
           description: "Force print if operation is in progress."
@@ -54433,10 +54344,9 @@ components:
         Revisions:
           type: array
           nullable: true
+          description: Expandable.
           items:
-            description: "Expandable."
-          allOf:
-            - $ref: '#/components/schemas/DrawingRevision'
+            $ref: '#/components/schemas/DrawingRevision'
         ActiveDrawingRevisionId:
           type: string
           nullable: true
@@ -54541,10 +54451,9 @@ components:
         MaintenanceReportingSelectionRows:
           type: array
           nullable: true
+          description: Expandable.
           items:
-            description: "Expandable."
-          allOf:
-            - $ref: '#/components/schemas/MaintenanceReportingSelectionRow'
+            $ref: '#/components/schemas/MaintenanceReportingSelectionRow'
     MaintenanceReportingRow:
       type: object
       properties:
@@ -54655,10 +54564,9 @@ components:
         MaintenanceReportingRows:
           type: array
           nullable: true
+          description: Expandable.
           items:
-            description: "Expandable."
-          allOf:
-            - $ref: '#/components/schemas/MaintenanceReportingRow'
+            $ref: '#/components/schemas/MaintenanceReportingRow'
     ReturnToolRequest:
       type: object
       required: [ProductRecordId, BalanceChange]
@@ -57071,17 +56979,15 @@ components:
         CodingRows:
           type: array
           nullable: true
+          description: "Set coding rows on the purchase order row's coding. Calculated by default."
           items:
-            description: Set coding rows on the purchase order row's coding. Calculated by default.
-          allOf:
-            - $ref: '#/components/schemas/SetProductGroupCodingRow'
+            $ref: '#/components/schemas/SetProductGroupCodingRow'
         PartialQuantities:
           type: array
           nullable: true
+          description: Partial quantities for the row.
           items:
-            description: Partial quantities for the row.
-          allOf:
-            - $ref: '#/components/schemas/PartialQuantityValue'
+            $ref: '#/components/schemas/PartialQuantityValue'
         PriceLockedFromAutomaticChanges:
           type: boolean
           nullable: true
@@ -57158,10 +57064,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Information of available blanket order rows.
           items:
-            description: Information of available blanket order rows.
-          allOf:
-            - $ref: '#/components/schemas/BlanketOrderPurchaseRowInformation'
+            $ref: '#/components/schemas/BlanketOrderPurchaseRowInformation'
 
     BlanketOrderPurchaseRowInformation:
       type: object
@@ -57326,10 +57231,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Purchase order rows to add. None by default.
           items:
-            description: Purchase order rows to add. None by default.
-          allOf:
-            - $ref: '#/components/schemas/AddPurchaseOrderRowCommand'
+            $ref: '#/components/schemas/AddPurchaseOrderRowCommand'
 
     GetAvailableBlanketOrderRowsCommand:
       type: object
@@ -57837,17 +57741,15 @@ components:
         Locations:
           type: array
           nullable: true
+          description: Stock locations to report to.
           items:
-            description: Stock locations to report to.
-          allOf:
-            - $ref: '#/components/schemas/ArrivalLocation'
+            $ref: '#/components/schemas/ArrivalLocation'
         Rejections:
           type: array
           nullable: true
+          description: Rows to reject quantity.
           items:
-            description: Rows to reject quantity.
-          allOf:
-            - $ref: '#/components/schemas/ReceivingInspectionRejectionRow'
+            $ref: '#/components/schemas/ReceivingInspectionRejectionRow'
 
     ReportReceivingInspectionCommand:
       type: object
@@ -57860,10 +57762,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: The rows to report.
           items:
-            description: The rows to report.
-          allOf:
-            - $ref: '#/components/schemas/ReceivingInspectionRow'
+            $ref: '#/components/schemas/ReceivingInspectionRow'
 
     UpdateSupplierActivityCommand:
       type: object
@@ -59031,10 +58932,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Expandable.
           items:
-            description: Expandable.
-          allOf:
-            - $ref: '#/components/schemas/InquiryRow'
+            $ref: '#/components/schemas/InquiryRow'
         DeliveryAddressId:
           type: string
           nullable: true
@@ -59058,10 +58958,9 @@ components:
         CommunicationAddresses:
           type: array
           nullable: true
+          description: Expandable.
           items:
-            description: Expandable.
-          allOf:
-            - $ref: '#/components/schemas/CommunicationAddress'
+            $ref: '#/components/schemas/CommunicationAddress'
         InquiryDate:
           type: string
           format: date-time
@@ -59372,11 +59271,10 @@ components:
           description: Transient:1, Persistent:10, History:20, RemovableCandidate:99
         Rows:
           type: array
-          items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/PurchaseOrderRows'
+          nullable: true
           description: Expandable
+          items:
+            $ref: '#/components/schemas/PurchaseOrderRows'
         AccountGroupId:
           type: string
           description: "The business key identifier of the purchase order's account group."
@@ -59705,11 +59603,10 @@ components:
           maxLength: 35
         Rows:
           type: array
-          items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/PurchaseOrderDeliveryRows'
+          nullable: true
           description: Expandable
+          items:
+            $ref: '#/components/schemas/PurchaseOrderDeliveryRows'
         ArrivalNoteNumber:
           type: string
           description: Int64
@@ -59778,11 +59675,10 @@ components:
           description: BuyerPays:1, SellerPays:2, OtherPayer:3, Incoterms:4
         Rows:
           type: array
-          items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/PurchaseOrderInvoiceRows'
+          nullable: true
           description: Expandable
+          items:
+            $ref: '#/components/schemas/PurchaseOrderInvoiceRows'
         DeliveryMethodDescription:
           type: string
           description: The delivery method description of the purchase order invoice.
@@ -61547,10 +61443,9 @@ components:
         SubRows:
           type: array
           nullable: true
+          description: Replaces existing free text rows
           items:
-            description: Replaces existing free text rows
-          allOf:
-            - $ref: '#/components/schemas/AddBlanketOrderSalesRow'
+            $ref: '#/components/schemas/AddBlanketOrderSalesRow'
         AdditionalRowDescription:
           $ref: '#/components/schemas/StringInput'
         AlternatePreparationCode:
@@ -61816,10 +61711,9 @@ components:
           description: Int64? References AccountsReceivable
         Rows:
           type: array
+          description: Mandatory. At least one row required.
           items:
-            description: Mandatory. At least one row required.
-          allOf:
-            - $ref: '#/components/schemas/AddCustomerOrderInvoiceRow'
+            $ref: '#/components/schemas/AddCustomerOrderInvoiceRow'
         CustomerId:
           type: string
           description: Int64 References Customers
@@ -62990,10 +62884,9 @@ components:
         PaymentPlanRows:
           type: array
           nullable: true
+          description: The total percentage of payment plan rows must equal 100.
           items:
-            description: The total percentage of payment plan rows must equal 100.
-          allOf:
-            - $ref: '#/components/schemas/UpdateCustomerOrderPaymentPlanRow'
+            $ref: '#/components/schemas/UpdateCustomerOrderPaymentPlanRow'
     UpdateCustomerOrderPaymentPlanRow:
       type: object
       properties:
@@ -64114,22 +64007,19 @@ components:
           description: Int64 array - business key identifiers of used/created product records
         DeliveryNotes:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/CreateDeliveryNoteDeliveredRequest'
+            $ref: '#/components/schemas/CreateDeliveryNoteDeliveredRequest'
         CollectionDeliveryNotes:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/CreateDeliveryNoteCollectionDeliveredRequest'
+            $ref: '#/components/schemas/CreateDeliveryNoteCollectionDeliveredRequest'
         TransportLabels:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/CreateSalesTransportLabelRequest'
+            $ref: '#/components/schemas/CreateSalesTransportLabelRequest'
         TraceabilityProtocols:
           type: array
           items:
@@ -64155,10 +64045,9 @@ components:
           description: Whether rest quantity will be deleted after reporting
         Locations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/DeliveryReportingLocation'
+            $ref: '#/components/schemas/DeliveryReportingLocation'
     UndoDeliveryForCustomerOrderDeliveryRowRequest:
       type: object
       required: [CustomerOrderDeliveryRowId]
@@ -64687,10 +64576,9 @@ components:
           description: Int64 - References PartConfigurations
         RemotePartConfigurationRows:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/SetRemotePartConfigurationRow'
+            $ref: '#/components/schemas/SetRemotePartConfigurationRow'
         PriceLockedFromAutomaticChanges:
           type: boolean
           nullable: true
@@ -64899,10 +64787,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: Rows to add to the new quote.
           items:
-            description: Rows to add to the new quote.
-          allOf:
-            - $ref: '#/components/schemas/AddQuoteRowRequest'
+            $ref: '#/components/schemas/AddQuoteRowRequest'
     GetQuoteRecipientOfTypeRequest:
       type: object
       required: [QuoteId, RecipientOf, Type]
@@ -65128,10 +65015,9 @@ components:
         CodingEntryElements:
           type: array
           nullable: true
+          description: Coding entry elements to set on the coding entry.
           items:
-            description: Coding entry elements to set on the coding entry.
-          allOf:
-            - $ref: '#/components/schemas/UpdateCodingEntryElement'
+            $ref: '#/components/schemas/UpdateCodingEntryElement'
     UpdateQuoteCommunicationAddressRequest:
       type: object
       required: [QuoteId, CommunicationAddressId]
@@ -65358,10 +65244,9 @@ components:
           description: Business key identifier of the customer. References Customers.
         Rows:
           type: array
+          description: Rows to validate.
           items:
-            description: Rows to validate.
-          allOf:
-            - $ref: '#/components/schemas/SalesRowValidationTemplate'
+            $ref: '#/components/schemas/SalesRowValidationTemplate'
         CustomerAccountGroupId:
           type: string
           nullable: true
@@ -65732,10 +65617,9 @@ components:
         ChildRows:
           type: array
           nullable: true
+          description: Not allowed if CustomerOrderDeliveryRowId is specified.
           items:
-            description: Not allowed if CustomerOrderDeliveryRowId is specified.
-          allOf:
-            - $ref: '#/components/schemas/PackageRowAddInfo'
+            $ref: '#/components/schemas/PackageRowAddInfo'
         ContainerNumber:
           type: string
           nullable: true
@@ -65785,10 +65669,9 @@ components:
         PickingListRows:
           type: array
           nullable: true
+          description: Mandatory for rows containing traceable parts.
           items:
-            description: Mandatory for rows containing traceable parts.
-          allOf:
-            - $ref: '#/components/schemas/SalesPickingListRow'
+            $ref: '#/components/schemas/SalesPickingListRow'
     RemovePackageRowFromPickingListRequest:
       type: object
       required: [PackageRowId]
@@ -65806,10 +65689,9 @@ components:
         Locations:
           type: array
           nullable: true
+          description: Stock locations to release pick list row from. Mandatory if part is traceable.
           items:
-            description: Stock locations to release pick list row from. Mandatory if part is traceable.
-          allOf:
-            - $ref: '#/components/schemas/DeliveryReportingLocation'
+            $ref: '#/components/schemas/DeliveryReportingLocation'
     UpdatePackageRowOnPickingListRequest:
       type: object
       required: [PackageRowId]
@@ -65858,10 +65740,9 @@ components:
           description: Business key identifier of the sales price. References SalesPrice.
         StaggeredPrices:
           type: array
+          description: Staggered prices to add.
           items:
-            description: Staggered prices to add.
-          allOf:
-            - $ref: '#/components/schemas/AddStaggeredPrice'
+            $ref: '#/components/schemas/AddStaggeredPrice'
     ClearStaggeredSalesPricesRequest:
       type: object
       required: [SalesPriceId]
@@ -66012,10 +65893,9 @@ components:
           description: Business key identifier of the sales price. References SalesPrice.
         StaggeredPrices:
           type: array
+          description: Staggered prices to update on the sales price.
           items:
-            description: Staggered prices to update on the sales price.
-          allOf:
-            - $ref: '#/components/schemas/UpdateStaggeredPrice'
+            $ref: '#/components/schemas/UpdateStaggeredPrice'
     SalesPriceInfo:
       type: object
       properties:
@@ -66195,10 +66075,9 @@ components:
         Messages:
           type: array
           nullable: true
+          description: Messages for the account. Null if account is valid.
           items:
-            description: Messages for the account. Null if account is valid.
-          allOf:
-            - $ref: '#/components/schemas/ValidateSalesCodingMessage'
+            $ref: '#/components/schemas/ValidateSalesCodingMessage'
     CodingElementValidationResult:
       type: object
       properties:
@@ -66234,10 +66113,9 @@ components:
         CodingElements:
           type: array
           nullable: true
+          description: Coding elements that did not pass the validation.
           items:
-            description: Coding elements that did not pass the validation.
-          allOf:
-            - $ref: '#/components/schemas/CodingElementValidationResult'
+            $ref: '#/components/schemas/CodingElementValidationResult'
     SalesRowValidationResult:
       type: object
       properties:
@@ -66316,10 +66194,9 @@ components:
           description: Business key identifier of the shipment. References Shipments.
         CustomerOrderShipmentInformations:
           type: array
+          description: Customer orders or customer order invoices to add as sources.
           items:
-            description: Customer orders or customer order invoices to add as sources.
-          allOf:
-            - $ref: '#/components/schemas/CustomerOrderShipmentInformation'
+            $ref: '#/components/schemas/CustomerOrderShipmentInformation'
     AddShipmentPackageRowInfoRequest:
       type: object
       required: [Count, GrossWeight, Volume, LoadingMeters, Length, Width, Height]
@@ -66394,10 +66271,9 @@ components:
         Rows:
           type: array
           nullable: true
+          description: "If omitted, generated from shipping info rows."
           items:
-            description: If omitted, generated from shipping info rows.
-          allOf:
-            - $ref: '#/components/schemas/AddPackageRowInformation'
+            $ref: '#/components/schemas/AddPackageRowInformation'
     CustomerOrderShipmentInformation:
       type: object
       required: [CustomerOrderId]
@@ -66697,10 +66573,9 @@ components:
         DeliveryRows:
           type: array
           nullable: true
+          description: Customer order rows to add to the picking list.
           items:
-            description: Customer order rows to add to the picking list.
-          allOf:
-            - $ref: '#/components/schemas/DeliveryRow'
+            $ref: '#/components/schemas/DeliveryRow'
         CreatedByPersonId:
           type: string
           nullable: true
@@ -70910,10 +70785,9 @@ components:
           description: Int64, ref SalesPickingLists
         Locations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/WithdrawalInformationLocation'
+            $ref: '#/components/schemas/WithdrawalInformationLocation'
         SuggestedQuantity:
           type: number
         ParentCustomerOrderRowId:
@@ -71474,36 +71348,31 @@ components:
           description: Int64, ref WorkCenters
         Rejections:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AddRejectionRow'
+            $ref: '#/components/schemas/AddRejectionRow'
         Locations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AddLocationRow'
+            $ref: '#/components/schemas/AddLocationRow'
         Comment:
           $ref: '#/components/schemas/SetComment'
         ExistingLocations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/ExistingLocationRow'
+            $ref: '#/components/schemas/ExistingLocationRow'
         ManufacturingOrderMaterialReportings:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/ReportManufacturingOrderMaterialCommand'
+            $ref: '#/components/schemas/ReportManufacturingOrderMaterialCommand'
         TraceableManufacturingOrderMaterialReportings:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/ReportTraceableManufacturingOrderMaterialCommand'
+            $ref: '#/components/schemas/ReportTraceableManufacturingOrderMaterialCommand'
         TraceabilityData:
           $ref: '#/components/schemas/SetManufacturingOrderOperationReportingTraceabilityData'
     AddStandbyWorkRequest:
@@ -71563,22 +71432,19 @@ components:
           $ref: '#/components/schemas/NotNullDateTimeInput'
         Locations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AddLocationRow'
+            $ref: '#/components/schemas/AddLocationRow'
         ExistingLocations:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/ExistingLocationRow'
+            $ref: '#/components/schemas/ExistingLocationRow'
         Rejections:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AddRejectionRow'
+            $ref: '#/components/schemas/AddRejectionRow'
         WipLocation:
           $ref: '#/components/schemas/StringInput'
         ReportedQuantity:
@@ -71587,10 +71453,9 @@ components:
           $ref: '#/components/schemas/SetComment'
         ManufacturingOrderMaterialReportings:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/ReportManufacturingOrderMaterialCommand'
+            $ref: '#/components/schemas/ReportManufacturingOrderMaterialCommand'
         TraceableManufacturingOrderMaterialReportings:
           type: array
           nullable: true
@@ -71625,10 +71490,9 @@ components:
           description: DateTime; if no recording day exists for this date, a new one is created
         AttendanceAdjustments:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AttendanceAdjustment'
+            $ref: '#/components/schemas/AttendanceAdjustment'
     AppendRecordingDayMessageRequest:
       type: object
       required: [RecordingDayId, Message]
@@ -71686,10 +71550,9 @@ components:
           description: DateTime
         AbsencePeriods:
           type: array
+          nullable: true
           items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AbsencePeriod'
+            $ref: '#/components/schemas/AbsencePeriod'
         AllowOvertime:
           type: boolean
         IsOutPreviousDay:
@@ -71771,11 +71634,10 @@ components:
           description: Appended to recording comment on RecordingDay
         AbsencePeriods:
           type: array
-          items:
-            nullable: true
-          allOf:
-            - $ref: '#/components/schemas/AbsencePeriod'
+          nullable: true
           description: Required absence periods prior to clock-in
+          items:
+            $ref: '#/components/schemas/AbsencePeriod'
         OvertimeTypeId:
           type: string
           nullable: true
