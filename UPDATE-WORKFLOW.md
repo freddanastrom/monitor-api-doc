@@ -176,19 +176,41 @@ If no changes: both flags are already `true` and no further action is needed.
 
 **Claude's role — follow these steps in a Claude Code session:**
 
+Prefer the tooling over hand-editing. Every fixer below is idempotent, re-parses the
+whole document before writing, and takes `--dry-run`; read the dry run, then apply.
+
 1. Read `changes.json` to identify which files need processing (`api.changed` + `api.added`)
 2. Create backup: `cp openapi.yaml openapi.yaml.bak`
-3. For each file in `api.changed` and `api.added` — **treat both the same way**:
-   - Read the TXT from `api.monitor.se/api/txt/<filename>`
-   - Determine if it defines a schema (type definition) or a path (queryable endpoint / command)
-   - **Search `openapi.yaml` for an existing entry first** — by path URL or schema name
-   - If found → update the existing entry in place (do not add a duplicate)
-   - If not found → add a new entry in the appropriate section
-4. For each file in `api.deleted`:
+3. Find the gaps, then close them:
+
+```bash
+python3 audit_schema.py --out audit_report.json          # entity fields
+python3 fix_missing_fields.py                            # ...insert them
+python3 regen_property_descriptions.py                   # ...then fill in what it left out
+
+python3 audit_commands.py --only-changed --out cmd.json  # command input fields + new commands
+python3 fix_missing_command_fields.py --report cmd.json
+
+python3 audit_descriptions.py --only-changed --out desc.json   # types, enums, obsolete
+python3 fix_new_enums.py            # enum values (and renames) the diff introduced
+python3 fix_obsolete_markers.py     # obsolete markers
+python3 fix_property_types.py --report desc.json               # type/format/nullable
+```
+
+4. For anything `audit_commands.py` reports as a **new command**, or `audit_schema.py` as
+   **no schema match**, generate the entry rather than writing it by hand:
+
+```bash
+python3 generate_new_entries.py <TXT files...> \
+    --out-schemas /tmp/s.yaml --out-paths /tmp/p.yaml   # review the fragments
+python3 insert_entries.py --schemas /tmp/s.yaml --paths /tmp/p.yaml --dry-run
+```
+
+5. For each file in `api.deleted`:
    - Find the corresponding path/schema in `openapi.yaml`
    - Evaluate whether to remove it (check if still referenced elsewhere)
    - Flag for human review if uncertain
-5. After processing all files: set `openapi_synced: true` in `changes.json`
+6. After processing all files: set `openapi_synced: true` in `changes.json`
 
 > **Note:** It is perfectly normal for a file to appear in `api.changed` or `api.added` with nothing to update in `openapi.yaml`. The source HTML may have changed for trivial reasons (typo fix, reformatting, version bump in metadata) that don't affect any schema or path definition. In that case, conclude the sync and set `openapi_synced: true` as normal — no edit to `openapi.yaml` is required.
 
@@ -215,25 +237,43 @@ documented nowhere). Name-based resolution has blind spots that hide real bugs:
 `PurchaseOrderDelivery` -> `PurchaseOrderDeliveries` is an irregular plural
 `audit_schema.py` cannot form, and it masked two missing fields.
 
-Expect `0 missing` from the first two. Any field in a JSON example but absent from the
-schema is an actionable bug — add it before committing. Run `audit_schema.py --schema <Name>`
-to focus on a single entity.
+**All four are expected to come back clean**, and did as of the 26.6 sync:
 
-`audit_descriptions.py` reports two long-standing gaps that are **not** caused by an update
-and are out of scope for a sync — roughly 120 properties whose descriptions never listed
-their enum values, and ~21 missing obsolete markers. To act only on what an update actually
-changed, use the fixers, which read the git diff rather than the whole corpus:
-
-```bash
-python3 fix_missing_fields.py                                  # uses audit_report.json
-python3 fix_missing_command_fields.py --report <cmd_audit.json>
-python3 fix_new_enums.py --dry-run                             # enum values added by the diff
-python3 regen_property_descriptions.py --dry-run               # full descriptions from TXT
+```
+vacuum              Passed, 0 errors
+audit_schema        348 entities, 0 missing
+audit_commands      120 commands, 0 missing, 0 new
+audit_descriptions  no findings
+verify_spec         1281 checked, 0 missing, 0 extra
 ```
 
-`fix_missing_fields.py` writes only a property's first summary line; run
-`regen_property_descriptions.py` afterwards to fill in enums, max length, References and
-"Introduced in".
+So treat any finding as an actionable bug from the update you are syncing, not as
+pre-existing noise to be triaged. That was not true before 26.6 — the spec then carried
+~150 wrong or absent enum listings, 383 truncated descriptions, 138 untyped arrays and a
+handful of invented fields. Those are fixed; the baseline is clean, keep it that way.
+
+Notes on individual tools:
+
+- `audit_schema.py --schema <Name>` focuses on a single entity.
+- `fix_missing_fields.py` predates `monitor_txt.py` and still carries **its own parser** —
+  the last copy of the one with the `Name`/`References` exclusion bug. It therefore writes
+  only a property's first summary line, and skips (with a warning) any field its parser
+  cannot see. Always run `regen_property_descriptions.py` after it: that re-renders the
+  same fields through `monitor_txt`, filling in enums, max length, References and
+  "Introduced in". Migrating the tool would make it a duplicate of
+  `regen_property_descriptions.py`, so the pair is kept as-is — just never run the first
+  without the second.
+- `fix_new_enums.py` and `fix_obsolete_markers.py` read the **git diff**, so run them
+  before committing the TXT changes, while the diff still exists.
+- `fix_enum_lists.py`, `fix_truncated_descriptions.py` and `fix_array_items.py` sweep the
+  **whole corpus** rather than a diff. They are no-ops now; they exist for the case where
+  a future Monitor release reintroduces one of those shapes.
+
+`verify_spec.py --kind entity|command|type` narrows the sweep. Its `unresolved`,
+`ambiguous name` and `no example` counts are expected to be small and non-zero — as of
+26.6: 2 unresolved (`UploadFileStream` is multipart, `SystemParameters.txt` is a prose
+page, neither is a JSON type), 3 ambiguous (the three `AddCodingEntryElement` docs, whose
+one union schema satisfies all four of its consumers), 2 with no example.
 
 ---
 

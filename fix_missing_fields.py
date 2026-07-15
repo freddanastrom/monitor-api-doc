@@ -5,11 +5,14 @@ One-time fixer: reads audit report, parses field types from TXT docs,
 inserts missing properties into the correct schema in openapi.yaml.
 """
 
+import argparse
 import json
 import re
 import sys
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
+
+import yaml
 
 # ---------------------------------------------------------------------------
 # Type mapping: TXT type string → YAML property lines (10-space indent)
@@ -197,6 +200,11 @@ def build_property_yaml(field_name: str, type_str: str, description: Optional[st
 
 def main() -> None:
     base = Path(__file__).parent
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--dry-run', action='store_true',
+                    help='Report what would be inserted without writing')
+    args = ap.parse_args()
+
     audit_path = base / 'audit_report.json'
     yaml_path = base / 'openapi.yaml'
     txt_dir = base / 'api.monitor.se' / 'api' / 'txt'
@@ -298,12 +306,19 @@ def main() -> None:
 
         # Insert after end_line (after the last content line of this schema)
         insert_at = end_line + 1
-        lines.insert(insert_at, insert_text)
+        if not args.dry_run:
+            lines.insert(insert_at, insert_text)
 
         total_fields = sum(1 for l in new_props if l.startswith('        ') and not l.startswith('          '))
         print(f'  {schema_name}: +{total_fields} fields inserted at line {insert_at}')
 
-    yaml_path.write_text(''.join(lines), encoding='utf-8')
+    if args.dry_run:
+        print('\n(dry run — no changes written)')
+        return
+
+    out = ''.join(lines)
+    yaml.safe_load(out)      # fail before writing rather than after
+    yaml_path.write_text(out, encoding='utf-8')
     print(f'\nWrote {yaml_path}')
     print(f'Added fields to {len(insertions)} schemas.')
 
