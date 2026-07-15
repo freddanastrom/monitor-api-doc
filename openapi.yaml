@@ -34369,7 +34369,6 @@ components:
             $ref: '#/components/schemas/AddAllocationKeyResultRow'
         UpdateAutoAllocations:
           type: boolean
-          nullable: true
           description: Whether to update auto allocations belonging to this allocation key.
 
     ExportsSIE4ERequest:
@@ -35922,7 +35921,6 @@ components:
         BoundaryType:
           type: integer
           format: int32
-          nullable: true
           description: "Boundary type. Quantity: 0, Value: 1."
         Boundary1:
           nullable: true
@@ -36919,7 +36917,7 @@ components:
           format: int32
           description: "Values: IsEqualTo(0), ExceedsThreshold(1), BelowThreshold(2), BelowSafetyLevel(3), Increase(4), Decrease(5), ZeroOrLess(6)."
         Value:
-          type: number
+          type: string
         Message:
           type: string
           nullable: true
@@ -37102,7 +37100,6 @@ components:
         ExpiryDate:
           type: string
           format: date-time
-          nullable: true
         QrCode:
           type: string
           nullable: true
@@ -37113,8 +37110,7 @@ components:
       required: [Code, MfaToken]
       properties:
         Code:
-          type: integer
-          format: int32
+          type: string
           description: TOTP code from the authenticator app.
         MfaToken:
           type: string
@@ -37148,7 +37144,6 @@ components:
       properties:
         WarehouseId:
           type: string
-          nullable: true
           description: Int64. Warehouse to use for workday calendar. If null, uses system default.
         StartDate:
           type: string
@@ -37200,7 +37195,6 @@ components:
         CreatedWhen:
           type: string
           format: date-time
-          nullable: true
         LastModifiedBy:
           type: string
           nullable: true
@@ -37208,7 +37202,6 @@ components:
         LastModifiedWhen:
           type: string
           format: date-time
-          nullable: true
 
     # ─── Accounting entity schemas ──────────────────────────────────────────────
 
@@ -56913,7 +56906,6 @@ components:
           description: Planned completion date of the activity.
         Reminder:
           type: boolean
-          nullable: true
           description: Whether a reminder should be created for the activity.
 
     AddPurchaseOrderRowCommand:
@@ -58471,7 +58463,6 @@ components:
           nullable: true
         IsDefault:
           type: boolean
-          nullable: true
           description: Whether the bank account is the supplier's default. false by default.
 
     UpdateCommunicationAddressSupplierCommand:
@@ -58521,7 +58512,6 @@ components:
           description: Human readable identifier. Max length 25.
         IsDefault:
           type: boolean
-          nullable: true
           description: Whether this is the default other supplier number.
 
     UpdateSupplierDeliveryAddressCommand:
@@ -58537,7 +58527,6 @@ components:
           description: Int64. Business key identifier of the delivery address. Active delivery address by default.
         SetAsDefault:
           type: boolean
-          nullable: true
           description: Whether the delivery address should be set as default.
         ConsigneeReferenceId:
           type: string
@@ -62688,6 +62677,7 @@ components:
           description: Int64 References CustomerOrderRows
         BlanketOrderSalesRowId:
           type: string
+          nullable: true
           description: Int64 References BlanketOrderSalesRows
     SetCustomerOrderRowCoding:
       type: object
@@ -65276,7 +65266,6 @@ components:
       properties:
         SalesAgreementId:
           type: string
-          nullable: true
           description: Business key identifier of the sales agreement. References SalesAgreements. Mandatory if not used in a create command.
         OrderRowType:
           type: integer
@@ -66222,7 +66211,6 @@ components:
       properties:
         ShipmentId:
           type: string
-          nullable: true
           description: Business key identifier of the shipment. References Shipments. Mandatory if not part of a create command.
         Count:
           type: integer
@@ -66581,7 +66569,6 @@ components:
       properties:
         Code:
           type: string
-          nullable: true
           description: Unique human-readable identifier (Int64).
         Description:
           type: string
@@ -69549,7 +69536,6 @@ components:
         RateTypeSetting:
           type: integer
           format: int32
-          nullable: true
           description: 1=Customer, 2=OrderType
         CurrencyExchangeTypeId:
           type: string
@@ -70058,12 +70044,10 @@ components:
         UpwardAdjustmentTriggerType:
           type: integer
           format: int32
-          nullable: true
           description: 1=Always, 2=Never, 3=MinAmountForRow, 4=MinAmountForAllRows, 5=MinDaysToNextInvoice
         UpwardAdjustmentTriggerValue:
           type: integer
           format: int32
-          nullable: true
         AgreementValidFromSetting:
           type: integer
           format: int32
@@ -70934,7 +70918,6 @@ components:
         CostVisibility:
           type: integer
           format: int32
-          nullable: true
           description: 0=No, 1=Yes, 2=Editable
     AttendanceChart:
       type: object
@@ -71049,7 +71032,6 @@ components:
         CalculateFlextime:
           type: integer
           format: int32
-          nullable: true
           description: 0=AllRecordedFlex, 1=AfterFulfilledDailyHours
         SalaryTypeForPositiveFlex:
           type: string

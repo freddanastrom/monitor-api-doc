@@ -60,6 +60,7 @@ monitor-api-doc/
   fix_new_enums.py             ← Append/rename enum values a diff introduced
   fix_obsolete_markers.py      ← Record TXT obsolete markers in descriptions
   fix_enum_lists.py            ← Rebuild a property's enum listing from the docs
+  fix_property_types.py        ← Correct property type/format/nullable from the docs
   fix_truncated_descriptions.py ← Repair descriptions cut at lynx's line wrap
   fix_array_items.py           ← Move array item $refs from a sibling allOf into items
   regen_property_descriptions.py ← Re-render properties from TXT
